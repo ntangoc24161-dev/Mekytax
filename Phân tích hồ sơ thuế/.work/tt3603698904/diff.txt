@@ -1,0 +1,1880 @@
+
+##### ('01', '1/2020') [('0', '27/04/2020'), ('1', '2026-06-30')]
+ -- 0 -> 1 GTGT 11320260386276149 Q1.2020 bo sung 1.xml changes 46
+     HHDVBRaChiuTSuat10/ct32 : 1021938891 => 1007758571
+     HHDVBRaChiuTSuat10/ct33 : 102193889 => 100775858
+     HHDVBRaChiuThueGTGT/ct27 : 1021938891 => 1007758571
+     HHDVBRaChiuThueGTGT/ct28 : 102193889 => 100775858
+     TongDThuVaThueGTGTHHDVBRa/ct34 : 1021938891 => 1007758571
+     TongDThuVaThueGTGTHHDVBRa/ct35 : 102193889 => 100775858
+     CTieuTKhaiChinh/ct21 : false => 0
+     CTieuTKhaiChinh/ct36 : -5314916 => -6732947
+     CTieuTKhaiChinh/ct41 : 5314916 => 6732947
+     CTieuTKhaiChinh/ct43 : 5314916 => 6732947
+     CTieuTKhaiChinh/ten_NganhNghe :  => Hoạt động sản xuất kinh doanh thông thường
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2020
+     Header/maGiaoDich :  => 11220200036158482
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=9 sum=3377713256
+     ChiTiet/ct05 : n=0 sum=0 => n=9 sum=3332336234
+     ChiTiet/ct06 : n=0 sum=0 => n=9 sum=-45377022
+     ChiTiet/ct3_ma : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=9 sum=1418031
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_8 :  => 1418031
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2020
+     Header/maGiaoDich :  => 11220200036158482
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 1418031
+     Muc_II/tongCong_ct12 :  => 1418031
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('01', '2/2020') [('0', '26/07/2020'), ('1', '2026-06-30')]
+ -- 0 -> 1 GTGT 11320260386276278 Q2.2020 bo sung 1.xml changes 57
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 1474175744 => 1269175744
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 147417574 => 126917575
+     HHDVBRaChiuTSuat10/ct33 : 150247172 => 150247176
+     HHDVBRaChiuThueGTGT/ct28 : 150247172 => 150247176
+     TongDThuVaThueGTGTHHDVBRa/ct35 : 150247172 => 150247176
+     CTieuTKhaiChinh/ct21 : false => 0
+     CTieuTKhaiChinh/ct25 : 147417574 => 126917575
+     CTieuTKhaiChinh/ct36 : 2829598 => 23329601
+     CTieuTKhaiChinh/ct38 : 0 => 1418030
+     CTieuTKhaiChinh/ct40 : 0 => 16596655
+     CTieuTKhaiChinh/ct40a : 0 => 16596655
+     CTieuTKhaiChinh/ct41 : 2485318 => 0
+     CTieuTKhaiChinh/ct43 : 2485318 => 0
+     CTieuTKhaiChinh/ten_NganhNghe :  => Hoạt động sản xuất kinh doanh thông thường
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2020
+     Header/maGiaoDich :  => 11220200044465883
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=12 sum=2227552642
+     ChiTiet/ct05 : n=0 sum=0 => n=12 sum=2031693363
+     ChiTiet/ct06 : n=0 sum=0 => n=12 sum=-195859279
+     ChiTiet/ct3_ma : n=0 sum=0 => n=12 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=12 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=12 sum=14111337
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => 16596655
+     TongCong/tongCong_8 :  => -2485318
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2020
+     Header/maGiaoDich :  => 11220200044465883
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 16596655
+     Muc_1/tongCong_ct10 :  => 16596655
+     Muc_3/ct3a_1 :  => 2026-06-30
+     Muc_3/ct3a_2 :  => 2161
+     Muc_3/ct3b :  => 10759611
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => -2485318
+     Muc_II/tongCong_ct12 :  => -2485318
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('01', '3/2020') [('0', '2020-10-30'), ('1', '2026-06-30')]
+ -- 0 -> 1 GTGT 11320260386276397 Q3.2020 bo sung 1.xml changes 49
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 2374852368 => 2177579641
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 237485237 => 217757964
+     HHDVBRaChiuTSuat10/ct33 : 317837918 => 317837921
+     HHDVBRaChiuThueGTGT/ct28 : 317837918 => 317837921
+     TongDThuVaThueGTGTHHDVBRa/ct35 : 317837918 => 317837921
+     CTieuTKhaiChinh/ct25 : 237485237 => 217757964
+     CTieuTKhaiChinh/ct36 : 80352681 => 100079957
+     CTieuTKhaiChinh/ct37 : 0 => 2485318
+     CTieuTKhaiChinh/ct40 : 77867363 => 100079957
+     CTieuTKhaiChinh/ct40a : 77867363 => 100079957
+     CTieuTKhaiChinh/ten_NganhNghe :  => Hoạt động sản xuất kinh doanh thông thường
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2020
+     Header/maGiaoDich :  => 11320200055426057
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=10 sum=4039424003
+     ChiTiet/ct05 : n=0 sum=0 => n=10 sum=3869334521
+     ChiTiet/ct06 : n=0 sum=0 => n=10 sum=-170089482
+     ChiTiet/ct3_ma : n=0 sum=0 => n=10 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=10 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=10 sum=22212594
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => 22212594
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2020
+     Header/maGiaoDich :  => 11320200055426057
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 22212594
+     Muc_1/tongCong_ct10 :  => 22212594
+     Muc_3/ct3a_1 :  => 2026-06-30
+     Muc_3/ct3a_2 :  => 2069
+     Muc_3/ct3b :  => 13787357
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('01', '4/2020') [('0', '2021-01-27'), ('1', '2026-06-30')]
+ -- 0 -> 1 GTGT 11320260386276489 Q4.2020 bo sung 1.xml changes 48
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 3128685087 => 2931126970
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 312868509 => 293112695
+     HHDVBRaChiuTSuat10/ct33 : 461089677 => 461089681
+     HHDVBRaChiuThueGTGT/ct28 : 461089677 => 461089681
+     TongDThuVaThueGTGTHHDVBRa/ct35 : 461089677 => 461089681
+     CTieuTKhaiChinh/ct25 : 312868509 => 293112695
+     CTieuTKhaiChinh/ct36 : 148221168 => 167976986
+     CTieuTKhaiChinh/ct40 : 148221168 => 167976986
+     CTieuTKhaiChinh/ct40a : 148221168 => 167976986
+     CTieuTKhaiChinh/ten_NganhNghe :  => Hoạt động sản xuất kinh doanh thông thường
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2020
+     Header/maGiaoDich :  => 11320210066141363
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=9 sum=5582354640
+     ChiTiet/ct05 : n=0 sum=0 => n=9 sum=5404552361
+     ChiTiet/ct06 : n=0 sum=0 => n=9 sum=-177802279
+     ChiTiet/ct3_ma : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=9 sum=19755818
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => 19755818
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2020
+     Header/maGiaoDich :  => 11320210066141363
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 19755818
+     Muc_1/tongCong_ct10 :  => 19755818
+     Muc_3/ct3a_1 :  => 2026-06-30
+     Muc_3/ct3a_2 :  => 1975
+     Muc_3/ct3b :  => 11705322
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('01', '1/2021') [('0', '2021-04-30'), ('1', '2021-05-04'), ('2', '2026-06-30')]
+ -- 0 -> 1 GTGT 11320210086749573 Q1.2021 bo sung 1.xml changes 22
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 2276574061 => 3132457811
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 227657406 => 312245781
+     CTieuTKhaiChinh/ct25 : 227657406 => 312245781
+     CTieuTKhaiChinh/ct36 : 81774862 => -2813513
+     CTieuTKhaiChinh/ct40 : 81774862 => 0
+     CTieuTKhaiChinh/ct40a : 81774862 => 0
+     CTieuTKhaiChinh/ct41 : 0 => 2813513
+     CTieuTKhaiChinh/ct43 : 0 => 2813513
+     KHBSDieuChinhGiam/ct2 :  => Tổng số thuế GTGT  được khấu trừ kỳ này
+     KHBSDieuChinhGiam/ct3 :  => 25
+     KHBSDieuChinhGiam/ct4 :  => 227657406
+     KHBSDieuChinhGiam/ct5 :  => 312245781
+     KHBSDieuChinhGiam/ct6 :  => 84588375
+     ct40/ct2 :  => Thuế GTGT còn phải nộp trong kỳ
+     ct40/ct3 :  => 40
+     ct40/ct4 :  => 81774862
+     ct40/ct6 :  => -81774862
+     ct43/ct2 :  => Thuế GTGT còn được khấu trừ chuyển kỳ sau
+     ct43/ct3 :  => 43
+     ct43/ct5 :  => 2813513
+     ct43/ct6 :  => 2813513
+     NOIDUNGGIAITHICH/lyDoKhac :  => kê khai thiếu hóa đơn gtgt số 0000489 ngày 27
+ -- 1 -> 2 GTGT 11320260386331159 Q1.2021 bo sung 2.xml changes 65
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 3132457811 => 2925259244
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 312245781 => 291315631
+     CTieuTKhaiChinh/ct25 : 312245781 => 291315631
+     CTieuTKhaiChinh/ct36 : -2813513 => 18116637
+     CTieuTKhaiChinh/ct40 : 0 => 18116637
+     CTieuTKhaiChinh/ct40a : 0 => 18116637
+     CTieuTKhaiChinh/ct41 : 2813513 => 0
+     CTieuTKhaiChinh/ct43 : 2813513 => 0
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2021
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2021
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2021
+     Header/maGiaoDich :  => 11320210085931026
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=8 sum=3759762886
+     ChiTiet/ct05 : n=0 sum=0 => n=8 sum=3562240417
+     ChiTiet/ct06 : n=0 sum=0 => n=8 sum=-197522469
+     ChiTiet/ct3_ma : n=0 sum=0 => n=8 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=8 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=8 sum=15303124
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => 18116637
+     TongCong/tongCong_8 :  => -2813513
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2021
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2021
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2021
+     Header/maGiaoDich :  => 11320210085931026
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 18116637
+     Muc_1/tongCong_ct10 :  => 18116637
+     Muc_3/ct3a_1 :  => 2026-06-30
+     Muc_3/ct3a_2 :  => 1883
+     Muc_3/ct3b :  => 10234088
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => -2813513
+     Muc_II/tongCong_ct12 :  => -2813513
+     KHBSDieuChinhGiam/ct2 : Tổng số thuế GTGT  được khấu trừ kỳ này => 
+     KHBSDieuChinhGiam/ct3 : 25 => 
+     KHBSDieuChinhGiam/ct4 : 227657406 => 
+     KHBSDieuChinhGiam/ct5 : 312245781 => 
+     KHBSDieuChinhGiam/ct6 : 84588375 => 
+     ct40/ct2 : Thuế GTGT còn phải nộp trong kỳ => 
+     ct40/ct3 : 40 => 
+     ct40/ct4 : 81774862 => 
+     ct40/ct6 : -81774862 => 
+     ct43/ct2 : Thuế GTGT còn được khấu trừ chuyển kỳ sau => 
+     ct43/ct3 : 43 => 
+
+##### ('01', '4/2021') [('0', '2022-01-30'), ('1', '2026-11-06')]
+ -- 0 -> 1 TO_KHAI_11320260436826253.xml changes 52
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 5310694763 => 5035920897
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 522376476 => 503269090
+     CTieuTKhaiChinh/ct25 : 522376476 => 503269090
+     CTieuTKhaiChinh/ct36 : 10667187 => 29774573
+     CTieuTKhaiChinh/ct37 : 0 => 19565803
+     CTieuTKhaiChinh/ct40 : 0 => 29774573
+     CTieuTKhaiChinh/ct40a : 0 => 29774573
+     CTieuTKhaiChinh/ct41 : 8898616 => 0
+     CTieuTKhaiChinh/ct43 : 8898616 => 0
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2021
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2021
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2021
+     Header/maGiaoDich :  => 11320220121721460
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct05 : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct06 : n=0 sum=0 => n=9 sum=-232563535
+     ChiTiet/ct3_ma : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=9 sum=20875957
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => 29774573
+     TongCong/tongCong_8 :  => -8898616
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2021
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2021
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2021
+     Header/maGiaoDich :  => 11320220121721460
+     Header/maTKhai :  => 01
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 29774573
+     Muc_1/tongCong_ct10 :  => 29774573
+     Muc_3/ct3a_1 :  => 2026-11-06
+     Muc_3/ct3a_2 :  => 1739
+     Muc_3/ct3b :  => 15533395
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => -8898616
+     Muc_II/tongCong_ct12 :  => -8898616
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('03', '2020') [('0', '2021-03-29'), ('1', '2026-06-30')]
+ -- 0 -> 1 TNDN 11320260386324457 2020 bo sung 1.xml changes 67
+     CTieuTKhaiChinh/ctA1 : 223893621 => 299800551
+     CTieuTKhaiChinh/ctB12 : 223893621 => 299800551
+     CTieuTKhaiChinh/ctB13 : 223893621 => 299800551
+     CTieuTKhaiChinh/ctC1 : 223893621 => 299800551
+     CTieuTKhaiChinh/ctC10 : 44778724 => 59960110
+     CTieuTKhaiChinh/ctC12 : 13433617 => 17988033
+     CTieuTKhaiChinh/ctC14 : 13433617 => 17988033
+     CTieuTKhaiChinh/ctC16 : 31345107 => 41972077
+     CTieuTKhaiChinh/ctC4 : 223893621 => 299800551
+     CTieuTKhaiChinh/ctC6 : 223893621 => 299800551
+     CTieuTKhaiChinh/ctC8 : 223893621 => 299800551
+     CTieuTKhaiChinh/ctD : 31345107 => 41972077
+     CTieuTKhaiChinh/ctD1 : 31345107 => 41972077
+     CTieuTKhaiChinh/ctG : 31345107 => 41972077
+     CTieuTKhaiChinh/ctG1 : 31345107 => 41972077
+     CTieuTKhaiChinh/ctH : 6269021 => 8394415
+     CTieuTKhaiChinh/ctI : 25076086 => 33577662
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2020
+     Header/maGiaoDich :  => 11320210076381158
+     Header/maTKhai :  => 03
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct04 : n=0 sum=0 => n=17 sum=1826971947
+     ChiTiet/ct05 : n=0 sum=0 => n=17 sum=2446372495
+     ChiTiet/ct06 : n=0 sum=0 => n=17 sum=619400548
+     ChiTiet/ct3_ma : n=0 sum=0 => n=17 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=17 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=17 sum=10626970
+     BKeHSo/ma_HSo :  => 0066
+     BKeHSo/ten_HSo :  => 03/TNDN
+     TongCong/tongCong_7 :  => 10626970
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2020
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2020
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2020
+     Header/maGiaoDich :  => 11320210076381158
+     Header/maTKhai :  => 03
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct2_ma :  => 1052
+     ChiTiet/ct2_ten :  => Thuế thu nhập doanh nghiệp từ hoạt động sản x
+     ChiTiet/ct3 :  => 10626970
+     Muc_1/tongCong_ct10 :  => 10626970
+     Muc_3/ct3a_1 :  => 2026-06-30
+     Muc_3/ct3a_2 :  => 1917
+     Muc_3/ct3b :  => 6111570
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     PL03_1A_TNDN/ct01 : 10299506237 => 10276006237
+     PL03_1A_TNDN/ct09 : 10075776664 => 9999873997
+     PL03_1A_TNDN/ct10 : 9692065173 => 9313391962
+     PL03_1A_TNDN/ct12 : 383711491 => 686482035
+     PL03_1A_TNDN/ct15 : 223893621 => 276296288
+
+##### ('394', '4/2020') [('0', '2021-01-27'), ('1', '2026-06-30')]
+ -- 0 -> 1 TNCN 11320260386276878 Q4.2020 bo sung 1.xml changes 4
+     CTieuTKhaiChinh/ct21 : 0 => 52
+     CTieuTKhaiChinh/ct22 : 0 => 52
+     CTieuTKhaiChinh/ct26 : 0 => 908438431
+     CTieuTKhaiChinh/ct27 : 0 => 908438431
+
+##### ('394', '1/2021') [('0', '2021-04-30'), ('1', '2022-03-29'), ('2', '2026-06-30')]
+ -- 0 -> 1 TNCN 11320220132625935 Q1.2021 bo sung 1.xml changes 6
+     CTieuTKhaiChinh/ct21 : 10 => 13
+     CTieuTKhaiChinh/ct22 : 10 => 13
+     CTieuTKhaiChinh/ct23 : 10 => 0
+     CTieuTKhaiChinh/ct24 : 10 => 0
+     CTieuTKhaiChinh/ct26 : 176763828 => 150360000
+     CTieuTKhaiChinh/ct27 : 176763828 => 150360000
+ -- 1 -> 2 TNCN 11320260386389365 Q1.2021 bo sung 2.xml changes 4
+     CTieuTKhaiChinh/ct21 : 13 => 52
+     CTieuTKhaiChinh/ct22 : 13 => 52
+     CTieuTKhaiChinh/ct26 : 150360000 => 908438431
+     CTieuTKhaiChinh/ct27 : 150360000 => 908438431
+
+##### ('394', '2/2021') [('0', '2021-07-27'), ('1', '2022-03-29')]
+ -- 0 -> 1 TNCN 11320220132625951 Q2.2021 bo sung 1.xml changes 4
+     CTieuTKhaiChinh/ct21 : 4 => 8
+     CTieuTKhaiChinh/ct22 : 4 => 8
+     CTieuTKhaiChinh/ct26 : 66000000 => 197490385
+     CTieuTKhaiChinh/ct27 : 66000000 => 197490385
+
+##### ('394', '3/2021') [('0', '2021-10-29'), ('1', '2022-03-29')]
+ -- 0 -> 1 TNCN 11320220132625952 Q3.2021 bo sung 1.xml changes 4
+     CTieuTKhaiChinh/ct21 : 4 => 8
+     CTieuTKhaiChinh/ct22 : 4 => 8
+     CTieuTKhaiChinh/ct26 : 72000000 => 212882308
+     CTieuTKhaiChinh/ct27 : 72000000 => 212882308
+
+##### ('394', '4/2021') [('0', '2022-01-30'), ('1', '2022-03-29')]
+ -- 0 -> 1 TNCN 11320220132625955 Q4.2021 bo sung 1.xml changes 4
+     CTieuTKhaiChinh/ct21 : 6 => 10
+     CTieuTKhaiChinh/ct22 : 6 => 10
+     CTieuTKhaiChinh/ct26 : 176000000 => 277677692
+     CTieuTKhaiChinh/ct27 : 176000000 => 277677692
+
+##### ('395', '2020') [('0', '2021-03-29'), ('1', '2026-06-30')]
+ -- 0 -> 1 TNCN 11320260386307882 2020 bo sung 1.xml changes 31
+     NVuKhauTruThue/ct21 : 10 => 52
+     NVuKhauTruThue/ct22 : 10 => 52
+     NVuKhauTruThue/ct23 : 10 => 0
+     NVuKhauTruThue/ct24 : 10 => 0
+     NVuKhauTruThue/ct28 : 796852030 => 2656838371
+     NVuKhauTruThue/ct29 : 796852030 => 2656838371
+     NVuQToanThay/ct42 : 9 => 0
+     BKeCTietCNhan/caNhanNNUQQT : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/coDieuChinhSoLieu : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct07 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct08 : n=9 sum=71055145519 => n=52 sum=505234528764
+     BKeCTietCNhan/ct09 : n=10 sum=1940408745 => n=0 sum=0
+     BKeCTietCNhan/ct10 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct11 : n=10 sum=796852030 => n=52 sum=2656838371
+     BKeCTietCNhan/ct12 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct13 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct14 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct15 : n=10 sum=1320000000 => n=52 sum=6240000000
+     BKeCTietCNhan/ct16 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct17 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct18 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct19 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct20 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct21 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct22 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct23 : n=10 sum=0 => n=52 sum=0
+     BKeCTietCNhan/ct24 : n=10 sum=0 => n=52 sum=0
+     PLuc_05_1_BK_QTT/ct25 : 796852030 => 2656838371
+     PLuc_05_1_BK_QTT/ct29 : 1320000000 => 6240000000
+     BKeCTietCNhan/coDieuChinhSoLieu :  => false
+     BKeCTietCNhan/ct10 :  => false
+
+##### ('683', '2020') [('0', '2021-03-29'), ('0', '2026-06-30'), ('0', '2026-11-03')]
+ -- 0 -> 0 BCTC 11320260386321920 2020 chinh thuc 2.xml changes 164
+     SoCuoiNam/ct110 : 1155473101 => 187707101
+     SoCuoiNam/ct130 : 2649233784 => 2653515984
+     SoCuoiNam/ct131 : 2649233784 => 2653515984
+     SoCuoiNam/ct140 : 75680 => 443827380
+     SoCuoiNam/ct141 : 75680 => 443827380
+     SoCuoiNam/ct150 : 135999997 => 132111114
+     SoCuoiNam/ct152 : -24000003 => -27888886
+     SoCuoiNam/ct180 : 10796971 => 2000000
+     SoCuoiNam/ct182 : 10796971 => 2000000
+     SoCuoiNam/ct200 : 3951579533 => 3419161579
+     SoCuoiNam/ct300 : 3259031019 => 2619361028
+     SoCuoiNam/ct311 : 2996515400 => 1405707430
+     SoCuoiNam/ct313 : 261448323 => 284653598
+     SoCuoiNam/ct315 : 1067296 => 929000000
+     SoCuoiNam/ct400 : 692548514 => 799800551
+     SoCuoiNam/ct417 : 192548514 => 299800551
+     SoCuoiNam/ct500 : 3951579533 => 3419161579
+     ThuyetMinh/ct110 :  => V.01
+     ThuyetMinh/ct120 :  => V.02
+     ThuyetMinh/ct130 :  => V.03
+     ThuyetMinh/ct140 :  => V.04
+     ThuyetMinh/ct150 :  => V.05
+     ThuyetMinh/ct160 :  => V.06
+     ThuyetMinh/ct170 :  => V.07
+     ThuyetMinh/ct180 :  => V.08
+     ThuyetMinh/ct311 :  => V.09.a
+     ThuyetMinh/ct312 :  => V.09.b
+     ThuyetMinh/ct313 :  => V.10
+     ThuyetMinh/ct315 :  => V.09.c
+     ThuyetMinh/ct316 :  => V.11
+     ThuyetMinh/ct318 :  => V.12
+     ThuyetMinh/ct400 :  => V.13
+     CTieuTKhaiChinh/keToanTruong : Nguyễn Thị Quế => 
+     CTieuTKhaiChinh/nguoiDaiDienTheoPhapLuat : LÊ THỊ HẰNG => Lê Thị Hằng
+     CTieuTKhaiChinh/nguoiLapBieu :  => Lê Thị Hằng
+     Co/ct214 : 24000003 => 27888886
+     Co/ct2141 : 24000003 => 27888886
+     Co/ct331 : 2996515400 => 1405707430
+     Co/ct333 : 261448323 => 284653598
+     Co/ct3331 : 230103216 => 284653598
+     Co/ct33311 : 230103216 => 284653598
+     Co/ct3334 : 31345107 => 0
+     Co/ct338 : 1067296 => 929000000
+     Co/ct3388 : 1067296 => 929000000
+     Co/ct421 : 192548514 => 299800551
+     Co/ct4212 : 192548514 => 299800551
+     Co/tongCong : 3975579536 => 3447050465
+     No/ct111 : 1080373397 => 112607397
+     No/ct1111 : 1080373397 => 112607397
+     No/ct131 : 2649233784 => 2653515984
+     No/ct152 : 75680 => 169726378
+     No/ct154 : 0 => 53175414
+     No/ct155 : 0 => 23398928
+     No/ct156 : 0 => 197526660
+     No/ct2111 : 0 => 160000000
+     No/ct2112 : 160000000 => 0
+     No/ct242 : 10796971 => 0
+     No/ct333 : 0 => 2000000
+     No/ct3339 : 0 => 2000000
+     No/tongCong : 3975579536 => 3447050465
+ -- 0 -> 0 TO_KHAI_11320260434005920.xml changes 18
+     SoCuoiNam/ct300 : 2619361028 => 2661333105
+     SoCuoiNam/ct313 : 284653598 => 326625675
+     SoCuoiNam/ct400 : 799800551 => 757828474
+     SoCuoiNam/ct417 : 299800551 => 257828474
+     Co/ct333 : 284653598 => 326625675
+     Co/ct3334 : 0 => 41972077
+     Co/ct421 : 299800551 => 257828474
+     Co/ct4212 : 299800551 => 257828474
+     Co/ct333 : 1029950636 => 1071922713
+     Co/ct3334 : 0 => 41972077
+     Co/ct421 : 299800551 => 257828474
+     Co/ct4212 : 299800551 => 257828474
+     Co/ct821 : 0 => 41972077
+     Co/tongCong : 94517327890 => 94559299967
+     No/ct821 : 0 => 41972077
+     No/tongCong : 94517327890 => 94559299967
+     NamNay/ct51 : 0 => 41972077
+     NamNay/ct60 : 299800551 => 257828474
+
+##### ('683', '2021') [('0', '2022-03-29'), ('0', '2026-11-16'), ('0', '2026-11-16')]
+ -- 0 -> 0 TO_KHAI_11320260436830531.xml changes 211
+     SoCuoiNam/ct110 : 533904256 => 361735008
+     SoCuoiNam/ct130 : 3783412674 => 3773311653
+     SoCuoiNam/ct131 : 3781982674 => 3726120122
+     SoCuoiNam/ct132 : 1430000 => 0
+     SoCuoiNam/ct134 : 0 => 47191531
+     SoCuoiNam/ct140 : 330157317 => 1229824694
+     SoCuoiNam/ct141 : 330157317 => 1229824694
+     SoCuoiNam/ct150 : 931404084 => 927515201
+     SoCuoiNam/ct152 : -64123189 => -68012072
+     SoCuoiNam/ct180 : 88143003 => 48447414
+     SoCuoiNam/ct181 : 8898618 => 0
+     SoCuoiNam/ct182 : 79244385 => 48447414
+     SoCuoiNam/ct200 : 5667021334 => 6340833970
+     SoCuoiNam/ct300 : 5233432946 => 5470174229
+     SoCuoiNam/ct311 : 5227455965 => 3158068588
+     SoCuoiNam/ct313 : 4709685 => 136905641
+     SoCuoiNam/ct315 : 1267296 => 929200000
+     SoCuoiNam/ct316 : 0 => 1246000000
+     SoCuoiNam/ct400 : 433588388 => 870659741
+     SoCuoiNam/ct417 : -66411612 => 370659741
+     SoCuoiNam/ct500 : 5667021334 => 6340833970
+     SoDauNam/ct110 : 1155473101 => 187707101
+     SoDauNam/ct130 : 2649233784 => 2653515984
+     SoDauNam/ct131 : 2649233784 => 2653515984
+     SoDauNam/ct140 : 75680 => 443827380
+     SoDauNam/ct141 : 75680 => 443827380
+     SoDauNam/ct150 : 135999997 => 132111114
+     SoDauNam/ct152 : -24000003 => -27888886
+     SoDauNam/ct180 : 10796971 => 2000000
+     SoDauNam/ct182 : 10796971 => 2000000
+     SoDauNam/ct200 : 3951579533 => 3419161579
+     SoDauNam/ct300 : 3259031019 => 2661333105
+     SoDauNam/ct311 : 2996515400 => 1405707430
+     SoDauNam/ct313 : 261448323 => 326625675
+     SoDauNam/ct315 : 1067296 => 929000000
+     SoDauNam/ct400 : 692548514 => 757828474
+     SoDauNam/ct417 : 192548514 => 257828474
+     SoDauNam/ct500 : 3951579533 => 3419161579
+     ThuyetMinh/ct110 :  => V.01
+     ThuyetMinh/ct120 :  => V.02
+     ThuyetMinh/ct130 :  => V.03
+     ThuyetMinh/ct140 :  => V.04
+     ThuyetMinh/ct150 :  => V.05
+     ThuyetMinh/ct160 :  => V.06
+     ThuyetMinh/ct170 :  => V.07
+     ThuyetMinh/ct180 :  => V.08
+     ThuyetMinh/ct311 :  => V.09.a
+     ThuyetMinh/ct312 :  => V.09.b
+     ThuyetMinh/ct313 :  => V.10
+     ThuyetMinh/ct315 :  => V.09.c
+     ThuyetMinh/ct316 :  => V.11
+     ThuyetMinh/ct318 :  => V.12
+     ThuyetMinh/ct400 :  => V.13
+     CTieuTKhaiChinh/ngayLap : 2022-03-29 => 2026-11-16
+     CTieuTKhaiChinh/nguoiDaiDienTheoPhapLuat : LÊ THỊ HẰNG => Lê Thị Hằng
+     Co/ct214 : 64123189 => 68012072
+     Co/ct2141 : 64123189 => 68012072
+     Co/ct331 : 5226025965 => 3158068588
+     Co/ct333 : 4709685 => 136905641
+     Co/ct3331 : 4709685 => 127910685
+ -- 0 -> 0 3603698904000-133_B01A_DNN_BCTC-Y2021-L00.xml changes 0
+
+##### ('683', '2023') [('0', '2024-03-27'), ('0', '2026-11-16')]
+ -- 0 -> 0 3603698904000-133_B01A_DNN_BCTC-Y2023-L00.xml changes 251
+     SoCuoiNam/ct110 : 2685750952 => 1663171533
+     SoCuoiNam/ct130 : 5146708725 => 5373846002
+     SoCuoiNam/ct131 : 5136974638 => 5058864580
+     SoCuoiNam/ct132 : 3641455 => 0
+     SoCuoiNam/ct134 : 6092632 => 314981422
+     SoCuoiNam/ct140 : 1880057654 => 2896678910
+     SoCuoiNam/ct141 : 1880057654 => 2896678910
+     SoCuoiNam/ct150 : 744810280 => 740921397
+     SoCuoiNam/ct152 : -300716993 => -304605876
+     SoCuoiNam/ct180 : 64696199 => 17791667
+     SoCuoiNam/ct181 : 2 => 0
+     SoCuoiNam/ct182 : 64696197 => 17791667
+     SoCuoiNam/ct200 : 10522023810 => 10692409509
+     SoCuoiNam/ct300 : 7653578035 => 7172808331
+     SoCuoiNam/ct311 : 6992878107 => 5161561056
+     SoCuoiNam/ct312 : 27024653 => 9336251
+     SoCuoiNam/ct313 : 82260671 => 281374365
+     SoCuoiNam/ct314 : 90347308 => 5670000
+     SoCuoiNam/ct315 : 461067296 => 929000000
+     SoCuoiNam/ct316 : 0 => 785866659
+     SoCuoiNam/ct400 : 2868445775 => 3519601178
+     SoCuoiNam/ct417 : -131554225 => 519601178
+     SoCuoiNam/ct500 : 10522023810 => 10692409509
+     SoDauNam/ct110 : 49703464 => 62877471
+     SoDauNam/ct130 : 4280090849 => 4633095087
+     SoDauNam/ct131 : 4278365849 => 4222481297
+     SoDauNam/ct132 : 0 => 361697259
+     SoDauNam/ct134 : 1725000 => 48916531
+     SoDauNam/ct140 : 1220404450 => 2066918387
+     SoDauNam/ct141 : 1220404450 => 2066918387
+     SoDauNam/ct150 : 860363008 => 856474125
+     SoDauNam/ct152 : -185164265 => -189053148
+     SoDauNam/ct180 : 1234458517 => 17468396
+     SoDauNam/ct181 : 1154193150 => 0
+     SoDauNam/ct182 : 80265367 => 17468396
+     SoDauNam/ct200 : 7645020288 => 7636833466
+     SoDauNam/ct300 : 7208176577 => 6682153549
+     SoDauNam/ct311 : 5937330084 => 3872570300
+     SoDauNam/ct312 : 33652083 => 0
+     SoDauNam/ct313 : 1177402114 => 206791586
+     SoDauNam/ct315 : 59792296 => 947725000
+     SoDauNam/ct316 : 0 => 1655066663
+     SoDauNam/ct400 : 436843711 => 954679917
+     SoDauNam/ct417 : -63156289 => 454679917
+     SoDauNam/ct500 : 7645020288 => 7636833466
+     ThuyetMinh/ct110 :  => V.01
+     ThuyetMinh/ct120 :  => V.02
+     ThuyetMinh/ct130 :  => V.03
+     ThuyetMinh/ct140 :  => V.04
+     ThuyetMinh/ct150 :  => V.05
+     ThuyetMinh/ct160 :  => V.06
+     ThuyetMinh/ct170 :  => V.07
+     ThuyetMinh/ct180 :  => V.08
+     ThuyetMinh/ct311 :  => V.09.a
+     ThuyetMinh/ct312 :  => V.09.b
+     ThuyetMinh/ct313 :  => V.10
+     ThuyetMinh/ct315 :  => V.09.c
+     ThuyetMinh/ct316 :  => V.11
+     ThuyetMinh/ct318 :  => V.12
+     ThuyetMinh/ct400 :  => V.13
+
+##### ('683', '2024') [('0', '2025-03-30'), ('0', '2026-11-18')]
+ -- 0 -> 0 3603698904000-133_B01A_DNN_BCTC-Y2024-L00.xml changes 233
+     SoCuoiNam/ct110 : 2688872453 => 1646257054
+     SoCuoiNam/ct130 : 6611741704 => 6678233622
+     SoCuoiNam/ct131 : 6502807613 => 6363252200
+     SoCuoiNam/ct132 : 102841459 => 0
+     SoCuoiNam/ct134 : 6092632 => 314981422
+     SoCuoiNam/ct140 : 1571768245 => 1725825523
+     SoCuoiNam/ct141 : 1571768245 => 1725825523
+     SoCuoiNam/ct150 : 744810280 => 625368669
+     SoCuoiNam/ct152 : -300716993 => -420158604
+     SoCuoiNam/ct180 : 64696197 => 11691671
+     SoCuoiNam/ct182 : 64696197 => 11691671
+     SoCuoiNam/ct200 : 11681888879 => 10687376539
+     SoCuoiNam/ct300 : 8872800460 => 7121240460
+     SoCuoiNam/ct311 : 7267176710 => 6044017693
+     SoCuoiNam/ct312 : 70800912 => 29730456
+     SoCuoiNam/ct313 : 144408235 => 355155656
+     SoCuoiNam/ct314 : 89347307 => 5670000
+     SoCuoiNam/ct315 : 1301067296 => 0
+     SoCuoiNam/ct316 : 0 => 686666655
+     SoCuoiNam/ct400 : 2809088419 => 3566136079
+     SoCuoiNam/ct417 : -190911581 => 566136079
+     SoCuoiNam/ct500 : 11681888879 => 10687376539
+     SoDauNam/ct110 : 2685750952 => 1663171533
+     SoDauNam/ct130 : 5191053348 => 5373846002
+     SoDauNam/ct131 : 5181319261 => 5058864580
+     SoDauNam/ct132 : 3641455 => 0
+     SoDauNam/ct134 : 6092632 => 314981422
+     SoDauNam/ct140 : 1835713031 => 2896678910
+     SoDauNam/ct141 : 1835713031 => 2896678910
+     SoDauNam/ct150 : 744810280 => 740921397
+     SoDauNam/ct152 : -300716993 => -304605876
+     SoDauNam/ct180 : 64696199 => 17791667
+     SoDauNam/ct181 : 2 => 0
+     SoDauNam/ct182 : 64696197 => 17791667
+     SoDauNam/ct200 : 10522023810 => 10692409509
+     SoDauNam/ct300 : 7653578035 => 7172808331
+     SoDauNam/ct311 : 6992878107 => 5161561056
+     SoDauNam/ct312 : 27024653 => 9336251
+     SoDauNam/ct313 : 82260671 => 281374365
+     SoDauNam/ct314 : 90347308 => 5670000
+     SoDauNam/ct315 : 461067296 => 929000000
+     SoDauNam/ct316 : 0 => 785866659
+     SoDauNam/ct400 : 2868445775 => 3519601178
+     SoDauNam/ct417 : -131554225 => 519601178
+     SoDauNam/ct500 : 10522023810 => 10692409509
+     CTieuTKhaiChinh/ngayLap : 2025-03-30 => 2024-12-31
+     CTieuTKhaiChinh/nguoiDaiDienTheoPhapLuat : LÊ THỊ HẰNG => Lê Thị Hằng
+     CTieuTKhaiChinh/nguoiLapBieu : LÊ THỊ HẰNG => Lê Thị Hằng
+     Co/ct131 : 0 => 29730456
+     Co/ct214 : 300716993 => 420158604
+     Co/ct2141 : 300716993 => 420158604
+     Co/ct331 : 7164335251 => 6044017693
+     Co/ct333 : 144408235 => 355155656
+     Co/ct3331 : 124408235 => 307990859
+     Co/ct33311 : 124408235 => 307990859
+     Co/ct3334 : 0 => 25164797
+     Co/ct3339 : 20000000 => 22000000
+     Co/ct334 : 89347307 => 5670000
+     Co/ct335 : 1300000000 => 0
+     Co/ct338 : 1067296 => 0
+
+##### ('842', '1/2022') [('0', '2022-04-28'), ('1', '2026-11-09')]
+ -- 0 -> 1 3603698904000-01_GTGT_TT80-Q12022-L01.xml changes 44
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 272415929 => 253768934
+     CTieuTKhaiChinh/ct25 : 272415929 => 253768934
+     CTieuTKhaiChinh/ct36 : 22558398 => 41205393
+     CTieuTKhaiChinh/ct37 : 0 => 8898616
+     CTieuTKhaiChinh/ct40 : 13659782 => 41205393
+     CTieuTKhaiChinh/ct40a : 13659782 => 41205393
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2022
+     Header/maGiaoDich :  => 11320220142027503
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct05 : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct06 : n=0 sum=0 => n=9 sum=45342867
+     ChiTiet/ct3_ma : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=9 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=9 sum=27545615
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => 27545615
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2022
+     Header/maGiaoDich :  => 11320220142027503
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 27545615
+     Muc_1/tongCong_ct10 :  => 27545615
+     Muc_3/ct3a_1 :  => 2026-11-09
+     Muc_3/ct3a_2 :  => 1649
+     Muc_3/ct3b :  => 13626816
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('842', '2/2022') [('0', '2022-07-26'), ('1', '2023-01-29'), ('2', '2026-11-09')]
+ -- 0 -> 1 GTGT 11320230176194084 Q2.2022 bo sung 1.xml changes 41
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 3856385750 => 3890570432
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 310168814 => 312611854
+     CTieuTKhaiChinh/ct25 : 310168814 => 312611854
+     CTieuTKhaiChinh/ct36 : -8723361 => -11166401
+     CTieuTKhaiChinh/ct41 : 8723361 => 11166401
+     CTieuTKhaiChinh/ct43 : 8723361 => 11166401
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2022
+     Header/maGiaoDich :  => 11320220153247815
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=6 sum=4485446739
+     ChiTiet/ct05 : n=0 sum=0 => n=6 sum=4526960541
+     ChiTiet/ct06 : n=0 sum=0 => n=6 sum=41513802
+     ChiTiet/ct3_ma : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=6 sum=2443040
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_8 :  => 2443040
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2022
+     Header/maGiaoDich :  => 11320220153247815
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 2443040
+     Muc_II/tongCong_ct12 :  => 2443040
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+ -- 1 -> 2 3603698904000-01_GTGT_TT80-Q22022-L02.xml changes 24
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 312611854 => 294661571
+     CTieuTKhaiChinh/ct25 : 312611854 => 294661571
+     CTieuTKhaiChinh/ct36 : -11166401 => 6783882
+     CTieuTKhaiChinh/ct40 : 0 => 6783882
+     CTieuTKhaiChinh/ct40a : 0 => 6783882
+     CTieuTKhaiChinh/ct41 : 11166401 => 0
+     CTieuTKhaiChinh/ct43 : 11166401 => 0
+     ChiTiet/ct04 : n=6 sum=4485446739 => n=7 sum=0
+     ChiTiet/ct05 : n=6 sum=4526960541 => n=7 sum=0
+     ChiTiet/ct06 : n=6 sum=41513802 => n=7 sum=-26715321
+     ChiTiet/ct3_ma : n=6 sum=0 => n=7 sum=0
+     ChiTiet/ct3_ten : n=6 sum=0 => n=7 sum=0
+     ChiTiet/ct7 : n=6 sum=2443040 => n=7 sum=-4382519
+     TongCong/tongCong_7 : 0 => 6783882
+     TongCong/tongCong_8 : 2443040 => -11166401
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 : 0 => 6783882
+     Muc_1/tongCong_ct10 : 0 => 6783882
+     Muc_3/ct3a_1 :  => 2026-11-09
+     Muc_3/ct3a_2 : 0 => 1561
+     Muc_3/ct3b : 0 => 3176892
+     ChiTiet/ct3 : 2443040 => -11166401
+     Muc_II/tongCong_ct12 : 2443040 => -11166401
+
+##### ('842', '3/2022') [('0', '2022-10-30'), ('1', '2023-03-26'), ('2', '2026-11-09')]
+ -- 0 -> 1 GTGT 11320230185379336 Q3.2022 bo sung 1.xml changes 43
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 284919872 => 283382672
+     CTieuTKhaiChinh/ct25 : 284919872 => 283382672
+     CTieuTKhaiChinh/ct36 : 58792801 => 60330001
+     CTieuTKhaiChinh/ct40 : 50069440 => 51606640
+     CTieuTKhaiChinh/ct40a : 50069440 => 51606640
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2022
+     Header/maGiaoDich :  => 11320220164943694
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=5 sum=728771425
+     ChiTiet/ct05 : n=0 sum=0 => n=5 sum=730308625
+     ChiTiet/ct06 : n=0 sum=0 => n=5 sum=1537200
+     ChiTiet/ct3_ma : n=0 sum=0 => n=5 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=5 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=5 sum=1537200
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => 1537200
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2022
+     Header/maGiaoDich :  => 11320220164943694
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 1537200
+     Muc_1/tongCong_ct10 :  => 1537200
+     Muc_3/ct3a_1 :  => 2023-03-26
+     Muc_3/ct3a_2 :  => 146
+     Muc_3/ct3b :  => 67329
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+ -- 1 -> 2 3603698904000-01_GTGT_TT80-Q32022-L02.xml changes 19
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 3575690285 => 3544946285
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 283382672 => 268496944
+     CTieuTKhaiChinh/ct25 : 283382672 => 268496944
+     CTieuTKhaiChinh/ct36 : 60330001 => 75215729
+     CTieuTKhaiChinh/ct37 : 0 => 8723361
+     CTieuTKhaiChinh/ct40 : 51606640 => 75215729
+     CTieuTKhaiChinh/ct40a : 51606640 => 75215729
+     ChiTiet/ct04 : n=5 sum=728771425 => n=7 sum=0
+     ChiTiet/ct05 : n=5 sum=730308625 => n=7 sum=0
+     ChiTiet/ct06 : n=5 sum=1537200 => n=7 sum=10311811
+     ChiTiet/ct3_ma : n=5 sum=0 => n=7 sum=0
+     ChiTiet/ct3_ten : n=5 sum=0 => n=7 sum=0
+     ChiTiet/ct7 : n=5 sum=1537200 => n=7 sum=23609089
+     TongCong/tongCong_7 : 1537200 => 23609089
+     ChiTiet/ct3 : 1537200 => 23609089
+     Muc_1/tongCong_ct10 : 1537200 => 23609089
+     Muc_3/ct3a_1 : 2023-03-26 => 2026-11-09
+     Muc_3/ct3a_2 : 146 => 1470
+     Muc_3/ct3b : 67329 => 10411608
+
+##### ('842', '4/2022') [('0', '2023-01-29'), ('1', '2026-11-10')]
+ -- 0 -> 1 3603698904000-01_GTGT_TT80-Q42022-L01.xml changes 41
+     CTieuTKhaiChinh/ct38 : 2443040 => 0
+     CTieuTKhaiChinh/ct40 : 16962079 => 19405119
+     CTieuTKhaiChinh/ct40a : 16962079 => 19405119
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2022
+     Header/maGiaoDich :  => 11320230176194103
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=7 sum=0
+     ChiTiet/ct05 : n=0 sum=0 => n=7 sum=0
+     ChiTiet/ct06 : n=0 sum=0 => n=7 sum=2443028
+     ChiTiet/ct3_ma : n=0 sum=0 => n=7 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=7 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=7 sum=2443038
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => 2443038
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2022
+     Header/maGiaoDich :  => 11320230176194103
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => 2443038
+     Muc_1/tongCong_ct10 :  => 2443038
+     Muc_3/ct3a_1 :  => 2026-11-10
+     Muc_3/ct3a_2 :  => 1380
+     Muc_3/ct3b :  => 1011418
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('842', '1/2023') [('0', '2023-04-25'), ('1', '2024-09-26')]
+ -- 0 -> 1 GTGT 11320240275261781 Q1.2023 bo sung 1.xml changes 44
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 2286193697 => 2290591000
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 227738938 => 227764438
+     CTieuTKhaiChinh/ct25 : 227738938 => 227764438
+     CTieuTKhaiChinh/ct36 : 45001590 => 44976090
+     CTieuTKhaiChinh/ct40 : 45001590 => 44976090
+     CTieuTKhaiChinh/ct40a : 45001590 => 44976090
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2023
+     Header/maGiaoDich :  => 11320230195390236
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=6 sum=2876676343
+     ChiTiet/ct05 : n=0 sum=0 => n=6 sum=2881048146
+     ChiTiet/ct06 : n=0 sum=0 => n=6 sum=4371803
+     ChiTiet/ct3_ma : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=6 sum=-25500
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => -25500
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2023
+     Header/maGiaoDich :  => 11320230195390236
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => -25500
+     Muc_1/tongCong_ct10 :  => -25500
+     Muc_3/ct3a_1 :  => 2024-09-26
+     Muc_3/ct3a_2 :  => 514
+     Muc_3/ct3b :  => -3932
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('842', '3/2023') [('0', '2023-10-30'), ('1', '2024-09-26'), ('2', '2026-11-16')]
+ -- 0 -> 1 GTGT 11320240275261783 Q3.2023 bo sung 1.xml changes 44
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 3402151762 => 3407575463
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 272309938 => 272441650
+     CTieuTKhaiChinh/ct25 : 272309938 => 272441650
+     CTieuTKhaiChinh/ct36 : 1271492 => 1139780
+     CTieuTKhaiChinh/ct40 : 1271492 => 1139780
+     CTieuTKhaiChinh/ct40a : 1271492 => 1139780
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2023
+     Header/maGiaoDich :  => 11320230216816963
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 : n=0 sum=0 => n=6 sum=3950586114
+     ChiTiet/ct05 : n=0 sum=0 => n=6 sum=3955878103
+     ChiTiet/ct06 : n=0 sum=0 => n=6 sum=5291989
+     ChiTiet/ct3_ma : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=6 sum=-131712
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     TongCong/tongCong_7 :  => -131712
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2023
+     Header/maGiaoDich :  => 11320230216816963
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct2_ma :  => 1701
+     ChiTiet/ct2_ten :  => Thuế giá trị gia tăng hàng sản xuất, kinh doa
+     ChiTiet/ct3 :  => -131712
+     Muc_1/tongCong_ct10 :  => -131712
+     Muc_3/ct3a_1 :  => 2024-09-26
+     Muc_3/ct3a_2 :  => 332
+     Muc_3/ct3b :  => -13119
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+ -- 1 -> 2 3603698904000-01_GTGT_TT80-Q32023-L02.xml changes 16
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 3407575463 => 3412593062
+     GiaTriVaThueGTGTHHDVMuaVao/ct24 : 272441650 => 272309938
+     CTieuTKhaiChinh/ct25 : 272441650 => 272309938
+     CTieuTKhaiChinh/ct36 : 1139780 => 1271492
+     CTieuTKhaiChinh/ct40 : 1139780 => 1271492
+     CTieuTKhaiChinh/ct40a : 1139780 => 1271492
+     ChiTiet/ct04 : n=6 sum=3950586114 => n=6 sum=0
+     ChiTiet/ct05 : n=6 sum=3955878103 => n=6 sum=0
+     ChiTiet/ct06 : n=6 sum=5291989 => n=6 sum=5149311
+     ChiTiet/ct7 : n=6 sum=-131712 => n=6 sum=131712
+     TongCong/tongCong_7 : -131712 => 131712
+     ChiTiet/ct3 : -131712 => 131712
+     Muc_1/tongCong_ct10 : -131712 => 131712
+     Muc_3/ct3a_1 : 2024-09-26 => 2026-11-16
+     Muc_3/ct3a_2 : 332 => 1113
+     Muc_3/ct3b : -13119 => 43979
+
+##### ('842', '4/2023') [('0', '2024-01-29'), ('1', '2024-09-26')]
+ -- 0 -> 1 GTGT 11320240275261785 Q4.2023 bo sung 1.xml changes 30
+     GiaTriVaThueGTGTHHDVMuaVao/ct23 : 3506553071 => 3516770106
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2023
+     Header/maGiaoDich :  => 11320240232828830
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     ChiTiet/ct04 :  => 3506553071
+     ChiTiet/ct05 :  => 3516770106
+     ChiTiet/ct06 :  => 10217035
+     ChiTiet/ct3_ma :  => [23]
+     ChiTiet/ct3_ten :  => Giá trị của hàng hóa, dịch vụ mua vào
+     BKeHSo/ma_HSo :  => 0026
+     BKeHSo/ten_HSo :  => 01/GTGT
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2023
+     Header/maGiaoDich :  => 11320240232828830
+     Header/maTKhai :  => 842
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG (Mẫu số 01/GTGT
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '1/2022') [('0', '2022-04-28'), ('1', '2023-03-27')]
+ -- 0 -> 1 TNCN 11320230185704231 Q1.2022 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 195396923 => 119189231
+     CTieuTKhaiChinh/ct22 : 195396923 => 119189231
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2022
+     Header/maGiaoDich :  => 11320220142027507
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 195396923|195396923
+     ChiTiet/ct05 :  => 119189231|119189231
+     ChiTiet/ct06 :  => -76207692|-76207692
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2022
+     Header/maGiaoDich :  => 11320220142027507
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '2/2022') [('0', '2022-07-26'), ('1', '2023-03-27')]
+ -- 0 -> 1 TNCN 11320230185704244 Q2.2022 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 283800000 => 217454615
+     CTieuTKhaiChinh/ct22 : 283800000 => 217454615
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2022
+     Header/maGiaoDich :  => 11320220153247818
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 283800000|283800000
+     ChiTiet/ct05 :  => 217454615|217454615
+     ChiTiet/ct06 :  => -66345385|-66345385
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2022
+     Header/maGiaoDich :  => 11320220153247818
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '3/2022') [('0', '2022-10-30'), ('1', '2023-03-27')]
+ -- 0 -> 1 TNCN 11320230185704246 Q3.2022 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 263748385 => 265751154
+     CTieuTKhaiChinh/ct22 : 263748385 => 265751154
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2022
+     Header/maGiaoDich :  => 11320220164943695
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 263748385|263748385
+     ChiTiet/ct05 :  => 265751154|265751154
+     ChiTiet/ct06 :  => 2002769|2002769
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2022
+     Header/maGiaoDich :  => 11320220164943695
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '4/2022') [('0', '2023-01-29'), ('1', '2023-03-27')]
+ -- 0 -> 1 TNCN 11320230185704255 Q4.2022 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 297000000 => 289965769
+     CTieuTKhaiChinh/ct22 : 297000000 => 289965769
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2022
+     Header/maGiaoDich :  => 11320230176194102
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 297000000|297000000
+     ChiTiet/ct05 :  => 289965769|289965769
+     ChiTiet/ct06 :  => -7034231|-7034231
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2022
+     Header/maGiaoDich :  => 11320230176194102
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '1/2023') [('0', '2023-04-25'), ('1', '2024-03-27')]
+ -- 0 -> 1 TNCN 11320240246809485 Q1.2023 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 262578125 => 334000000
+     CTieuTKhaiChinh/ct22 : 262578125 => 334000000
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2023
+     Header/maGiaoDich :  => 11320230195390253
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 262578125|262578125
+     ChiTiet/ct05 :  => 334000000|334000000
+     ChiTiet/ct06 :  => 71421875|71421875
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2023
+     Header/maGiaoDich :  => 11320230195390253
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '2/2023') [('0', '2023-07-26'), ('1', '2024-03-27')]
+ -- 0 -> 1 TNCN 11320240246810717 Q2.2023 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 280000000 => 326000000
+     CTieuTKhaiChinh/ct22 : 280000000 => 326000000
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2023
+     Header/maGiaoDich :  => 11320230206011171
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 280000000|280000000
+     ChiTiet/ct05 :  => 326000000|326000000
+     ChiTiet/ct06 :  => 46000000|46000000
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2023
+     Header/maGiaoDich :  => 11320230206011171
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '3/2023') [('0', '2023-10-30'), ('1', '2024-03-27')]
+ -- 0 -> 1 TNCN 11320240246810932 Q3.2023 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 274048846 => 326500000
+     CTieuTKhaiChinh/ct22 : 274048846 => 326500000
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2023
+     Header/maGiaoDich :  => 11320230216816974
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 274048846|274048846
+     ChiTiet/ct05 :  => 326500000|326500000
+     ChiTiet/ct06 :  => 52451154|52451154
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2023
+     Header/maGiaoDich :  => 11320230216816974
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '4/2023') [('0', '2024-01-29'), ('1', '2024-03-27')]
+ -- 0 -> 1 TNCN 11320240246811151 Q4.2023 bo sung 1.xml changes 34
+     CTieuTKhaiChinh/ct16 : 11 => 8
+     CTieuTKhaiChinh/ct17 : 11 => 8
+     CTieuTKhaiChinh/ct21 : 265400000 => 218500000
+     CTieuTKhaiChinh/ct22 : 265400000 => 218500000
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2023
+     Header/maGiaoDich :  => 11320240232828841
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 : n=0 sum=0 => n=4 sum=530800022
+     ChiTiet/ct05 : n=0 sum=0 => n=4 sum=437000016
+     ChiTiet/ct06 : n=0 sum=0 => n=4 sum=-93800006
+     ChiTiet/ct3_ma : n=0 sum=0 => n=4 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=4 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=4 sum=0
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2023
+     Header/maGiaoDich :  => 11320240232828841
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '1/2024') [('0', '2024-04-19'), ('1', '2025-03-30')]
+ -- 0 -> 1 TNCN 11320250310576312 Q1.2024 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 261000000 => 283000000
+     CTieuTKhaiChinh/ct22 : 261000000 => 283000000
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2024
+     Header/maGiaoDich :  => 11320240256059275
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 261000000|261000000
+     ChiTiet/ct05 :  => 283000000|283000000
+     ChiTiet/ct06 :  => 22000000|22000000
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 1/2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/03/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2024
+     Header/maGiaoDich :  => 11320240256059275
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '2/2024') [('0', '2024-07-29'), ('1', '2025-03-30')]
+ -- 0 -> 1 TNCN 11320250310576111 Q2.2024 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 231000000 => 240000000
+     CTieuTKhaiChinh/ct22 : 231000000 => 240000000
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2024
+     Header/maGiaoDich :  => 11320240269036057
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 231000000|231000000
+     ChiTiet/ct05 :  => 240000000|240000000
+     ChiTiet/ct06 :  => 9000000|9000000
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 2/2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/06/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/04/2024
+     Header/maGiaoDich :  => 11320240269036057
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '3/2024') [('0', '2024-10-30'), ('1', '2025-03-30')]
+ -- 0 -> 1 TNCN 11320250310576729 Q3.2024 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 293660000 => 270000000
+     CTieuTKhaiChinh/ct22 : 293660000 => 270000000
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2024
+     Header/maGiaoDich :  => 11320240281162512
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 293660000|293660000
+     ChiTiet/ct05 :  => 270000000|270000000
+     ChiTiet/ct06 :  => -23660000|-23660000
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 3/2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 30/09/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/07/2024
+     Header/maGiaoDich :  => 11320240281162512
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('864', '4/2024') [('0', '2025-01-27'), ('1', '2025-03-30')]
+ -- 0 -> 1 TNCN 11320250310576935 Q4.2024 bo sung 1.xml changes 31
+     CTieuTKhaiChinh/ct21 : 264000000 => 287000000
+     CTieuTKhaiChinh/ct22 : 264000000 => 287000000
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2024
+     Header/maGiaoDich :  => 11320250295680307
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     ChiTiet/ct04 :  => 264000000|264000000
+     ChiTiet/ct05 :  => 287000000|287000000
+     ChiTiet/ct06 :  => 23000000|23000000
+     ChiTiet/ct3_ma :  => [21]|[22]
+     ChiTiet/ct3_ten :  => Tổng thu nhập chịu thuế trả cho cá nhân [21]=
+     BKeHSo/ma_HSo :  => 0001
+     BKeHSo/ten_HSo :  => 05/KK-TNCN
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Q
+     KyKKhaiThue/kyKKhai :  => 4/2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/10/2024
+     Header/maGiaoDich :  => 11320250295680307
+     Header/maTKhai :  => 864
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TK khấu trừ thuế thu nhập cá nhân Mẫu 05/KK-T
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+
+##### ('892', '2021') [('0', '2022-03-29'), ('1', '2026-11-16')]
+ -- 0 -> 1 3603698904000-03_TNDN_TT80-Y2021-L01.xml changes 72
+     Header/ct04_ten : G47 - Bán lẻ (trừ ô tô, mô tô, xe máy và xe c => G47 - Bán lẻ
+     CtE1/soKK : 0 => 18367896
+     CtE1/tieuMuc1052 : 0 => 18367896
+     NghiaVuThue/tong1052 : 0 => 18367896
+     CTieuTKhaiChinh/ctA1 : -258960126 => 131199253
+     CTieuTKhaiChinh/ctB13 : -258960126 => 131199253
+     CTieuTKhaiChinh/ctB14 : 0 => 131199253
+     CTieuTKhaiChinh/ctC1 : 0 => 131199253
+     CTieuTKhaiChinh/ctC15 : 0 => 7871955
+     CTieuTKhaiChinh/ctC17 : 0 => 18367896
+     CTieuTKhaiChinh/ctC4 : 0 => 131199253
+     CTieuTKhaiChinh/ctC6 : 0 => 131199253
+     CTieuTKhaiChinh/ctC7_tenThueSuat :  => + Thu nhập tính thuế áp dụng thuế suất 20%
+     CTieuTKhaiChinh/ctC7_thuNhap :  => 131199253
+     CTieuTKhaiChinh/ctC7_thueSuat :  => 20
+     CTieuTKhaiChinh/ctC9 : 0 => 26239851
+     CTieuTKhaiChinh/ctE : 0 => 18367896
+     CTieuTKhaiChinh/ctE1 : 0 => 18367896
+     CTieuTKhaiChinh/ctG : 0 => 20000000
+     CTieuTKhaiChinh/ctG2 : 0 => 20000000
+     CTieuTKhaiChinh/ctH1 : 0 => -1632104
+     CTieuTKhaiChinh/ctI : 0 => -1632104
+     CTieuTKhaiChinh/ctI1 : 0 => -1632104
+     CTieuTKhaiChinh/thueTNDN_tamnop_sxkd : 0 => 20000000
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2021
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2021
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2021
+     Header/maGiaoDich :  => 11320220132625929
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct04 : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct05 : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct06 : n=0 sum=0 => n=6 sum=-47231730
+     ChiTiet/ct3_ma : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=6 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=6 sum=-7871955
+     BKeHSo/ma_HSo :  => 0066
+     BKeHSo/ten_HSo :  => 03/TNDN
+     TongCong/tongCong_7 :  => -7871955
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2021
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2021
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2021
+     Header/maGiaoDich :  => 11320220132625929
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct2_ma :  => 1052
+     ChiTiet/ct2_ten :  => Thuế thu nhập doanh nghiệp từ hoạt động sản x
+     ChiTiet/ct3 :  => -7871955
+     Muc_1/tongCong_ct10 :  => -7871955
+     Muc_3/ct3a_1 :  => 2026-11-16
+     Muc_3/ct3a_2 :  => 1679
+     Muc_3/ct3b :  => -3965104
+
+##### ('892', '2022') [('0', '2023-03-27'), ('1', '2026-11-16')]
+ -- 0 -> 1 3603698904000-03_TNDN_TT80-Y2022-L01.xml changes 83
+     Header/ct04_ten : G47 - Bán lẻ (trừ ô tô, mô tô, xe máy và xe c => G47 - Bán lẻ
+     CtE1/soKK : 651065 => 21005044
+     CtE1/tieuMuc1052 : 651065 => 21005044
+     NghiaVuThue/tong1052 : 651065 => 21005044
+     CTieuTKhaiChinh/ctA1 : 3255323 => 105025220
+     CTieuTKhaiChinh/ctB13 : 3255323 => 105025220
+     CTieuTKhaiChinh/ctB14 : 3255323 => 105025220
+     CTieuTKhaiChinh/ctC1 : 3255323 => 105025220
+     CTieuTKhaiChinh/ctC17 : 651065 => 21005044
+     CTieuTKhaiChinh/ctC4 : 3255323 => 105025220
+     CTieuTKhaiChinh/ctC6 : 3255323 => 105025220
+     CTieuTKhaiChinh/ctC7 : 3255323 => 
+     CTieuTKhaiChinh/ctC7_tenThueSuat :  => + Thu nhập tính thuế áp dụng thuế suất 20%
+     CTieuTKhaiChinh/ctC7_thuNhap :  => 105025220
+     CTieuTKhaiChinh/ctC7_thueSuat :  => 20
+     CTieuTKhaiChinh/ctC9 : 651065 => 21005044
+     CTieuTKhaiChinh/ctE : 651065 => 21005044
+     CTieuTKhaiChinh/ctE1 : 651065 => 21005044
+     CTieuTKhaiChinh/ctG : 70000000 => 21005044
+     CTieuTKhaiChinh/ctG1 : 20000000 => 0
+     CTieuTKhaiChinh/ctG2 : 50000000 => 21005044
+     CTieuTKhaiChinh/ctH1 : -49348935 => 0
+     CTieuTKhaiChinh/ctI : -69348935 => 0
+     CTieuTKhaiChinh/ctI1 : -69348935 => 0
+     CTieuTKhaiChinh/thueTNDN_tamnop_sxkd : 70000000 => 21005044
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2022
+     Header/maGiaoDich :  => 11320230185670272
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct04 : n=0 sum=0 => n=16 sum=3255
+     ChiTiet/ct05 : n=0 sum=0 => n=16 sum=0
+     ChiTiet/ct06 : n=0 sum=0 => n=16 sum=851441126
+     ChiTiet/ct3_ma : n=0 sum=0 => n=16 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=16 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=16 sum=20353979
+     BKeHSo/ma_HSo :  => 0066
+     BKeHSo/ten_HSo :  => 03/TNDN
+     TongCong/tongCong_7 :  => 20353979
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2022
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2022
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2022
+     Header/maGiaoDich :  => 11320230185670272
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct2_ma :  => 1052
+     ChiTiet/ct2_ten :  => Thuế thu nhập doanh nghiệp từ hoạt động sản x
+     ChiTiet/ct3 :  => 20353979
+     Muc_1/tongCong_ct10 :  => 20353979
+     Muc_3/ct3a_1 :  => 2026-11-16
+     Muc_3/ct3a_2 :  => 1326
+
+##### ('892', '2023') [('0', '2024-03-27'), ('1', '2026-11-16')]
+ -- 0 -> 1 3603698904000-03_TNDN_TT80-Y2023-L01.xml changes 65
+     Header/ct04_ten : G47 - Bán lẻ (trừ ô tô, mô tô, xe máy và xe c => G47 - Bán lẻ
+     CtE1/soKK : 0 => 13531072
+     CtE1/tieuMuc1052 : 0 => 13531072
+     NghiaVuThue/tong1052 : 0 => 13531072
+     CTieuTKhaiChinh/ctA1 : -68397936 => 67655362
+     CTieuTKhaiChinh/ctB13 : -68397936 => 67655362
+     CTieuTKhaiChinh/ctB14 : -68397936 => 67655362
+     CTieuTKhaiChinh/ctC1 : -68397936 => 67655362
+     CTieuTKhaiChinh/ctC17 : 0 => 13531072
+     CTieuTKhaiChinh/ctC4 : 0 => 67655362
+     CTieuTKhaiChinh/ctC6 : 0 => 67655362
+     CTieuTKhaiChinh/ctC7_tenThueSuat :  => + Thu nhập tính thuế áp dụng thuế suất 20%
+     CTieuTKhaiChinh/ctC7_thuNhap :  => 67655362
+     CTieuTKhaiChinh/ctC7_thueSuat :  => 20
+     CTieuTKhaiChinh/ctC9 : 0 => 13531072
+     CTieuTKhaiChinh/ctE : 0 => 13531072
+     CTieuTKhaiChinh/ctE1 : 0 => 13531072
+     CTieuTKhaiChinh/ctH1 : 0 => 13531072
+     CTieuTKhaiChinh/ctI : 0 => 13531072
+     CTieuTKhaiChinh/ctI1 : 0 => 13531072
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2023
+     Header/maGiaoDich :  => 11320240246812583
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct04 : n=0 sum=0 => n=14 sum=0
+     ChiTiet/ct05 : n=0 sum=0 => n=14 sum=0
+     ChiTiet/ct06 : n=0 sum=0 => n=14 sum=787772492
+     ChiTiet/ct3_ma : n=0 sum=0 => n=14 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=14 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=14 sum=13531072
+     BKeHSo/ma_HSo :  => 0066
+     BKeHSo/ten_HSo :  => 03/TNDN
+     TongCong/tongCong_7 :  => 13531072
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2023
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2023
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2023
+     Header/maGiaoDich :  => 11320240246812583
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct2_ma :  => 1052
+     ChiTiet/ct2_ten :  => Thuế thu nhập doanh nghiệp từ hoạt động sản x
+     ChiTiet/ct3 :  => 13531072
+     Muc_1/tongCong_ct10 :  => 13531072
+     Muc_3/ct3a_1 :  => 2026-11-16
+     Muc_3/ct3a_2 :  => 959
+     Muc_3/ct3b :  => 3892889
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     PLuc_03_1A_TNDN/ct12 : 13674004208 => 13633509459
+     PLuc_03_1A_TNDN/ct13 : 12002084463 => 11953685184
+
+##### ('892', '2024') [('0', '2025-03-30'), ('1', '2026-11-18'), ('2', '2026-11-26')]
+ -- 0 -> 1 3603698904000-03_TNDN_TT80-Y2024-L01.xml changes 65
+     Header/ct04_ten : G47 - Bán lẻ (trừ ô tô, mô tô, xe máy và xe c => 
+     CtE1/soKK : 0 => 11633725
+     CtE1/tieuMuc1052 : 0 => 11633725
+     NghiaVuThue/tong1052 : 0 => 11633725
+     CTieuTKhaiChinh/ctA1 : -59357356 => 58168626
+     CTieuTKhaiChinh/ctB13 : -59357356 => 58168626
+     CTieuTKhaiChinh/ctB14 : -59357356 => 58168626
+     CTieuTKhaiChinh/ctC1 : -59357356 => 58168626
+     CTieuTKhaiChinh/ctC17 : 0 => 11633725
+     CTieuTKhaiChinh/ctC4 : 0 => 58168626
+     CTieuTKhaiChinh/ctC6 : 0 => 58168626
+     CTieuTKhaiChinh/ctC7_tenThueSuat :  => + Thu nhập tính thuế áp dụng thuế suất 20%
+     CTieuTKhaiChinh/ctC7_thuNhap :  => 58168626
+     CTieuTKhaiChinh/ctC7_thueSuat :  => 20
+     CTieuTKhaiChinh/ctC9 : 0 => 11633725
+     CTieuTKhaiChinh/ctE : 0 => 11633725
+     CTieuTKhaiChinh/ctE1 : 0 => 11633725
+     CTieuTKhaiChinh/ctH1 : 0 => 11633725
+     CTieuTKhaiChinh/ctI : 0 => 11633725
+     CTieuTKhaiChinh/ctI1 : 0 => 11633725
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2024
+     Header/maGiaoDich :  => 11320250310575109
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct04 : n=0 sum=0 => n=14 sum=0
+     ChiTiet/ct05 : n=0 sum=0 => n=14 sum=0
+     ChiTiet/ct06 : n=0 sum=0 => n=14 sum=679510980
+     ChiTiet/ct3_ma : n=0 sum=0 => n=14 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=14 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=14 sum=11633725
+     BKeHSo/ma_HSo :  => 0066
+     BKeHSo/ten_HSo :  => 03/TNDN
+     TongCong/tongCong_7 :  => 11633725
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2024
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2024
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2024
+     Header/maGiaoDich :  => 11320250310575109
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct2_ma :  => 1052
+     ChiTiet/ct2_ten :  => Thuế thu nhập doanh nghiệp từ hoạt động sản x
+     ChiTiet/ct3 :  => 11633725
+     Muc_1/tongCong_ct10 :  => 11633725
+     Muc_3/ct3a_1 :  => 2026-11-18
+     Muc_3/ct3a_2 :  => 597
+     Muc_3/ct3b :  => 2083600
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     PLuc_03_1A_TNDN/ct12 : 16477109043 => 16330410394
+     PLuc_03_1A_TNDN/ct13 : 13343184064 => 14282092669
+ -- 1 -> 2 3603698904000-03_TNDN_TT80-Y2024-L02.xml changes 19
+     Header/ct04_ten :  => G47 - Bán lẻ
+     ChiTiet/ct04 : n=14 sum=0 => n=0 sum=0
+     ChiTiet/ct05 : n=14 sum=0 => n=0 sum=0
+     ChiTiet/ct06 : n=14 sum=679510980 => n=1 sum=0
+     ChiTiet/ct3_ma : n=14 sum=0 => n=0 sum=0
+     ChiTiet/ct3_ten : n=14 sum=0 => n=0 sum=0
+     ChiTiet/ct7 : n=14 sum=11633725 => n=1 sum=0
+     BKeHSo/ma_HSo : 0066 => 
+     BKeHSo/ten_HSo : 03/TNDN => 
+     TongCong/tongCong_7 : 11633725 => 0
+     ChiTiet/ct2_ma : 1052 => 
+     ChiTiet/ct2_ten : Thuế thu nhập doanh nghiệp từ hoạt động sản x => 
+     ChiTiet/ct3 : 11633725 => 0
+     Muc_1/tongCong_ct10 : 11633725 => 0
+     Muc_3/ct3a_1 : 2026-11-18 => 
+     Muc_3/ct3a_2 : 597 => 0
+     Muc_3/ct3b : 2083600 => 0
+     PLuc_03_1A_TNDN/ct13 : 14282092669 => 14304052669
+     PLuc_03_1A_TNDN/ct15 : 1681907464 => 1659947464
+
+##### ('892', '2025') [('0', '2026-03-31'), ('1', '2026-11-26')]
+ -- 0 -> 1 3603698904000-03_TNDN_TT80-Y2025-L01.xml changes 70
+     CtE1/soKK : 0 => 27835203
+     CtE1/tieuMuc1052 : 0 => 27835203
+     NghiaVuThue/tong1052 : 0 => 27835203
+     CTieuTKhaiChinh/ctA1 : -12848919 => 163736488
+     CTieuTKhaiChinh/ctB13 : -12848919 => 163736488
+     CTieuTKhaiChinh/ctB14 : -12848919 => 163736488
+     CTieuTKhaiChinh/ctC1 : -12848919 => 163736488
+     CTieuTKhaiChinh/ctC17 : 0 => 27835203
+     CTieuTKhaiChinh/ctC4 : 0 => 163736488
+     CTieuTKhaiChinh/ctC6 : 0 => 163736488
+     CTieuTKhaiChinh/ctC7_tenThueSuat : + Thu nhập tính thuế áp dụng thuế suất 20% => + Thu nhập tính thuế áp dụng thuế suất 17%
+     CTieuTKhaiChinh/ctC7_thuNhap : 0 => 163736488
+     CTieuTKhaiChinh/ctC7_thueSuat : 20 => 17
+     CTieuTKhaiChinh/ctC9 : 0 => 27835203
+     CTieuTKhaiChinh/ctE : 0 => 27835203
+     CTieuTKhaiChinh/ctE1 : 0 => 27835203
+     CTieuTKhaiChinh/ctG : 50000000 => 24835203
+     CTieuTKhaiChinh/ctG2 : 50000000 => 24835203
+     CTieuTKhaiChinh/ctH1 : -50000000 => 3000000
+     CTieuTKhaiChinh/ctI : -50000000 => 3000000
+     CTieuTKhaiChinh/ctI1 : -50000000 => 3000000
+     CTieuTKhaiChinh/thueTNDN_tamnop_sxkd : 50000000 => 24835203
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2025
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2025
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2025
+     Header/maGiaoDich :  => 11320250310575109
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct04 : n=0 sum=0 => n=16 sum=20
+     ChiTiet/ct05 : n=0 sum=0 => n=16 sum=17
+     ChiTiet/ct06 : n=0 sum=0 => n=16 sum=1306825822
+     ChiTiet/ct3_ma : n=0 sum=0 => n=16 sum=0
+     ChiTiet/ct3_ten : n=0 sum=0 => n=16 sum=0
+     ChiTiet/ct7 : n=0 sum=0 => n=16 sum=27835203
+     BKeHSo/ma_HSo :  => 0066
+     BKeHSo/ten_HSo :  => 03/TNDN
+     TongCong/tongCong_7 :  => 27835203
+     PL01_1_KHBS/ma_DonViTien :  => VND
+     PL01_1_KHBS/ten_DonViTien :  => Đồng Việt Nam
+     KyKKhaiThue/kieuKy :  => Y
+     KyKKhaiThue/kyKKhai :  => 2025
+     KyKKhaiThue/kyKKhaiDenNgay :  => 31/12/2025
+     KyKKhaiThue/kyKKhaiTuNgay :  => 01/01/2025
+     Header/maGiaoDich :  => 11320250310575109
+     Header/maTKhai :  => 892
+     Header/mst :  => 3603698904
+     Header/tenNNT :  => CÔNG TY TNHH PHÚC NGUYÊN TIẾN
+     Header/tenTKhai :  => TỜ KHAI QUYẾT TOÁN THUẾ THU NHẬP DOANH NGHIỆP
+     ChiTiet/ct2_ma :  => 1052
+     ChiTiet/ct2_ten :  => Thuế thu nhập doanh nghiệp từ hoạt động sản x
+     ChiTiet/ct3 :  => 27835203
+     Muc_1/tongCong_ct10 :  => 27835203
+     Muc_3/ct3a_1 :  => 2026-11-26
+     Muc_3/ct3a_2 :  => 239
+     Muc_3/ct3b :  => 1995784
+     PL01_KHBS/ma_DonViTien :  => VND
+     PL01_KHBS/ten_DonViTien :  => Đồng Việt Nam

@@ -100,3 +100,5 @@
 - [Số lượng dòng thực tế Sheet F0 và F1 trong Sổ theo dõi tính đến 23/11/2026](facts/so-luong-dong-thuc-te-so-theo-doi-f0-f1-ngay-23-11-2026.md) - Sổ theo dõi hoàn thành đợt nạp HO SO MOI: F0 đạt 17.167 dòng, F1 đạt 14.284 dòng, hộp thư đến còn 0 tệp.
 - [Phân định vai trò của skill doc-ocr và script trích xuất offline](facts/phan-dinh-vai-tro-skill-doc-ocr-va-script-offline.md) - doc-ocr dùng tra cứu/đối chiếu chi tiết; script offline bóc tách hàng loạt vào sổ tạm
 - [Chỉ đạo đối chiếu sổ và dọn dẹp thư mục HO SO MOI](facts/yeu-cau-doi-chieu-so-va-di-chuyen-tep-ho-so-moi.md) - User yêu cầu đối chiếu sổ, CV nào đã bóc tách xong thì di chuyển và xóa file trung gian.
+- [Phương pháp bóc tách số công văn ghi tay và kết quả nạp F0 ngày 27/11/2026](facts/phuong-phap-boc-tach-so-cv-ghi-tay-va-ket-qua-nap-f0-dot-27-.md) - Xử lý số công văn ghi tay bằng trích xuất ảnh tiêu đề và nạp 19 doanh nghiệp F0 từ HO SO MOI.
+- [Dọn HO SO MOI ngày 27/11/2026, bỏ qua 5645 và 9955](facts/don-dep-ho-so-moi-bo-qua-5645-9955-ngay-27-11-2026.md) - Đã lưu trữ 12 PDF F0 đã nạp; hộp thư đến còn 4 tệp của CV 5645 và cv 9955.

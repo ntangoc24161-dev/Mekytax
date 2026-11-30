@@ -1,0 +1,353 @@
+7. Sao luu tong hop/Tong_hop_NCC_mua_vao_CV_trang_thai.xlsx
+   yr 20:140,21:267,22:329,23:332,24:255,25:519 | dup 2 | sh 2 104 | BAO CAO TONG HOP DOI CHIEU HO SO RUI RO THUE, CONG VAN  // Don vi duoc kiem tra: PHUC NGUYEN TIEN | MST: 360369890 // Ky kiem tra: 2020-2025 | Nguon: Bang ke mua vao + So CV
+7. Sao luu tong hop/Tong_hop_TNCN_va_danh_sach_NLD_3603698904.xlsx
+   yr  | dup 0 | sh 1 8 | TONG HOP QTT TNCN (playbook Buoc 4) // DN: CÔNG TY TNHH PHÚC NGUYÊN TIẾN | MST: 3603698904 | X // Nam | TNCT | Thue_TNCN | Ghi_chu
+7. Sao luu tong hop/Tong_hop_doi_chieu_GTGT_TNDN_3603698904.xlsx
+   yr  | dup 4 | sh 2 9 | DOI CHIEU GTGT - TNDN - BCTC - BANG KE (playbook Buoc 2 // DN: CÔNG TY TNHH PHÚC NGUYÊN TIẾN | MST: 3603698904 | X // Nam | DT_GTGT_34 | Thue_GTGT_35 | MV_GTGT_23 | Thue_MV_
+7. Sao luu tong hop/Phan_tich_ho_so_cong_ty_PHUC_NGUYEN_TIEN_3603698904.xlsx
+   yr 20:16,21:18,22:26,23:31,24:22,25:55 | dup 2 | sh 8 31 | BẢNG ĐÁNH GIÁ CHI TIẾT 28 TIÊU CHÍ RỦI RO THUẾ // Áp dụng cho PHUC NGUYEN TIEN - MST 3603698904 | Kỳ 2020 // ID | Tên tiêu chí | Phân loại | Ngưỡng rủi ro | Kết quả
+7. Sao luu tong hop/Bang_ke_mua_vao_ban_ra_tong_hop_2020-2025.xlsx
+   yr 20:124,21:249,22:303,23:304,24:233,25:464 | dup 3 | sh 2 1677 | Bang ke tong hop mua vao | Ky 2020-2025 | Xuat 2026-10- // STT | Nam | Quy | Chung_tu_loai | Chung_tu_so | Chung_t // 1 | 2020 | Q10 | 0000095 | 08/01/2020 | CÔNG TY TNHH HỒ
+7. Sao luu tong hop/Tong_hop_HDDT_BangKe_3603698904_2020-2025.xlsx
+   yr 20:305,21:337,22:871,23:828,24:885,25:1183 | dup 1 | sh 6 869 | TỔNG HỢP HĐĐT MUA VÀO - CÔNG TY TNHH PHÚC NGUYÊN TIẾN ( // STT | Ký hiệu mẫu số | Ký hiệu hóa đơn | Số hóa đơn | N // 1 | 1 | C21TMP | 6 | 2021-11-26 00:00:00 | 0304807691 |
+4. KET QUA PHAN TICH/Tong_hop_NCC_mua_vao_CV_trang_thai.xlsx
+   yr  | dup 2 | sh 8 31 | BẢNG ĐÁNH GIÁ CHI TIẾT 28 TIÊU CHÍ RỦI RO THUẾ // Áp dụng cho PHUC NGUYEN TIEN - MST 3603698904 | Kỳ 2020 // ID | Tên tiêu chí | Phân loại | Ngưỡng rủi ro | Kết quả
+4. KET QUA PHAN TICH/CHECKLIST_TONG_HOP_HO_SO.xlsx
+   yr  | dup 0 | sh 2 19 | CỤC THUẾ / ĐOÀN KIỂM TRA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VI // Độc lập - Tự do - Hạnh phúc // CHECKLIST TỔNG HỢP HỒ SƠ KIỂM TRA THUẾ
+4. KET QUA PHAN TICH/Phan_tich_ho_so_cong_ty_PHUC_NGUYEN_TIEN_3603698904.xlsx
+   yr  | dup 0 | sh 8 31 | BẢNG ĐÁNH GIÁ CHI TIẾT 28 TIÊU CHÍ RỦI RO THUẾ // Áp dụng cho PHUC NGUYEN TIEN - MST 3603698904 | Kỳ 2020 // ID | Tên tiêu chí | Phân loại | Ngưỡng rủi ro | Kết quả
+4. KET QUA PHAN TICH/KQ1_3603698904.xlsx
+   yr  | dup 0 | sh 3 18 | KQ1_Kiem_ke: KIỂM KÊ DỮ LIỆU ĐẦU VÀO // MST: 3603698904 | Kỳ: theo từng file nguồn | Giai đoạn: // STT | Mã nguồn | Loại nguồn | Nguồn gốc (CQT/DN) | Định
+4. KET QUA PHAN TICH/KQ1.1_Kiem_ke_CQT_3603698904_2020-2025_v2.xlsx
+   yr 20:3,21:9,22:418,23:421,24:458,25:597,26:5 | dup 0 | sh 6 4 | KQ1.1 | IN00_Manifest – mỗi tệp nguồn một dòng (tên, ng // Ma_nguon | Ma_IN | Loai_nguon | Dinh_dang | Ngay_nhan | // N001 | IN03_ToKhai_GTGT | XML tờ khai | XML | 2020 | 20
+4. KET QUA PHAN TICH/KQ1.2_Kiem_ke_ho_so_NNT_3603698904_2020-2025_v2.xlsx
+   yr 20:305,21:340,22:468,23:431,24:460,25:303 | dup 0 | sh 8 3 | KQ1.2 | IN00_Manifest – mỗi tệp nguồn một dòng (tên, ng // Ma_nguon | Ma_IN | Loai_nguon | Dinh_dang | Ngay_nhan | // N001 | IN02_BangKe | Bảng chuẩn hóa | XLSX | 2020 | 202
+4. KET QUA PHAN TICH/KQ1.3_Danh_gia_ho_so_3603698904_2020-2025_v2.xlsx
+   yr  | dup 0 | sh 3 22 | KQ1_Kiem_ke – KIỂM KÊ DỮ LIỆU ĐẦU VÀO VÀ GHI NHẬN CHUẨN // Mã số thuế | 3603698904 | Tên người nộp thuế | CÔNG TY  // Kỳ kiểm tra | 2020-2025 (theo dữ liệu nhận, chưa xác nh
+4. KET QUA PHAN TICH/cau-thanh/Tong_hop_TNCN_va_danh_sach_NLD_3603698904.xlsx
+   yr  | dup 3 | sh 1 8 | TONG HOP QTT TNCN (playbook Buoc 4) // DN: CÔNG TY TNHH PHÚC NGUYÊN TIẾN | MST: 3603698904 | X // Nam | TNCT | Thue_TNCN | Ghi_chu
+4. KET QUA PHAN TICH/cau-thanh/Tong_hop_TNCN_NLD_3603698904.xlsx
+   yr  | dup 3 | sh 5 10 | BẢNG TỔNG HỢP KẾT QUẢ QUYẾT TOÁN THUẾ TNCN QUA CÁC NĂM  // Đơn vị: CÔNG TY TNHH PHÚC NGUYÊN TIẾN - MST: 3603698904 // Năm quyết toán | Mẫu tờ khai | Số lao động quyết toán |
+4. KET QUA PHAN TICH/sao-luu/master-before-vpt-20261005_071658.xlsx
+   yr  | dup 0 | sh 7 7 | BẢNG ĐÁNH GIÁ 28 TIÊU CHÍ RỦI RO THUẾ VÀ BÁO CÁO TÀI CH // Doanh nghiệp: CÔNG TY TNHH PHÚC NGUYÊN TIẾN | MST: 3603 // Mã TC | Tên tiêu chí rủi ro | Công thức / Chỉ số đo lườ
+4. KET QUA PHAN TICH/sao-luu/phan-tich-3603698904.json
+   yr  | dup 0 | sh 0 0 | 
+4. KET QUA PHAN TICH/sao-luu/ncc-cvcbrr-3603698904.json
+   yr  | dup 0 | sh 0 0 | 
+4. KET QUA PHAN TICH/sao-luu/master-vpt-20261005_071658.json
+   yr  | dup 0 | sh 0 0 | 
+4. KET QUA PHAN TICH/sao-luu/playbook-1-2-4-3603698904.json
+   yr  | dup 1 | sh 0 0 | 
+DL/1.3. Nghia vu nop thue & Thong bao/PHUC NGUYEN TIEN-PTDN02_20260524182624.xlsx
+   yr  | dup 0 | sh 1 42 | TỔNG CỤC THUẾ | Biểu số PTDN01/TTR // VP TỈNH ĐỒNG NAI - THUẾ TỈNH ĐỒNG NAI // PHÂN TÍCH BÁO CÁO KẾT QUẢ HĐKD
+DL/1.3. Nghia vu nop thue & Thong bao/PHUC NGUYEN TIEN-PTDN01_20260524182643.xlsx
+   yr  | dup 0 | sh 1 108 | TỔNG CỤC THUẾ | Biểu số PTDN01/TTR // VP TỈNH ĐỒNG NAI - THUẾ TỈNH ĐỒNG NAI // PHÂN TÍCH BẢNG CÂN ĐỐI KẾ TOÁN
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QIV.25.xlsx
+   yr 25:100 | dup 1 | sh 1 105 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 4 năm 2025 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY IV. 20.xlsx
+   yr 20:36 | dup 1 | sh 1 41 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 4 năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY II. 20.xlsx
+   yr 20:10 | dup 1 | sh 1 15 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 2 năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QIV.24.xlsx
+   yr 24:42 | dup 1 | sh 1 47 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 4 năm 2024 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/HDDT BAN RA TAM THIEN NI 2023.xlsx
+   yr 23:3 | dup 1 | sh 2 4 | Ký hiệu mẫu số hóa đơn-ký hiệu hóa đơn | Số hóa đơn | N // 1C23TTN | 1 | 2023-01-09 00:00:00 | CÔNG TY TNHH THIẾT  // 1C23TTN | 2 | 2023-02-16 00:00:00 | CÔNG TY TNHH CUNG Ứ
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QII.24.xlsx
+   yr 24:49 | dup 1 | sh 1 54 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 2 năm 2024 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QII.25.xlsx
+   yr 25:61 | dup 1 | sh 1 66 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 2 năm 2025 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUY III. 22.xlsx
+   yr 22:77 | dup 1 | sh 1 82 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 3 năm 2022 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ I.23.xlsx
+   yr 23:32 | dup 1 | sh 1 37 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 1 năm 2023 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY I. 20.xlsx
+   yr 20:13 | dup 1 | sh 1 18 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 1 năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY III. 20.xlsx
+   yr 20:21 | dup 1 | sh 1 26 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 3 năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUY I. 21.xlsx
+   yr 21:23 | dup 1 | sh 1 28 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 1 năm 2021 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QI.25.xlsx
+   yr 25:32 | dup 1 | sh 1 37 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 1 năm 2025 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ IV. 22.xlsx
+   yr 22:38 | dup 1 | sh 1 43 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 4 năm 2022 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ II.23.xlsx
+   yr 23:38 | dup 1 | sh 1 43 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 2 năm 2023 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY III. 21.xlsx
+   yr 21:27 | dup 1 | sh 1 32 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 3 năm 2021 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ IV.23.xlsx
+   yr 23:48 | dup 1 | sh 1 54 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 4 năm 2023 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QIII.25.xlsx
+   yr 25:110 | dup 1 | sh 1 115 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 3 năm 2025 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QIII.24.xlsx
+   yr 24:40 | dup 1 | sh 1 45 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 3 năm 2024 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/HDDT.xlsx
+   yr 21:4,22:414,23:415,24:451,25:593 | dup 1 | sh 2 871 | STT | Ký hiệu mẫu số | Ký hiệu hóa đơn | Số hóa đơn | N // 1 | 1 | C21TMP | 6 | 26/11/2021 | 0304807691 | CÔNG TY  // 2 | 1 | C21TVC | 26 | 18/12/2021 | 0314819375 | CÔNG TY
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QI.24.xlsx
+   yr 24:48 | dup 1 | sh 1 53 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 1 năm 2024 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY IV. 21.xlsx
+   yr 21:42 | dup 1 | sh 1 47 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 4 năm 2021 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUY I.22.xlsx
+   yr 22:25 | dup 1 | sh 1 30 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 1 năm 2022 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ III.23.xlsx
+   yr 23:51 | dup 1 | sh 1 56 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 3 năm 2023 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/TH HD MV.xlsx
+   yr 09:1,13:2,20:161,21:276,22:377,23:339,24:360,25:606,26:2 | dup 1 | sh 3 92 | Tình trạng hoạt động | Mã số thuế người bán | Tên người // NNT đang hoạt động | 147711342996 | 12881403546 | #N/A  // NNT không hoạt động tại địa chỉ đã đăng ký | 0316125326
+DL/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUY II. 22.xlsx
+   yr 22:48 | dup 1 | sh 1 53 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 2 năm 2022 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+DL/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY II. 21.xlsx
+   yr 21:46 | dup 1 | sh 1 51 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Quý 2 năm 2021 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+HS/2.3. Ngan hang & Dong tien/2021_So_tien_gui_ngan_hang.xlsx
+   yr 21:648 | dup 1 | sh 1 385 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/2.3. Ngan hang & Dong tien/2021_TK 1121.xlsx
+   yr 21:646 | dup 1 | sh 1 390 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // 102/36, Tổ 14B, KP Bình Hóa, Phường Biên Hòa, Đồng Nai, // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.3. Ngan hang & Dong tien/2020_SO_TIEN_GUI_NGAN_HANG.xlsx
+   yr 20:382 | dup 1 | sh 1 196 | SỔ TIỀN GỬI NGÂN HÀNG // Tài khoản: 1121; TK Ngân hàng: 67210000935614 - Ngân hà // Ngày hạch toán | Ngày chứng từ | Số chứng từ | Diễn giả
+HS/2.3. Ngan hang & Dong tien/TH_So_tien_gui_ngan_hang 2022.xlsx
+   yr 22:940 | dup 1 | sh 1 552 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/2.3. Ngan hang & Dong tien/TH_So_tien_gui_ngan_hang 2023.xlsx
+   yr 23:884 | dup 1 | sh 1 518 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/2.3. Ngan hang & Dong tien/TH_So_tien_gui_ngan_hang 2024.xlsx
+   yr 24:926 | dup 1 | sh 1 569 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/2.3. Ngan hang & Dong tien/2023_TK 1121.xlsx
+   yr 23:884 | dup 1 | sh 1 533 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.3. Ngan hang & Dong tien/2024_TK 1121.xlsx
+   yr 24:1178 | dup 1 | sh 1 665 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.3. Ngan hang & Dong tien/2022_TK 1121.xlsx
+   yr 22:940 | dup 1 | sh 1 564 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.5. Bang ke mua vao ban ra/Bang_ke_mua_vao_ban_ra_tong_hop_2020-2025.xlsx
+   yr 20:124,21:249,22:303,23:304,24:233,25:464 | dup 0 | sh 2 1677 | Bang ke tong hop mua vao | Ky 2020-2025 | Xuat 2026-10- // STT | Nam | Quy | Chung_tu_loai | Chung_tu_so | Chung_t // 1 | 2020 | Q10 | 0000095 | 08/01/2020 | CÔNG TY TNHH HỒ
+HS/2.5. Bang ke mua vao ban ra/2021_Bảng kê bán ra 2021.xlsx
+   yr 21:202 | dup 1 | sh 1 247 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA
+HS/2.5. Bang ke mua vao ban ra/2021_Bảng kê mua vào 2021.xlsx
+   yr 21:132 | dup 1 | sh 1 181 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO
+HS/2.5. Bang ke mua vao ban ra/2020_Bảng kê bán ra 2020.xlsx
+   yr 20:225 | dup 1 | sh 1 230 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA (MẪU // Năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người mua | Mã số thuế 
+HS/2.5. Bang ke mua vao ban ra/2020_Bảng kê mua vào 2020.xlsx
+   yr 20:80 | dup 1 | sh 1 85 | BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ // Năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế 
+HS/2.5. Bang ke mua vao ban ra/TH_Bảng kê bán ra năm 2022.xlsx
+   yr 22:270 | dup 1 | sh 1 327 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA
+HS/2.5. Bang ke mua vao ban ra/TH_Bảng kê bán ra năm 2023.xlsx
+   yr 23:244 | dup 1 | sh 1 295 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA
+HS/2.5. Bang ke mua vao ban ra/TH_Bảng kê bán ra năm 2024.xlsx
+   yr 24:266 | dup 1 | sh 1 323 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA
+HS/2.5. Bang ke mua vao ban ra/TH_Bảng kê mua vào năm 2022.xlsx
+   yr 22:192 | dup 1 | sh 1 255 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪ
+HS/2.5. Bang ke mua vao ban ra/TH_Bảng kê mua vào năm 2023.xlsx
+   yr 23:178 | dup 1 | sh 1 229 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO
+HS/2.5. Bang ke mua vao ban ra/TH_Bảng kê mua vào năm 2024.xlsx
+   yr 24:180 | dup 1 | sh 1 237 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO
+HS/2.2. Kho - Chi phi - Gia thanh/2021_TK 152.xlsx
+   yr 21:552 | dup 1 | sh 1 325 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2021_TK 154.xlsx
+   yr 21:896 | dup 1 | sh 1 521 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2021_TK 155.xlsx
+   yr 21:734 | dup 1 | sh 1 455 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2021_TK 156.xlsx
+   yr 21:220 | dup 1 | sh 1 153 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2020_Sổ chi tiết kho hàng hoá.xlsx
+   yr 20:246 | dup 1 | sh 1 138 | SỔ CHI TIẾT VẬT TƯ HÀNG HÓA // Kho: Hàng hóa; Năm 2020 // Tên kho | Tên hàng | Ngày hạch toán | Ngày chứng từ | S
+HS/2.2. Kho - Chi phi - Gia thanh/2020_Sổ chi tiết kho NVL.xlsx
+   yr 20:14158 | dup 1 | sh 1 7104 | SỔ CHI TIẾT VẬT TƯ HÀNG HÓA // Kho: Nguyên vật liệu; Năm 2020 // Tên kho | Tên hàng | Ngày hạch toán | Ngày chứng từ | S
+HS/2.2. Kho - Chi phi - Gia thanh/2020_Sổ chi tiết kho thành phẩm.xlsx
+   yr 20:26974 | dup 1 | sh 1 16928 | SỔ CHI TIẾT VẬT TƯ HÀNG HÓA // Kho: Thành phẩm; Năm 2020 // Tên kho | Tên hàng | Ngày hạch toán | Ngày chứng từ | S
+HS/2.2. Kho - Chi phi - Gia thanh/2020_Sổ tổng hợp tồn kho.xlsx
+   yr  | dup 1 | sh 1 3471 | TỔNG HỢP TỒN KHO // Năm 2020 // Mã hàng | Tên hàng | ĐVT | Đầu kỳ | Nhập kho | Xuất kho
+HS/2.2. Kho - Chi phi - Gia thanh/2023_TK 154.xlsx
+   yr 23:150 | dup 1 | sh 1 103 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2023_TK 156.xlsx
+   yr 23:180 | dup 1 | sh 1 130 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2024_TK 152.xlsx
+   yr  | dup 1 | sh 1 12 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2024_TK 154.xlsx
+   yr 24:538 | dup 1 | sh 1 300 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2024_TK 155.xlsx
+   yr 24:4 | dup 1 | sh 1 15 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2024_TK 156.xlsx
+   yr 24:1982 | dup 1 | sh 1 1070 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2022_TK 152.xlsx
+   yr 22:2 | dup 1 | sh 1 14 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2022_TK 154.xlsx
+   yr 22:264 | dup 1 | sh 1 175 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2022_TK 155.xlsx
+   yr 22:4 | dup 1 | sh 1 15 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.2. Kho - Chi phi - Gia thanh/2022_TK 156.xlsx
+   yr 22:266 | dup 1 | sh 1 185 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/Lich su cty Tam Thien Ni.XLSX
+   yr 20:28,21:8,22:37,23:55,24:1,25:12,26:1 | dup 0 | sh 1 143 | Ngày tạo | Giờ tạo | Đối tác | T.Đổi | T.Trường | Tên  // 2026-04-29 00:00:00 | 11:05:43 | 1067266192 | NTTHUY3.H // 2025-07-19 00:00:00 | 00:16:35 | 1067266192 | IF_JOB_US
+HS/2.1. So ke toan tong hop va chi tiet/BCTC   bo sung .xls
+   yr  | dup 0 | sh 1 321 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Mẫu số: B09-DNN // Số 516, đường Đinh Quang Ân, Khu phố Tân Cang, Phường P
+HS/2.1. So ke toan tong hop va chi tiet/BCTC   bo sung .xlsx
+   yr  | dup 0 | sh 1 324 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Mẫu số: B09-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước 
+HS/2.1. So ke toan tong hop va chi tiet/danh sách lọc lại.xlsx
+   yr 21:14,22:17,23:26,24:15,25:3 | dup 0 | sh 1 76 | Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế  // 0000080 | 2021-04-29 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI // 0000089 | 2021-05-31 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI
+HS/2.1. So ke toan tong hop va chi tiet/TB01   bo sung
+   yr  | dup 1 | sh 0 0 | 
+HS/2.1. So ke toan tong hop va chi tiet/BCTC   bo sung
+   yr  | dup 1 | sh 0 0 | 
+HS/2.1. So ke toan tong hop va chi tiet/2021_So_nhat_ky_chung.xlsx
+   yr 21:7876 | dup 1 | sh 1 4781 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S03a-DNN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/2.1. So ke toan tong hop va chi tiet/2021_TK 1111.xlsx
+   yr 21:492 | dup 1 | sh 1 313 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // 102/36, Tổ 14B, KP Bình Hóa, Phường Biên Hòa, Đồng Nai, // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2021_TK 131.xlsx
+   yr 21:1328 | dup 1 | sh 1 827 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // 102/36, Tổ 14B, KP Bình Hóa, Phường Biên Hòa, Đồng Nai, // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2021_TK 331.xlsx
+   yr 21:408 | dup 1 | sh 1 265 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2021_TK 3331.xlsx
+   yr 21:416 | dup 1 | sh 1 266 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2021_TK 338.xlsx
+   yr 21:40 | dup 1 | sh 1 35 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2021_TK 3411.xlsx
+   yr 21:10 | dup 1 | sh 1 17 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2021_TK 511.xlsx
+   yr 21:406 | dup 1 | sh 1 260 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2020_Bảng tính khấu hao TSCĐ.xlsx
+   yr 20:2 | dup 1 | sh 1 6 | BẢNG TÍNH KHẤU HAO TÀI SẢN CỐ ĐỊNH THEO NĂM // Năm: 2020 // Mã TSCĐ | Tên TSCĐ | Loại TSCĐ | Đơn vị sử dụng | Ngày 
+HS/2.1. So ke toan tong hop va chi tiet/2020_CHI_TIET_CONG_NO_PHAI_THU 2020.xlsx
+   yr 20:1134 | dup 1 | sh 1 594 | CHI TIẾT CÔNG NỢ PHẢI THU // Tài khoản: 131; Năm 2020 // Tên khách hàng | Ngày hạch toán | Ngày chứng từ | Số ch
+HS/2.1. So ke toan tong hop va chi tiet/2020_CHI_TIET_CONG_NO_PHAI_TRA 2020.xlsx
+   yr 20:168 | dup 1 | sh 1 94 | CHI TIẾT CÔNG NỢ PHẢI TRẢ // Tài khoản: 331; Năm 2020 // Tên nhà cung cấp | Ngày hạch toán | Ngày chứng từ | Số 
+HS/2.1. So ke toan tong hop va chi tiet/2020_SO_NHAT_KY_CHUNG 2020.xlsx
+   yr 20:6716 | dup 1 | sh 1 3362 | SỔ NHẬT KÝ CHUNG // Năm 2020 // Ngày hạch toán | Ngày chứng từ | Số chứng từ | Diễn giả
+HS/2.1. So ke toan tong hop va chi tiet/TH_So_nhat_ky_chung 2022.xlsx
+   yr 22:6936 | dup 1 | sh 1 4254 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S03a-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/2.1. So ke toan tong hop va chi tiet/TH_So_nhat_ky_chung 2023.xlsx
+   yr 23:6016 | dup 1 | sh 1 3656 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S03a-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/2.1. So ke toan tong hop va chi tiet/TH_So_nhat_ky_chung 2024.xlsx
+   yr 24:6584 | dup 1 | sh 1 4050 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S03a-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/2.1. So ke toan tong hop va chi tiet/2023_TK 1111.xlsx
+   yr 23:380 | dup 1 | sh 1 233 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2023_TK 131.xlsx
+   yr 23:1594 | dup 1 | sh 1 987 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2023_TK 1331.xlsx
+   yr 23:312 | dup 1 | sh 1 204 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2023_TK 331.xlsx
+   yr 23:494 | dup 1 | sh 1 317 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2023_TK 3331.xlsx
+   yr 23:506 | dup 1 | sh 1 320 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2023_TK 3339.xlsx
+   yr 23:28 | dup 1 | sh 1 29 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2023_TK 3383.xlsx
+   yr 23:68 | dup 1 | sh 1 50 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2023_TK 3388.xlsx
+   yr 23:8 | dup 1 | sh 1 17 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2023_TK 3411.xlsx
+   yr 23:34 | dup 1 | sh 1 33 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2024_TK 1111.xlsx
+   yr 24:630 | dup 1 | sh 1 349 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2024_TK 131.xlsx
+   yr 24:114114 | dup 1 | sh 1 61102 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2024_TK 1331.xlsx
+   yr 24:1012 | dup 1 | sh 1 557 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2024_TK 331.xlsx
+   yr 24:1506 | dup 1 | sh 1 823 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2024_TK 3331.xlsx
+   yr 24:56922 | dup 1 | sh 1 30577 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2024_TK 3383.xlsx
+   yr 24:50 | dup 1 | sh 1 41 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2024_TK 3411.xlsx
+   yr 24:24 | dup 1 | sh 1 25 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 1111.xlsx
+   yr 22:372 | dup 1 | sh 1 232 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 131.xlsx
+   yr 22:1710 | dup 1 | sh 1 1054 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 1331.xlsx
+   yr 22:368 | dup 1 | sh 1 244 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 1388.xlsx
+   yr  | dup 1 | sh 1 12 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 331.xlsx
+   yr 22:754 | dup 1 | sh 1 486 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 3331.xlsx
+   yr 22:552 | dup 1 | sh 1 349 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 3334.xlsx
+   yr 22:4 | dup 1 | sh 1 15 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 3339.xlsx
+   yr 22:4 | dup 1 | sh 1 14 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 3383.xlsx
+   yr 22:58 | dup 1 | sh 1 44 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 3384.xlsx
+   yr 22:2 | dup 1 | sh 1 13 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 3385.xlsx
+   yr 22:2 | dup 1 | sh 1 14 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 3388.xlsx
+   yr  | dup 1 | sh 1 12 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 3411.xlsx
+   yr 22:30 | dup 1 | sh 1 28 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 4211.xlsx
+   yr 22:2 | dup 1 | sh 1 14 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 5111.xlsx
+   yr 22:212 | dup 1 | sh 1 145 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 5112.xlsx
+   yr 22:518 | dup 1 | sh 1 328 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 5118.xlsx
+   yr 22:4 | dup 1 | sh 1 14 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 515.xlsx
+   yr 22:26 | dup 1 | sh 1 25 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 821.xlsx
+   yr 22:4 | dup 1 | sh 1 14 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.1. So ke toan tong hop va chi tiet/2022_TK 911.xlsx
+   yr 22:22 | dup 1 | sh 1 23 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.4. Lao dong - Tien luong - TSCD/2021_LƯƠNG 2021 PHÚC NGUYÊN TIẾN.xlsx
+   yr  | dup 1 | sh 13 24 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Đ/c: Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường P // BẢNG THANH TOÁN TIỀN LƯƠNG 
+HS/2.4. Lao dong - Tien luong - TSCD/2021_S09_DNN_So_tai_san_co_dinh.xlsx
+   yr 21:15 | dup 1 | sh 1 57 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S09-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/2.4. Lao dong - Tien luong - TSCD/2021_TK 334.xlsx
+   yr 21:98 | dup 1 | sh 1 67 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.4. Lao dong - Tien luong - TSCD/2020_bảng lương 2020 PHÚC NGUYÊN TIẾN.xlsx
+   yr 13:8,14:8,17:4,18:8,19:15,20:35 | dup 1 | sh 16 96 | BẢNG TỔNG HỢP THANH TOÁN TIỀN LƯƠNG // Năm 2020 // Nhân viên thực tế cty | Lao động có hồ sơ
+HS/2.4. Lao dong - Tien luong - TSCD/2023_BẢNG LƯƠNG 2023.xlsx
+   yr  | dup 1 | sh 14 22 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // Mã số thuế : 3603698904
+HS/2.4. Lao dong - Tien luong - TSCD/2023_TK 242.xlsx
+   yr 23:28 | dup 1 | sh 1 30 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.4. Lao dong - Tien luong - TSCD/2023_TK 334.xlsx
+   yr 23:70 | dup 1 | sh 1 53 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.4. Lao dong - Tien luong - TSCD/2024_BẢNG LƯƠNG 2024.xlsx
+   yr  | dup 1 | sh 15 21 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // Mã số thuế : 3603698904
+HS/2.4. Lao dong - Tien luong - TSCD/2024_TK 242.xlsx
+   yr 24:24 | dup 1 | sh 1 25 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.4. Lao dong - Tien luong - TSCD/2022_BẢNG LƯƠNG 2022.xlsx
+   yr  | dup 1 | sh 13 20 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // Mã số thuế : 3603698904
+HS/2.4. Lao dong - Tien luong - TSCD/2022_TK 242.xlsx
+   yr 22:26 | dup 1 | sh 1 29 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/2.4. Lao dong - Tien luong - TSCD/2022_TK 334.xlsx
+   yr 22:72 | dup 1 | sh 1 51 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/cty gui/NĂM 2025/TK 1111.xlsx
+   yr 25:956 | dup 0 | sh 1 611 |  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/cty gui/NĂM 2025/TK 1221.xlsx
+   yr 25:1054 | dup 0 | sh 1 664 |  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/cty gui/NĂM 2025/Bảng kê mua vào.xlsx
+   yr 25:306 | dup 0 | sh 1 378 |  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO
+HS/cty gui/NĂM 2025/Chi_tiet_cong_no_phai_thu.xlsx
+   yr 25:1912 | dup 0 | sh 1 1252 |  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // CHI TIẾT CÔNG NỢ PHẢI THU
+HS/cty gui/NĂM 2025/Bảng kê bán ra.xlsx
+   yr 25:292 | dup 0 | sh 1 352 |  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA 
+HS/cty gui/NĂM 2025/Tk 1331.xlsx
+   yr 25:670 | dup 0 | sh 1 440 |  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // SỔ CHI TIẾT CÁC TÀI KHOẢN
+HS/cty gui/NĂM 2025/So_tien_gui_ngan_hang.xlsx
+   yr 25:1054 | dup 0 | sh 1 645 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+HS/cty gui/NĂM 2025/BẢNG LƯƠNG 2025 - PHUC NGUYEN TIEN.xlsx
+   yr  | dup 0 | sh 14 23 | CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước  // Mã số thuế : 3603698904
+HS/cty gui/NĂM 2025/Chi_tiet_cong_no_phai_tra.xlsx
+   yr 25:440 | dup 0 | sh 1 314 |  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // CHI TIẾT CÔNG NỢ PHẢI TRẢ
+HS/cty gui/NĂM 2025/So_nhat_ky_chung.xlsx
+   yr 25:8236 | dup 0 | sh 1 5069 |  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  | Mẫu số: S03a-DNN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2
+ket-qua/cau-thanh/Tong_hop_HDDT_BangKe_3603698904_2020-2025.xlsx
+   yr 20:305,21:344,22:882,23:846,24:911,25:896 | dup 0 | sh 6 872 | STT | Ký hiệu HĐ | Số HĐ | Ngày lập | MST người bán (gố // 1 | C21TMP | 6 | 2021-11-26 00:00:00 | 0304807691 | 030 // 2 | C21TVC | 26 | 2021-12-18 00:00:00 | 0314819375 | 03
+BS/3.2. Danh ba trang thai NNT/Tong_hop_danh_sach_doi_tac_mua_ban_HDDT_va_Bang_ke.xlsx
+   yr  | dup 0 | sh 3 131 | DANH SÁCH ĐỐI TÁC MUA VÀO / BÁN RA - CÔNG TY TNHH PHÚC  // Tổng số đối tác: 128 (72 NCC mua vào, 56 Khách hàng bán // STT | Mã số thuế | Tên đối tác / Doanh nghiệp | Địa chỉ
+BS/3.2. Danh ba trang thai NNT/Danh_sach_doi_tac_HDDT_Bang_ke.xlsx
+   yr  | dup 0 | sh 3 131 | DANH SÁCH ĐỐI TÁC MUA VÀO / BÁN RA - CÔNG TY TNHH PHÚC  // Tổng số đối tác: 128 (72 NCC mua vào, 56 Khách hàng bán // STT | Mã số thuế | Tên đối tác / Doanh nghiệp | Địa chỉ
+BS/3.2. Danh ba trang thai NNT/Danh sach NCC.xlsx
+   yr  | dup 0 | sh 0 0 | 
+BS/3.4. Giai trinh & Ho so bo sung/Gui cty.xlsx
+   yr 21:28,22:34,23:60,24:30,25:6 | dup 0 | sh 1 159 | Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế  // 0000080 | 2021-04-29 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI // 0000089 | 2021-05-31 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI
