@@ -1,0 +1,134 @@
+=== KQ1.1_Kiem_ke_CQT.xlsx
+  -- IN00_Manifest rows=3 cols=15
+     KQ1.1 | IN00_Manifest – 
+     Ma_nguon | Ma_IN | Loai_nguon | Dinh_dang | Ngay_nhan | Ky_tu | Ky_den | Ma_bam | Ban_bo_sung | La_ban_moi_nhat | So_dong_doc | So_dong_loi | Xu_ly_nguon | Ghi_chu | File_nguon
+     N001 | IN03_ToKhai_GTGT | Excel NNT | Cau_truc | 2026-10-01 00:00:00 | 2023 | 2025 | e3b0c44298fc1c14… | Không | Có | 1465 | 0 | Giữ nguyên | VI_DU
+  -- IN01_HDDT rows=3 cols=26
+     IN01_HDDT – Hóa đơn điện
+     Chieu | Nam | Quy | Thang | Ky_hieu_HD | So_HD | Ngay_HD | MST_NB | Ten_NB | MST_NM | Ten_NM | MST_DoiTac_chuan | Mat_hang | DVT | So_luong | Don_gia | GT_chua_thue | Thue_suat | Thue_GTGT | Tong_TT | Trang_thai_HD | HD_lien_quan | Tinh_vao_tong | Hinh_thuc_TT | Khoa_DC | File_nguon
+     MUA | 2024 | 4 | 11 | 1C24TAA | 0000123 | 2024-11-04 00:00:00 | 0000000001 | CÔNG TY A | 0000000002 | [DN] | 0000000001 | Thép tấm | kg | 1000 | 15000 | 15000000 | 10 | 1500000 | 16500000 | Mới | Có | CK | 1C24TAA|0000123|00000000 | VI_DU
+  -- IN03_ToKhai_GTGT rows=3 cols=27
+     IN03_ToKhai_GTGT – Tờ kh
+     Nam | Ky | Loai_TK | Lan_BS | La_ban_hieu_luc | Ngay_nop | ct22 | ct23 | ct24 | ct25 | ct26 | ct29 | ct30 | ct31 | ct32 | ct33 | ct34 | ct35 | ct36 | ct37 | ct38 | ct39 | ct40 | ct41 | ct42 | ct43 | File_nguon
+     2024 | Q4 | Chính thức | 0 | Có | 2025-01-24 00:00:00 | 1280623504 | 6779755688 | 614350717 | 614350717 | 0 | 0 | 0 | 0 | 3457503365 | 284375394 | 3457503365 | 284375394 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1898121367 | VI_DU
+  -- IN04_BCTC_TNDN rows=3 cols=8
+     IN04_BCTC_TNDN – BCTC (C
+     Nam | Bao_cao | Ma_so | Chi_tieu | So_nam_nay | So_nam_truoc | Che_do_KT | File_nguon
+     2024 | KQKD | 01 | Doanh thu bán hàng và cu | 19842128261 | 7132401954 | TT200 | VI_DU
+  -- IN05_NLD_TNCN rows=502 cols=29
+     IN05_NLD_TNCN – Người la
+     Loai_dong | Nam | Ho_ten | CCCD | MST_CN | Nguon_BK | Loai_thu_nhap | Tong_TNCT | Thue_da_KT | Co_trich_10 | Ty_le_KT_thuc_te | Co_cam_ket | De_xuat_KT_cam_ket | Ly_do | Trung_CCCD | Mau_TK | So_LD | Co_HDLD | Ca_nhan_cu_tru | TNCT_thuoc_dien_KT | Tong_giam_tru | TN_tinh_thue | So_nguoi_UQ | Thue_QT_thay | Thue_con_phai_nop | Tong_TNCT_4_quy_KK | CP_luong_BCTC | Ghi_chu | File_nguon
+     NLD | 2024 | Nguyễn Văn A | 079000000000 | 05-2 | Dịch vụ không HĐLĐ | 25000000 | 0 | Không | =IF(OR(H3="",H3=0),"",I3 | Chưa rõ | =IF(F3="","",IF(AND(F3=" | =IF(D3="","",IF(COUNTIF(
+     =IF(OR(H4="",H4=0),"",I4 | =IF(F4="","",IF(AND(F4=" | =IF(D4="","",IF(COUNTIF(
+  -- IN14_TMS_Nghia_vu rows=3 cols=16
+     IN14_TMS_Nghia_vu – Lịch
+     MST | Loai_ban_ghi | Sac_thue | Ky_thue | Nam | Han_nop | Ngay_nop | Lan_nop | So_phai_nop | So_da_nop | So_no | So_thong_bao | Ngay_thong_bao | Noi_dung | Nguon_TMS | File_nguon
+     0000000001 | NO_THUE | GTGT | Q3 | 2025 | 2025-10-30 00:00:00 | 0 | 12000000 | 0 | 12000000 | Nợ thuế quá hạn | TMS_NghiaVu.xlsx / No_th | VI_DU
+=== KQ1.2_Kiem_ke_ho_so_NNT.xlsx
+  -- IN00_Manifest rows=3 cols=15
+     KQ1.2 | IN00_Manifest – 
+     Ma_nguon | Ma_IN | Loai_nguon | Dinh_dang | Ngay_nhan | Ky_tu | Ky_den | Ma_bam | Ban_bo_sung | La_ban_moi_nhat | So_dong_doc | So_dong_loi | Xu_ly_nguon | Ghi_chu | File_nguon
+     N001 | IN02_BangKe | Excel NNT | Cau_truc | 2026-10-01 00:00:00 | 2023 | 2025 | e3b0c44298fc1c14… | Không | Có | 1465 | 0 | Giữ nguyên | VI_DU
+  -- IN02_BangKe rows=3 cols=24
+     IN02_BangKe – Bảng kê mu
+     Chieu | Nam | Quy | Thang | Ky_hieu_HD | So_HD | Ngay_HD | MST_goc | MST_chuan | Ten_DoiTac | Mat_hang | DVT | So_luong | GT_chua_thue | Thue_suat | Thue_GTGT | Tong_tien | Nhom_HHDV | Da_loc_tong_cong | Tinh_vao_tong | Trang_thai_DC | BT6_ghi_chu | Khoa_DC | File_nguon
+     MUA | 2024 | 4 | 11 | 1C24TAA | 0000123 | 2024-11-04 00:00:00 | 000000001 | 0000000001 | CÔNG TY A | Thép tấm | kg | 1000 | 15000000 | 10 | 1500000 | 16500000 | Có | Có | KHOP | thêm 0 đầu | 1C24TAA|0000123|00000000 | VI_DU
+  -- IN08_So_KeToan rows=3 cols=10
+     IN08_So_KeToan – Sổ kế t
+     Nam | Thang | TK | PS_No | PS_Co | Du_No_DK | Du_No_CK | Du_Co_CK | Nguon_so | File_nguon
+     2024 | 11 | 133 | 75089868 | 0 | NKC | VI_DU
+  -- IN09_Kho_GiaThanh rows=3 cols=16
+     IN09_Kho_GiaThanh – Nhập
+     Nam | Nhom_hang | Ton_DK_SL | Ton_DK_TT | Nhap_SL | Nhap_TT | Xuat_SL | Xuat_TT | Ton_CK_SL | Ton_CK_TT | SL_SP_SX | CP_621 | CP_622 | CP_627 | Gia_thanh_154 | File_nguon
+     2024 | NVL | 130000 | 1520414012 | 815599 | 7082678578 | 848093 | 7607239276 | 113172 | 995853314 | 856568 | 7554699200 | 391368000 | 0 | 7946067200 | VI_DU
+  -- IN10_Chi_tien_mat rows=3 cols=12
+     IN10_Chi_tien_mat – Chi 
+     Ngay_CT | Nam | So_phieu_chi | TK_doi_ung | MST_doi_tuong | Ten_doi_tuong | Dien_giai | So_tien | Nhom_nghiep_vu | Co_HD_hop_le | Danh_gia | File_nguon
+     2025-08-12 00:00:00 | 2025 | PC0123 | 3311 | 0000000003 | CÔNG TY X | Trả tiền hàng | 45000000 | Mua hàng | Chưa rõ | VI_DU
+  -- IN11_Sao_ke_NH rows=3 cols=14
+     IN11_Sao_ke_NH – Sao kê 
+     Ngay | Nam | Ngan_hang | So_TK | Dien_giai | Ghi_no | Ghi_co | MST_doi_tac | Ten_doi_tac | So_UNC | So_HD_lien_quan | Dinh_dang_goc | Do_tin_cay_trich | File_nguon
+     2025-08-12 00:00:00 | 2025 | Vietcombank | 0071000000000 | Thanh toan HD 0000123 | 16500000 | 0 | 0000000001 | CÔNG TY A | UNC001 | 0000123 | Excel | VI_DU
+  -- IN12_GDLK rows=3 cols=9
+     IN12_GDLK – Giao dịch li
+     Nam | Ben_lien_ket | Quoc_gia | MST | Loai_GD | Gia_tri_GD | Co_Phu_luc_01 | Phuong_phap_dinh_gia | File_nguon
+     2024 | Công ty mẹ | Singapore | Vay | 2000000000 | Không | VI_DU
+  -- IN13_So_511_632 rows=502 cols=20
+     IN13_So_511_632 – Sổ chi
+     Nam | Thang | Ngay_CT | So_CT | TK | TK_doi_ung | Ma_hang | Dien_giai | MST_doi_tuong | So_luong | PS_Co | PS_No | Ky_hieu_HD_LQ | So_HD_LQ | Khoa_ghep | PS_632_khop | PS_511_khop | Lai_gop_dong | Trang_thai_ghep | File_nguon
+     2024 | 11 | 2024-11-04 00:00:00 | XK0001 | 511 | 131 | TP01 | Bán thép tấm | 0000000002 | 1000 | 15000000 | 0 | 1C24TAA | 0000123 | =IF(AND(N3="",D3=""),"", | =IF(O3="","",SUMIFS($L$3 | =IF(O3="","",SUMIFS($K$3 | =IF(AND(E3="511",O3<>"") | =IF(E3="","",IF(O3="","T | VI_DU
+     =IF(AND(N4="",D4=""),"", | =IF(O4="","",SUMIFS($L$3 | =IF(O4="","",SUMIFS($K$3 | =IF(AND(E4="511",O4<>"") | =IF(E4="","",IF(O4="","T
+=== KQ1.3_Danh_gia_ho_so.xlsx
+  -- KQ1_Kiem_ke rows=29 cols=17
+     KQ1_Kiem_ke – KIỂM KÊ DỮ
+     Mã số thuế | Tên người nộp thuế
+     Kỳ kiểm tra | Mức hồ sơ (A–E)
+     Tiến độ: số IN Đủ | Mỏng | Ngày nhận hồ sơ gần nhất
+  -- KQ1_Kha_nang_phan_tich rows=89 cols=11
+     KQ1_Kha_nang_phan_tich –
+     Mã số thuế | Kỳ kiểm tra
+     Số quy tắc: Chạy ngay | Chạy một phần | Bị chặn
+     Phiên bản kết quả | Phiên bản biểu mẫu
+  -- KQ1_De_nghi_bo_sung rows=29 cols=8
+     KQ1_De_nghi_bo_sung – HỒ
+     Mã số thuế | Kỳ kiểm tra
+     Phiên bản kết quả | Ngày chạy
+=== KQ2.1_Phan_tich_CQT.xlsx
+  -- KQ2_Tong_hop_co rows=23 cols=10
+     KQ2_Tong_hop_co: TỔNG HỢ
+     MST: [MST] | Kỳ: [KY] | 
+     Ô thuộc nguồn công ty (I
+     Số chỉ tiêu có bất thườn | =COUNTIF($I$8:$I$23,"Có  | Số chỉ tiêu chưa đủ nguồ | =COUNTIF($I$8:$I$23,"Chư | Tổng số dòng bất thường | =SUM($G$8:$G$23)
+  -- KQ2_Doi_chieu_GTGT rows=169 cols=34
+     BẢNG TỔNG HỢP ĐỐI CHIẾU 
+     Người nộp thuế: [TÊN DOA
+     Giai đoạn: 2 | Phiên bản
+     Ô thuộc nguồn công ty (I
+  -- KQ2_NCC_mua_vao rows=8 cols=12
+     KQ2_NCC_mua_vao: CHI TIẾ
+     MST: [MST] | Kỳ: [KY] | 
+     Ô thuộc nguồn công ty (I
+     P13 – tỷ trọng mua từ NC | 0.05 | P14 – tỷ trọng Top-5 NCC | 0.5 | HD05 – số tháng tối đa t | 12
+  -- KQ2_TNCN_LD2 rows=92 cols=14
+     KQ2_TNCN_LD2: TNCN, THU 
+     MST: [MST] | Kỳ: [KY] | 
+     Ô thuộc nguồn công ty (I
+     P07 – ngưỡng lệch chi ph | 0.2
+  -- IN07_NCC_CanhBao rows=3 cols=18
+     KQ2.1 | IN07_NCC_CanhBao
+     MST | Ten | Loai_canh_bao | Nhom_F | Nguon_F0 | So_CV | Ngay_CV | Co_quan_BH | Noi_dung | Tinh_trang_DKKD | Ngay_hieu_luc_TT | Ngay_cap_MST | Nganh_nghe | Dia_chi | Nguoi_dai_dien | Nguon_tra_cuu | Ghi_chu | File_nguon
+     0000000003 | CÔNG TY X | F0 | F0 | CANH_BAO | 4367/CCTKVQ12HM-KT4 | 2025-06-10 00:00:00 | Chi cục Thuế | NNT có dấu hiệu rủi ro | Đang hoạt động | 2025-03-01 00:00:00 | Bán buôn kim loại | [địa chỉ] | [người đại diện] | Sổ CVCBRR | VI_DU
+=== KQ2.2_Phan_tich_ho_so_cty.xlsx
+  -- KQ2_Tong_hop_co rows=18 cols=10
+     KQ2_Tong_hop_co: TỔNG HỢ
+     MST: [MST] | Kỳ: [KY] | 
+     Ô thuộc nguồn công ty (I
+     Số chỉ tiêu có bất thườn | =COUNTIF($I$8:$I$18,"Có  | Số chỉ tiêu chưa đủ nguồ | =COUNTIF($I$8:$I$18,"Chư | Tổng số dòng bất thường | =SUM($G$8:$G$18)
+  -- KQ2_511_632 rows=16 cols=7
+     KQ2_511_632: TỔNG HỢP ĐỐ
+     MST: [MST] | Kỳ: [KY] | 
+     Ô thuộc nguồn công ty để
+     I. BẢNG TỔNG HỢP ĐỐI CHI
+  -- KQ2_Kho_Gia_thanh rows=43 cols=12
+     KQ2_Kho_Gia_thanh: NHẬP 
+     MST: [MST] | Kỳ: [KY] | 
+     Ô thuộc nguồn công ty (I
+  -- KQ2_Gia_thanh_va_Dinh_muc rows=30 cols=11
+     KQ2_Gia_thanh_va_Dinh_mu
+     MST: [MST] | Kỳ: [KY] | 
+     Ô thuộc nguồn công ty (I
+  -- KQ2_Cong_no_Tien_mat rows=66 cols=12
+     KQ2_Cong_no_Tien_mat: CÔ
+     MST: [MST] | Kỳ: [KY] | 
+     Ô thuộc nguồn công ty (I
+=== KQ3_Ket_luan_danh_gia.xlsx
+  -- KQ3 rows=89 cols=39
+     KQ3 – KẾT LUẬN ĐÁNH GIÁ:
+     Mã số thuế | Tên người nộp thuế
+     Kỳ kiểm tra | Mức hồ sơ (A–E)
+     Phiên bản kết quả | Phiên bản biểu mẫu
+  -- Danh_gia_28_tieu_chi_rui_ro rows=4 cols=7
+     Danh_gia_28_tieu_chi_rui
+     Mỗi dòng ứng với 1 tiêu 
+     ID | Tên tiêu chí | Phân loại | Ngưỡng rủi ro | Kết quả phân tích trên h | Mức độ rủi ro | Kiến nghị kiểm tra
+     TC01 | (ví dụ - xóa dòng này kh | Doanh thu - giá vốn | (ví dụ) | (ví dụ) | (ví dụ) | (ví dụ)

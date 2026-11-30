@@ -1,0 +1,677 @@
+## a667a9 7. Sao luu tong hop/Tong_hop_NCC_mua_vao_CV_trang_thai.xlsx
+   = ket-qua/Tong_hop_NCC_mua_vao_CV_trang_thai.xlsx
+   = ket-qua/cau-thanh/Tong_hop_NCC_mua_vao_CV_trang_thai.xlsx
+   sh [['Tong_hop_doi_chieu', 104], ['Chi_tiet_hoa_don', 1676]] yr {'2020': 140, '2021': 267, '2022': 329, '2023': 332, '2024': 255, '2025': 519} mst ['3603698904', '3602859228', '0315801028'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH HỒNG NGỌC INVOICE', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd BAO CAO TONG HOP DOI CHIEU HO SO RUI RO THUE, CONG VAN CANH BAO & TRAN // Don vi duoc kiem tra: PHUC NGUYEN TIEN | MST: 3603698904 // Ky kiem tra: 2020-2025 | Nguon: Bang ke mua vao + So CVCBRR F0(16,952  // PHAN 1: KET QUA DOI CHIEU CONG TY DANG XET (NNT) VOI SO CVCBRR (F1) VA 
+## 91af5f 7. Sao luu tong hop/Tong_hop_TNCN_va_danh_sach_NLD_3603698904.xlsx
+   sh [['Tong_hop_TNCN', 8]] yr {} mst ['3603698904'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd TONG HOP QTT TNCN (playbook Buoc 4) // DN: CÔNG TY TNHH PHÚC NGUYÊN TIẾN | MST: 3603698904 | Xuat: 2026-10-05 // Nam | TNCT | Thue_TNCN | Ghi_chu // 2021 | 838410384 | 0 | Tu XML QTT; TC22/TC23 cho da nguon 
+## 52e961 7. Sao luu tong hop/Tong_hop_doi_chieu_GTGT_TNDN_3603698904.xlsx
+   = 4. KET QUA PHAN TICH/Tong_hop_doi_chieu_GTGT_TNDN_3603698904.xlsx
+   = 4. KET QUA PHAN TICH/cau-thanh/Tong_hop_doi_chieu_GTGT_TNDN_3603698904.xlsx
+   = ket-qua/Tong_hop_doi_chieu_GTGT_TNDN_3603698904.xlsx
+   = ket-qua/cau-thanh/Tong_hop_doi_chieu_GTGT_TNDN_3603698904.xlsx
+   sh [['Tong_hop_doi_chieu', 9], ['GTGT_theo_ky', 17]] yr {} mst ['3603698904'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd DOI CHIEU GTGT - TNDN - BCTC - BANG KE (playbook Buoc 2) // DN: CÔNG TY TNHH PHÚC NGUYÊN TIẾN | MST: 3603698904 | Xuat: 2026-10-05 // Nam | DT_GTGT_34 | Thue_GTGT_35 | MV_GTGT_23 | Thue_MV_24 | DT_BK_ban  // 2020 | 0 | 0 | 0 | 0 | 0 | 0 | 13164333032 | 1316433301 | 0 | 0 | Thie 
+## d25aeb 7. Sao luu tong hop/Phan_tich_ho_so_cong_ty_PHUC_NGUYEN_TIEN_3603698904.xlsx
+   = 4. KET QUA PHAN TICH/ket-qua/Phan_tich_ho_so_cong_ty_PHUC_NGUYEN_TIEN_3603698904.xlsx
+   = ket-qua/cau-thanh/Phan_tich_ho_so_cong_ty_PHUC_NGUYEN_TIEN_3603698904.xlsx
+   sh [['Danh_gia_28_tieu_chi_rui_ro', 31], ['Tong_hop_GTGT_TNDN', 10], ['Tong_hop_NCC_CVCBRR', 104], ['Tong_hop_TNCN_va_Da_nguon', 9], ['Tong_hop_XNT_va_Kho', 9]] yr {'2020': 16, '2021': 18, '2022': 26, '2023': 31, '2024': 22, '2025': 55} mst ['3603698904'] nm []
+   hd BẢNG ĐÁNH GIÁ CHI TIẾT 28 TIÊU CHÍ RỦI RO THUẾ // Áp dụng cho PHUC NGUYEN TIEN - MST 3603698904 | Kỳ 2020-2025 // ID | Tên tiêu chí | Phân loại | Ngưỡng rủi ro | Kết quả phân tích trên // TC1 | Chênh lệch Doanh thu GTGT [34] vs Doanh thu BCTC KQKD [01] | GTG 
+## e261bb 7. Sao luu tong hop/Bang_ke_mua_vao_ban_ra_tong_hop_2020-2025.xlsx
+   = 4. KET QUA PHAN TICH/Bang_ke_mua_vao_ban_ra_tong_hop_2020-2025.xlsx
+   = 4. KET QUA PHAN TICH/cau-thanh/Bang_ke_mua_vao_ban_ra_tong_hop_2020-2025.xlsx
+   = ket-qua/cau-thanh/Bang_ke_mua_vao_ban_ra_tong_hop_2020-2025.xlsx
+   sh [['mua vao', 1677], ['ban ra', 6]] yr {'2020': 124, '2021': 249, '2022': 303, '2023': 304, '2024': 233, '2025': 464} mst ['3602859228', '0304807691', '3702865264'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH CUNG ỨNG LAO ĐỘNG NHÂN HOÀ', 'CÔNG TY TNHH HỒNG NGỌC INVOICE']
+   hd Bang ke tong hop mua vao | Ky 2020-2025 | Xuat 2026-10-05 02:07 // STT | Nam | Quy | Chung_tu_loai | Chung_tu_so | Chung_tu_ngay | Seri_H // 1 | 2020 | Q10 | 0000095 | 08/01/2020 | CÔNG TY TNHH HỒNG NGỌC INVOICE // 2 | 2020 | Q10 | 0002096 | 17/02/2020 | CÔNG TY TNHH  SẢN XUẤT THƯƠNG  
+## 47bbc2 7. Sao luu tong hop/Tong_hop_HDDT_BangKe_3603698904_2020-2025.xlsx
+   = 4. KET QUA PHAN TICH/cau-thanh/Tong_hop_HDDT_BangKe_3603698904_2020-2025.xlsx
+   sh [['HDDT_Mua_vao', 869], ['HDDT_Ban_ra', 995], ['Bang_ke_Mua_vao', 1060], ['Bang_ke_Ban_ra', 1503], ['Tong_hop_doi_tac', 157]] yr {'2020': 305, '2021': 337, '2022': 871, '2023': 828, '2024': 885, '2025': 1183} mst ['0105987432', '3603698904', '0304807691'] nm ['CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ XÂY DỰNG XUÂN MAI', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH AAAFURNITURE']
+   hd TỔNG HỢP HĐĐT MUA VÀO - CÔNG TY TNHH PHÚC NGUYÊN TIẾN (MST 3603698904) // STT | Ký hiệu mẫu số | Ký hiệu hóa đơn | Số hóa đơn | Ngày lập | MST n // 1 | 1 | C21TMP | 6 | 2021-11-26 00:00:00 | 0304807691 | 0304807691 | C // 2 | 1 | C21TVC | 26 | 2021-12-18 00:00:00 | 0314819375 | 0314819375 |  
+## d974f1 4. KET QUA PHAN TICH/Tong_hop_NCC_mua_vao_CV_trang_thai.xlsx
+   = 4. KET QUA PHAN TICH/cau-thanh/Tong_hop_NCC_mua_vao_CV_trang_thai.xlsx
+   = 4. KET QUA PHAN TICH/cau-thanh/Phan_tich_ho_so_cong_ty_PHUC_NGUYEN_TIEN_3603698904.xlsx
+   sh [['Danh_gia_28_tieu_chi_rui_ro', 31], ['Tong_hop_GTGT_TNDN', 10], ['Tong_hop_NCC_CVCBRR', 101], ['Tong_hop_TNCN_va_Da_nguon', 9], ['Tong_hop_XNT_va_Kho', 9]] yr {} mst ['3603698904'] nm []
+   hd BẢNG ĐÁNH GIÁ CHI TIẾT 28 TIÊU CHÍ RỦI RO THUẾ // Áp dụng cho PHUC NGUYEN TIEN - MST 3603698904 | Kỳ 2020-2025 // ID | Tên tiêu chí | Phân loại | Ngưỡng rủi ro | Kết quả phân tích trên // TC1 | Chênh lệch Doanh thu GTGT [34] vs Doanh thu BCTC KQKD [01] | GTG 
+## 3341b6 4. KET QUA PHAN TICH/CHECKLIST_TONG_HOP_HO_SO.xlsx
+   sh [['Kiem_soat_ho_so_A4', 19], ['Danh_sach_file_thuc_te', 198]] yr {} mst ['3603698904'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CỤC THUẾ / ĐOÀN KIỂM TRA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM // Độc lập - Tự do - Hạnh phúc // CHECKLIST TỔNG HỢP HỒ SƠ KIỂM TRA THUẾ // Doanh nghiệp: CÔNG TY TNHH PHÚC NGUYÊN TIẾN 
+## 6aa778 4. KET QUA PHAN TICH/Phan_tich_ho_so_cong_ty_PHUC_NGUYEN_TIEN_3603698904.xlsx
+   sh [['Danh_gia_28_tieu_chi_rui_ro', 31], ['Tong_hop_GTGT_TNDN', 10], ['Tong_hop_NCC_CVCBRR', 101], ['Tong_hop_TNCN_va_Da_nguon', 9], ['Tong_hop_XNT_va_Kho', 9]] yr {} mst ['3603698904'] nm []
+   hd BẢNG ĐÁNH GIÁ CHI TIẾT 28 TIÊU CHÍ RỦI RO THUẾ // Áp dụng cho PHUC NGUYEN TIEN - MST 3603698904 | Kỳ 2020-2025 // ID | Tên tiêu chí | Phân loại | Ngưỡng rủi ro | Kết quả phân tích trên // TC1 | Chênh lệch Doanh thu GTGT [34] vs Doanh thu BCTC KQKD [01] | GTG 
+## dfc428 4. KET QUA PHAN TICH/KQ1_3603698904.xlsx
+   sh [['KQ1_Kiem_ke', 18], ['KQ1_Kha_nang_phan_tich', 83], ['KQ1_De_nghi_bo_sung', 4]] yr {} mst ['3603698904'] nm []
+   hd KQ1_Kiem_ke: KIỂM KÊ DỮ LIỆU ĐẦU VÀO // MST: 3603698904 | Kỳ: theo từng file nguồn | Giai đoạn: 1 | Phiên bản  // STT | Mã nguồn | Loại nguồn | Nguồn gốc (CQT/DN) | Định dạng | Kỳ phủ  // 1 | IN01_HDDT | Hóa đơn điện tử mua vào/bán ra (HĐĐT) | CQT, CQT/Tra c 
+## d36981 4. KET QUA PHAN TICH/KQ1.1_Kiem_ke_CQT_3603698904_2020-2025_v2.xlsx
+   sh [['IN00_Manifest', 4], ['IN01_HDDT', 1881], ['IN03_ToKhai_GTGT', 36], ['IN04_BCTC_TNDN', 2], ['IN05_NLD_TNCN', 2]] yr {'2020': 3, '2021': 9, '2022': 418, '2023': 421, '2024': 458, '2025': 597, '2026': 5} mst ['3603698904', '0304807691', '0316125326'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH DU LỊCH VẬN TẢI NHÀ HÀNG KHÁCH S', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd KQ1.1 | IN00_Manifest – mỗi tệp nguồn một dòng (tên, ngày nhận, mã băm // Ma_nguon | Ma_IN | Loai_nguon | Dinh_dang | Ngay_nhan | Ky_tu | Ky_den // N001 | IN03_ToKhai_GTGT | XML tờ khai | XML | 2020 | 2025 | c49d1c9b3f // N002 | IN01_HDDT | Bảng chuẩn hóa | XLSX | 2020 | 2025 | 9aff11c17bebb 
+## 9e3100 4. KET QUA PHAN TICH/KQ1.2_Kiem_ke_ho_so_NNT_3603698904_2020-2025_v2.xlsx
+   sh [['IN00_Manifest', 3], ['IN02_BangKe', 2311], ['IN08_So_KeToan', 2], ['IN09_Kho_GiaThanh', 2], ['IN10_Chi_tien_mat', 2]] yr {'2020': 305, '2021': 340, '2022': 468, '2023': 431, '2024': 460, '2025': 303} mst ['0304807691', '3603698904', '3600973380'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI BĂNG KEO LÊ ', 'DOANH NGHIỆP TƯ NHÂN THƯƠNG MẠI - DỊCH VỤ HÒA']
+   hd KQ1.2 | IN00_Manifest – mỗi tệp nguồn một dòng (tên, ngày nhận, mã băm // Ma_nguon | Ma_IN | Loai_nguon | Dinh_dang | Ngay_nhan | Ky_tu | Ky_den // N001 | IN02_BangKe | Bảng chuẩn hóa | XLSX | 2020 | 2025 | 9aff11c17be // IN02_BangKe – Bảng kê mua vào / bán ra do NNT cung cấp (đã gộp kỳ, đã  
+## e5d44f 4. KET QUA PHAN TICH/KQ1.3_Danh_gia_ho_so_3603698904_2020-2025_v2.xlsx
+   sh [['KQ1_Kiem_ke', 22], ['KQ1_Kha_nang_phan_tich', 87], ['KQ1_De_nghi_bo_sung', 15]] yr {} mst ['3603698904'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd KQ1_Kiem_ke – KIỂM KÊ DỮ LIỆU ĐẦU VÀO VÀ GHI NHẬN CHUẨN HÓA (giai đoạn // Mã số thuế | 3603698904 | Tên người nộp thuế | CÔNG TY TNHH PHÚC NGUYÊ // Kỳ kiểm tra | 2020-2025 (theo dữ liệu nhận, chưa xác nhận kỳ kiểm tra) // Tiến độ: số IN Đủ | Mỏng | Thiếu | Chưa nhận | 1 | 2 | 2 | 8 | Ngày nh 
+## 21288c 4. KET QUA PHAN TICH/cau-thanh/Tong_hop_TNCN_va_danh_sach_NLD_3603698904.xlsx
+   = 1. DU LIEU THO NGANH THUE/1.4. Tong hop danh sach NLD theo QTT TNCN/Tong_hop_TNCN_va_danh_sach_NLD_3603698904.xlsx
+   = ket-qua/cau-thanh/Tong_hop_TNCN_va_danh_sach_NLD_3603698904.xlsx
+   = 3. DU LIEU BO SUNG & TRA CUU QLT/3.3. Tra cuu TNCN da nguon & Nhan su/Tong_hop_TNCN_va_danh_sach_NLD_3603698904.xlsx
+   sh [['Tong_hop_TNCN', 8]] yr {} mst ['3603698904'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd TONG HOP QTT TNCN (playbook Buoc 4) // DN: CÔNG TY TNHH PHÚC NGUYÊN TIẾN | MST: 3603698904 | Xuat: 2026-10-05 // Nam | TNCT | Thue_TNCN | Ghi_chu // 2021 | 838410384 | 0 | Tu XML QTT; TC22/TC23 cho da nguon 
+## 01cd79 4. KET QUA PHAN TICH/cau-thanh/Tong_hop_TNCN_NLD_3603698904.xlsx
+   = 1. DU LIEU THO NGANH THUE/1.4. Tong hop danh sach NLD theo QTT TNCN/Tong_hop_danh_sach_NLD_theo_QTT_TNCN.xlsx
+   = 1. DU LIEU THO NGANH THUE/1.4. Tong hop danh sach NLD theo QTT TNCN/Tong_hop_NLD_QTT_TNCN.xlsx
+   = 3. DU LIEU BO SUNG & TRA CUU QLT/3.3. Tra cuu TNCN da nguon & Nhan su/Tong_hop_TNCN_NLD_3603698904.xlsx
+   sh [['1. Tong hop QTT TNCN', 10], ['2. Danh sach NLĐ (05-1BK)', 110], ['3. Ho so Dinh danh NLĐ', 73], ['4. Doi chieu Quy vs Nam (TC22)', 9], ['5. Nguoi phu thuoc (05-3BK)', 14]] yr {} mst ['8288657056', '8031823054', '8031823110'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN - MST: 36036989', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN - MST: 36036989']
+   hd BẢNG TỔNG HỢP KẾT QUẢ QUYẾT TOÁN THUẾ TNCN QUA CÁC NĂM (2020 - 2025) // Đơn vị: CÔNG TY TNHH PHÚC NGUYÊN TIẾN - MST: 3603698904 // Năm quyết toán | Mẫu tờ khai | Số lao động quyết toán | Số LĐ có ủy qu // 2020 | 05/QTT-TNCN (TT92) | 52 | 0 | 2656838371 | 6240000000 | 0 | 0 | 
+## ebf6a6 4. KET QUA PHAN TICH/sao-luu/master-before-vpt-20261005_071658.xlsx
+   sh [['Danh_gia_28_tieu_chi_rui_ro', 7], ['Tong_hop_GTGT_TNDN', 7], ['Tong_hop_NCC_CVCBRR', 74], ['Tong_hop_TNCN_va_Da_nguon', 7], ['Tong_hop_XNT_va_Kho', 7]] yr {} mst ['3603698904', '3602859228', '3702015683'] nm ['CÔNG TY CỔ PHẦN CƠ KHÍ XĂNG DẦU', 'CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ PHÚ MẪN', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC']
+   hd BẢNG ĐÁNH GIÁ 28 TIÊU CHÍ RỦI RO THUẾ VÀ BÁO CÁO TÀI CHÍNH (QĐ 1109/QĐ // Doanh nghiệp: CÔNG TY TNHH PHÚC NGUYÊN TIẾN | MST: 3603698904 | Niên đ // Mã TC | Tên tiêu chí rủi ro | Công thức / Chỉ số đo lường | Giá trị th // TC1 | Doanh thu biến động bất thường | Doanh thu năm nay / Doanh thu n 
+## 24b33d 4. KET QUA PHAN TICH/sao-luu/phan-tich-3603698904.json
+   sh [] yr None mst [] nm []
+   hd  b'{\r\n  "folder": "PHUC_NGUYEN_TIEN_3603698904",\r\n  "ten": "C\xc3\x94'
+## 7070a0 4. KET QUA PHAN TICH/sao-luu/ncc-cvcbrr-3603698904.json
+   sh [] yr None mst [] nm []
+   hd  b'{\r\n  "folder": "PHUC_NGUYEN_TIEN_3603698904-chua so",\r\n  "ms'
+## f414ff 4. KET QUA PHAN TICH/sao-luu/master-vpt-20261005_071658.json
+   sh [] yr None mst [] nm []
+   hd  b'{\r\n  "folder": "PHUC_NGUYEN_TIEN_3603698904-chua so",\r\n  "ms'
+## 0fd4c9 4. KET QUA PHAN TICH/sao-luu/playbook-1-2-4-3603698904.json
+   = ket-qua/sao-luu/playbook-1-2-4-3603698904.json
+   sh [] yr None mst [] nm []
+   hd  b'{\r\n  "folder": "PHUC_NGUYEN_TIEN_3603698904-chua so",\r\n  "te'
+## 239fde 1. DU LIEU THO NGANH THUE/1.3. Nghia vu nop thue & Thong bao/PHUC NGUYEN TIEN-PTDN02_20260524182624.xlsx
+   sh [['Sheet1', 42]] yr {} mst ['3603698904'] nm []
+   hd TỔNG CỤC THUẾ | Biểu số PTDN01/TTR // VP TỈNH ĐỒNG NAI - THUẾ TỈNH ĐỒNG NAI // PHÂN TÍCH BÁO CÁO KẾT QUẢ HĐKD // Kỳ báo cáo: | Từ năm 2016 đến năm 2025 
+## 5bceb7 1. DU LIEU THO NGANH THUE/1.3. Nghia vu nop thue & Thong bao/PHUC NGUYEN TIEN-PTDN01_20260524182643.xlsx
+   sh [['Sheet1', 108]] yr {} mst ['3603698904'] nm []
+   hd TỔNG CỤC THUẾ | Biểu số PTDN01/TTR // VP TỈNH ĐỒNG NAI - THUẾ TỈNH ĐỒNG NAI // PHÂN TÍCH BẢNG CÂN ĐỐI KẾ TOÁN // Kỳ báo cáo: | Từ năm 2016 đến năm 2025 
+## 850110 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QIV.25.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QIV.25.xlsx
+   sh [['Báo cáo', 105]] yr {'2025': 100} mst ['0301838116', '0801038911', '0100233583'] nm ['CÔNG TY CỔ PHẦN CƠ KHÍ XĂNG DẦU', 'CÔNG TY CỔ PHẦN XĂNG DẦU THÀNH PHÚC', 'CÔNG TY TNHH PHẠM HÀ']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 4 năm 2025 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 8b6c7c 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY IV. 20.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BANG KE MUA VAO QUY IV. 20.xlsx
+   sh [['Báo cáo', 41]] yr {'2020': 36} mst ['0304807691', '3600973380'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'DOANH NGHIỆP TƯ NHÂN THƯƠNG MẠI - DỊCH VỤ HÒA']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 4 năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 4111d9 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY II. 20.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BANG KE MUA VAO QUY II. 20.xlsx
+   sh [['Báo cáo', 15]] yr {'2020': 10} mst ['3702015683', '0302884683', '3600973380'] nm ['CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'CÔNG TY TNHH PHẠM HÀ']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 2 năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 3be574 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QIV.24.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QIV.24.xlsx
+   sh [['Báo cáo', 47]] yr {'2024': 42} mst ['0301838116', '0304807691', '0100110768'] nm ['CÔNG TY BẢO HIỂM PJICO ĐỒNG NAI', 'CÔNG TY CỔ PHẦN CƠ KHÍ XĂNG DẦU', 'CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NH']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 4 năm 2024 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## e36fa4 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/HDDT BAN RA TAM THIEN NI 2023.xlsx
+   = 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu/HDDT BAN RA TAM THIEN NI 2023.xlsx
+   sh [['data-hddt-Tam thien ni', 4], ['Sheet1', 0]] yr {'2023': 3} mst [] nm ['CÔNG TY TNHH CUNG ỨNG LAO ĐỘNG NHÂN HOÀ', 'CÔNG TY TNHH THIẾT BỊ CÔNG NGHIỆP HỢP THÀNH']
+   hd Ký hiệu mẫu số hóa đơn-ký hiệu hóa đơn | Số hóa đơn | Ngày lập hóa đơn // 1C23TTN | 1 | 2023-01-09 00:00:00 | CÔNG TY TNHH THIẾT BỊ CÔNG NGHIỆP  // 1C23TTN | 2 | 2023-02-16 00:00:00 | CÔNG TY TNHH CUNG ỨNG LAO ĐỘNG NHÂ // 1C23TTN | 3 | 2023-03-20 00:00:00 | CÔNG TY TNHH CUNG ỨNG LAO ĐỘNG NHÂ 
+## c3d63f 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QII.24.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QII.24.xlsx
+   sh [['Báo cáo', 54]] yr {'2024': 49} mst ['0304807691', '3600973380', '3603058904'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'DOANH NGHIỆP TƯ NHÂN THƯƠNG MẠI  - DỊCH VỤ HÒ']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 2 năm 2024 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## aa62e1 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QII.25.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QII.25.xlsx
+   sh [['Báo cáo', 66]] yr {'2025': 61} mst ['0301838116', '0102721191', '0304807691'] nm ['CÔNG TY CỔ PHẦN CƠ KHÍ XĂNG DẦU', 'CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NH', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 2 năm 2025 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## b74847 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUY III. 22.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QUY III. 22.xlsx
+   sh [['Báo cáo', 82]] yr {'2022': 77} mst ['3602859228', '0302043257', '3600453984'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'CÔNG TY TNHH SẢN XUẤT - THƯƠNG MẠI XUẤT NHẬP ']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 3 năm 2022 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## aebfb1 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ I.23.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QUÝ I.23.xlsx
+   sh [['Báo cáo', 37]] yr {'2023': 32} mst ['3702015683', '0302884683', '0313049701'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH HỒNG NGỌC INVOICE', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 1 năm 2023 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 613613 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY I. 20.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BANG KE MUA VAO QUY I. 20.xlsx
+   sh [['Báo cáo', 18]] yr {'2020': 13} mst ['3602859228', '0304807691', '0315801028'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH HỒNG NGỌC INVOICE', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 1 năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## f1f1eb 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY III. 20.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BANG KE MUA VAO QUY III. 20.xlsx
+   sh [['Báo cáo', 26]] yr {'2020': 21} mst ['0302884683', '3600973380', '3702015683'] nm ['CÔNG TY TNHH DỊCH VỤ DU LỊCH VẠN CHÀI', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 3 năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 2f22a9 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUY I. 21.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QUY I. 21.xlsx
+   sh [['Báo cáo', 28]] yr {'2021': 23} mst ['3600973380', '0312634788', '0102721191'] nm ['CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CỔNG VÀNG', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 1 năm 2021 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 23856d 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QI.25.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QI.25.xlsx
+   sh [['Báo cáo', 37]] yr {'2025': 32} mst ['3600453984', '0301838116', '0304807691'] nm ['CÔNG TY CỔ PHẦN CƠ KHÍ XĂNG DẦU', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH PHẠM HÀ']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 1 năm 2025 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 037563 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ IV. 22.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QUÝ IV. 22.xlsx
+   sh [['Báo cáo', 43]] yr {'2022': 38} mst ['3602859228', '3600973380', '0304807691'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'DOANH NGHIỆP TƯ NHÂN THƯƠNG MẠI - DỊCH VỤ HÒA']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 4 năm 2022 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## e4f941 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ II.23.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QUÝ II.23.xlsx
+   sh [['Báo cáo', 43]] yr {'2023': 38} mst ['0304807691', '8304241989', '0302043257'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH SẢN XUẤT - THƯƠNG MẠI XUẤT NHẬP ', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI DỊCH VỤ PHƯƠ']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 2 năm 2023 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 1cc7c1 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY III. 21.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BANG KE MUA VAO QUY III. 21.xlsx
+   sh [['Báo cáo', 32]] yr {'2021': 27} mst ['0304807691', '3600973380'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'DOANH NGHIỆP TƯ NHÂN THƯƠNG MẠI - DỊCH VỤ HÒA']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 3 năm 2021 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 7d3fee 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ IV.23.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QUÝ IV.23.xlsx
+   sh [['Báo cáo', 54]] yr {'2023': 48} mst ['0302884683', '0304807691', '3600973380'] nm ['CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE � CHI NH', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 4 năm 2023 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## c21862 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QIII.25.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QIII.25.xlsx
+   sh [['Báo cáo', 115]] yr {'2025': 110} mst ['0301838116', '0304807691', '3702551211'] nm ['CÔNG TY CỔ PHẦN CƠ KHÍ XĂNG DẦU', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI ĐỨC SƠN THỊN']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 3 năm 2025 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## f18384 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QIII.24.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QIII.24.xlsx
+   sh [['Báo cáo', 45]] yr {'2024': 40} mst ['0304807691', '3600973380', '3603524305'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỘT THÀNH VIÊN NGỌC THÙY TRÂM', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI ĐỨC SƠN THỊN']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 3 năm 2024 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 67848f 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/HDDT.xlsx
+   = 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu/HDDT.xlsx
+   sh [['Mua vao', 871], ['Ban ra', 1008]] yr {'2021': 4, '2022': 414, '2023': 415, '2024': 451, '2025': 593} mst ['0105987432', '3603698904', '0304807691'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH AAAFURNITURE', 'CÔNG TY TNHH DU LỊCH VẬN TẢI NHÀ HÀNG KHÁCH S']
+   hd STT | Ký hiệu mẫu số | Ký hiệu hóa đơn | Số hóa đơn | Ngày lập | MST n // 1 | 1 | C21TMP | 6 | 26/11/2021 | 0304807691 | CÔNG TY TNHH  SẢN XUẤT  // 2 | 1 | C21TVC | 26 | 18/12/2021 | 0314819375 | CÔNG TY TNHH DU LỊCH V // 3 | 1 | C21TMP | 262 | 25/12/2021 | 0304807691 | CÔNG TY TNHH  SẢN XUẤ 
+## 959b11 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QI.24.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QI.24.xlsx
+   sh [['Báo cáo', 53]] yr {'2024': 48} mst ['0304807691', '3603644514', '3603850355'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỘT THÀNH VIÊN AUTO BA SÁU NĂM B', 'CÔNG TY TNHH PHẠM HÀ']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 1 năm 2024 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 0e6973 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY IV. 21.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BANG KE MUA VAO QUY IV. 21.xlsx
+   sh [['Báo cáo', 47]] yr {'2021': 42} mst ['3600973380', '0302884683', '0304807691'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 4 năm 2021 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 226b95 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUY I.22.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QUY I.22.xlsx
+   sh [['Báo cáo', 30]] yr {'2022': 25} mst ['0304807691', '3600973380', '0303217354'] nm ['CÔNG TY CỔ PHẦN THẾ GIỚI DI ĐỘNG', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 1 năm 2022 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 3aed8f 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUÝ III.23.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QUÝ III.23.xlsx
+   sh [['Báo cáo', 56]] yr {'2023': 51} mst ['3702551211', '3702015683', '3603410241'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI ĐỨC SƠN THỊN']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 3 năm 2023 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## b147db 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/TH HD MV.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/TH HD MV.xlsx
+   sh [['PV MV', 92], ['MUA VAO', 2115], ['Sheet1', 0]] yr {'2009': 1, '2013': 2, '2020': 161, '2021': 276, '2022': 377, '2023': 339, '2024': 360, '2025': 606, '2026': 2} mst ['3602859228', '0304807691', '0316125326'] nm ['CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CỔNG VÀNG', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH HỒNG NGỌC INVOICE']
+   hd Tình trạng hoạt động | Mã số thuế người bán | Tên người bán | Sum of G // NNT đang hoạt động | 147711342996 | 12881403546 | #N/A | #N/A // NNT không hoạt động tại địa chỉ đã đăng ký | 0316125326 | CÔNG TY TNHH // 3601379250 | VŨ THỊ HƯƠNG | 1940000 | 0 | 02/01/2009 | 27/03/2024 
+## 42eb49 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BẢNG KÊ MUA VÀO QUY II. 22.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BẢNG KÊ MUA VÀO QUY II. 22.xlsx
+   sh [['Báo cáo', 53]] yr {'2022': 48} mst ['0304807691', '0302884683', '3702015683'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 2 năm 2022 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 922ecf 1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu & Bang ke/BANG KE MUA VAO QUY II. 21.xlsx
+   = 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/BANG KE MUA VAO QUY II. 21.xlsx
+   sh [['Báo cáo', 51]] yr {'2021': 46} mst ['0304807691', '3600973380', '0312634788'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH PHẠM HÀ', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI BĂNG KEO LÊ ']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Quý 2 năm 2021 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 5871f9 2. HO SO NNT CUNG CAP/2.3. Ngan hang & Dong tien/2021_So_tien_gui_ngan_hang.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/So_tien_gui_ngan_hang.xlsx
+   sh [['Page 1', 385]] yr {'2021': 648} mst [] nm ['CTY TNHH KHANG HƯNG ĐẠT', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ TIỀN GỬI NGÂN HÀNG 
+## 905ce4 2. HO SO NNT CUNG CAP/2.3. Ngan hang & Dong tien/2021_TK 1121.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 1121.xlsx
+   sh [['Page 1', 390]] yr {'2021': 646} mst [] nm ['CTY TNHH KHANG HƯNG ĐẠT', 'CÔNG TY TNHH MỘC HOÀNG LÂM', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // 102/36, Tổ 14B, KP Bình Hóa, Phường Biên Hòa, Đồng Nai, Việt Nam. // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1121; Năm 2021 
+## 87222b 2. HO SO NNT CUNG CAP/2.3. Ngan hang & Dong tien/2020_SO_TIEN_GUI_NGAN_HANG.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/SO_TIEN_GUI_NGAN_HANG.xlsx
+   sh [['Báo cáo', 196]] yr {'2020': 382} mst [] nm ['CÔNG TY TNHH QUỐC TẾ HƯƠNG SƠN', 'CÔNG TY TNHH TÂM DŨNG SƠN']
+   hd SỔ TIỀN GỬI NGÂN HÀNG // Tài khoản: 1121; TK Ngân hàng: 67210000935614 - Ngân hàng TMCP Đầu tư  // Ngày hạch toán | Ngày chứng từ | Số chứng từ | Diễn giải | TK đối ứng  // Tài khoản ngân hàng : 67210000935614 - Ngân hàng TMCP Đầu tư và Phát t 
+## 245411 2. HO SO NNT CUNG CAP/2.3. Ngan hang & Dong tien/TH_So_tien_gui_ngan_hang 2022.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/So_tien_gui_ngan_hang 2022.xlsx
+   sh [['Page 1', 552]] yr {'2022': 940} mst [] nm ['CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'CÔNG TY TNHH NỘI THẤT GỖ HIẾU LONG', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ TIỀN GỬI NGÂN HÀNG 
+## bdce61 2. HO SO NNT CUNG CAP/2.3. Ngan hang & Dong tien/TH_So_tien_gui_ngan_hang 2023.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/So_tien_gui_ngan_hang 2023.xlsx
+   sh [['Page 1', 518]] yr {'2023': 884} mst [] nm ['CÔNG TY TNHH MỘC MINH QUANG', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH QUỲNH NGỌC.']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ TIỀN GỬI NGÂN HÀNG 
+## 18f99e 2. HO SO NNT CUNG CAP/2.3. Ngan hang & Dong tien/TH_So_tien_gui_ngan_hang 2024.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/So_tien_gui_ngan_hang 2024.xlsx
+   sh [['Page 1', 569]] yr {'2024': 926} mst [] nm ['CÔNG TY CỔ PHẦN NEW LIFE FURNITURE theo hóa đ', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI DỊCH VỤ HÙNG']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ TIỀN GỬI NGÂN HÀNG 
+## 973d0c 2. HO SO NNT CUNG CAP/2.3. Ngan hang & Dong tien/2023_TK 1121.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 1121.xlsx
+   sh [['Page 1', 533]] yr {'2023': 884} mst [] nm ['CÔNG TY TNHH MỘC MINH QUANG', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1121; Năm 2023 
+## f3d696 2. HO SO NNT CUNG CAP/2.3. Ngan hang & Dong tien/2024_TK 1121.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 1121.xlsx
+   sh [['Page 1', 665]] yr {'2024': 1178} mst [] nm ['CÔNG TY  THIÊN MINH PHÁT', 'CÔNG TY CỔ PHẦN NEW LIFE FURNITURE theo hóa đ', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1121; Năm 2024 
+## e2b971 2. HO SO NNT CUNG CAP/2.3. Ngan hang & Dong tien/2022_TK 1121.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 1121.xlsx
+   sh [['Page 1', 564]] yr {'2022': 940} mst [] nm ['CÔNG TY TNHH EMICO (VIỆT NAM)', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'CÔNG TY TNHH NỘI THẤT GỖ HIẾU LONG']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1121; Năm 2022 
+## 6b49df 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/Bang_ke_mua_vao_ban_ra_tong_hop_2020-2025.xlsx
+   sh [['mua vao', 1677], ['ban ra', 6]] yr {'2020': 124, '2021': 249, '2022': 303, '2023': 304, '2024': 233, '2025': 464} mst ['3602859228', '0304807691', '3702865264'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH CUNG ỨNG LAO ĐỘNG NHÂN HOÀ', 'CÔNG TY TNHH HỒNG NGỌC INVOICE']
+   hd Bang ke tong hop mua vao | Ky 2020-2025 | Xuat 2026-10-05 02:07 // STT | Nam | Quy | Chung_tu_loai | Chung_tu_so | Chung_tu_ngay | Seri_H // 1 | 2020 | Q10 | 0000095 | 08/01/2020 | CÔNG TY TNHH HỒNG NGỌC INVOICE // 2 | 2020 | Q10 | 0002096 | 17/02/2020 | CÔNG TY TNHH  SẢN XUẤT THƯƠNG  
+## cc6762 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/2021_Bảng kê bán ra 2021.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/Bảng kê bán ra 2021.xlsx
+   sh [['Page 1', 247]] yr {'2021': 202} mst ['3601042095', '3702940137', '0108823658'] nm ['CÔNG TY TNHH ACO VIỆT NAM', 'CÔNG TY TNHH MỘT THÀNH VIÊN XUÂN MAI BÌNH DƯƠ', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA // Năm 2021 
+## 24b2df 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/2021_Bảng kê mua vào 2021.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/Bảng kê mua vào 2021.xlsx
+   sh [['Page 1', 181]] yr {'2021': 132} mst ['3600973380', '0316125326', '0312634788'] nm ['CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CỔNG VÀNG', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO // Năm 2021 
+## d92d0f 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/2020_Bảng kê bán ra 2020.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/Bảng kê bán ra 2020.xlsx
+   sh [['Báo cáo', 230]] yr {'2020': 225} mst ['3601042095', '0301190474', '3603639218'] nm ['CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ XÂY DỰNG XUÂN MAI', 'CÔNG TY TNHH MỘT THÀNH VIÊN MAI HƯƠNG PHÁT', 'CÔNG TY TNHH QUỐC TẾ HƯƠNG SƠN']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA (MẪU QUẢN TRỊ) // Năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người mua | Mã số thuế người mua | Mặt // Nhóm HHDV : 4. Hàng hóa, dịch vụ chịu thuế suất thuế GTGT 10% (225 ) | 
+## c570bb 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/2020_Bảng kê mua vào 2020.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/Bảng kê mua vào 2020.xlsx
+   sh [['Báo cáo', 85]] yr {'2020': 80} mst ['3602859228', '0304807691', '0315801028'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH HỒNG NGỌC INVOICE', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Năm 2020 // Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế 
+## 6e8199 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/TH_Bảng kê bán ra năm 2022.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/Bảng kê bán ra năm 2022.xlsx
+   sh [['Page 1', 327]] yr {'2022': 270} mst ['3601042095', '3603141278', '3603293009'] nm ['CÔNG TY TNHH KỸ NGHỆ GỖ THIỆN NGHĨA', 'CÔNG TY TNHH MỘT THÀNH VIÊN PHÚ MỸ THIÊN', 'CÔNG TY TNHH NỘI THẤT GỖ HIẾU LONG']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA // Năm 2022 
+## 1885ce 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/TH_Bảng kê bán ra năm 2023.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/Bảng kê bán ra năm 2023.xlsx
+   sh [['Page 1', 295]] yr {'2023': 244} mst ['0309229620', '3603141278', '3700408819'] nm ['CÔNG TY TNHH CHÍNH MINH', 'CÔNG TY TNHH EMICO (VIỆT NAM)', 'CÔNG TY TNHH KỸ NGHỆ GỖ THIỆN NGHĨA']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA // Năm 2023 
+## 217a58 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/TH_Bảng kê bán ra năm 2024.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/Bảng kê bán ra năm 2024.xlsx
+   sh [['Page 1', 323]] yr {'2024': 266} mst ['3601042095', '3601627707', '3603293009'] nm ['CÔNG TY TNHH HƯNG DŨNG PHÁT', 'CÔNG TY TNHH MỘT THÀNH VIÊN PHÚ MỸ THIÊN', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA // Năm 2024 
+## 36b17a 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/TH_Bảng kê mua vào năm 2022.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/Bảng kê mua vào năm 2022.xlsx
+   sh [['Page 1', 255]] yr {'2022': 192} mst ['0304807691', '3600973380', '0303217354'] nm ['CÔNG TY CỔ PHẦN THẾ GIỚI DI ĐỘNG', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO (MẪU QUẢN TRỊ) // Năm 2022 
+## 1ae567 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/TH_Bảng kê mua vào năm 2023.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/Bảng kê mua vào năm 2023.xlsx
+   sh [['Page 1', 229]] yr {'2023': 178} mst ['3702015683', '0302884683', '0313049701'] nm ['CÔNG TY TNHH HỒNG NGỌC INVOICE', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO // Năm 2023 
+## 419b13 2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/TH_Bảng kê mua vào năm 2024.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/Bảng kê mua vào năm 2024.xlsx
+   sh [['Page 1', 237]] yr {'2024': 180} mst ['0304807691', '3603644514', '3603850355'] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỘT THÀNH VIÊN AUTO BA SÁU NĂM B', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO // Năm 2024 
+## b1b0b4 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2021_TK 152.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 152.xlsx
+   sh [['Page 1', 325]] yr {'2021': 552} mst [] nm ['CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH theo hóa đơ', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 152; Năm 2021 
+## 59c5e0 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2021_TK 154.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 154.xlsx
+   sh [['Page 1', 521]] yr {'2021': 896} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 154; Năm 2021 
+## 6f7909 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2021_TK 155.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 155.xlsx
+   sh [['Page 1', 455]] yr {'2021': 734} mst [] nm ['CÔNG TY TNHH MỘT THÀNH VIÊN XUÂN MAI BÌNH DƯƠ', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH THIÊN PHÚ MINH theo hóa đơn 0000']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 155; Năm 2021 
+## 9420a0 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2021_TK 156.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 156.xlsx
+   sh [['Page 1', 153]] yr {'2021': 220} mst [] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH KỸ NGHỆ GỖ THIỆN NGHĨA theo hóa ', 'CÔNG TY TNHH MỘC HOÀNG LÂM theo hóa đơn 00002']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 156; Năm 2021 
+## 99bace 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2020_Sổ chi tiết kho hàng hoá.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/Sổ chi tiết kho hàng hoá.xlsx
+   sh [['Báo cáo', 138]] yr {'2020': 246} mst [] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH']
+   hd SỔ CHI TIẾT VẬT TƯ HÀNG HÓA // Kho: Hàng hóa; Năm 2020 // Tên kho | Tên hàng | Ngày hạch toán | Ngày chứng từ | Số chứng từ | Di // Số lượng | Giá trị | Số lượng | Giá trị | Số lượng | Giá trị 
+## fb6a9b 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2020_Sổ chi tiết kho NVL.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/Sổ chi tiết kho NVL.xlsx
+   sh [['Báo cáo', 7104]] yr {'2020': 14158} mst [] nm ['CÔNG TY TNHH PHẠM HÀ theo hóa đơn 0005608']
+   hd SỔ CHI TIẾT VẬT TƯ HÀNG HÓA // Kho: Nguyên vật liệu; Năm 2020 // Tên kho | Tên hàng | Ngày hạch toán | Ngày chứng từ | Số chứng từ | Di // Số lượng | Giá trị | Số lượng | Giá trị | Số lượng | Giá trị 
+## 6096bb 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2020_Sổ chi tiết kho thành phẩm.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/Sổ chi tiết kho thành phẩm.xlsx
+   sh [['Báo cáo', 16928]] yr {'2020': 26974} mst [] nm ['CÔNG TY TNHH BẮC HOẰNG theo hoá đơn số 000008', 'CÔNG TY TNHH TÂM DŨNG SƠN theo hoá đơn số 000']
+   hd SỔ CHI TIẾT VẬT TƯ HÀNG HÓA // Kho: Thành phẩm; Năm 2020 // Tên kho | Tên hàng | Ngày hạch toán | Ngày chứng từ | Số chứng từ | Di // Số lượng | Giá trị | Số lượng | Giá trị | Số lượng | Giá trị 
+## 1f44bf 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2020_Sổ tổng hợp tồn kho.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/Sổ tổng hợp tồn kho.xlsx
+   sh [['Báo cáo', 3471]] yr {} mst [] nm []
+   hd TỔNG HỢP TỒN KHO // Năm 2020 // Mã hàng | Tên hàng | ĐVT | Đầu kỳ | Nhập kho | Xuất kho | Cuối kỳ // Số lượng | Giá trị | Số lượng | Giá trị | Số lượng | Giá trị | Số lượn 
+## 7e3b0e 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2023_TK 154.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 154.xlsx
+   sh [['Page 1', 103]] yr {'2023': 150} mst [] nm ['CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH theo hóa đơ', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 154; Năm 2023 
+## 683b7f 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2023_TK 156.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 156.xlsx
+   sh [['Page 1', 130]] yr {'2023': 180} mst [] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI LIÊN P', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 156; Năm 2023 
+## abe82f 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2024_TK 152.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 152.xlsx
+   sh [['Page 1', 12]] yr {} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 152; Năm 2024 
+## 4e5de0 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2024_TK 154.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 154.xlsx
+   sh [['Page 1', 300]] yr {'2024': 538} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 154; Năm 2024 
+## 98b4ff 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2024_TK 155.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 155.xlsx
+   sh [['Page 1', 15]] yr {'2024': 4} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 155; Năm 2024 
+## a8492e 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2024_TK 156.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 156.xlsx
+   sh [['Page 1', 1070]] yr {'2024': 1982} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 156; Năm 2024 
+## f1f027 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2022_TK 152.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 152.xlsx
+   sh [['Page 1', 14]] yr {'2022': 2} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 152; Năm 2022 
+## b53bca 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2022_TK 154.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 154.xlsx
+   sh [['Page 1', 175]] yr {'2022': 264} mst [] nm ['CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH theo hóa đơ', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 154; Năm 2022 
+## a04615 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2022_TK 155.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 155.xlsx
+   sh [['Page 1', 15]] yr {'2022': 4} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 155; Năm 2022 
+## 209cd1 2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/2022_TK 156.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 156.xlsx
+   sh [['Page 1', 185]] yr {'2022': 266} mst [] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH KỸ NGHỆ GỖ THIỆN NGHĨA theo hóa ']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 156; Năm 2022 
+## a7cb27 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/Lich su cty Tam Thien Ni.XLSX
+   sh [['Sheet1', 143]] yr {'2020': 28, '2021': 8, '2022': 37, '2023': 55, '2024': 1, '2025': 12, '2026': 1} mst ['1067266192'] nm []
+   hd Ngày tạo | Giờ tạo | Đối tác | T.Đổi | T.Trường | Tên trường KT | Gi // 2026-04-29 00:00:00 | 11:05:43 | 1067266192 | NTTHUY3.HCM | Mã cán bộ  // 2025-07-19 00:00:00 | 00:16:35 | 1067266192 | IF_JOB_USR | Chương | ZT // 2025-07-16 00:00:00 | 15:03:13 | 1067266192 | LTQNHU1.HCM | Mã cán bộ  
+## e442b0 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/BCTC   bo sung .xls
+   sh [['Page 1', 321]] yr {} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Mẫu số: B09-DNN // Số 516, đường Đinh Quang Ân, Khu phố Tân Cang, Phường Phước Tân, Thành // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  
+## 47e177 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/BCTC   bo sung .xlsx
+   sh [['Page 1', 324]] yr {} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Mẫu số: B09-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  
+## b0d2d9 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/danh sách lọc lại.xlsx
+   sh [['Sheet1', 76]] yr {'2021': 14, '2022': 17, '2023': 26, '2024': 15, '2025': 3} mst ['0316125326', '3601379250', '0102721191'] nm ['CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CỔNG VÀNG', 'CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TÂM THIỆN NHI']
+   hd Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // 0000080 | 2021-04-29 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TÂM TH // 0000089 | 2021-05-31 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TÂM TH // 0000099 | 2021-06-30 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TÂM TH 
+## fddb27 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/TB01   bo sung
+   = 1. DU LIEU THO NGANH THUE/1.1. To khai XML/TB01 11220200021223468 21.01.2020 chinh thuc 1.xml
+   sh [] yr None mst [] nm []
+   hd  b'<?xml version="1.0" encoding="UTF-8"?><HSoThueDTu xmlns="htt'
+## b0207a 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/BCTC   bo sung
+   = 1. DU LIEU THO NGANH THUE/1.1. To khai XML/BCTC 11320210076379596 2020 chinh thuc 1.xml
+   sh [] yr None mst [] nm []
+   hd  b'<?xml version="1.0" encoding="UTF-8" standalone="no"?><HSoTh'
+## 1a9334 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2021_So_nhat_ky_chung.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/So_nhat_ky_chung.xlsx
+   sh [['Page 1', 4781]] yr {'2021': 7876} mst [] nm ['CÔNG TY TNHH MỘT THÀNH VIÊN XUÂN MAI BÌNH DƯƠ', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S03a-DNN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ NHẬT KÝ CHUNG 
+## b8edbc 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2021_TK 1111.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 1111.xlsx
+   sh [['Page 1', 313]] yr {'2021': 492} mst [] nm ['CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ VÀ THƯƠNG', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'DOANH NGHIỆP TƯ NHÂN THƯƠNG MẠI - DỊCH VỤ HÒA']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // 102/36, Tổ 14B, KP Bình Hóa, Phường Biên Hòa, Đồng Nai, Việt Nam. // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1111; Năm 2021 
+## 72bc0a 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2021_TK 131.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 131.xlsx
+   sh [['Page 1', 827]] yr {'2021': 1328} mst [] nm ['CTY TNHH KHANG HƯNG ĐẠT', 'CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ VÀ THƯƠNG', 'CÔNG TY TNHH MỘT THÀNH VIÊN XUÂN MAI BÌNH DƯƠ']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // 102/36, Tổ 14B, KP Bình Hóa, Phường Biên Hòa, Đồng Nai, Việt Nam. // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 131; Năm 2021 
+## df7045 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2021_TK 331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 331.xlsx
+   sh [['Page 1', 265]] yr {'2021': 408} mst [] nm ['CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH theo hóa đơ', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 331; Năm 2021 
+## 7a3e2d 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2021_TK 3331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 3331.xlsx
+   sh [['Page 1', 266]] yr {'2021': 416} mst [] nm ['CÔNG TY TNHH ACO VIỆT NAM theo hóa đơn 000024', 'CÔNG TY TNHH MỘT THÀNH VIÊN XUÂN MAI BÌNH DƯƠ', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3331; Năm 2021 
+## e943d7 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2021_TK 338.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 338.xlsx
+   sh [['Page 1', 35]] yr {'2021': 40} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Năm 2021 
+## 416f8f 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2021_TK 3411.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 3411.xlsx
+   sh [['Page 1', 17]] yr {'2021': 10} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3411; Năm 2021 
+## 137f59 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2021_TK 511.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 511.xlsx
+   sh [['Page 1', 260]] yr {'2021': 406} mst [] nm ['CÔNG TY TNHH ACO VIỆT NAM theo hóa đơn 000024', 'CÔNG TY TNHH MỘT THÀNH VIÊN XUÂN MAI BÌNH DƯƠ', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 511; Năm 2021 
+## 14af59 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2020_Bảng tính khấu hao TSCĐ.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/Bảng tính khấu hao TSCĐ.xlsx
+   sh [['Báo cáo', 6]] yr {'2020': 2} mst [] nm []
+   hd BẢNG TÍNH KHẤU HAO TÀI SẢN CỐ ĐỊNH THEO NĂM // Năm: 2020 // Mã TSCĐ | Tên TSCĐ | Loại TSCĐ | Đơn vị sử dụng | Ngày ghi tăng | Ngày // Tháng 1 | Tháng 2 | Tháng 3 | Tháng 4 | Tháng 5 | Tháng 6 | Tháng 7 |  
+## 7a99ce 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2020_CHI_TIET_CONG_NO_PHAI_THU 2020.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/CHI_TIET_CONG_NO_PHAI_THU 2020.xlsx
+   sh [['Báo cáo', 594]] yr {'2020': 1134} mst [] nm ['CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ XÂY DỰNG XUÂN MAI', 'CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ XÂY DỰNG XUÂN MAI (', 'CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ XÂY DỰNG XUÂN MAI t']
+   hd CHI TIẾT CÔNG NỢ PHẢI THU // Tài khoản: 131; Năm 2020 // Tên khách hàng | Ngày hạch toán | Ngày chứng từ | Số chứng từ | Diễn g // Nợ | Có | Nợ | Có 
+## e16a66 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2020_CHI_TIET_CONG_NO_PHAI_TRA 2020.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/CHI_TIET_CONG_NO_PHAI_TRA 2020.xlsx
+   sh [['Báo cáo', 94]] yr {'2020': 168} mst [] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC']
+   hd CHI TIẾT CÔNG NỢ PHẢI TRẢ // Tài khoản: 331; Năm 2020 // Tên nhà cung cấp | Ngày hạch toán | Ngày chứng từ | Số chứng từ | Diễn // Nợ | Có | Nợ | Có 
+## 3445f4 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2020_SO_NHAT_KY_CHUNG 2020.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/SO_NHAT_KY_CHUNG 2020.xlsx
+   sh [['Báo cáo', 3362]] yr {'2020': 6716} mst [] nm ['CÔNG TY TNHH HỒNG NGỌC INVOICE']
+   hd SỔ NHẬT KÝ CHUNG // Năm 2020 // Ngày hạch toán | Ngày chứng từ | Số chứng từ | Diễn giải | Tài khoản | // 2020-01-05 00:00:00 | 2020-01-05 00:00:00 | NVK00001 | Bà Lê Thị Hằng  
+## 77cb9e 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/TH_So_nhat_ky_chung 2022.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/So_nhat_ky_chung 2022.xlsx
+   sh [['Page 1', 4254]] yr {'2022': 6936} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S03a-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ NHẬT KÝ CHUNG 
+## e0594a 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/TH_So_nhat_ky_chung 2023.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/So_nhat_ky_chung 2023.xlsx
+   sh [['Page 1', 3656]] yr {'2023': 6016} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'DOANH NGHIỆP TƯ NHÂN XĂNG DẦU VIỄN ĐÔNG']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S03a-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ NHẬT KÝ CHUNG 
+## 3e240f 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/TH_So_nhat_ky_chung 2024.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/SỔ TỔNG HỢP/So_nhat_ky_chung 2024.xlsx
+   sh [['Page 1', 4050]] yr {'2024': 6584} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI DỊCH VỤ HÙNG']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S03a-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ NHẬT KÝ CHUNG 
+## 932fda 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2023_TK 1111.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 1111.xlsx
+   sh [['Page 1', 233]] yr {'2023': 380} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'DOANH NGHIỆP TƯ NHÂN XĂNG DẦU VIỄN ĐÔNG']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1111; Năm 2023 
+## 10810b 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2023_TK 131.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 131.xlsx
+   sh [['Page 1', 987]] yr {'2023': 1594} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH QUỲNH NGỌC.']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 131; Năm 2023 
+## cb12ba 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2023_TK 1331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 1331.xlsx
+   sh [['Page 1', 204]] yr {'2023': 312} mst [] nm ['CÔNG TY PHÚ KIM ngày 11/01/2023', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH HỒNG NGỌC INVOICE']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1331; Năm 2023 
+## 1889b8 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2023_TK 331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 331.xlsx
+   sh [['Page 1', 317]] yr {'2023': 494} mst [] nm ['CÔNG TY TNHH BAO BÌ NGỌC THANH PHƯỚC', 'CÔNG TY TNHH BÙI HOÀN NHI', 'CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG M']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 331; Năm 2023 
+## a166c4 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2023_TK 3331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 3331.xlsx
+   sh [['Page 1', 320]] yr {'2023': 506} mst [] nm ['CÔNG TY TNHH CHÍNH MINH theo hóa đơn 1', 'CÔNG TY TNHH EMICO (VIỆT NAM) theo hóa đơn 5', 'CÔNG TY TNHH KỸ NGHỆ GỖ THIỆN NGHĨA theo hóa ']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3331; Năm 2023 
+## 7833ea 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2023_TK 3339.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 3339.xlsx
+   sh [['Page 1', 29]] yr {'2023': 28} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3339; Năm 2023 
+## 917222 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2023_TK 3383.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 3383.xlsx
+   sh [['Page 1', 50]] yr {'2023': 68} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3383; Năm 2023 
+## ecea1e 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2023_TK 3388.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 3388.xlsx
+   sh [['Page 1', 17]] yr {'2023': 8} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3388; Năm 2023 
+## fc611b 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2023_TK 3411.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 3411.xlsx
+   sh [['Page 1', 33]] yr {'2023': 34} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3411; Năm 2023 
+## 169c81 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2024_TK 1111.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 1111.xlsx
+   sh [['Page 1', 349]] yr {'2024': 630} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1111; Năm 2024 
+## 2f26a2 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2024_TK 131.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 131.xlsx
+   sh [['Page 1', 61102]] yr {'2024': 114114} mst [] nm ['CÔNG TY  THIÊN MINH PHÁT', 'CÔNG TY CỔ PHẦN NEW LIFE FURNITURE theo hóa đ', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 131; Năm 2024 
+## 9f1ebe 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2024_TK 1331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 1331.xlsx
+   sh [['Page 1', 557]] yr {'2024': 1012} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1331; Năm 2024 
+## ce6850 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2024_TK 331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 331.xlsx
+   sh [['Page 1', 823]] yr {'2024': 1506} mst [] nm ['CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 331; Năm 2024 
+## ab02fb 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2024_TK 3331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 3331.xlsx
+   sh [['Page 1', 30577]] yr {'2024': 56922} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3331; Năm 2024 
+## a8c040 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2024_TK 3383.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 3383.xlsx
+   sh [['Page 1', 41]] yr {'2024': 50} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3383; Năm 2024 
+## 43d6e2 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2024_TK 3411.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 3411.xlsx
+   sh [['Page 1', 25]] yr {'2024': 24} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3411; Năm 2024 
+## e62b50 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 1111.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 1111.xlsx
+   sh [['Page 1', 232]] yr {'2022': 372} mst [] nm ['CÔNG TY TNHH KỸ NGHỆ GỖ THIỆN NGHĨA theo hóa ', 'CÔNG TY TNHH MỘT THÀNH VIÊN PHÚ MỸ THIÊN theo', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1111; Năm 2022 
+## 2e6a4e 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 131.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 131.xlsx
+   sh [['Page 1', 1054]] yr {'2022': 1710} mst [] nm ['CÔNG TY TNHH EMICO (VIỆT NAM)', 'CÔNG TY TNHH NỘI THẤT GỖ HIẾU LONG', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 131; Năm 2022 
+## a44917 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 1331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 1331.xlsx
+   sh [['Page 1', 244]] yr {'2022': 368} mst [] nm ['CÔNG TY CỔ PHẦN THẾ GIỚI DI ĐỘNG theo hóa đơn', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1331; Năm 2022 
+## dd46b3 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 1388.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 1388.xlsx
+   sh [['Page 1', 12]] yr {} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1388; Năm 2022 
+## 8a4860 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 331.xlsx
+   sh [['Page 1', 486]] yr {'2022': 754} mst [] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH MỐP XỐP NGUYỄN THỊNH']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 331; Năm 2022 
+## 8f1cdf 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 3331.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 3331.xlsx
+   sh [['Page 1', 349]] yr {'2022': 552} mst [] nm ['CÔNG TY TNHH KỸ NGHỆ GỖ THIỆN NGHĨA theo hóa ', 'CÔNG TY TNHH MỘT THÀNH VIÊN PHÚ MỸ THIÊN theo', 'CÔNG TY TNHH NỘI THẤT GỖ HIẾU LONG theo hóa đ']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3331; Năm 2022 
+## e5f926 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 3334.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 3334.xlsx
+   sh [['Page 1', 15]] yr {'2022': 4} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3334; Năm 2022 
+## 12fe40 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 3339.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 3339.xlsx
+   sh [['Page 1', 14]] yr {'2022': 4} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3339; Năm 2022 
+## ae0ad6 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 3383.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 3383.xlsx
+   sh [['Page 1', 44]] yr {'2022': 58} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3383; Năm 2022 
+## aef9ee 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 3384.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 3384.xlsx
+   sh [['Page 1', 13]] yr {'2022': 2} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3384; Năm 2022 
+## f1d8d1 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 3385.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 3385.xlsx
+   sh [['Page 1', 14]] yr {'2022': 2} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3385; Năm 2022 
+## 4cdece 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 3388.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 3388.xlsx
+   sh [['Page 1', 12]] yr {} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3388; Năm 2022 
+## d317c4 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 3411.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 3411.xlsx
+   sh [['Page 1', 28]] yr {'2022': 30} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 3411; Năm 2022 
+## ae5746 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 4211.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 4211.xlsx
+   sh [['Page 1', 14]] yr {'2022': 2} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 4211; Năm 2022 
+## f713b4 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 5111.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 5111.xlsx
+   sh [['Page 1', 145]] yr {'2022': 212} mst [] nm ['CÔNG TY TNHH KỸ NGHỆ GỖ THIỆN NGHĨA theo hóa ', 'CÔNG TY TNHH MỘT THÀNH VIÊN THÀNH ĐẠI MỘC the', 'CÔNG TY TNHH NỘI THẤT GỖ HIẾU LONG theo hóa đ']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 5111; Năm 2022 
+## 4cd0e1 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 5112.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 5112.xlsx
+   sh [['Page 1', 328]] yr {'2022': 518} mst [] nm ['CÔNG TY TNHH MỘT THÀNH VIÊN PHÚ MỸ THIÊN theo', 'CÔNG TY TNHH MỘT THÀNH VIÊN TRANG TRÍ Á ÂU th', 'CÔNG TY TNHH NỘI THẤT GỖ HIẾU LONG theo hóa đ']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 5112; Năm 2022 
+## ac7052 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 5118.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 5118.xlsx
+   sh [['Page 1', 14]] yr {'2022': 4} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 5118; Năm 2022 
+## 3ec500 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 515.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 515.xlsx
+   sh [['Page 1', 25]] yr {'2022': 26} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 515; Năm 2022 
+## 4bfb63 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 821.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 821.xlsx
+   sh [['Page 1', 14]] yr {'2022': 4} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 821; Năm 2022 
+## 8ab521 2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/2022_TK 911.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 911.xlsx
+   sh [['Page 1', 23]] yr {'2022': 22} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 911; Năm 2022 
+## 3e348a 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2021_LƯƠNG 2021 PHÚC NGUYÊN TIẾN.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/LƯƠNG 2021 PHÚC NGUYÊN TIẾN.xlsx
+   sh [['t1', 24], ['t2', 26], ['t3', 32], ['t4', 26], ['t5', 18]] yr {} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Đ/c: Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành // BẢNG THANH TOÁN TIỀN LƯƠNG  // Tháng 01/2021 
+## afd11d 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2021_S09_DNN_So_tai_san_co_dinh.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/S09_DNN_So_tai_san_co_dinh.xlsx
+   sh [['Page 1', 57]] yr {'2021': 15} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S09-DNN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ TÀI SẢN CỐ ĐỊNH 
+## b7ec08 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2021_TK 334.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2021/TK 334.xlsx
+   sh [['Page 1', 67]] yr {'2021': 98} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 334; Năm 2021 
+## 3aefad 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2020_bảng lương 2020 PHÚC NGUYÊN TIẾN.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2020/bảng lương 2020 PHÚC NGUYÊN TIẾN.xlsx
+   sh [['TNCN', 96], ['Thưởng 2020', 210], ['Sheet1', 58], ['T01', 693], ['BCC T1', 44]] yr {'2013': 8, '2014': 8, '2017': 4, '2018': 8, '2019': 15, '2020': 35} mst [] nm ['CÔNG TY CỔ PHẦN CÔNG NGHỆ PHÚC AN', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd BẢNG TỔNG HỢP THANH TOÁN TIỀN LƯƠNG // Năm 2020 // Nhân viên thực tế cty | Lao động có hồ sơ // STT | Họ và tên | MST | CMT | Thu nhập từ tiền lương | Thưởng 
+30/4 |  
+## 75dd7a 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2023_BẢNG LƯƠNG 2023.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/BẢNG LƯƠNG 2023.xlsx
+   sh [['T1', 22], ['T2', 22], ['T3', 22], ['T4', 22], ['T5', 22]] yr {} mst ['3603698904', '3401226585'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH TRUMP LAGI LAND']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // Mã số thuế : 3603698904 //                                    BẢNG THANH TOÁN TIỀN LƯƠNG 
+## dd59c6 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2023_TK 242.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 242.xlsx
+   sh [['Page 1', 30]] yr {'2023': 28} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 242; Năm 2023 
+## ba2f6e 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2023_TK 334.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2023/TK 334.xlsx
+   sh [['Page 1', 53]] yr {'2023': 70} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 334; Năm 2023 
+## 641686 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2024_BẢNG LƯƠNG 2024.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/BẢNG LƯƠNG 2024.xlsx
+   sh [['T1', 21], ['T2', 21], ['T3', 21], ['T4', 21], ['T5', 20]] yr {} mst ['3603698904', '3401226585'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH TRUMP LAGI LAND']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // Mã số thuế : 3603698904 //                                    BẢNG THANH TOÁN TIỀN LƯƠNG 
+## c84001 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2024_TK 242.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2024/TK 242.xlsx
+   sh [['Page 1', 25]] yr {'2024': 24} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 242; Năm 2024 
+## f7c438 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2022_BẢNG LƯƠNG 2022.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/BẢNG LƯƠNG 2022.xlsx
+   sh [['T1', 20], ['T2', 20], ['T3', 20], ['T4', 20], ['5', 20]] yr {} mst ['3603698904'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // Mã số thuế : 3603698904 //                                    BẢNG THANH TOÁN TIỀN LƯƠNG 
+## f1e7c6 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2022_TK 242.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 242.xlsx
+   sh [['Page 1', 29]] yr {'2022': 26} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TRÁCH NHIỆM HỮU HẠN PHỤNG VI theo hóa']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 242; Năm 2022 
+## ac6fd8 2. HO SO NNT CUNG CAP/2.4. Lao dong - Tien luong - TSCD/2022_TK 334.xlsx
+   = 2. HO SO NNT CUNG CAP/cty gui/NĂM 2022/TK 334.xlsx
+   sh [['Page 1', 51]] yr {'2022': 72} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 334; Năm 2022 
+## 006ef9 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/TK 1111.xlsx
+   sh [['Page 1', 611]] yr {'2025': 956} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH TM SX NỘI THẤT THIÊN MINH PHÁT']
+   hd  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1111; Năm 2025 
+## 64b1ab 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/TK 1221.xlsx
+   sh [['Page 1', 664]] yr {'2025': 1054} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI DỊCH VỤ HÙNG', 'CÔNG TY TNHH THIÊN PHÚ MINH theo hóa đơn số 2']
+   hd  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1121; Năm 2025 
+## 4a1652 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/Bảng kê mua vào.xlsx
+   sh [['Page 1', 378]] yr {'2025': 306} mst ['3600453984', '0304807691', '0302884683'] nm ['CÔNG TY CỔ PHẦN CƠ KHÍ XĂNG DẦU', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO // Năm 2025 
+## ef2bd0 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/Chi_tiet_cong_no_phai_thu.xlsx
+   sh [['Page 1', 1252]] yr {'2025': 1912} mst [] nm ['CÔNG TY CỔ PHẦN NEW LIFE FURNITURE', 'CÔNG TY CỔ PHẦN NEW LIFE FURNITURE theo hóa đ', 'CÔNG TY CỔ PHẦN NEW LIFE FURNITURE theo hóa đ']
+   hd  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // CHI TIẾT CÔNG NỢ PHẢI THU // Tài khoản: 131; Năm 2025 
+## a5cacc 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/Bảng kê bán ra.xlsx
+   sh [['Page 1', 352]] yr {'2025': 292} mst ['3603141278', '3703121980', '0303643881'] nm ['CÔNG TY TNHH KỸ NGHỆ GỖ THIỆN NGHĨA', 'CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ VÀ THƯƠNG', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ BÁN RA  // Năm 2025 
+## 6d0b6f 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/Tk 1331.xlsx
+   sh [['Page 1', 440]] yr {'2025': 670} mst [] nm ['CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC', 'CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH PHẠM HÀ theo hóa đơn 00000162']
+   hd  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // SỔ CHI TIẾT CÁC TÀI KHOẢN // Tài khoản: 1331; Năm 2025 
+## 83781f 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/So_tien_gui_ngan_hang.xlsx
+   sh [['Page 1', 645]] yr {'2025': 1054} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI DỊCH VỤ HÙNG', 'CÔNG TY TNHH THIÊN PHÚ MINH theo hóa đơn số 2']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN | Mẫu số: S05-DNN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ TIỀN GỬI NGÂN HÀNG 
+## e7bd63 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/BẢNG LƯƠNG 2025 - PHUC NGUYEN TIEN.xlsx
+   sh [['T1', 23], ['T2', 24], ['T3', 23], ['T4', 23], ['T5', 23]] yr {} mst ['3603698904', '8288657056', '8471571217'] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd CÔNG TY TNHH PHÚC NGUYÊN TIẾN // Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố  // Mã số thuế : 3603698904 //                                    BẢNG THANH TOÁN TIỀN LƯƠNG 
+## 19a79e 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/Chi_tiet_cong_no_phai_tra.xlsx
+   sh [['Page 1', 314]] yr {'2025': 440} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN', 'Công ty Bảo Hiểm PJICO Đồng Nai']
+   hd  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // CHI TIẾT CÔNG NỢ PHẢI TRẢ // Tài khoản: 331; Năm 2025 
+## cc7774 2. HO SO NNT CUNG CAP/cty gui/NĂM 2025/So_nhat_ky_chung.xlsx
+   sh [['Page 1', 5069]] yr {'2025': 8236} mst [] nm ['CÔNG TY TNHH PHÚC NGUYÊN TIẾN']
+   hd  CÔNG TY TNHH PHÚC NGUYÊN TIẾN  | Mẫu số: S03a-DNN //  Số 516, đường Đinh Quang Ân, KP Tân Cang, Phường Phước Tân, Thành phố // (Ban hành theo Thông tư số 133/2016/TT-BTC
+Ngày 26/08/2016 của Bộ Tài  // SỔ NHẬT KÝ CHUNG 
+## 591838 ket-qua/cau-thanh/Tong_hop_HDDT_BangKe_3603698904_2020-2025.xlsx
+   sh [['HDDT_Mua_vao', 872], ['HDDT_Ban_ra', 1009], ['Bang_ke_Mua_vao', 1102], ['Bang_ke_Ban_ra', 1209], ['Tong_hop_doi_tac', 161]] yr {'2020': 305, '2021': 344, '2022': 882, '2023': 846, '2024': 911, '2025': 896} mst ['0304807691', '3601042095', '0316125326'] nm ['CÔNG TY CỔ PHẦN NEW LIFE FURNITURE', 'CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ XÂY DỰNG XUÂN MAI', 'CÔNG TY TNHH  SẢN XUẤT THƯƠNG MẠI MỐP XỐP CÁC']
+   hd STT | Ký hiệu HĐ | Số HĐ | Ngày lập | MST người bán (gốc) | MST chuẩn  // 1 | C21TMP | 6 | 2021-11-26 00:00:00 | 0304807691 | 0304807691 | CÔNG  // 2 | C21TVC | 26 | 2021-12-18 00:00:00 | 0314819375 | 0314819375 | CÔNG // 3 | C21TMP | 262 | 2021-12-25 00:00:00 | 0304807691 | 0304807691 | CÔN 
+## 26588f 3. DU LIEU BO SUNG & TRA CUU QLT/3.2. Danh ba trang thai NNT/Tong_hop_danh_sach_doi_tac_mua_ban_HDDT_va_Bang_ke.xlsx
+   sh [['Tong_hop_Doi_tac', 131], ['Doi_tac_Mua_vao', 74], ['Doi_tac_Ban_ra', 58]] yr {} mst ['3603698904', '3602859228', '3702015683'] nm ['CÔNG TY CỔ PHẦN CƠ KHÍ XĂNG DẦU', 'CÔNG TY CỔ PHẦN NEW LIFE FURNITURE', 'CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ PHÚ MẪN']
+   hd DANH SÁCH ĐỐI TÁC MUA VÀO / BÁN RA - CÔNG TY TNHH PHÚC NGUYÊN TIẾN (36 // Tổng số đối tác: 128 (72 NCC mua vào, 56 Khách hàng bán ra, 0 Đối tác  // STT | Mã số thuế | Tên đối tác / Doanh nghiệp | Địa chỉ đăng ký kinh d // 1 | 3602859228 | CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI  
+## 377e5e 3. DU LIEU BO SUNG & TRA CUU QLT/3.2. Danh ba trang thai NNT/Danh_sach_doi_tac_HDDT_Bang_ke.xlsx
+   sh [['Tong_hop_Doi_tac', 131], ['Doi_tac_Mua_vao', 74], ['Doi_tac_Ban_ra', 58]] yr {} mst ['3603698904', '3602859228', '3702015683'] nm ['CÔNG TY CỔ PHẦN CƠ KHÍ XĂNG DẦU', 'CÔNG TY CỔ PHẦN NEW LIFE FURNITURE', 'CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ PHÚ MẪN']
+   hd DANH SÁCH ĐỐI TÁC MUA VÀO / BÁN RA - CÔNG TY TNHH PHÚC NGUYÊN TIẾN (36 // Tổng số đối tác: 128 (72 NCC mua vào, 56 Khách hàng bán ra, 0 Đối tác  // STT | Mã số thuế | Tên đối tác / Doanh nghiệp | Địa chỉ đăng ký kinh d // 1 | 3602859228 | CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI  
+## a4182c 3. DU LIEU BO SUNG & TRA CUU QLT/3.2. Danh ba trang thai NNT/Danh sach NCC.xlsx
+   sh [] yr {} mst [] nm []
+   hd  
+## 62390d 3. DU LIEU BO SUNG & TRA CUU QLT/3.4. Giai trinh & Ho so bo sung/Gui cty.xlsx
+   sh [['Sheet1', 159]] yr {'2021': 28, '2022': 34, '2023': 60, '2024': 30, '2025': 6} mst ['0316125326', '3601379250', '0102721191'] nm ['CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CỔNG VÀNG', 'CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TÂM THIỆN NHI']
+   hd Số hóa đơn | Ngày hóa đơn | Tên người bán | Mã số thuế người bán | Mặt // 0000080 | 2021-04-29 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TÂM TH // 0000089 | 2021-05-31 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TÂM TH // 0000099 | 2021-06-30 00:00:00 | CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TÂM TH 

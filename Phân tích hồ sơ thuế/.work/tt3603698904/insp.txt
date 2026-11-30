@@ -1,0 +1,290 @@
+==  PHUC NGUYEN TIEN-PTDN02_20260524182624.xlsx [Sheet1] 0
+==  PHUC NGUYEN TIEN-PTDN01_20260524182643.xlsx [Sheet1] 0
+?fmt 1. DU LIEU THO NGANH THUE/1.3. Nghia vu nop thue & Thong bao/04_SS-HDDT_2026-03-11.xml b'<TBao><DLTBao Id="Si'
+==  Tong_hop_TNCN_va_danh_sach_NLD_3603698904.xlsx [Tong_hop_TNCN] 8
+     ['TONG HOP QTT TNCN ', 'None', 'None', 'None']
+     ['DN: CÔNG TY TNHH P', 'None', 'None', 'None']
+     ['Nam', 'TNCT', 'Thue_TNCN', 'Ghi_chu']
+     ['2021', '838410384', '0', 'Tu XML QTT; TC22/T']
+     ['2022', '892360769', '0', 'Tu XML QTT; TC22/T']
+     ['2023', '1205000000', '0', 'Tu XML QTT; TC22/T']
+==  Tong_hop_NLD_QTT_TNCN.xlsx [1. Tong hop QTT TNCN] 10
+     ['BẢNG TỔNG HỢP KẾT ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Đơn vị: CÔNG TY TN', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Năm quyết toán', 'Mẫu tờ khai', 'Số lao động quyết ', 'Số LĐ có ủy quyền ', 'Tổng TNCT trả cho ', 'Tổng giảm trừ bản ', 'Tổng giảm trừ NPT', 'Tổng giảm trừ BH b', 'Tổng các khoản giả', 'Tổng thu nhập tính', 'Tổng thuế TNCN đã ', 'Tổng thuế TNCN phả', 'Số thuế nộp thừa /', 'Tên file XML nguồn']
+     ['2020', '05/QTT-TNCN (TT92)', '52', '0', '2656838371', '6240000000', '0', '0', '6240000000', '0', '0', '0', '0', 'TNCN 1132026038630']
+     ['2021', '05/QTT-TNCN (TT80)', '15', '0', '838410384', '2068000000', '0', '0', '2068000000', '0', '0', '0', '0', 'TNCN 1132022013262']
+     ['2022', '05/QTT-TNCN (TT80)', '9', '0', '892360769', '0', '0', '0', '892360769', '0', '0', '0', '0', 'TNCN 1132023018567']
+==  Tong_hop_NLD_QTT_TNCN.xlsx [2. Danh sach NLĐ (05-1BK)] 110
+     ['BẢNG KÊ CHI TIẾT T', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Đơn vị: CÔNG TY TN', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Năm', 'STT', 'Họ và tên', 'MST cá nhân', 'CCCD / CMND', 'Hợp đồng LĐ', 'Ủy quyền QTT', 'Tổng TNCT (VNĐ)', 'TNCT thuộc diện KT', 'Giảm trừ bản thân', 'Giảm trừ NPT', 'Giảm trừ BHBB', 'Giảm trừ từ thiện', 'Tổng giảm trừ', 'Thu nhập tính thuế', 'Thuế TNCN đã khấu ']
+     ['2020', '1', 'Đinh Xuân Hùng', '8288657056', 'None', 'Không', 'Không', '63338460', '0', '120000000', '0', '0', '0', '120000000', '0', '0']
+     ['2020', '2', 'Trương Thị Lan', '8746798913', 'None', 'Không', 'Không', '65176922', '0', '120000000', '0', '0', '0', '120000000', '0', '0']
+     ['2020', '3', 'Nguyễn Thị Uyên', '8746798906', 'None', 'Không', 'Không', '63446152', '0', '120000000', '0', '0', '0', '120000000', '0', '0']
+==  Tong_hop_NLD_QTT_TNCN.xlsx [3. Ho so Dinh danh NLĐ] 73
+     ['DANH SÁCH ĐỊNH DAN', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Theo dõi lịch sử t', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Họ và tên', 'Mã số thuế cá nhân', 'Số CCCD / CMND', 'Số năm làm việc', 'Các năm phát sinh ', 'Tổng TNCT tích lũy', 'TNCT bình quân / n', 'Tổng giảm trừ BHBB', 'Tổng thuế TNCN đã ', 'Đánh giá rủi ro & ']
+     ['Đinh Xuân Hùng', '8288657056', 'None', '5', '2020, 2021, 2022, ', '625811922', '125162384.4', '0', '0', 'Lao động thường tr']
+     ['Phạm Văn Phu', '8101525382', 'None', '5', '2020, 2021, 2022, ', '532488075', '106497615', '0', '0', 'Lao động thường tr']
+     ['CAO THỊ ĐẠI', '8031823054', 'None', '4', '2021, 2022, 2023, ', '498739231', '124684807.75', '0', '0', 'Lao động thường tr']
+==  Tong_hop_NLD_QTT_TNCN.xlsx [4. Doi chieu Quy vs Nam (TC22)] 9
+     ['ĐỐI CHIẾU TỜ KHAI ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Kiểm tra tính thốn', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Năm', 'Số NLĐ trên QTT', 'Số NLĐ kê khai các', 'Tổng TNCT trên QTT', 'Tổng TNCT 4 Quý cộ', 'Chênh lệch TNCT (Q', 'Thuế khấu trừ trên', 'Thuế khấu trừ 4 Qu', 'Chênh lệch thuế kh', 'Đánh giá khớp đúng', 'Chi tiết kê khai t']
+     ['2020', '52', '0', '2656838371', '0', '2656838371', '0', '0', '0', 'Lệch TNCT 2,656,83', 'Q4: 0 đ (0 LĐ)']
+     ['2021', '15', '10', '838410384', '723931905', '114478479', '0', '0', '0', 'Lệch TNCT 114,478,', 'Q1: 176,763,828 đ ']
+     ['2022', '9', '297000000', '892360769', '0', '892360769', '0', '0', '0', 'Lệch TNCT 892,360,', 'Q1: 0 đ (195396923']
+==  Tong_hop_NLD_QTT_TNCN.xlsx [5. Nguoi phu thuoc (05-3BK)] 14
+     ['BẢNG KÊ THÔNG TIN ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Theo dõi danh sách', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Năm', 'STT', 'Họ tên người nộp t', 'MST người nộp thuế', 'Họ tên người phụ t', 'Ngày sinh NPT', 'MST NPT', 'CCCD/CMND NPT', 'Quan hệ với NNT', 'Từ tháng', 'Đến tháng']
+     ['2021', '1', 'Đinh Xuân Hùng', '8288657056', 'Đinh Xuân Anh Vũ', '2015-04-17', 'None', '75/2015', 'None', '05/2021', '12/2021']
+     ['2021', '2', 'Đinh Xuân Hùng', '8288657056', 'Nguyễn Thị\nHải', '1959-01-02', 'None', '180338607', 'None', '05/2021', '12/2021']
+     ['2021', '3', 'Lê Thị Mai', '8031823110', 'Phùng Thị Cầu', '1928-01-01', 'None', '130659005', 'None', '11/2021', '12/2021']
+--  2021_TK 152.xlsx
+--  2021_TK 154.xlsx
+--  2021_TK 155.xlsx
+--  2021_TK 156.xlsx
+==  2020_Sổ chi tiết kho hàng hoá.xlsx [Báo cáo] 138
+     ['SỔ CHI TIẾT VẬT TƯ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Kho: Hàng hóa; Năm', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['None', 'None', 'Tên kho', 'Tên hàng', 'Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'ĐVT', 'Đơn giá', 'Nhập', 'None', 'Xuất', 'None', 'Tồn', 'None']
+     ['None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'Số lượng', 'Giá trị', 'Số lượng', 'Giá trị', 'Số lượng', 'Giá trị']
+     ['Mã kho : HH (9 )', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', '561857', '269982980', '260987', '106380320', '300870', '163602660']
+     ['None', 'Mã hàng : GOCXOP10', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', '128932', '56132000', '6932', '3491852', '122000', '52640148']
+     ['None', 'None', 'Hàng hóa', 'Góc xốp 100x1F5 (2', '2020-07-15 00:00:0', '2020-07-15 00:00:0', 'NK 005', 'Mua hàng của CÔNG ', 'Cái', '650', '5032', '3270800', '0', '0', '5032', '3270800']
+     ['None', 'None', 'Hàng hóa', 'Góc xốp 100x1F5 (2', '2020-07-31 00:00:0', '2020-07-31 00:00:0', 'XK000000076', 'Xuất kho bán hàng ', 'Cái', '650', '0', '0', '2292', '1489800', '2740', '1781000']
+==  2020_Sổ chi tiết kho NVL.xlsx [Báo cáo] 7104
+     ['SỔ CHI TIẾT VẬT TƯ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Kho: Nguyên vật li', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['None', 'None', 'Tên kho', 'Tên hàng', 'Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'ĐVT', 'Đơn giá', 'Nhập', 'None', 'Xuất', 'None', 'Tồn', 'None']
+     ['None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'Số lượng', 'Giá trị', 'Số lượng', 'Giá trị', 'Số lượng', 'Giá trị']
+     ['Mã kho : NVL (19 )', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', '9452.026', '6811614150', '9194.860418', '6607963772', '257.165582', '203650378']
+     ['None', 'Mã hàng : Cuộn PE ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', '3123.8', '86003900', '3096.9', '85278375', '26.9', '725525']
+     ['None', 'None', 'Nguyên vật liệu', 'Cuộn PE', '2020-03-24 00:00:0', '2020-03-24 00:00:0', 'NK00041', 'Mua hàng theo hóa ', 'kg', '29000', '305', '8845000', '0', '0', '305', '8845000']
+     ['None', 'None', 'Nguyên vật liệu', 'Cuộn PE', '2020-03-24 00:00:0', '2020-03-24 00:00:0', 'NK00041', 'Mua hàng theo hóa ', 'kg', '34000', '209', '7106000', '0', '0', '514', '15951000']
+==  2020_Sổ chi tiết kho thành phẩm.xlsx [Báo cáo] 16928
+     ['SỔ CHI TIẾT VẬT TƯ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Kho: Thành phẩm; N', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['None', 'None', 'Tên kho', 'Tên hàng', 'Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'ĐVT', 'Đơn giá', 'Nhập', 'None', 'Xuất', 'None', 'Tồn', 'None']
+     ['None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'Số lượng', 'Giá trị', 'Số lượng', 'Giá trị', 'Số lượng', 'Giá trị']
+     ['Mã kho : TP (3435 ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', '4408501.233', '9207376321', '4395623.233', '9183977393', '12878', '23398928']
+     ['None', 'Mã hàng : 100(40)*', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', '200468', '91931964', '200468', '91931964', '0', '0']
+     ['None', 'None', 'Thành phẩm', 'Mút xốp 100(40)*10', '2020-07-14 00:00:0', '2020-07-14 00:00:0', 'NK067', 'Nhập kho thành phẩ', 'Tấm', '458.587', '3240', '1485822', '0', '0', '3240', '1485822']
+     ['None', 'None', 'Thành phẩm', 'Mút xốp 100(40)*10', '2020-07-15 00:00:0', '2020-07-15 00:00:0', 'XK000000067', 'Xuất kho bán hàng ', 'Tấm', '458.587', '0', '0', '2160', '990548', '1080', '495274']
+==  2020_Sổ tổng hợp tồn kho.xlsx [Báo cáo] 3471
+     ['TỔNG HỢP TỒN KHO', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Năm 2020', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['None', 'Mã hàng', 'Tên hàng', 'ĐVT', 'Đầu kỳ', 'None', 'Nhập kho', 'None', 'Xuất kho', 'None', 'Cuối kỳ', 'None']
+     ['None', 'None', 'None', 'None', 'Số lượng', 'Giá trị', 'Số lượng', 'Giá trị', 'Số lượng', 'Giá trị', 'Số lượng', 'Giá trị']
+     ['Tên kho : Hàng hóa', 'None', 'None', 'None', '0', '0', '561857', '269982980', '260987', '106380320', '300870', '163602660']
+     ['None', 'GOCXOP100X1F-20', 'Góc xốp 100x1F5 (2', 'Cái', '0', '0', '128932', '56132000', '6932', '3491852', '122000', '52640148']
+     ['None', 'GX 120*20 (24)', 'Mốp góc 120 x 120 ', 'Cái', '0', '0', '7543', '8146440', '1360', '1468800', '6183', '6677640']
+     ['None', 'GX100*20', 'MỐP GÓC 100x100x10', 'Cái', '0', '0', '11000', '8096000', '10476', '7726502', '524', '369498']
+--  2023_TK 154.xlsx
+--  2023_TK 156.xlsx
+--  2024_TK 152.xlsx
+--  2024_TK 154.xlsx
+--  2024_TK 155.xlsx
+--  2024_TK 156.xlsx
+==  2022_TK 152.xlsx [Page 1] 14
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Số 516, đường Đinh', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 152; Nă', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'None', 'None', 'Phát sinh Có', 'None', 'None', 'Dư Nợ', 'Dư Có', 'None']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '152', 'None', '0', 'None', 'None', '0', 'None', 'None', '866019123', '0', 'None']
+     ['31/12/2022', '31/12/2022', 'XK01051', 'Xuất kho sản xuất', 'None', '152', '154', '0', 'None', 'None', '982831', 'None', 'None', '865036292', '0', 'None']
+     ['', '', 'None', 'Cộng', 'None', '152', 'None', '0', 'None', 'None', '982831', 'None', 'None', '0', '0', 'None']
+==  2022_TK 154.xlsx [Page 1] 175
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Số 516, đường Đinh', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 154; Nă', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'None', 'None', 'Phát sinh Có', 'None', 'None', 'Dư Nợ', 'Dư Có', 'None']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '154', 'None', '0', 'None', 'None', '0', 'None', 'None', '76447112', '0', 'None']
+     ['24/01/2022', '24/01/2022', 'MH00034', 'Mua hàng của CÔNG ', 'None', '154', '331', '431246100', 'None', 'None', '0', 'None', 'None', '507693212', '0', 'None']
+     ['28/01/2022', '28/01/2022', 'MH00056', 'Mua hàng của CÔNG ', 'None', '154', '331', '448375000', 'None', 'None', '0', 'None', 'None', '956068212', '0', 'None']
+==  2022_TK 155.xlsx [Page 1] 15
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Số 516, đường Đinh', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 155; Nă', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'None', 'None', 'Phát sinh Có', 'None', 'None', 'Dư Nợ', 'Dư Có', 'None']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '155', 'None', '0', 'None', 'None', '0', 'None', 'None', '52970433', '0', 'None']
+     ['31/12/2022', '31/12/2022', 'NVK00201', 'Hạch toán chi phí ', 'None', '155', '154', '13761383884', 'None', 'None', '0', 'None', 'None', '13814354317', '0', 'None']
+     ['31/12/2022', '31/12/2022', 'NVK00198', 'hạch toán giá vốn', 'None', '155', '632', '0', 'None', 'None', '13195084839', 'None', 'None', '619269478', '0', 'None']
+==  2022_TK 156.xlsx [Page 1] 185
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Số 516, đường Đinh', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 156; Nă', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'None', 'None', 'Phát sinh Có', 'None', 'None', 'Dư Nợ', 'Dư Có', 'None']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '156', 'None', '0', 'None', 'None', '0', 'None', 'None', '234388026', '0', 'None']
+     ['04/01/2022', '04/01/2022', 'NK00416', 'Mua hàng của CÔNG ', 'None', '156', '331', '9828000', 'None', 'None', '0', 'None', 'None', '244216026', '0', 'None']
+     ['04/01/2022', '04/01/2022', 'XK00605', 'Xuất kho bán hàng ', 'None', '156', '632', '0', 'None', 'None', '4368000', 'None', 'None', '239848026', '0', 'None']
+--  2021_So_tien_gui_ngan_hang.xlsx
+==  2021_TK 1121.xlsx [Page 1] 390
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['102/36, Tổ 14B, KP', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 1121; N', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'None', 'None', 'Phát sinh Có', 'None', 'None', 'Dư Nợ', 'Dư Có', 'None']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '1121', 'None', '0', 'None', 'None', '0', 'None', 'None', '75099704', '0', 'None']
+--  2020_SO_TIEN_GUI_NGAN_HANG.xlsx
+--  TH_So_tien_gui_ngan_hang 2022.xlsx
+--  TH_So_tien_gui_ngan_hang 2023.xlsx
+--  TH_So_tien_gui_ngan_hang 2024.xlsx
+==  2023_TK 1121.xlsx [Page 1] 533
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Số 516, đường Đinh', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 1121; N', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'None', 'Phát sinh Có', 'None', 'None', 'Dư Nợ', 'Dư Có', 'None']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '1121', 'None', '0', 'None', '0', 'None', 'None', '21266986', '0', 'None']
+==  2024_TK 1121.xlsx [Page 1] 665
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Số 516, đường Đinh', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 1121; N', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'Phát sinh Có', 'Dư Nợ', 'None', 'None', 'None', 'Dư Có', 'Số khế ước', 'Số HĐ tín dụng']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '1121', 'None', '0', '0', '24536720', 'None', 'None', 'None', '0', 'None', 'None']
+==  2022_TK 1121.xlsx [Page 1] 564
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Số 516, đường Đinh', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 1121; N', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'None', 'None', 'Phát sinh Có', 'None', 'None', 'Dư Nợ', 'Dư Có', 'None']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '1121', 'None', '0', 'None', 'None', '0', 'None', 'None', '311048285', '0', 'None']
+==  2025_TK 1121.xlsx [Page 1] 664
+     [' CÔNG TY TNHH PHÚC', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     [' Số 516, đường Đin', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 1121; N', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'Phát sinh Có', 'None', 'Dư Nợ', 'None', 'Dư Có', 'None', 'None', 'Số khế ước']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '1121', 'None', '0', '0', 'None', '698658871', 'None', '0', 'None', 'None', 'None']
+==  2025_So_tien_gui_ngan_hang.xlsx [Page 1] 645
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'Mẫu số: S05-DNN', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     [' Số 516, đường Đin', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['None', 'None', 'None', 'None', 'None', 'None', 'None', '(Ban hành theo Thô', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ TIỀN GỬI NGÂN H', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 1121; T', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'TK đối ứng', 'Thu', 'None', 'Chi', 'None', 'None', 'Tồn', 'None', 'None', 'Số khế ước', 'Số HĐ tín dụng']
+==  2021_So_nhat_ky_chung.xlsx [Page 1] 4781
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'Mẫu số: S03a-DNN', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     [' Số 516, đường Đin', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['None', 'None', 'None', 'None', 'None', '(Ban hành theo Thô', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ NHẬT KÝ CHUNG', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Năm 2021', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'None', 'Tài khoản', 'None', 'None', 'TK đối ứng', 'None', 'None', 'Phát sinh Nợ', 'Phát sinh Có']
+     ['01/01/2021', '01/01/2021', 'NVK00154', 'kết chuyển lãi đầu', 'None', 'None', '4212', 'None', 'None', '4211', 'None', 'None', '257828474', '0']
+     ['01/01/2021', '01/01/2021', 'NVK00154', 'kết chuyển lãi đầu', 'None', 'None', '4211', 'None', 'None', '4212', 'None', 'None', '0', '257828474']
+--  2021_TK 1111.xlsx
+--  2021_TK 131.xlsx
+--  2021_TK 331.xlsx
+--  2021_TK 3331.xlsx
+--  2021_TK 338.xlsx
+--  2021_TK 3411.xlsx
+--  2021_TK 511.xlsx
+--  2020_CHI_TIET_CONG_NO_PHAI_THU 2020.xlsx
+--  2020_CHI_TIET_CONG_NO_PHAI_TRA 2020.xlsx
+--  2020_SO_NHAT_KY_CHUNG 2020.xlsx
+--  TH_So_nhat_ky_chung 2022.xlsx
+--  TH_So_nhat_ky_chung 2023.xlsx
+--  TH_So_nhat_ky_chung 2024.xlsx
+--  2023_TK 1111.xlsx
+--  2023_TK 131.xlsx
+--  2023_TK 1331.xlsx
+--  2023_TK 331.xlsx
+--  2023_TK 3331.xlsx
+--  2023_TK 3339.xlsx
+--  2023_TK 3383.xlsx
+--  2023_TK 3388.xlsx
+--  2023_TK 3411.xlsx
+--  2024_TK 1111.xlsx
+--  2024_TK 131.xlsx
+--  2024_TK 1331.xlsx
+--  2024_TK 331.xlsx
+--  2024_TK 3331.xlsx
+--  2024_TK 3383.xlsx
+--  2024_TK 3411.xlsx
+==  2022_TK 1111.xlsx [Page 1] 232
+     ['CÔNG TY TNHH PHÚC ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Số 516, đường Đinh', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 1111; N', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'None', 'None', 'Phát sinh Có', 'None', 'None', 'Dư Nợ', 'Dư Có', 'None']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '1111', 'None', '0', 'None', 'None', '0', 'None', 'None', '50686723', '0', 'None']
+     ['02/01/2022', '02/01/2022', 'PT00129', 'Vay tiền giám đốc', 'None', '1111', '3411', '100000000', 'None', 'None', '0', 'None', 'None', '150686723', '0', 'None']
+     ['02/01/2022', '02/01/2022', 'NVK00214', 'Chi phí thuê văn p', 'None', '1111', '6422', '0', 'None', 'None', '7500000', 'None', 'None', '143186723', '0', 'None']
+--  2022_TK 131.xlsx
+--  2022_TK 1331.xlsx
+--  2022_TK 1388.xlsx
+--  2022_TK 331.xlsx
+--  2022_TK 3331.xlsx
+--  2022_TK 3334.xlsx
+--  2022_TK 3339.xlsx
+--  2022_TK 3383.xlsx
+--  2022_TK 3384.xlsx
+--  2022_TK 3385.xlsx
+--  2022_TK 3388.xlsx
+--  2022_TK 3411.xlsx
+--  2022_TK 4211.xlsx
+--  2022_TK 5111.xlsx
+--  2022_TK 5112.xlsx
+--  2022_TK 5118.xlsx
+--  2022_TK 515.xlsx
+--  2022_TK 821.xlsx
+--  2022_TK 911.xlsx
+==  2025_TK 1111.xlsx [Page 1] 611
+     [' CÔNG TY TNHH PHÚC', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     [' Số 516, đường Đin', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 1111; N', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'Phát sinh Có', 'None', 'Dư Nợ', 'None', 'Dư Có', 'None', 'None', 'Số khế ước']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '1111', 'None', '0', '0', 'None', '947558183', 'None', '0', 'None', 'None', 'None']
+     ['02/01/2025', '02/01/2025', 'NVK00148', 'Chi phí thuê 02 xe', 'None', '1111', '6422', '0', '16000000', 'None', '931558183', 'None', '0', 'None', 'None', 'None']
+     ['02/01/2025', '02/01/2025', 'NVK00169', 'Chi phí thuê nhà l', 'None', '1111', '6422', '0', '8000000', 'None', '923558183', 'None', '0', 'None', 'None', 'None']
+==  2025_Chi_tiet_cong_no_phai_thu.xlsx [Page 1] 1252
+     [' CÔNG TY TNHH PHÚC', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     [' Số 516, đường Đin', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['CHI TIẾT CÔNG NỢ P', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 131; Nă', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'TK công nợ', 'TK đối ứng', 'Phát sinh', 'None', 'None', 'None', 'None', 'None', 'Số dư', 'None', 'None']
+     ['None', 'None', 'None', 'None', 'None', 'None', 'None', 'Nợ', 'None', 'None', 'Có', 'None', 'None', 'Nợ', 'Có', 'None']
+     ['Tên khách hàng: CÔ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['', '', 'None', 'Số dư đầu kỳ', 'None', '131', 'None', '0', 'None', 'None', '0', 'None', 'None', '1481319268', '0', 'None']
+==  2025_TK 1331.xlsx [Page 1] 440
+     [' CÔNG TY TNHH PHÚC', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     [' Số 516, đường Đin', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ CHI TIẾT CÁC TÀ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 1331; N', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'Tài khoản', 'TK đối ứng', 'Phát sinh Nợ', 'Phát sinh Có', 'None', 'Dư Nợ', 'None', 'Dư Có', 'None', 'None', 'Số khế ước']
+     ['03/01/2025', '03/01/2025', 'NK00472', 'Mua hàng của CÔNG ', 'None', '1331', '331', '642307', '0', 'None', '642307', 'None', '0', 'None', 'None', 'None']
+     ['03/01/2025', '03/01/2025', 'PC00198', 'Mua hàng của CÔNG ', 'None', '1331', '331', '251328', '0', 'None', '893635', 'None', '0', 'None', 'None', 'None']
+     ['11/01/2025', '11/01/2025', 'PC00230', 'Mua hàng của CÔNG ', 'None', '1331', '331', '1138992', '0', 'None', '2032627', 'None', '0', 'None', 'None', 'None']
+==  2025_Chi_tiet_cong_no_phai_tra.xlsx [Page 1] 314
+     [' CÔNG TY TNHH PHÚC', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     [' Số 516, đường Đin', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['CHI TIẾT CÔNG NỢ P', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Tài khoản: 331; Nă', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'TK công nợ', 'TK đối ứng', 'Phát sinh', 'None', 'None', 'Số dư', 'None', 'None', 'None', 'None', 'Số khế ước']
+     ['None', 'None', 'None', 'None', 'None', 'None', 'None', 'Nợ', 'Có', 'None', 'Nợ', 'None', 'Có', 'None', 'None', 'None']
+     ['Tên nhà cung cấp: ', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['27/10/2025', '27/10/2025', 'MDV00050', 'Mua dịch vụ của Cô', 'None', '331', '6422', '0', '7280000', 'None', '0', 'None', '7280000', 'None', 'None', 'None']
+==  2025_So_nhat_ky_chung.xlsx [Page 1] 5069
+     [' CÔNG TY TNHH PHÚC', 'None', 'None', 'None', 'None', 'Mẫu số: S03a-DNN', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     [' Số 516, đường Đin', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['None', 'None', 'None', 'None', 'None', '(Ban hành theo Thô', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['SỔ NHẬT KÝ CHUNG', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Năm 2025', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+     ['Ngày hạch toán', 'Ngày chứng từ', 'Số chứng từ', 'Diễn giải', 'None', 'None', 'Tài khoản', 'None', 'None', 'TK đối ứng', 'None', 'None', 'Phát sinh Nợ', 'Phát sinh Có']
+     ['01/01/2025', '01/01/2025', 'NVK00145', 'Kết chuyển lãi lỗ ', 'None', 'None', '4211', 'None', 'None', '4212', 'None', 'None', '127755292', '0']
+     ['01/01/2025', '01/01/2025', 'NVK00145', 'Kết chuyển lãi lỗ ', 'None', 'None', '4212', 'None', 'None', '4211', 'None', 'None', '0', '127755292']
+Traceback (most recent call last):
+  File "D:\SECOND BRAIN\javis-os\brains\Phân tích hồ sơ thuế\.work\tt3603698904\insp.py", line 22, in <module>
+    a=[r for r in X if str(r['meta']['maTKhai'])==code]
+                           ~~~~~~~~~^^^^^^^^^^^
+KeyError: 'maTKhai'

@@ -15,3 +15,7 @@ updated: 2026-11-23
 
 ## Lịch sử
 - [2026-11-23] Bị thay thế bởi [[chot-phuong-an-xu-ly-va-luu-tru-ho-so-moi-ngay-23-11-2026]] (user đổi thông tin).
+
+
+## Lịch sử
+- [2026-11-27] Bị thay thế bởi [[phuong-phap-boc-tach-so-cv-ghi-tay-va-ket-qua-nap-f0-dot-27-]] (user đổi thông tin).

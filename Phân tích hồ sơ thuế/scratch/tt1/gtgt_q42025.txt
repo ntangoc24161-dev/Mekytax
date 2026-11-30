@@ -1,0 +1,9 @@
+## 3603403068000-01_GTGT_TT80-Q42025-L01.xml
+  maDVu = HTKK
+  tenDVu = Traceback (most recent call last):
+  File "D:\SECOND BRAIN\javis-os\brains\Phân tích h\u1ed3 s\u01a1 thu\u1ebf\scratch\tt1\xmlleaf.py", line 13, in <module>
+    print(' ',k,'=',v[:90])
+  File "C:\Users\NGOC\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u1ed6' in position 1: character maps to <undefined>

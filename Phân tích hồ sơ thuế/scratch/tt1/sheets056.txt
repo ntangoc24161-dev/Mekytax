@@ -1,0 +1,69 @@
+## 05_Tham_so
+05. THAM SỐ, NGƯỠNG VÀ BẢNG THUẾ SUẤT THEO KỲ
+Giá trị mặc định là đề xuất; ô vàng chỉnh được. Cột G ghi rõ
+Mã | Tham số | Đơn vị | Giá trị | Dùng cho quy tắc | Căn cứ / nguồn gốc | Tình trạng xác minh
+P01 | Sai số thuế GTGT cho phép khi so sánh theo kỳ | đồng | 100 | GT03, GT05, GT06 | Dữ liệu mẫu 02: chênh làm tròn từng HĐ cộng dồn thường < 10  | Đề xuất
+P02 | Sai số doanh thu/giá trị cho phép khi so sánh | đồng | 1000 | GT01, GT02, GT04, TN01, TN02 | Dữ liệu mẫu 02: chênh DT khớp = 0 | Đề xuất
+P03 | Mức trọng yếu – trung bình | đồng | 10000000 | BM06 | Tạm lấy theo đề xuất của skill AI của cán bộ (K8); không có  | Tạm – theo skill AI (K8)
+P04 | Mức trọng yếu – cao | đồng | 100000000 | BM06 | Tạm lấy theo đề xuất của skill AI của cán bộ (K8); không có  | Tạm – theo skill AI (K8)
+P05 | HTK + CP XDCB dở dang / Doanh thu | tỷ lệ | 0.3 | TN05 (TC3) | File 04 – TC3 | Theo file 04
+P06 | Người mua trả tiền trước / Doanh thu | tỷ lệ | 0.05 | TN06 (TC2) | File 04 – TC2 | Theo file 04
+P07 | Lệch chi phí lương BCTC so với TNCT trên QTT TNCN | tỷ lệ | 0.2 | LD02 (TC23) | File 04 – TC23 | Theo file 04
+P08 | Lãi vay / EBITDA – mức khống chế | tỷ lệ | 0.3 | TN14 (TC17) | Nghị định 132/2020/NĐ-CP (file 04 – TC17) | Cần đối chiếu NĐ 132 và văn bản sửa đổi còn hiệu lực
+P09 | Thuế GTGT còn khấu trừ / (HTK + TSCĐ) | tỷ lệ | 0.1 | GT12 (TC10) | File 04 – TC10 | Theo file 04
+P10 | Ngưỡng thanh toán không dùng tiền mặt – trước ngày hiệu lực  | đồng | 20000000 | TT01, TT02, GT16 | Quy định trước 01/07/2025 (theo ghi chú file 04). ĐIỂM BIÊN  | Cán bộ chốt 15/10/2026: ≥ (K5)
+P11 | Ngưỡng thanh toán không dùng tiền mặt – từ ngày hiệu lực P12 | đồng | 5000000 | TT01, TT02, GT16 | Luật 48/2024/QH15 Đ.14 khoản 2 điểm b; NĐ 181/2025/NĐ-CP Điề | Cán bộ chốt 15/10/2026: ≥ (K5)
+P12 | Ngày hiệu lực ngưỡng mới | ngày | 2025-07-01 00:00:00 | TT01, TT02 | Như P11 | Theo P11 (K5); ngày hiệu lực chưa đọc văn bản gốc
+P13 | Tỷ trọng mua vào từ NCC rủi ro (F0/ĐKKD bất thường) cần lưu  | tỷ lệ | 0.05 | HD03 (TC26) | Mẫu 02: 1,14%; mẫu 04: 35,05% (7 NCC bất thường) | Đề xuất
+P14 | Tỷ trọng Top-5 NCC trên tổng mua vào | tỷ lệ | 0.5 | HD04 | Đề xuất mới | Đề xuất
+P15 | MAD Benford – ngưỡng không phù hợp | chỉ số | 0.015 | HD06 | Nigrini: 0,006 / 0,012 / 0,015 (chữ số đầu) | Phương pháp phổ biến, cần xác nhận khi áp dụng
+P16 | Số HĐ tối thiểu để chạy Benford | số HĐ | 300 | HD06 | Đề xuất | Đề xuất
+P17 | Biên lợi nhuận gộp thấp bất thường | tỷ lệ | 0.05 | TN03 (TC5, TC28) | File 04: biên 3,4%–7,7% | Đề xuất – chưa so ngành (K13)
+P18 | Giá vốn / DT thuần cao bất thường | tỷ lệ | 0.92 | TN04 (TC28) | File 04: giá vốn 92%–96% DT | Đề xuất – chưa so ngành (K13)
+P19 | Tỷ lệ khấu trừ TNCN nguồn 05-2 | tỷ lệ | 0.1 | LD03 | File 01 – Quy tắc 05-2 | Theo file 01
+P20 | Tỷ lệ 'gần khớp' (chênh/ giá trị so sánh) | tỷ lệ | 0.01 | BM03 | Mẫu 02 dùng nhãn 'Gần khớp' | Đề xuất
+P21 | Số dòng tối thiểu để coi nguồn là 'đủ' (không 'mỏng') | dòng | 12 | BM01 | File 01 – Tom_tat_kiem_tra | Đề xuất
+P22 | Số quý liên tiếp còn khấu trừ để cảnh báo | quý | 4 | GT15 | Đề xuất mới | Đề xuất
+BẢNG THUẾ SUẤT GTGT GIẢM THEO KỲ (dùng cho quy tắc GT10)
+STT | Từ ngày | Đến ngày | Thuế suất áp dụng cho nhóm được giảm | Văn bản | Ghi chú | Tình trạng xác minh | Nguồn đối chiếu (15/10/2026)
+1 | 2022-02-01 00:00:00 | 2022-12-31 00:00:00 | 0.08 | NQ 43/2022/QH15; NĐ 15/2022/NĐ-CP | Loại trừ: viễn thông, CNTT, tài chính, ngân hàng, chứng khoá | Đã đối chiếu 1 nguồn thứ cấp, chưa mở toàn văn | thuvienphapluat.vn – Tổng hợp 6 lần giảm thuế GTGT
+2 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 0.1 | Không giảm | Dữ liệu mẫu 02: Q1–Q2/2023 thuế/DT ≈ 10,0%. Bài tổng hợp xác | Khớp dữ liệu mẫu + 1 nguồn thứ cấp | thuvienphapluat.vn – Tổng hợp 6 lần giảm thuế GTGT
+3 | 2023-07-01 00:00:00 | 2023-12-31 00:00:00 | 0.08 | NQ 101/2023/QH15; NĐ 44/2023/NĐ-CP | Dữ liệu mẫu 02: Q3–Q4/2023 thuế/DT ≈ 8,0% | Khớp dữ liệu mẫu + 1 nguồn thứ cấp | thuvienphapluat.vn – Tổng hợp 6 lần giảm thuế GTGT
+4 | 2024-01-01 00:00:00 | 2024-06-30 00:00:00 | 0.08 | NQ 110/2023/QH15; NĐ 94/2023/NĐ-CP | Đã đối chiếu 1 nguồn thứ cấp, chưa mở toàn văn | thuvienphapluat.vn – Tổng hợp 6 lần giảm thuế GTGT
+5 | 2024-07-01 00:00:00 | 2024-12-31 00:00:00 | 0.08 | NQ 142/2024/QH15; NĐ 72/2024/NĐ-CP | Đã đối chiếu 1 nguồn thứ cấp, chưa mở toàn văn | thuvienphapluat.vn – Tổng hợp 6 lần giảm thuế GTGT
+6 | 2025-01-01 00:00:00 | 2025-06-30 00:00:00 | 0.08 | NQ 174/2024/QH15; NĐ 180/2024/NĐ-CP | Đã đối chiếu 1 nguồn thứ cấp, chưa mở toàn văn | thuvienphapluat.vn – Tổng hợp 6 lần giảm thuế GTGT
+7 | 2025-07-01 00:00:00 | 2026-12-31 00:00:00 | 0.08 | NQ 204/2025/QH15 | Loại trừ (NQ 204): viễn thông, tài chính, ngân hàng, chứng k | Đã đối chiếu 2 nguồn thứ cấp, chưa mở toàn văn | thuvienphapluat.vn – Tổng hợp 6 lần giảm thuế GTGT; hcc.nghe
+BẢNG THAM CHIẾU THEO NGÀNH (khung – chưa có dữ liệu, bổ sung
+Mã ngành (VSIC) | Tên ngành | Chỉ tiêu | Năm | P25 | P50 (trung vị) | P75 | Nguồn
+## 06_Anh_xa_chi_tieu
+06. ÁNH XẠ CHỈ TIÊU BCTC / TỜ KHAI → MÃ SỐ (TT200, TT133 và 
+Cột D tự chọn mã theo ô 'Chế độ kế toán áp dụng' ở 00_Huong_
+="Chế độ đang áp dụng: "&00_Huong_dan!$B$9
+Mã logic | Chỉ tiêu | Báo cáo (IN04.Bao_cao) | Mã đang dùng | Mã TT200 (B01/B02-DN) | Mã TT133 (B01/B02-DNN) | Mã TT99 (B01/B02-DN) | Quy tắc dùng | Nguồn / ghi chú | Tình trạng xác minh
+DT_BH | Doanh thu bán hàng và cung cấp dịch vụ | KQKD | =IF(00_Huong_dan!$B$9="TT133",F5,IF(00_Huong_dan!$B$9="TT99" | 01 | 01 | 01 | TN01, TN02 | TT200: file 04 – TC1. TT133: danh sách B02-DNN trên ketoanth | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+GIAM_TRU | Các khoản giảm trừ doanh thu | KQKD | =IF(00_Huong_dan!$B$9="TT133",F6,IF(00_Huong_dan!$B$9="TT99" | 02 | 02 | 02 | TN01 | Như trên | TT99 giữ mã 02 – ketoanleanh.edu.vn (bảng B02-DN  | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+DT_THUAN | Doanh thu thuần | KQKD | =IF(00_Huong_dan!$B$9="TT133",F7,IF(00_Huong_dan!$B$9="TT99" | 10 | 10 | 10 | TN03, TN04 | Như trên | TT99 giữ mã 10 – ketoanleanh.edu.vn (bảng B02-DN  | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+GIA_VON | Giá vốn hàng bán | KQKD | =IF(00_Huong_dan!$B$9="TT133",F8,IF(00_Huong_dan!$B$9="TT99" | 11 | 11 | 11 | TN04 | Như trên | TT99 giữ mã 11 – ketoanleanh.edu.vn (bảng B02-DN  | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+LN_GOP | Lợi nhuận gộp | KQKD | =IF(00_Huong_dan!$B$9="TT133",F9,IF(00_Huong_dan!$B$9="TT99" | 20 | 20 | 20 | TN03, TN04 | Như trên; file 04 – TC5 | TT99 giữ mã 20 – ketoanleanh.edu.v | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+CP_TC | Chi phí tài chính | KQKD | =IF(00_Huong_dan!$B$9="TT133",F10,IF(00_Huong_dan!$B$9="TT99 | 22 | 22 | 23 | TN14 | Như trên | TT99 ĐỔI: 22 là doanh thu tài chính, 23 là chi ph | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+LAI_VAY | Trong đó: chi phí lãi vay | KQKD | =IF(00_Huong_dan!$B$9="TT133",F11,IF(00_Huong_dan!$B$9="TT99 | 23 | 23 | 24 | TN14 | TT133: chỉ tiêu 23 'Chi phí lãi vay'. TT200: 23 'Trong đó: c | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+CP_QLDN | Chi phí quản lý (TT200: bán hàng 25 + QLDN 26; TT133: QLKD 2 | KQKD | =IF(00_Huong_dan!$B$9="TT133",F12,IF(00_Huong_dan!$B$9="TT99 | 26 | 24 | 26 | TN14, TN18 | TT133 gộp bán hàng và quản lý thành 24. Với TT200 cộng thêm  | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+LNTT | Tổng lợi nhuận kế toán trước thuế | KQKD | =IF(00_Huong_dan!$B$9="TT133",F13,IF(00_Huong_dan!$B$9="TT99 | 50 | 50 | 50 | TN19 | Như trên | TT99 giữ mã 50 – ketoanleanh.edu.vn (bảng B02-DN  | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+THUE_TNDN_HH | Chi phí thuế TNDN | KQKD | =IF(00_Huong_dan!$B$9="TT133",F14,IF(00_Huong_dan!$B$9="TT99 | 51 | 51 | 51 | TN19 | Như trên | TT99 giữ mã 51 – ketoanleanh.edu.vn (bảng B02-DN  | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+LNST | Lợi nhuận sau thuế TNDN | KQKD | =IF(00_Huong_dan!$B$9="TT133",F15,IF(00_Huong_dan!$B$9="TT99 | 60 | 60 | 60 | TN19 | Như trên | TT99 giữ mã 60 – ketoanleanh.edu.vn (bảng B02-DN  | TT133 đã đối chiếu 1 nguồn; TT99: đối chiếu thứ cấp, chưa mở
+DT_TNDN | Doanh thu trên tờ khai quyết toán TNDN | TNDN_TK | =IF(00_Huong_dan!$B$9="TT133",F16,IF(00_Huong_dan!$B$9="TT99 | 01 | 01 | 01 | TN02 | File 02 – Phần II: 'TNDN DT [01]/ct04'. Không phụ thuộc chế  | Theo file 02; TT99: đối chiếu thứ cấp, chưa mở Phụ lục IV (T
+TN_CHIU_THUE | Thu nhập chịu thuế | TNDN_TK | =IF(00_Huong_dan!$B$9="TT133",F17,IF(00_Huong_dan!$B$9="TT99 | C7 | C7 | C7 | TN19 | File 02 – Phần II: 'ctC7' | Tờ khai TNDN, không phụ thuộc ch | Theo file 02; TT99: đối chiếu thứ cấp, chưa mở Phụ lục IV (T
+THUE_TNDN | Thuế TNDN phải nộp | TNDN_TK | =IF(00_Huong_dan!$B$9="TT133",F18,IF(00_Huong_dan!$B$9="TT99 | C9 | C9 | C9 | TN19 | File 02 – Phần II: 'ctC9' | Tờ khai TNDN, không phụ thuộc ch | Theo file 02; TT99: đối chiếu thứ cấp, chưa mở Phụ lục IV (T
+HTK | Hàng tồn kho | CDKT | =IF(00_Huong_dan!$B$9="TT133",F19,IF(00_Huong_dan!$B$9="TT99 | 140 | 140 | 140 | TN05, GT12 | TT133 (MISA): 140 = 141 + 149 | TT99: 140 = 141 + 142 – keto | TT133 theo bài MISA, cần đối chiếu mẫu chính thức; TT99: đối
+HTK_DU_PHONG | Dự phòng giảm giá hàng tồn kho | CDKT | =IF(00_Huong_dan!$B$9="TT133",F20,IF(00_Huong_dan!$B$9="TT99 | 149 | 149 | 142 | TN12 | TT133 (MISA): 149 | TT99 ĐỔI 149 → 142 – ketoanthienung.net  | TT133 theo bài MISA, cần đối chiếu mẫu chính thức; TT99: đối
+HTK_GOP | Hàng tồn kho – số dùng đối chiếu với sổ kho (XNT) | CDKT | =IF(00_Huong_dan!$B$9="TT133",F21,IF(00_Huong_dan!$B$9="TT99 | 141 | 140 | 141 | KH04, TN05 | Theo playbook A6: BCTC đầy đủ dùng [141] = 152+155+156; DNN  | Theo playbook; cần đối chiếu mẫu chính thức; TT99: đối chiếu
+XDCB_DD | Chi phí XDCB dở dang | CDKT | =IF(00_Huong_dan!$B$9="TT133",F22,IF(00_Huong_dan!$B$9="TT99 | 242 | 213 | 252 | TN05, TN09 | TT200: file 04 – TC3, TC7. TT133 (MISA): 213 | TT99 ĐỔI 242  | TT133 theo bài MISA, cần đối chiếu mẫu chính thức; TT99: đối
+TSCD | Tài sản cố định | CDKT | =IF(00_Huong_dan!$B$9="TT133",F23,IF(00_Huong_dan!$B$9="TT99 | 220 | 210 | 220 | GT12 | TT133 (MISA): 210 = 211 + 212 + 213 theo bài; mã 220 là BĐS  | Chưa chắc – cần đối chiếu; TT99: đối chiếu thứ cấp, chưa mở 
+PHAI_THU_KH | Phải thu ngắn hạn của khách hàng | CDKT | =IF(00_Huong_dan!$B$9="TT133",F24,IF(00_Huong_dan!$B$9="TT99 | 131 | 131 | 131 | TT05 | TT133 (MISA): 131 | TT99 giữ mã 131 – ketoanthienung.net (bả | TT133 theo bài MISA, cần đối chiếu mẫu chính thức; TT99: đối
+THUE_GTGT_KT | Thuế GTGT được khấu trừ | CDKT | =IF(00_Huong_dan!$B$9="TT133",F25,IF(00_Huong_dan!$B$9="TT99 | 152 | 151 | 162 | GT11 | TT200: file 04 – TC9. TT133 (MISA): 151 | TT99 ĐỔI 152 → 162 | TT133 theo bài MISA, cần đối chiếu mẫu chính thức; TT99: đối
+PHAI_TRA_NB | Phải trả người bán ngắn hạn | CDKT | =IF(00_Huong_dan!$B$9="TT133",F26,IF(00_Huong_dan!$B$9="TT99 | 311 | 312 | 311 | TN17 | TT200: file 04 – TC20. TT133 (MISA): 312. Phần dài hạn TT133 | TT133 theo bài MISA, cần đối chiếu mẫu chính thức; TT99: đối
+NGUOI_MUA_TRA_TRUOC | Người mua trả tiền trước ngắn hạn | CDKT | =IF(00_Huong_dan!$B$9="TT133",F27,IF(00_Huong_dan!$B$9="TT99 | 312 | 313 | 312 | TN06 | TT200: file 04 – TC2. TT133 (MISA): 313; bài ghi khoản nhận  | TT133 theo bài MISA, cần đối chiếu mẫu chính thức; TT99: đối
+DT_CHUA_THUC_HIEN | Doanh thu chưa thực hiện ngắn hạn | CDKT | =IF(00_Huong_dan!$B$9="TT133",F28,IF(00_Huong_dan!$B$9="TT99 | 318 | KHONG_CO | CHUA_XAC_MINH | TN07 | TT200: file 04 – TC4. TT133 (MISA) không có mã riêng; lấy số | Không có mã riêng ở TT133 theo bài MISA; TT99: đối chiếu thứ
+CP_PHAI_TRA | Chi phí phải trả ngắn hạn | CDKT | =IF(00_Huong_dan!$B$9="TT133",F29,IF(00_Huong_dan!$B$9="TT99 | 315 | 316 | 316 | TN08 | TT200: file 04 – TC6. TT133 (MISA): 316 | TT99 ĐỔI 315 → 316 | TT133 theo bài MISA, cần đối chiếu mẫu chính thức; TT99: đối
+VON_CSH | Vốn đầu tư / vốn góp của chủ sở hữu | CDKT | =IF(00_Huong_dan!$B$9="TT133",F30,IF(00_Huong_dan!$B$9="TT99 | 411 | 411 | CHUA_XAC_MINH | TN15 | TT200: file 04 – TC21. TT133 (MISA): 411 | TT99: chưa có ngu | TT133 theo bài MISA, cần đối chiếu mẫu chính thức; TT99: đối
+Lưu ý: (1) Mã TT200 lấy theo cách file 04 dùng; (2) mã TT133

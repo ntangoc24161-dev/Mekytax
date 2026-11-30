@@ -21,3 +21,8 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Cơ Chế Staging Table Trong Cập Nhật Dữ Liệu Sổ Sách Nghiệp Vụ]]
+
+## [2026-11-27] ingest | tự học từ chat
+
+Đã tạo:
+- [[Kỹ Thuật Xử Lý Số Hiệu Văn Bản Ghi Tay Trong Số Hóa Hồ Sơ]]

@@ -3,7 +3,9 @@ type: business
 provenance: assistant
 origin: javis-learned
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-27
+superseded_by: don-dep-ho-so-moi-bo-qua-5645-9955-ngay-27-11-2026
+source: chat 2026-11-27 (cc88fb2d)
 ---
 Tính đến ngày 23/11/2026 sau khi hoàn tất nạp dữ liệu đợt HO SO MOI:
 - Sheet F0: 17.167 dòng (STT cuối 17.160, tăng +92 dòng so với mốc 09/11/2026).
