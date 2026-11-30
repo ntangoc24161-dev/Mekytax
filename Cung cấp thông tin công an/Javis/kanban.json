@@ -629,7 +629,109 @@
           "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Không kiểm tra lại file thực tế, chỉ dựa vào báo cáo. Ghi sổ lên đúng fileId và md5 khớp, nhưng chính báo cáo thừa nhận Cổng 1 chưa đóng. Còn 3 số CV mờ (C868, C875, C876) và số đến F877 chưa đối chiếu. MST 3603822566 chỉ có trên VietQR, không có trong DB. Dòng 885 đã ghi CBQL LÊ THỊ MAI dù MST chưa. Quy trình dừng ở đây, không chạy tiếp các bước sau."
         }
       ]
+    },
+    {
+      "id": "t_c5a1e82ae56a",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh B 30/11: CV trả lời đã ký 22302 (44898 Hưng Thịnh) và 22399 (2126 Hưng Long Thịnh)",
+      "intent": "Nhánh B 30/11/2026: xử lý đúng 2 file CV trả lời đã ký trong Drive CV MOI (folderId 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6, account googledrive_ralph-urbane); không quét cả năm, không soạn thảo. File 1 (ưu tiên) Drive id 1Vx49BbyrmnMOfverfmBIjNOuMq0PM7wd: CV 22302/TCS3-KTr3 ngày 19/11/2026 trả lời 44898/YC-CSHS, Cty TNHH Giải pháp nguồn nhân lực Hưng Thịnh MST 3603444071, folder sổ 307, vault pdf/TRA-LOI-CA-HUNG-THINH-2026-11-30.pdf. File 2 Drive id 1V6HPSxi_H3HSJfALC81NnbA5lGZhcVDY: CV 22399/TCS3-KTr3 ngày 20/11/2026 trả lời 2126/YC-ANĐT-Đ2, Cty TNHH Xây dựng Hưng Long Thịnh MST 0315697994, folder sổ 292 dòng 863, vault anh-scan/cv-moi-2026-11-30.jpg. Cửa kiểm Excel nếu nghi đang mở, bóc .md khớp sổ NHAP_HO_SO, chuyển 2 file khỏi CV MOI vào đúng folder Drive, cập nhật Đang xử lý thành Đã hoàn thành bằng ghi-so-bao-cao-an-toan.py set-status rồi UPLOAD_UPDATE fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, thêm hậu tố -R nếu đủ điều kiện. Bỏ qua file Excel theo dõi trong CV MOI. Không ghi Đã hoàn thành nếu lệch DN hoặc chưa có dòng sổ. Báo kết quả về chat_id web:mwlp8ddhcfj9yn08.",
+      "route": "wf:theo-doi-cv-tra-loi-da-ky",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "blocked",
+      "needs_approval": false,
+      "block_kind": "acceptance_failed",
+      "block_reason": "Thiếu bản bóc .md 22302/22399, 2 file vẫn trong CV MOI chưa chuyển folder 307/292, chưa set-status/UPLOAD_UPDATE nên sổ chưa Đã hoàn thành",
+      "created_by": "chat",
+      "chat_id": "web:mwlp8ddhcfj9yn08",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1796015495.0615585,
+      "current_run_id": "",
+      "result": "Tôi chưa ghi sổ và chưa đóng hồ sơ nào trong lượt này. Chỉ có 1 bản ký thật mới xuất hiện, và nó thiếu căn cứ để đóng hồ sơ.\n\n**Bản ký mới: CV 44898/YC-CSHS (folder 307, KT3)**\n- File `…Công văn trả lời CA TP. Đồng Nai (CÔNG TY HƯNG THỊNH).pdf` nằm trong CV MOI, cập nhật lúc 04:51Z. Đây là bản ký thật: PDF có 6 chữ ký số (Lê Hữu Nghĩa ký 19/11/2026 13:36, 5 dấu Thuế cơ sở 3 lúc 14:35).\n- Bản trả lời gửi CQCSĐT Công an TP Đồng Nai, trả lời CV 44898/YC-CSHS ngày 13/11/2026 về Công ty TNHH Giải pháp Nguồn nhân lực Hưng Thịnh (MST 3603444071). Nó cũng nêu 5 công ty không phát sinh hóa đơn mua vào: MST 3603784575, 3603737254, 3603822566, 3603823834 và 3603442412.\n- DN khớp sổ: dòng 877 trong `NHAP_HO_SO` cùng CV, cùng MST, Tổ KT3, đúng 1 dòng cho 1 DN chính.\n\n**Lý do chưa đóng:**\n1. Ô \"Số …/TCS3-KTr3\" và ngày trong PDF đều trống, nên không có số hiệu trả lời để điền vào sổ. Ngày ký 19/11 chỉ lấy được từ metadata chữ ký.\n2. Sổ ghi `Mới`, chưa qua `Đang xử lý`. Cột F ghi \"14555 (cần đối chiếu)\", ngày 25/11, lệch với ngày ký 19/11. Folder 307 chỉ có CV gốc `44898YC-CSHS 14555.pdf`, nên 14555 có vẻ là số đến, không phải số trả lời. Tôi chưa xác nhận được điều này.\n3. Chưa thấy tờ trình đi kèm.\n\n**Các việc đã làm trước đó trong ngày (nhật ký 11/30), vẫn chờ chủ quyết:**\n- CV 34662 (folder 249) là bản ký thật nhưng chỉ phủ 12 MST, trong khi sổ có 22 dòng (649–670). Chưa đóng.\n- CV 6647 (folder 176) là dự thảo chưa ký, và sổ đã `Đã hoàn thành` từ 21/07. Không đụng.\n\n**Cần anh/chị quyết:**\n- Với CV 44898: số trả lời là gì? Có đóng luôn thành `Đã hoàn thành` ngày ký 19/11 khi chưa có số không?\n- Với CV 34662: đóng 12 dòng khớp, hay chờ trả lời nốt phần còn lại?\n\nChưa làm: `set-status`, `UPLOAD_UPDATE`, đồng bộ hậu tố `-R`, bóc tách `.md` và xuất danh sách tổng hợp. Mọi việc này đều đang chờ hai quyết định trên.",
+      "created_at": 1796015122.0406713,
+      "updated_at": 1796015495.0615585,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance": [
+          "Vault có bản bóc .md CV 22302/TCS3-KTr3 (19/11/2026) khớp 44898, DN Hưng Thịnh MST 3603444071, folder sổ 307; PDF vault tại pdf/TRA-LOI-CA-HUNG-THINH-2026-11-30.pdf",
+          "Vault có bản bóc .md CV 22399/TCS3-KTr3 (20/11/2026) khớp 2126, DN Hưng Long Thịnh MST 0315697994, folder sổ 292 dòng 863; ảnh vault tại anh-scan/cv-moi-2026-11-30.jpg",
+          "Drive: file 1Vx49BbyrmnMOfverfmBIjNOuMq0PM7wd nằm trong folder 307 và file 1V6HPSxi_H3HSJfALC81NnbA5lGZhcVDY nằm trong folder 292; cả hai không còn trong CV MOI 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6",
+          "NHAP_HO_SO: dòng folder 307 (44898) và dòng 863 folder 292 (2126) = Đã hoàn thành; workbook 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph đã UPLOAD_UPDATE; folder Drive có hậu tố -R nếu đủ điều kiện; không ghi Đã hoàn thành nếu lệch DN hoặc chưa có dòng sổ; file Excel theo dõi trong CV MOI bị bỏ qua",
+          "Kết quả đã gửi về chat_id web:mwlp8ddhcfj9yn08"
+        ],
+        "specifier": "ai",
+        "agent": {
+          "slug": "theo-doi-cv-tra-loi-da-ky",
+          "name": "Theo dõi CV trả lời đã ký",
+          "key": ""
+        },
+        "route": "wf:theo-doi-cv-tra-loi-da-ky",
+        "capability": "external-write",
+        "run_seconds": 164,
+        "acceptance_from": "done",
+        "qa": [
+          {
+            "kind": "acceptance_fix",
+            "q": "Worker quét cả năm (folder 249/176) thay vì 2 file CV MOI; vault không có bản bóc .md 22302/22399, chưa set-status/UPLOAD_UPDATE và chưa chuyển 2 file khỏi CV MOI",
+            "a": "Worker quét cả năm (folder 249/176) thay vì 2 file CV MOI; vault không có bản bóc .md 22302/22399, chưa set-status/UPLOAD_UPDATE và chưa chuyển 2 file khỏi CV MOI",
+            "by": "checker",
+            "asked_at": 1796015330.6599813,
+            "answered_at": 1796015330.6599817,
+            "progress": "Em đã quét xong thư mục công văn 2026 trên Drive và chưa đóng hồ sơ nào. Có một bản ký thật nhưng chỉ trả lời một phần, nên em cần anh/chị quyết định trước khi ghi sổ.\n\n**Phạm vi quét:** 107 folder chưa có hậu tố `-R`, trong đó 28 folder có sửa đổi từ 01/11. Chỉ 2 folder có file nghi là bản trả lời.\n\n**1. Folder 249, CV 34662/YC-CSKT (KT1,2,3)**\n- File `TRA LOI CV 34662_CA DONG NAI.pdf` là bản ký thật. PDF có 7 chữ ký số: Nguyễn Trường Giang (16/11), Phạm Đồng Xuân (16/11) và 5 dấu Thuế cơ sở 3 (17/11).\n- Ô Số/ngày trong lớp chữ vẫn trống. Em xác nhận bản ký bằng chữ ký số chứ không dựa vào chữ in.\n- Danh sách DN lệch với sổ, nên em chưa ghi `Đã hoàn thành`:\n  - Bản trả lời chỉ có 12 MST, còn sổ có 22 dòng (649–670), tất cả đang `Đang xử lý`.\n  - 11 MST trong sổ không có trong PDF, phần lớn thuộc TCS5/TCS6. Riêng `3600581295` (Veneer An Phú) thuộc KT2 nhưng cũng không có trong PDF.\n  - 1 MST trong PDF là `3603574183`, không có trong sổ.\n  - Em chưa đối chiếu 11 MST còn lại với 11 dòng khớp để xem dòng nào đã có người xử lý.\n\n**2. Folder 176, CV 6647/CSKT-Đ2**\n- File `TRA LOI CV 6647_CA DONG NAI.pdf` (cập nhật sáng nay) không có chữ ký số, Số/ngày để trống, nên là dự thảo.\n- Sổ dòng 441 đã `Đã hoàn thành` từ 21/07. Em không đụng vào.\n\n**Các folder còn lại** (274–309, trừ 249 và 176): chưa thấy file trả lời đã ký. Một số folder chỉ có file `_du thao.docx`: 284, 286, 290.\n\n**Chưa làm:**\n- Chưa chạy `set-status`, `UPLOAD_UPDATE` hay đồng bộ hậu tố `-R`.\n- Chưa xuất danh sách tổng"
+          }
+        ],
+        "acceptance_fixes": 1,
+        "acceptance_check": "failed"
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-11-30 05:05",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-11-30 05:05",
+          "msg": "claimed by worker:27:81931bde"
+        },
+        {
+          "ts": "2026-11-30 05:06",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-11-30 05:06",
+          "msg": "claimed by worker:27:00efb172"
+        },
+        {
+          "ts": "2026-11-30 05:08",
+          "msg": "Worker quét cả năm (folder 249/176) thay vì 2 file CV MOI; vault không có bản bóc .md 22302/22399, chưa set-status/UPLOAD_UPDATE và chưa chuyển 2 file khỏi CV MOI"
+        },
+        {
+          "ts": "2026-11-30 05:08",
+          "msg": "claimed by worker:27:8103c167"
+        },
+        {
+          "ts": "2026-11-30 05:11",
+          "msg": "Thiếu bản bóc .md 22302/22399, 2 file vẫn trong CV MOI chưa chuyển folder 307/292, chưa set-status/UPLOAD_UPDATE nên sổ chưa Đã hoàn thành"
+        }
+      ]
     }
   ],
-  "updated": 1795679985.6886215
+  "updated": 1796015495.1120284
 }

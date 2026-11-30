@@ -114,3 +114,5 @@
 - [Xóa dòng trùng CV 2296 (STT 310), gộp file vào folder 296](facts/xu-ly-cv-2296-nhap-trung-folder-310.md) - Anh chốt CV 2296 dòng 885/folder 310 là nhập lặp với STT 296 đã hoàn thành; chuyển PDF, xóa folder 310, trống dòng sổ.
 - [Hai nhóm CV KT3 đang chờ gửi Zalo ngày 27/11](facts/cho-gui-zalo-kt3-hai-nhom-2026-11-27.md) - Lúc 09:49 27/11 chưa gửi Zalo KT3 vì còn 2 nhóm khác nhau; nhóm A preview 19/11 (1740, 883) và nhóm B CV mới chưa xem trước.
 - [Chốt gửi Zalo KT3 nhóm B ngày 27/11](facts/chot-gui-zalo-kt3-nhom-b-2026-11-27.md) - Anh chọn Nhóm B (44842, 44898, 18250); chưa gửi vì hết hạn 5 giờ, còn phải xem trước Telegram.
+- [Nhánh B 30/11: bản ký 22302 (44898 Hưng Thịnh) và 22399 (2126 Hưng Long Thịnh) chưa đóng sổ](facts/nhanh-b-cv-tra-loi-22302-22399-chua-dong-2026-11-30.md) - Hai file trả lời đã ký nằm trong CV MOI ngày 30/11; thiếu .md, chưa MOVE folder 307/292, chưa set-status.
+- [Bản ký thật CV 34662 folder 249 chưa đóng vì lệch danh sách MST](facts/ban-ky-that-cv-34662-folder-249-chua-dong-2026-11-30.md) - PDF ký số 34662 phủ 12 MST trong khi sổ còn 22 dòng Đang xử lý; chưa set-status.
