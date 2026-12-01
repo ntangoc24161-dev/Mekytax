@@ -326,3 +326,8 @@ File vận hành: `skills/phan-tich-ho-so-thue/playbook-tat-ca-skill.md` + `play
 ## [2026-11-27] skill | loại lương chủ DNTN và TNHH MTV
 
 Bổ sung DNTN vào cùng điều luật với chủ TNHH MTV; skill `loai-luong-chu-dntn-tnhh-mtv` gắn Bước 4b quy trình 1.4. Cập nhật [[Nguyên tắc loại trừ chi phí tiền lương Giám đốc công ty TNHH MTV]].
+
+## [2026-11-30] ingest | tự học từ chat
+
+Đã tạo:
+- [[Kỹ thuật tổng hợp Nhật ký chung từ sổ kế toán doanh nghiệp theo mẫu S03a-DN]]

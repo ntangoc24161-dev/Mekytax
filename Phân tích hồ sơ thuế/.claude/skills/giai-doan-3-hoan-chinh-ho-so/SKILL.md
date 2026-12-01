@@ -132,3 +132,10 @@ Giai đoạn 3 – Hoàn chỉnh hồ sơ <FOLDER>, MST <MST>, kỳ <KY>. Áp d�
 ```text
 Hoàn chỉnh GĐ3 hồ sơ <FOLDER> MST <MST> kỳ <KY> loại hình <LOẠI HÌNH> xuất KQ3
 ```
+
+## Nguyên tắc dùng chung
+Đọc `skills/phan-tich-ho-so-thue/so-nguyen-tac.md`. Tệp giải trình theo `skills/phan-tich-ho-so-thue/references/bieu-mau-bo-sung.md`. Trước khi giao: cổng kiểm `kiem-tra-cong-ho-so` và kiểm lại 10 phát hiện điểm cao (Q12).
+
+## Khấu hao và thuế suất khi có sổ (TN20)
+Có sổ TSCĐ, sổ công cụ dụng cụ: chạy `skills/khau-hao-tscđ/scripts/kiem_khau_hao.py` từng năm, kèm `--tk214` từ sổ cái. KH01 đến KH07 là điểm cần xem của TN20, không tự đổi mức hay cộng số tiền truy thu. Đối chiếu chỉ tiêu B4 tờ khai trước khi nêu phần không được trừ.
+Khi có phát sinh thu nhập tính thuế tăng thêm: xác định thuế suất và giảm thuế theo skill `giam-thue-tndn`.

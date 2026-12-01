@@ -31,3 +31,6 @@ Thư mục `cu-v1.2/`: `KQ1_MAU_Kiem_ke_danh_gia.xlsx`, `KQ2_MAU_Phan_tich_CQT.x
 1. Times New Roman mọi ô. Giữ định dạng có điều kiện (đỏ lệch/vượt/F0/F1, cam chưa đủ nguồn, xanh khớp).
 2. Ô công ty trống khi chưa có, không điền 0 (T10).
 3. Không xuất sheet PL, workbook trọn gói, tệp chuyên đề, Master 8 sheet (trừ khi cán bộ yêu cầu, sinh từ KQ3).
+
+## Diễn giải KQ2
+KQ2.1, KQ2.2 có sheet `HD_Dien_giai_KiemTra` (cách đọc và danh mục kiểm tra chung). Khối cuối từng sheet được thêm sau khi điền số, bằng `skills/phan-tich-ho-so-thue/scripts/dien_giai_kq2.py ghi`.

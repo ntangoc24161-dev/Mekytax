@@ -171,7 +171,7 @@ Không xuất Tong_hop_NCC_mua_vao_CV_trang_thai. Không rút gọn.
 ```
 
 **Ra:** phiên bản mới của KQ2.1.
-**Thiếu danh bạ:** vẫn đối F0/F1/CA; ghi thiếu ĐKKD.
+**Thiếu danh bạ:** vẫn đối NCC với sheet F0; ghi thiếu ĐKKD.
 
 ---
 
@@ -344,7 +344,7 @@ Khung chọn NNT / bộ chỉ số TCT. Không mổ 1 bộ sổ DN.
 
 **Lệnh:**
 ```
-Áp khung QLRR tuân thủ thuế (Luật 108/2025, TT 31/2021)
+Áp khung QLRR tuân thủ thuế (Luật 108/2025, TT 94/2026/TT-BTC)
 cho nghiệp vụ <TTKT / hoàn thuế / hóa đơn / hộ KD>.
 Nêu bộ chỉ số TCT đúng nghiệp vụ, mức tuân thủ/rủi ro,
 biện pháp hỗ trợ / giám sát / kiểm tra.
@@ -363,7 +363,7 @@ Không chạy đối chiếu XML/HĐĐT của một MST cụ thể.
 | `lam-sach-cd1-mst-hoa-don` | `Chuẩn hóa MST + quét HĐ trùng <FOLDER>` |
 | `doi-chieu-gtgt-tndn-cbrr` | `Đối chiếu CBRR GTGT-TNDN-HĐĐT <FOLDER>` |
 | `lam-sach-cd1-mst-hoa-don` | `Đối chiếu BKMV vs HĐĐT vs Nợ 133 <FOLDER>` |
-| `doi-chieu-ncc-mua-vao-rui-ro` | `Đối chiếu NCC F0/F1/CA chuẩn VPT <FOLDER>` |
+| `doi-chieu-ncc-mua-vao-rui-ro` | `Đối chiếu NCC F0 chuẩn VPT <FOLDER>` |
 | `tong-hop-tncn-da-nguon` | `Tổng hợp TNCN <MST> <FOLDER>` |
 | `loai-luong-chu-dntn-tnhh-mtv` | `Xét loại lương chủ DNTN/TNHH MTV <FOLDER>` |
 | `doi-chieu-511-632` | `Đối chiếu 511-632 <FOLDER>` |

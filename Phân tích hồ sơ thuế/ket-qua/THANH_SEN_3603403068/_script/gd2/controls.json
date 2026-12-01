@@ -1,0 +1,164 @@
+{
+ "dem_dong": {
+  "IN08": 1069,
+  "IN09": 1709,
+  "IN10": 733,
+  "IN11": 913,
+  "IN13": 78
+ },
+ "tien_mat": {
+  "2024": {
+   "dong": 402,
+   "no": 10520658226.0,
+   "co": 12842790518.0
+  },
+  "2025": {
+   "dong": 500,
+   "no": 15602770176.0,
+   "co": 10318379563.0
+  }
+ },
+ "tien_gui": {
+  "2024": {
+   "dong": 383,
+   "thu": 28200765649.0,
+   "chi": 25502293856.0,
+   "tai_khoan_trong_so": [
+    "0121000800263 - Ngân hàng TMCP Ngoại thương Việt Nam",
+    "114646608686 - Ngân hàng TMCP Công Thương Việt Nam",
+    "686886 - Ngân hàng TMCP Kỹ thương Việt Nam"
+   ]
+  },
+  "2025": {
+   "dong": 530,
+   "thu": 27275685934.0,
+   "chi": 30076609954.0,
+   "tai_khoan_trong_so": [
+    "0121000800263 - Ngân hàng TMCP Ngoại thương Việt Nam",
+    "114646608686 - Ngân hàng TMCP Công Thương Việt Nam",
+    "686886 - Ngân hàng TMCP Kỹ thương Việt Nam"
+   ]
+  }
+ },
+ "tien_gui_tai_khoan": [
+  "0121000800263 - Ngân hàng TMCP Ngoại thương Việt Nam",
+  "114646608686 - Ngân hàng TMCP Công Thương Việt Nam",
+  "686886 - Ngân hàng TMCP Kỹ thương Việt Nam"
+ ],
+ "ton_kho": {
+  "2024": {
+   "mat_hang": 660,
+   "tong_dong_nguon": [
+    148738.63,
+    2513684741.0,
+    821581.364,
+    13372874104.0,
+    564517.334,
+    9425200270.0,
+    405802.66,
+    6461358575.0
+   ],
+   "tong_cong_cuoi_TT": 6461358575.0,
+   "tong_cong_cuoi_SL": 405802.66
+  },
+  "2025": {
+   "mat_hang": 1023,
+   "tong_dong_nguon": [
+    405802.66,
+    6461358575.0,
+    1473200.22,
+    12265866920.0,
+    1879002.88,
+    18727225495.0,
+    0.0,
+    0.0
+   ],
+   "tong_cong_cuoi_TT": 0.0,
+   "tong_cong_cuoi_SL": 0.0
+  }
+ },
+ "chi_phi_hd": {
+  "2024": {
+   "hop_dong": 13,
+   "luy_ke": 12092252265.0
+  },
+  "2025": {
+   "hop_dong": 13,
+   "luy_ke": 33488355619.0
+  }
+ },
+ "doi_chieu": {
+  "2024 tiền mặt: S07a chi(Có) vs sổ cái 1111 Có": [
+   12842790518.0,
+   12842790518.0
+  ],
+  "2024 tiền mặt: S07a thu(Nợ) vs sổ cái 1111 Nợ": [
+   10520658226.0,
+   10520658226.0
+  ],
+  "2024 ngân hàng: S08 Thu vs sổ cái 112 Nợ": [
+   28200765649.0,
+   28200765649.0
+  ],
+  "2024 ngân hàng: S08 Chi vs sổ cái 112 Có": [
+   25502293856.0,
+   25502293856.0
+  ],
+  "2024 ngân hàng: tổng TK con 1121x Nợ (sổ cái)": [
+   28200765649.0,
+   null
+  ],
+  "2024 doanh thu: TK 511 Có vs cộng TK con 5111-5113": [
+   8151694235.0,
+   8151694235.0
+  ],
+  "2024 giá vốn: TK 632 Nợ vs cộng TK con 632x": [
+   6596728622.0,
+   6596728622.0
+  ],
+  "2024 tồn kho: cộng dòng hàng cuối TT vs dòng tổng nguồn": [
+   6461358575.0,
+   6461358575.0
+  ],
+  "2024 bán hàng: sổ cái 511 dòng vs số chứng từ có MST": [
+   32,
+   31
+  ],
+  "2025 tiền mặt: S07a chi(Có) vs sổ cái 1111 Có": [
+   10318379563.0,
+   10318379563.0
+  ],
+  "2025 tiền mặt: S07a thu(Nợ) vs sổ cái 1111 Nợ": [
+   15602770176.0,
+   15602770176.0
+  ],
+  "2025 ngân hàng: S08 Thu vs sổ cái 112 Nợ": [
+   27275685934.0,
+   27275685934.0
+  ],
+  "2025 ngân hàng: S08 Chi vs sổ cái 112 Có": [
+   30076609954.0,
+   30076609954.0
+  ],
+  "2025 ngân hàng: tổng TK con 1121x Nợ (sổ cái)": [
+   27275685934.0,
+   null
+  ],
+  "2025 doanh thu: TK 511 Có vs cộng TK con 5111-5113": [
+   21161811599.0,
+   21161811599.0
+  ],
+  "2025 giá vốn: TK 632 Nợ vs cộng TK con 632x": [
+   18452940363.0,
+   18452940363.0
+  ],
+  "2025 tồn kho: cộng dòng hàng cuối TT vs dòng tổng nguồn": [
+   0.0,
+   0.0
+  ],
+  "2025 bán hàng: sổ cái 511 dòng vs số chứng từ có MST": [
+   31,
+   30
+  ]
+ }
+}

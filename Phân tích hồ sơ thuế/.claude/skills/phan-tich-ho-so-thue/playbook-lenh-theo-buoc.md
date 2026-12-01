@@ -151,7 +151,7 @@ Nếu có HĐĐT mua + BKMV + NKC: đối chiếu thêm khóa SoHD|MST và thu�
 
 ---
 
-## Bước 3 - Đối chiếu NCC rủi ro (F0/F1/Công an/Danh bạ)
+## Bước 3 - Đối chiếu NCC rủi ro (NCC: sheet F0 và danh bạ; NNT: F0, F1, CA)
 
 **Skill:** `doi-chieu-ncc-mua-vao-rui-ro`.
 
@@ -169,7 +169,7 @@ Không rút gọn chỉ lấy NCC bất thường.
 ```
 
 **Ra:** file NCC 2 sheet.
-**Thiếu danh bạ:** vẫn đối F0/F1/CA; ghi thiếu trạng thái ĐKKD.
+**Thiếu danh bạ:** vẫn đối NCC với sheet F0; ghi thiếu trạng thái ĐKKD.
 
 ---
 
@@ -341,7 +341,7 @@ NCC/HĐ trọng điểm, nội dung đã giải tỏa.
 | Làm sạch khóa | `lam-sach-cd1-mst-hoa-don` | `Chuẩn hóa MST + quét HĐ trùng <FOLDER>` |
 | GTGT-TNDN | `doi-chieu-gtgt-tndn-cbrr` | `Đối chiếu CBRR GTGT-TNDN-HĐĐT <FOLDER>` |
 | BKMV-NKC 133 | `lam-sach-cd1-mst-hoa-don` | `Đối chiếu BKMV vs HĐĐT vs Nợ 133 <FOLDER>` |
-| NCC | `doi-chieu-ncc-mua-vao-rui-ro` | `Đối chiếu NCC F0/F1/CA chuẩn VPT <FOLDER>` |
+| NCC | `doi-chieu-ncc-mua-vao-rui-ro` | `Đối chiếu NCC F0 chuẩn VPT <FOLDER>` |
 | TNCN | `tong-hop-tncn-da-nguon` | `Tổng hợp TNCN <MST> <FOLDER>` |
 | Loại lương chủ | `loai-luong-chu-dntn-tnhh-mtv` | `Xét loại lương chủ DNTN/TNHH MTV <FOLDER>` |
 | 511-632 | `doi-chieu-511-632` | `Đối chiếu 511-632 skill mới <FOLDER>` |

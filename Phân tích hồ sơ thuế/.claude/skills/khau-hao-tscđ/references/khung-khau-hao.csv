@@ -1,0 +1,57 @@
+﻿ma,nhom,loai_tai_san,toi_thieu_nam,toi_da_nam
+A1,"A - Máy móc, thiết bị động lực",1. Máy phát động lực,8,15
+A2,"A - Máy móc, thiết bị động lực","2. Máy phát điện, thuỷ điện, nhiệt điện, phong điện, hỗn hợp khí.",7,20
+A3,"A - Máy móc, thiết bị động lực",3. Máy biến áp và thiết bị nguồn điện,7,15
+A4,"A - Máy móc, thiết bị động lực","4. Máy móc, thiết bị động lực khác",6,15
+B1,"B - Máy móc, thiết bị công tác",1. Máy công cụ,7,15
+B2,"B - Máy móc, thiết bị công tác",2. Máy móc thiết bị dùng trong ngành khai khoáng,5,15
+B3,"B - Máy móc, thiết bị công tác",3. Máy kéo,6,15
+B4,"B - Máy móc, thiết bị công tác","4. Máy dùng cho nông, lâm nghiệp",6,15
+B5,"B - Máy móc, thiết bị công tác",5. Máy bơm nước và xăng dầu,6,15
+B6,"B - Máy móc, thiết bị công tác","6. Thiết bị luyện kim, gia công bề mặt chống gỉ và ăn mòn kim loại",7,15
+B7,"B - Máy móc, thiết bị công tác",7. Thiết bị chuyên dùng sản xuất các loại hoá chất,6,15
+B8,"B - Máy móc, thiết bị công tác","8. Máy móc, thiết bị chuyên dùng sản xuất vật liệu xây dựng, đồ sành sứ, thuỷ tinh",10,20
+B9,"B - Máy móc, thiết bị công tác","9. Thiết bị chuyên dùng sản xuất các linh kiện và điện tử, quang học, cơ khí chính xác",5,15
+B10,"B - Máy móc, thiết bị công tác","10. Máy móc, thiết bị dùng trong các ngành sản xuất da, in văn phòng phẩm và văn hoá phẩm",7,15
+B11,"B - Máy móc, thiết bị công tác","11. Máy móc, thiết bị dùng trong ngành dệt",10,15
+B12,"B - Máy móc, thiết bị công tác","12. Máy móc, thiết bị dùng trong ngành may mặc",5,10
+B13,"B - Máy móc, thiết bị công tác","13. Máy móc, thiết bị dùng trong ngành giấy",5,15
+B14,"B - Máy móc, thiết bị công tác","14. Máy móc, thiết bị sản xuất, chế biến lương thực, thực phẩm",7,15
+B15,"B - Máy móc, thiết bị công tác","15. Máy móc, thiết bị điện ảnh, y tế",6,15
+B16,"B - Máy móc, thiết bị công tác","16. Máy móc, thiết bị viễn thông, thông tin, điện tử, tin học và truyền hình",3,15
+B17,"B - Máy móc, thiết bị công tác","17. Máy móc, thiết bị sản xuất dược phẩm",6,10
+B18,"B - Máy móc, thiết bị công tác","18. Máy móc, thiết bị công tác khác",5,12
+B19,"B - Máy móc, thiết bị công tác","19. Máy móc, thiết bị dùng trong ngành lọc hoá dầu",10,20
+B20,"B - Máy móc, thiết bị công tác","20. Máy móc, thiết bị dùng trong thăm dò khai thác dầu khí.",7,10
+B21,"B - Máy móc, thiết bị công tác",21. Máy móc thiết bị xây dựng,8,15
+B22,"B - Máy móc, thiết bị công tác",22. Cần cẩu,10,20
+C1,"C - Dụng cụ làm việc đo lường, thí nghiệm","1. Thiết bị đo lường, thử nghiệm các đại lượng cơ học, âm học và nhiệt học",5,10
+C2,"C - Dụng cụ làm việc đo lường, thí nghiệm",2. Thiết bị quang học và quang phổ,6,10
+C3,"C - Dụng cụ làm việc đo lường, thí nghiệm",3. Thiết bị điện và điện tử,5,10
+C4,"C - Dụng cụ làm việc đo lường, thí nghiệm",4. Thiết bị đo và phân tích lý hoá,6,10
+C5,"C - Dụng cụ làm việc đo lường, thí nghiệm",5. Thiết bị và dụng cụ đo phóng xạ,6,10
+C6,"C - Dụng cụ làm việc đo lường, thí nghiệm",6. Thiết bị chuyên ngành đặc biệt,5,10
+C7,"C - Dụng cụ làm việc đo lường, thí nghiệm","7. Các thiết bị đo lường, thí nghiệm khác",6,10
+C8,"C - Dụng cụ làm việc đo lường, thí nghiệm",8. Khuôn mẫu dùng trong công nghiệp đúc,2,5
+D1,D - Thiết bị và phương tiện vận tải,1. Phương tiện vận tải đường bộ,6,10
+D2,D - Thiết bị và phương tiện vận tải,2. Phương tiện vận tải đường sắt,7,15
+D3,D - Thiết bị và phương tiện vận tải,3. Phương tiện vận tải đường thuỷ,7,15
+D4,D - Thiết bị và phương tiện vận tải,4. Phương tiện vận tải đường không,8,20
+D5,D - Thiết bị và phương tiện vận tải,5. Thiết bị vận chuyển đường ống,10,30
+D6,D - Thiết bị và phương tiện vận tải,"6. Phương tiện bốc dỡ, nâng hàng",6,10
+D7,D - Thiết bị và phương tiện vận tải,7. Thiết bị và phương tiện vận tải khác,6,10
+E1,E - Dụng cụ quản lý,"1. Thiết bị tính toán, đo lường",5,8
+E2,E - Dụng cụ quản lý,"2. Máy móc, thiết bị thông tin, điện tử và phần mềm tin học phục vụ quản lý",3,8
+E3,E - Dụng cụ quản lý,3. Phương tiện và dụng cụ quản lý khác,5,10
+G1,"G - Nhà cửa, vật kiến trúc",1. Nhà cửa loại kiên cố.,25,50
+G2,"G - Nhà cửa, vật kiến trúc","2. Nhà nghỉ giữa ca, nhà ăn giữa ca, nhà vệ sinh, nhà thay quần áo, nhà để xe...",6,25
+G3,"G - Nhà cửa, vật kiến trúc",3. Nhà cửa khác.,6,25
+G4,"G - Nhà cửa, vật kiến trúc","4. Kho chứa, bể chứa; cầu, đường, đường băng sân bay; bãi đỗ, sân phơi...",5,20
+G5,"G - Nhà cửa, vật kiến trúc","5. Kè, đập, cống, kênh, mương máng.",6,30
+G6,"G - Nhà cửa, vật kiến trúc","6. Bến cảng, ụ triền đà...",10,40
+G7,"G - Nhà cửa, vật kiến trúc",7. Các vật kiến trúc khác,5,10
+H1,"H - Súc vật, vườn cây lâu năm",1. Các loại súc vật,4,15
+H2,"H - Súc vật, vườn cây lâu năm","2. Vườn cây công nghiệp, vườn cây ăn quả, vườn cây lâu năm.",6,40
+H3,"H - Súc vật, vườn cây lâu năm","3. Thảm cỏ, thảm cây xanh.",2,8
+I,I - Các loại tài sản cố định hữu hình khác chưa quy định trong các nhóm trên.,I - Các loại tài sản cố định hữu hình khác chưa quy định trong các nhóm trên.,4,25
+K,K - Tài sản cố định vô hình khác.,K - Tài sản cố định vô hình khác.,2,20

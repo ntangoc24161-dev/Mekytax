@@ -22,3 +22,6 @@ Quy trình:
 Đầu ra: `KQ2.2_Phan_tich_ho_so_cty_<MST>_<KY>_v<n>.xlsx`. Tóm tắt số dòng khớp/lỗ gộp/vượt ngưỡng bằng cờ máy.
 
 Cấm: khóa ghép giả định; số 0 giả; mức rủi ro / điểm toàn hồ sơ trên KQ2; xuất Doi_chieu_511_632_* hay tệp chuyên đề riêng; em dash; ô Excel bắt đầu bằng `=`.
+
+Diễn giải KQ2.2:
+Bước cuối là khối diễn giải, nhận xét, nội dung cần kiểm tra ở từng sheet (mục 'Diễn giải trên từng sheet KQ2' của skill GĐ2).

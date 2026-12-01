@@ -25,7 +25,7 @@ Xuất Tong_hop_NCC_mua_vao_CV_trang_thai.xlsx đủ chuẩn Vạn Phát Thành:
 Không rút gọn chỉ lấy NCC bất thường.
 ```
 
-**Siêu ngắn:** `Đối chiếu NCC F0/F1/CA chuẩn VPT <FOLDER>`
+**Siêu ngắn:** `Đối chiếu NCC F0 chuẩn VPT <FOLDER>` (NNT vẫn tra F0, F1, CA)
 
 ## File ra
 
@@ -33,4 +33,4 @@ Không rút gọn chỉ lấy NCC bất thường.
 
 ## Thiếu thì
 
-Thiếu danh bạ: vẫn đối F0/F1/CA, ghi thiếu ĐKKD. Không nhầm với `tong-hop-ben-mua-tu-so-cvcbrr`.
+Thiếu danh bạ: vẫn đối NCC với sheet F0, ghi thiếu ĐKKD. Không nhầm với `tong-hop-ben-mua-tu-so-cvcbrr`.

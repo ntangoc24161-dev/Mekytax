@@ -1,0 +1,435 @@
+﻿nguon,stt,nhom_nganh,nam,ty_suat_pct
+CCT,1,Nông lâm nghiệp,2020,1.25
+CCT,1,Nông lâm nghiệp,2021,1.73
+CCT,1,Nông lâm nghiệp,2022,2.12
+CCT,1,Nông lâm nghiệp,2023,1.54
+CCT,2,Khai khoáng,2020,1.76
+CCT,2,Khai khoáng,2021,1.68
+CCT,2,Khai khoáng,2022,1.76
+CCT,2,Khai khoáng,2023,2.59
+CCT,3,SX thực phầm,2020,2.88
+CCT,3,SX thực phầm,2021,2.91
+CCT,3,SX thực phầm,2022,3.944
+CCT,3,SX thực phầm,2023,1.72
+CCT,4,SX thức ăn gia súc,2020,2.85
+CCT,4,SX thức ăn gia súc,2021,1.3
+CCT,4,SX thức ăn gia súc,2022,2.85
+CCT,4,SX thức ăn gia súc,2023,3.17
+CCT,5,Dệt,2020,2.16
+CCT,5,Dệt,2021,3.34
+CCT,5,Dệt,2022,3.45
+CCT,5,Dệt,2023,1.16
+CCT,6,May mặc,2020,2.49
+CCT,6,May mặc,2021,2.31
+CCT,6,May mặc,2022,1.34
+CCT,6,May mặc,2023,1.24
+CCT,7,"SX Giày dép, vali, túi xách",2020,1.6
+CCT,7,"SX Giày dép, vali, túi xách",2021,1.61
+CCT,7,"SX Giày dép, vali, túi xách",2022,1.65
+CCT,7,"SX Giày dép, vali, túi xách",2023,1.89
+CCT,8,SX gỗ,2020,2.5
+CCT,8,SX gỗ,2021,2.03
+CCT,8,SX gỗ,2022,2.08
+CCT,8,SX gỗ,2023,0.84
+CCT,9,SX giấy,2020,2.08
+CCT,9,SX giấy,2021,2.22
+CCT,9,SX giấy,2022,2.27
+CCT,9,SX giấy,2023,2.77
+CCT,10,In ấn,2020,2.1
+CCT,10,In ấn,2021,2.78
+CCT,10,In ấn,2022,3.04
+CCT,10,In ấn,2023,0.99
+CCT,11,SX hóa chất,2020,4.55
+CCT,11,SX hóa chất,2021,3.0
+CCT,11,SX hóa chất,2022,4.55
+CCT,11,SX hóa chất,2023,3.38
+CCT,12,"SX SP từ cao su, plastic",2020,2.81
+CCT,12,"SX SP từ cao su, plastic",2021,1.56
+CCT,12,"SX SP từ cao su, plastic",2022,2.81
+CCT,12,"SX SP từ cao su, plastic",2023,2.65
+CCT,13,"SX bê tông, xi măng, thạch cao, gốm sử",2020,2.21
+CCT,13,"SX bê tông, xi măng, thạch cao, gốm sử",2021,1.62
+CCT,13,"SX bê tông, xi măng, thạch cao, gốm sử",2022,2.21
+CCT,13,"SX bê tông, xi măng, thạch cao, gốm sử",2023,1.12
+CCT,14,SX kim loại,2020,1.49
+CCT,14,SX kim loại,2021,2.7
+CCT,14,SX kim loại,2022,2.78
+CCT,14,SX kim loại,2023,0.99
+CCT,15,SX sản phẩm bằng kim loại,2020,1.25
+CCT,15,SX sản phẩm bằng kim loại,2021,1.16
+CCT,15,SX sản phẩm bằng kim loại,2022,1.25
+CCT,15,SX sản phẩm bằng kim loại,2023,1.2
+CCT,16,Sản xuất linh kiện điện tử,2020,3.67
+CCT,16,Sản xuất linh kiện điện tử,2021,3.05
+CCT,16,Sản xuất linh kiện điện tử,2022,4.08
+CCT,16,Sản xuất linh kiện điện tử,2023,4.47
+CCT,17,SX thiết bị điện,2020,2.75
+CCT,17,SX thiết bị điện,2021,2.16
+CCT,17,SX thiết bị điện,2022,3.02
+CCT,17,SX thiết bị điện,2023,2.24
+CCT,18,"SX máy móc, phụ tùng",2020,2.96
+CCT,18,"SX máy móc, phụ tùng",2021,2.41
+CCT,18,"SX máy móc, phụ tùng",2022,2.96
+CCT,18,"SX máy móc, phụ tùng",2023,2.43
+CCT,19,"Sản xuất giường, tủ, bàn, ghế",2020,2.71
+CCT,19,"Sản xuất giường, tủ, bàn, ghế",2021,2.35
+CCT,19,"Sản xuất giường, tủ, bàn, ghế",2022,1.22
+CCT,19,"Sản xuất giường, tủ, bàn, ghế",2023,1.34
+CCT,20,"Công nghiệp chế biến, chế tạo khác",2020,1.89
+CCT,20,"Công nghiệp chế biến, chế tạo khác",2021,1.49
+CCT,20,"Công nghiệp chế biến, chế tạo khác",2022,2.65
+CCT,20,"Công nghiệp chế biến, chế tạo khác",2023,2.98
+CCT,21,"Nước, điện, rác thải",2020,1.7
+CCT,21,"Nước, điện, rác thải",2021,1.93
+CCT,21,"Nước, điện, rác thải",2022,1.96
+CCT,21,"Nước, điện, rác thải",2023,1.57
+CCT,22,"Xây dựng, lắp đặt",2020,1.16
+CCT,22,"Xây dựng, lắp đặt",2021,1.0
+CCT,22,"Xây dựng, lắp đặt",2022,1.16
+CCT,22,"Xây dựng, lắp đặt",2023,1.26
+CCT,23,Bán xe,2020,0.56
+CCT,23,Bán xe,2021,0.51
+CCT,23,Bán xe,2022,0.64
+CCT,23,Bán xe,2023,0.59
+CCT,24,Bán buôn khác,2020,0.73
+CCT,24,Bán buôn khác,2021,0.69
+CCT,24,Bán buôn khác,2022,0.74
+CCT,24,Bán buôn khác,2023,0.94
+CCT,25,"Bán buôn máy móc, thiết bị",2020,1.09
+CCT,25,"Bán buôn máy móc, thiết bị",2021,0.86
+CCT,25,"Bán buôn máy móc, thiết bị",2022,1.1
+CCT,25,"Bán buôn máy móc, thiết bị",2023,1.07
+CCT,26,Bán buôn đồ dùng gia đình,2020,0.89
+CCT,26,Bán buôn đồ dùng gia đình,2021,0.67
+CCT,26,Bán buôn đồ dùng gia đình,2022,0.89
+CCT,26,Bán buôn đồ dùng gia đình,2023,0.78
+CCT,27,Bán buôn thực phẩm,2020,0.35
+CCT,27,Bán buôn thực phẩm,2021,0.32
+CCT,27,Bán buôn thực phẩm,2022,0.38
+CCT,27,Bán buôn thực phẩm,2023,0.23
+CCT,28,Bán buôn kim loại,2020,0.55
+CCT,28,Bán buôn kim loại,2021,0.5
+CCT,28,Bán buôn kim loại,2022,0.55
+CCT,28,Bán buôn kim loại,2023,0.51
+CCT,29,Bán buôn nhiên liệu,2020,0.59
+CCT,29,Bán buôn nhiên liệu,2021,0.87
+CCT,29,Bán buôn nhiên liệu,2022,1.17
+CCT,29,Bán buôn nhiên liệu,2023,0.71
+CCT,30,Bán buôn nông lâm sản,2020,0.38
+CCT,30,Bán buôn nông lâm sản,2021,0.28
+CCT,30,Bán buôn nông lâm sản,2022,0.38
+CCT,30,Bán buôn nông lâm sản,2023,0.23
+CCT,31,Bán buôn vật liệu xây dựng,2020,0.7
+CCT,31,Bán buôn vật liệu xây dựng,2021,0.53
+CCT,31,Bán buôn vật liệu xây dựng,2022,0.7
+CCT,31,Bán buôn vật liệu xây dựng,2023,0.71
+CCT,32,Bán lẻ,2020,0.86
+CCT,32,Bán lẻ,2021,0.94
+CCT,32,Bán lẻ,2022,1.25
+CCT,32,Bán lẻ,2023,0.66
+CCT,33,Vận tải,2020,3.23
+CCT,33,Vận tải,2021,2.55
+CCT,33,Vận tải,2022,3.23
+CCT,33,Vận tải,2023,1.6
+CCT,34,Kho bãi,2020,3.25
+CCT,34,Kho bãi,2021,3.03
+CCT,34,Kho bãi,2022,3.25
+CCT,34,Kho bãi,2023,1.18
+CCT,35,Dịch vụ,2020,3.1
+CCT,35,Dịch vụ,2021,2.4
+CCT,35,Dịch vụ,2022,3.1
+CCT,35,Dịch vụ,2023,1.14
+CCT,36,Kinh doanh bất động sản,2020,4.94
+CCT,36,Kinh doanh bất động sản,2021,3.44
+CCT,36,Kinh doanh bất động sản,2022,4.94
+CCT,36,Kinh doanh bất động sản,2023,3.54
+VPC,1,Nông lâm nghiệp,2014,4.862
+VPC,1,Nông lâm nghiệp,2015,1.811
+VPC,1,Nông lâm nghiệp,2016,2.604
+VPC,1,Nông lâm nghiệp,2017,2.8
+VPC,1,Nông lâm nghiệp,2018,5.408
+VPC,1,Nông lâm nghiệp,2019,7.17
+VPC,1,Nông lâm nghiệp,2020,1.253
+VPC,1,Nông lâm nghiệp,2021,1.763
+VPC,1,Nông lâm nghiệp,2022,2.119
+VPC,1,Nông lâm nghiệp,2023,1.54
+VPC,2,Khai khoáng,2014,9.352
+VPC,2,Khai khoáng,2015,6.248
+VPC,2,Khai khoáng,2016,16.146
+VPC,2,Khai khoáng,2017,13.513
+VPC,2,Khai khoáng,2018,11.947
+VPC,2,Khai khoáng,2019,4.332
+VPC,2,Khai khoáng,2020,1.761
+VPC,2,Khai khoáng,2021,1.708
+VPC,2,Khai khoáng,2022,1.373
+VPC,2,Khai khoáng,2023,2.59
+VPC,3,SX thực phẩm,2014,1.658
+VPC,3,SX thực phẩm,2015,5.199
+VPC,3,SX thực phẩm,2016,5.184
+VPC,3,SX thực phẩm,2017,2.015
+VPC,3,SX thực phẩm,2018,2.053
+VPC,3,SX thực phẩm,2019,4.165
+VPC,3,SX thực phẩm,2020,2.878
+VPC,3,SX thực phẩm,2021,2.908
+VPC,3,SX thực phẩm,2022,1.185
+VPC,3,SX thực phẩm,2023,1.72
+VPC,4,SX thức ăn gia súc,2014,4.982
+VPC,4,SX thức ăn gia súc,2015,5.224
+VPC,4,SX thức ăn gia súc,2016,5.113
+VPC,4,SX thức ăn gia súc,2017,2.57
+VPC,4,SX thức ăn gia súc,2018,2.687
+VPC,4,SX thức ăn gia súc,2019,4.724
+VPC,4,SX thức ăn gia súc,2020,2.85
+VPC,4,SX thức ăn gia súc,2021,1.318
+VPC,4,SX thức ăn gia súc,2022,2.224
+VPC,4,SX thức ăn gia súc,2023,3.17
+VPC,5,Dệt,2014,4.494
+VPC,5,Dệt,2015,4.196
+VPC,5,Dệt,2016,4.253
+VPC,5,Dệt,2017,3.789
+VPC,5,Dệt,2018,3.51
+VPC,5,Dệt,2019,2.872
+VPC,5,Dệt,2020,2.165
+VPC,5,Dệt,2021,3.453
+VPC,5,Dệt,2022,2.138
+VPC,5,Dệt,2023,1.16
+VPC,6,May mặc,2014,2.431
+VPC,6,May mặc,2015,1.553
+VPC,6,May mặc,2016,2.048
+VPC,6,May mặc,2017,2.389
+VPC,6,May mặc,2018,2.466
+VPC,6,May mặc,2019,2.093
+VPC,6,May mặc,2020,2.488
+VPC,6,May mặc,2021,2.315
+VPC,6,May mặc,2022,1.342
+VPC,6,May mặc,2023,1.24
+VPC,7,"SX Giày dép, vali, túi xách",2014,2.364
+VPC,7,"SX Giày dép, vali, túi xách",2015,2.766
+VPC,7,"SX Giày dép, vali, túi xách",2016,1.836
+VPC,7,"SX Giày dép, vali, túi xách",2017,2.552
+VPC,7,"SX Giày dép, vali, túi xách",2018,2.321
+VPC,7,"SX Giày dép, vali, túi xách",2019,2.881
+VPC,7,"SX Giày dép, vali, túi xách",2020,1.595
+VPC,7,"SX Giày dép, vali, túi xách",2021,1.634
+VPC,7,"SX Giày dép, vali, túi xách",2022,1.645
+VPC,7,"SX Giày dép, vali, túi xách",2023,1.89
+VPC,8,SX gỗ,2014,1.918
+VPC,8,SX gỗ,2015,1.543
+VPC,8,SX gỗ,2016,1.556
+VPC,8,SX gỗ,2017,1.188
+VPC,8,SX gỗ,2018,1.749
+VPC,8,SX gỗ,2019,1.649
+VPC,8,SX gỗ,2020,2.499
+VPC,8,SX gỗ,2021,2.027
+VPC,8,SX gỗ,2022,0.764
+VPC,8,SX gỗ,2023,0.84
+VPC,9,SX giấy,2014,3.338
+VPC,9,SX giấy,2015,4.93
+VPC,9,SX giấy,2016,3.992
+VPC,9,SX giấy,2017,2.338
+VPC,9,SX giấy,2018,4.799
+VPC,9,SX giấy,2019,4.03
+VPC,9,SX giấy,2020,2.084
+VPC,9,SX giấy,2021,2.269
+VPC,9,SX giấy,2022,1.991
+VPC,9,SX giấy,2023,2.77
+VPC,10,In ấn,2014,0.843
+VPC,10,In ấn,2015,10.656
+VPC,10,In ấn,2016,7.668
+VPC,10,In ấn,2017,1.858
+VPC,10,In ấn,2018,2.997
+VPC,10,In ấn,2019,1.365
+VPC,10,In ấn,2020,2.098
+VPC,10,In ấn,2021,2.783
+VPC,10,In ấn,2022,1.443
+VPC,10,In ấn,2023,0.99
+VPC,11,SX hóa chất,2014,4.259
+VPC,11,SX hóa chất,2015,7.574
+VPC,11,SX hóa chất,2016,8.073
+VPC,11,SX hóa chất,2017,6.799
+VPC,11,SX hóa chất,2018,4.668
+VPC,11,SX hóa chất,2019,4.892
+VPC,11,SX hóa chất,2020,4.553
+VPC,11,SX hóa chất,2021,3.089
+VPC,11,SX hóa chất,2022,2.677
+VPC,11,SX hóa chất,2023,3.38
+VPC,12,"SX SP từ cao su, plastic",2014,6.15
+VPC,12,"SX SP từ cao su, plastic",2015,4.406
+VPC,12,"SX SP từ cao su, plastic",2016,5.18
+VPC,12,"SX SP từ cao su, plastic",2017,4.058
+VPC,12,"SX SP từ cao su, plastic",2018,4.861
+VPC,12,"SX SP từ cao su, plastic",2019,4.763
+VPC,12,"SX SP từ cao su, plastic",2020,2.815
+VPC,12,"SX SP từ cao su, plastic",2021,1.584
+VPC,12,"SX SP từ cao su, plastic",2022,1.802
+VPC,12,"SX SP từ cao su, plastic",2023,2.65
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2014,1.938
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2015,3.372
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2016,3.971
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2017,4.332
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2018,4.175
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2019,4.127
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2020,2.209
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2021,1.65
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2022,1.894
+VPC,13,"SX bê tông, xi măng, thạch cao, gốm sứ",2023,1.12
+VPC,14,SX kim loại,2014,3.33
+VPC,14,SX kim loại,2015,2.857
+VPC,14,SX kim loại,2016,6.261
+VPC,14,SX kim loại,2017,7.191
+VPC,14,SX kim loại,2018,2.182
+VPC,14,SX kim loại,2019,2.557
+VPC,14,SX kim loại,2020,1.489
+VPC,14,SX kim loại,2021,2.779
+VPC,14,SX kim loại,2022,1.508
+VPC,14,SX kim loại,2023,0.99
+VPC,15,SX sản phẩm bằng kim loại,2014,4.196
+VPC,15,SX sản phẩm bằng kim loại,2015,4.62
+VPC,15,SX sản phẩm bằng kim loại,2016,4.991
+VPC,15,SX sản phẩm bằng kim loại,2017,4.215
+VPC,15,SX sản phẩm bằng kim loại,2018,4.024
+VPC,15,SX sản phẩm bằng kim loại,2019,3.33
+VPC,15,SX sản phẩm bằng kim loại,2020,1.249
+VPC,15,SX sản phẩm bằng kim loại,2021,1.172
+VPC,15,SX sản phẩm bằng kim loại,2022,1.166
+VPC,15,SX sản phẩm bằng kim loại,2023,1.2
+VPC,16,Sản xuất linh kiện điện tử,2014,3.514
+VPC,16,Sản xuất linh kiện điện tử,2015,3.726
+VPC,16,Sản xuất linh kiện điện tử,2016,5.426
+VPC,16,Sản xuất linh kiện điện tử,2017,1.448
+VPC,16,Sản xuất linh kiện điện tử,2018,3.884
+VPC,16,Sản xuất linh kiện điện tử,2019,3.764
+VPC,16,Sản xuất linh kiện điện tử,2020,3.671
+VPC,16,Sản xuất linh kiện điện tử,2021,3.143
+VPC,16,Sản xuất linh kiện điện tử,2022,4.079
+VPC,16,Sản xuất linh kiện điện tử,2023,4.47
+VPC,17,SX thiết bị điện,2014,3.341
+VPC,17,SX thiết bị điện,2015,4.265
+VPC,17,SX thiết bị điện,2016,2.862
+VPC,17,SX thiết bị điện,2017,2.962
+VPC,17,SX thiết bị điện,2018,2.155
+VPC,17,SX thiết bị điện,2019,2.686
+VPC,17,SX thiết bị điện,2020,2.748
+VPC,17,SX thiết bị điện,2021,2.209
+VPC,17,SX thiết bị điện,2022,3.016
+VPC,17,SX thiết bị điện,2023,2.24
+VPC,18,"SX máy móc, phụ tùng",2014,3.032
+VPC,18,"SX máy móc, phụ tùng",2015,4.955
+VPC,18,"SX máy móc, phụ tùng",2016,3.698
+VPC,18,"SX máy móc, phụ tùng",2017,3.782
+VPC,18,"SX máy móc, phụ tùng",2018,3.862
+VPC,18,"SX máy móc, phụ tùng",2019,4.036
+VPC,18,"SX máy móc, phụ tùng",2020,2.957
+VPC,18,"SX máy móc, phụ tùng",2021,2.473
+VPC,18,"SX máy móc, phụ tùng",2022,2.182
+VPC,18,"SX máy móc, phụ tùng",2023,2.43
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2014,2.119
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2015,2.571
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2016,2.012
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2017,1.767
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2018,1.929
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2019,1.953
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2020,2.707
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2021,2.354
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2022,1.219
+VPC,19,"Sản xuất giường, tủ, bàn, ghế",2023,1.34
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2014,0.687
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2015,2.141
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2016,2.445
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2017,3.485
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2018,3.331
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2019,1.965
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2020,1.886
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2021,1.509
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2022,2.655
+VPC,20,"Công nghiệp chế biến, chế tạo khác",2023,2.98
+VPC,21,"Nước, điện, rác thải",2014,4.329
+VPC,21,"Nước, điện, rác thải",2015,9.413
+VPC,21,"Nước, điện, rác thải",2016,11.883
+VPC,21,"Nước, điện, rác thải",2017,6.034
+VPC,21,"Nước, điện, rác thải",2018,2.481
+VPC,21,"Nước, điện, rác thải",2019,5.238
+VPC,21,"Nước, điện, rác thải",2020,1.705
+VPC,21,"Nước, điện, rác thải",2021,1.963
+VPC,21,"Nước, điện, rác thải",2022,1.745
+VPC,21,"Nước, điện, rác thải",2023,1.57
+VPC,22,"Xây dựng, lắp đặt",2014,1.814
+VPC,22,"Xây dựng, lắp đặt",2015,1.784
+VPC,22,"Xây dựng, lắp đặt",2016,1.855
+VPC,22,"Xây dựng, lắp đặt",2017,1.938
+VPC,22,"Xây dựng, lắp đặt",2018,2.077
+VPC,22,"Xây dựng, lắp đặt",2019,2.47
+VPC,22,"Xây dựng, lắp đặt",2020,1.158
+VPC,22,"Xây dựng, lắp đặt",2021,1.012
+VPC,22,"Xây dựng, lắp đặt",2022,1.158
+VPC,22,"Xây dựng, lắp đặt",2023,1.26
+VPC,23,Bán xe,2014,0.875
+VPC,23,Bán xe,2015,1.141
+VPC,23,Bán xe,2016,0.799
+VPC,23,Bán xe,2017,0.693
+VPC,23,Bán xe,2018,1.115
+VPC,23,Bán xe,2019,0.623
+VPC,23,Bán xe,2020,0.562
+VPC,23,Bán xe,2021,0.515
+VPC,23,Bán xe,2022,0.641
+VPC,23,Bán xe,2023,0.59
+VPC,24,Bán buôn,2014,0.871
+VPC,24,Bán buôn,2015,0.822
+VPC,24,Bán buôn,2016,1.279
+VPC,24,Bán buôn,2017,1.337
+VPC,24,Bán buôn,2018,0.88
+VPC,24,Bán buôn,2019,1.027
+VPC,24,Bán buôn,2020,0.731
+VPC,24,Bán buôn,2021,0.698
+VPC,24,Bán buôn,2022,0.742
+VPC,24,Bán buôn,2023,0.94
+VPC,25,Bán lẻ,2014,-0.372
+VPC,25,Bán lẻ,2015,0.61
+VPC,25,Bán lẻ,2016,3.158
+VPC,25,Bán lẻ,2017,1.589
+VPC,25,Bán lẻ,2018,2.225
+VPC,25,Bán lẻ,2019,1.085
+VPC,25,Bán lẻ,2020,0.859
+VPC,25,Bán lẻ,2021,0.952
+VPC,25,Bán lẻ,2022,0.515
+VPC,25,Bán lẻ,2023,0.66
+VPC,26,Vận tải,2014,2.967
+VPC,26,Vận tải,2015,3.444
+VPC,26,Vận tải,2016,3.805
+VPC,26,Vận tải,2017,3.579
+VPC,26,Vận tải,2018,1.965
+VPC,26,Vận tải,2019,3.209
+VPC,26,Vận tải,2020,3.23
+VPC,26,Vận tải,2021,2.553
+VPC,26,Vận tải,2022,0.987
+VPC,26,Vận tải,2023,1.6
+VPC,27,Kho bãi,2014,2.825
+VPC,27,Kho bãi,2015,2.731
+VPC,27,Kho bãi,2016,3.177
+VPC,27,Kho bãi,2017,12.192
+VPC,27,Kho bãi,2018,3.51
+VPC,27,Kho bãi,2019,2.402
+VPC,27,Kho bãi,2020,3.25
+VPC,27,Kho bãi,2021,3.029
+VPC,27,Kho bãi,2022,0.982
+VPC,27,Kho bãi,2023,1.18
+VPC,28,Dịch vụ,2014,2.88
+VPC,28,Dịch vụ,2015,4.902
+VPC,28,Dịch vụ,2016,3.751
+VPC,28,Dịch vụ,2017,5.24
+VPC,28,Dịch vụ,2018,2.547
+VPC,28,Dịch vụ,2019,3.487
+VPC,28,Dịch vụ,2020,3.1
+VPC,28,Dịch vụ,2021,2.404
+VPC,28,Dịch vụ,2022,1.005
+VPC,28,Dịch vụ,2023,1.14
+VPC,29,Kinh doanh bất động sản,2014,4.048
+VPC,29,Kinh doanh bất động sản,2015,9.848
+VPC,29,Kinh doanh bất động sản,2016,6.175
+VPC,29,Kinh doanh bất động sản,2017,5.694
+VPC,29,Kinh doanh bất động sản,2018,6.722
+VPC,29,Kinh doanh bất động sản,2019,5.801
+VPC,29,Kinh doanh bất động sản,2020,4.943
+VPC,29,Kinh doanh bất động sản,2021,3.571
+VPC,29,Kinh doanh bất động sản,2022,1.922
+VPC,29,Kinh doanh bất động sản,2023,3.54
