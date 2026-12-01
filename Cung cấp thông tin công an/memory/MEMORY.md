@@ -116,3 +116,13 @@
 - [Chốt gửi Zalo KT3 nhóm B ngày 27/11](facts/chot-gui-zalo-kt3-nhom-b-2026-11-27.md) - Anh chọn Nhóm B (44842, 44898, 18250); chưa gửi vì hết hạn 5 giờ, còn phải xem trước Telegram.
 - [Nhánh B 30/11: bản ký 22302 (44898 Hưng Thịnh) và 22399 (2126 Hưng Long Thịnh) chưa đóng sổ](facts/nhanh-b-cv-tra-loi-22302-22399-chua-dong-2026-11-30.md) - Hai file trả lời đã ký nằm trong CV MOI ngày 30/11; thiếu .md, chưa MOVE folder 307/292, chưa set-status.
 - [Bản ký thật CV 34662 folder 249 chưa đóng vì lệch danh sách MST](facts/ban-ky-that-cv-34662-folder-249-chua-dong-2026-11-30.md) - PDF ký số 34662 phủ 12 MST trong khi sổ còn 22 dòng Đang xử lý; chưa set-status.
+- [Không gửi lại công văn lên Telegram khi xem trước Zalo](facts/khong-gui-lai-cong-van-telegram-khi-xem-truoc.md) - xem trước chỉ nháp chữ trong chat
+- [Chốt gửi Zalo KT3 nhóm B ngày 01/12, bỏ 44842, giữ hạn gốc](facts/chot-gui-zalo-kt3-nhom-b-2026-12-01.md) - Anh chọn OK gửi: 7 DN của 44898 và 18250 sang CCT- Tieu Diem; bỏ 44842 vì đã hoàn thành; hạn giữ 18/11 và 30/11.
+- [Anh chốt làm lần lượt 3 việc sau đánh giá quy trình 01/12](facts/thu-tu-3-viec-dot-26-11-2026-12-01.md) - Thứ tự: Zalo/in đợt 26/11 → đóng nhánh B 22302/22399 → đổi tên folder 298/305/306 và dọn Kanban.
+- [Bàn giao in KT1 và Zalo KT2 đợt CV MOI 26/11 ngày 01/12](facts/ban-giao-kt1-kt2-dot-26-11-ngay-2026-12-01.md) - Việc nền B1 đã in 9 dòng KT1 bó 44321 (18 trang chẵn) và Zalo KT2 CV 44326 + 45499; sổ 867-876 sang Đang xử lý.
+- [B1 bàn giao 01/12 đã done; B2/B3 còn todo, quét 12h chưa chạy](facts/trang-thai-chuoi-3-viec-va-quet-12h-2026-12-01.md) - B1 t_f01b47a4221b done 10:20:50; B2/B3 todo sau sửa deps; cron 12h 01/12 còn pending.
+- [B3 01/12 còn đổi tên 3 folder Drive và dọn 7 việc Kanban blocked](facts/b3-con-ton-doi-ten-folder-va-don-kanban-2026-12-01.md) - B3 t_9291a952bf98 chưa chạy; còn đổi tên 298/305/306 và dọn 7 việc blocked, không đụng chuỗi B1/B2/B3.
+- [Quét CV MOI 12h 01/12: 3 CV Công an mới + 1 bản ký 22857](facts/quet-cv-moi-12h-2026-12-01.md) - Nhánh A việc t_e2bd1656494d (19186, C46027, 1752); nhánh B việc t_5385a74202aa (IMG_3321 / 22857); 22302/22399 để B2 đóng.
+- [Chốt gửi Zalo KT3 CV 1740 ngày 01/12](facts/chot-gui-zalo-kt3-cv-1740-2026-12-01.md) - Anh chốt phân công: đã gửi CV 1740 Thịnh Vượng Phát cho KT3, dòng 811 sang Đang xử lý, giữ hạn 28/10.
+- [Nhánh A 12h 01/12 dừng ở xem trước KT1](facts/phan-cong-nhanh-a-12h-2026-12-01-b2-xem-truoc.md) - B2 đã gửi PDF xem trước bot CA cho dòng 886-887; chưa chốt in, 3 MST chưa gán Tổ, cột O còn Mới.
+- [Nhánh B 01/12 bản ký 22857 (CV 1155) chưa đóng sổ](facts/nhanh-b-22857-cv-1155-chua-dong-2026-12-01.md) - Việc t_5385a74202aa bị chặn: dòng 833 CV 1155 còn Đang xử lý, IMG_3321 chưa MOVE vào folder 293.

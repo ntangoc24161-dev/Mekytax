@@ -7,3 +7,7 @@
 - Một file PDF có thể là bó nhiều công văn (44321 gồm 10 DN). Đếm trang và đọc số từng trang trước khi tính số dòng sổ.
 - `ghi-so-bao-cao-an-toan.py` chỉ ghi chuỗi, không ghi được ô ngày dạng số. Cần đường ghi ngày riêng trước khi ghi cột D, G, Q, R.
 - Ghi ngày vào sổ phải dùng số serial Excel (lệnh set-dates), không ghi chuỗi dd/mm/yyyy; upload Drive qua upload_local_file lấy s3key rồi GOOGLEDRIVE_UPLOAD_UPDATE_FILE, và kiểm md5 Drive trước và sau khi ghi.
+- GOOGLEDRIVE_UPLOAD_UPDATE_FILE cần tham số `file_to_upload` {name, s3key, mimetype} cùng `fileId`; s3key lấy từ upload_local_file trong sandbox. Sau upload luôn tải lại, kiểm md5 và validate.
+- Tra MST bổ sung qua api.vietqr.io/v2/business/{MST} có địa chỉ Cục Thuế, nhưng có thể lệch địa bàn CV (ví dụ 1001286522 ghi Hưng Yên). Đối chiếu trước khi gán Tổ.
+- Trước khi báo lỗi trùng STT, liệt kê lại folder năm trên Drive (`name contains`/folder_id) rồi mới báo; lần này lỗi STT 310 trước đó không còn tồn tại.
+- Đọc sổ sống không cần openpyxl: tải qua GOOGLEDRIVE_DOWNLOAD_FILE, curl s3url vào thư mục tạm riêng, rồi parse sheet2.xml và sharedStrings bằng zipfile/regex (`python3 -I`).

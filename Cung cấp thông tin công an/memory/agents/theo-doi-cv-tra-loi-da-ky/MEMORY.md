@@ -5,3 +5,4 @@
 - Dùng Composio workbench với `account='googledrive_ralph-urbane'` để tải sổ sống (`GOOGLEDRIVE_DOWNLOAD_FILE` trả `s3url`), tính md5 và quét mọi sheet bằng openpyxl; không có account thì lỗi "Multiple googledrive accounts".
 - Bản trả lời đã ký của CV nhiều DN có thể chỉ phủ phần DN thuộc Thuế cơ sở 3; đếm MST trong PDF và so với số dòng của folder trong sổ trước khi set-status.
 - Cột F trong `NHAP_HO_SO` có thể là số đến iOffice (vd "14555 (cần đối chiếu)"), không phải số trả lời. Đừng coi nó là số hiệu CV trả lời khi bản ký trống ô Số.
+- Bản ký ở dạng ảnh chụp bản giấy (JPG) không có chữ ký số để kiểm; phải kiểm ngày viết tay có hợp lý so với ngày CV gốc, và so số DN trả lời với số DN TCS3 trong sổ, trước khi đóng.
