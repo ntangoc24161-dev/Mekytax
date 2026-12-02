@@ -15,6 +15,9 @@ Quy tắc: thêm dòng mới, không sửa dòng cũ; quyết định thay thế
 | N06 | 30/11/2026 | TN18 gồm cả phiếu chi tiền mặt đạt ngưỡng cho: lương ghi thẳng chi phí (không qua TK 334), mua dịch vụ ghi chi phí khác (TK 811), lệ phí. Ghi nhãn "cần xem": điều kiện không dùng tiền mặt gắn với mua hàng hóa, dịch vụ; lương và lệ phí xét theo quy định riêng, không mặc nhiên loại | cán bộ chốt |
 | N07 | 30/11/2026 | Giữ mốc K8: P03 = 10 triệu, P04 = 100 triệu (không còn ghi "tạm") | cán bộ chốt |
 | N08 | 30/11/2026 | Tỷ suất ngành chỉ để sàng lọc, bổ sung nhận xét cho TN03, TN22; không đổi trạng thái, mức, số tiền; không dùng để tính truy thu. Nhóm ngành do cán bộ xác định | `skills/doi-chieu-ty-suat-sinh-loi/SKILL.md` |
+| N09 | 30/11/2026 | Sau KQ3 lập bóc tách chi phí TNDN và sheet cấu thành: ba mức cộng riêng; số dự kiến loại tính theo phần đã vào chi phí (tỷ lệ kết chuyển, sửa được); mục chi phí theo cách công ty kê khai; doanh thu gồm cả chưa ghi nhận và hợp đồng dưới giá vốn | `references/boc-tach-tndn-va-ban-gui-nnt.md` |
+| N10 | 01/12/2026 | Gửi công ty bằng bản riêng, không chứa danh sách cảnh báo, mức rủi ro, số ước tính, mã quy tắc; các nội dung cùng chủ đề gộp một sheet chia phần | `references/boc-tach-tndn-va-ban-gui-nnt.md` |
+| N11 | 30/11/2026 | KQ2.1, KQ2.2 có khối diễn giải, nhận xét, nội dung cần kiểm tra ở cuối từng sheet | `references/bieu-mau-bo-sung.md` |
 
 ## B. Ngoại lệ theo hồ sơ (không tự áp cho hồ sơ khác)
 

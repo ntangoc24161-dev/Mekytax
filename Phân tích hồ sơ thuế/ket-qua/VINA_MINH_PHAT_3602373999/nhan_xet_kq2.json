@@ -1,0 +1,75 @@
+{
+ "KQ2.1": {
+  "KQ2_Tong_hop_co": [
+   "Điểm cần xác minh chính của KQ2.1: mua vào theo hóa đơn điện tử cao hơn bảng kê và tờ khai ở cả 8 quý; tỷ trọng 5 người bán lớn nhất 67,2%; tờ khai quyết toán TNCN gần như không có lao động, thu nhập.",
+   "Chưa đủ nguồn: thu nhập nhiều nguồn, tờ khai TNCN quý, chi phí lương trên BCTC."
+  ],
+  "KQ2_Doi_chieu_GTGT": [
+   "Doanh thu bán ra bằng nhau giữa hóa đơn điện tử, bảng kê, tờ khai GTGT, tờ khai TNDN và BCTC: 33.593.843.240 (2024), 46.252.562.550 (2025).",
+   "Mua vào theo hóa đơn điện tử cao hơn bảng kê 625.819.641 (2024) và 414.607.931 (2025): cần xem hóa đơn không kê khai khấu trừ có được ghi vào chi phí không.",
+   "Quý 2/2025 chỉ tiêu [23] cao hơn bảng kê 34.960.166 trong khi thuế [24] bằng bảng kê: cần giải trình.",
+   "Thuế đầu vào theo bảng kê, tờ khai và phát sinh Nợ TK 133 bằng nhau ở cả 8 quý."
+  ],
+  "KQ2_NCC_mua_vao": [
+   "60 người bán, mua chưa thuế 78.894.933.318; 5 người bán lớn nhất chiếm 67,2%, vượt ngưỡng 50%.",
+   "Không có người bán trùng sheet F0 của sổ cảnh báo (sổ ngày 30/11/2026); công ty không có trong F0, F1, sổ Công an. Kết quả tra cứu chưa phải xác nhận an toàn.",
+   "Điện lực Bình Dương (đơn vị phụ thuộc -014) ngừng hoạt động chưa hoàn thành thủ tục từ 19/09/2025; Trấn Biên VN tạm ngừng từ 01/01/2026. Trong kỳ dữ liệu không có hóa đơn lập từ ngày đổi trạng thái."
+  ],
+  "KQ2_TNCN_LD2": [
+   "Theo tờ khai quyết toán TNCN: 2024 có 1 lao động là Trần Như Văn, thu nhập chịu thuế 0, không bảo hiểm; 2025 khai 0 lao động, mọi chỉ tiêu bằng 0, không kèm phụ lục.",
+   "Chủ công ty TNHH một thành viên (cá nhân): tiền lương của chủ không được trừ (phần VIII). Sổ hai năm không có TK 334, BCTC mã 314 bằng 0, không thấy phiếu chi ghi nội dung lương: chưa có số để loại.",
+   "Doanh thu 33,6 tỷ (2024) và 46,3 tỷ (2025) nhưng gần như không có lao động: cần làm rõ người thực hiện mua bán, giao nhận, kế toán; tờ khai TNCN quý, danh sách BHXH, hợp đồng dịch vụ thuê ngoài.",
+   "Chủ sở hữu lấy theo lịch sử đăng ký thuế (chuyển từ DNTN Trần Như Văn ngày 17/02/2021), cần giấy đăng ký doanh nghiệp xác nhận."
+  ],
+  "KQ2_NCC_chi_tiet_HD": [
+   "Chi tiết hóa đơn mua vào để tra cứu; cột nguồn cho biết hóa đơn có ở hóa đơn điện tử, bảng kê hay cả hai (ghép theo số và MST). Không có hóa đơn của người bán thuộc sheet F0."
+  ],
+  "IN07_NCC_CanhBao": [
+   "Người nộp thuế không có trong F0, F1, sổ Công an; không có người bán trùng sheet F0 (sổ cảnh báo ngày 30/11/2026)."
+  ]
+ },
+ "KQ2.2": {
+  "KQ2_Tong_hop_co": [
+   "Điểm cần xác minh chính: lãi gộp rất thấp (0,18% năm 2024, 0,10% năm 2025) và 202 chứng từ bán dưới giá vốn; chi tiền mặt trả nợ vay giá trị lớn; 25 cụm hóa đơn mua cùng ngày đạt ngưỡng.",
+   "Chưa có sổ chi tiết mua hàng và sao kê ngân hàng."
+  ],
+  "KQ2_511_632": [
+   "Doanh thu 33.593.843.240 và giá vốn 33.531.702.263 (2024), lãi gộp 62.140.977; doanh thu 46.252.562.550 và giá vốn 46.207.192.915 (2025), lãi gộp 45.369.635.",
+   "67 chứng từ năm 2024 có doanh thu 13.003.388.780 thấp hơn giá vốn 16.274.412.497; 135 chứng từ năm 2025 có doanh thu 26.636.165.960 thấp hơn giá vốn 29.369.201.888.",
+   "Có chứng từ giá vốn gấp nhiều lần doanh thu (ví dụ số 3 ngày 13/01/2024: doanh thu 14.875.000, giá vốn 63.410.632): cần phiếu xuất kho, số lượng, đơn giá xuất và phương pháp tính giá để kiểm tra giá vốn có đúng hàng đã bán."
+  ],
+  "KQ2_Kho_Gia_thanh": [
+   "Tồn kho hàng hóa theo báo cáo nhập xuất tồn, sổ TK 156 và BCTC bằng nhau: 4.364.209.589 (cuối 2024), 2.866.885.448 (cuối 2025). Khớp số tổng chưa chứng minh số lượng thực tế.",
+   "Cần đối chiếu số lượng xuất kho theo từng mặt hàng với số lượng trên hóa đơn bán."
+  ],
+  "KQ2_NhapKho_HoaDon": [
+   "Hàng nhập theo báo cáo nhập xuất tồn bằng phát sinh Nợ TK 156: 33.117.343.492 (2024), 44.709.868.774 (2025).",
+   "Chưa có sổ chi tiết mua hàng: chưa ghép được từng hóa đơn với phiếu nhập, chưa so đơn giá."
+  ],
+  "KQ2_Gia_thanh_va_Dinh_muc": [
+   "Giá vốn trên sổ bằng BCTC cả hai năm; tỷ lệ giá vốn trên doanh thu thuần khoảng 99,8% (2024) và 99,9% (2025), vượt ngưỡng 92%."
+  ],
+  "KQ2_Cong_no_Tien_mat": [
+   "3 phiếu chi tiền mặt đạt ngưỡng, tổng 10.198.855.039, đều đối ứng TK 3411 (trả nợ vay), trong đó phiếu ngày 04/11/2025 là 7.913.684.364: cần hợp đồng vay, chứng từ ngân hàng, biên lai thu của bên cho vay và nguồn tiền mặt tại quỹ. Đây không phải chi mua hàng.",
+   "Lãi vay ghi nhận thấp (TK 635: 286.000 năm 2024, 4.511.292 năm 2025) so với số tiền vay, trả: cần làm rõ bên cho vay và điều kiện vay.",
+   "25 cụm từ hai hóa đơn mua trở lên cùng ngày, cùng người bán đạt ngưỡng, tổng thanh toán 11.779.037.577: cần ủy nhiệm chi và sao kê để xác định đã thanh toán không dùng tiền mặt."
+  ],
+  "KQ2_CongNo_DoiTuong": [
+   "Tổng số dư gộp công nợ 131, 331 khớp BCTC nộp cơ quan thuế cả hai năm.",
+   "Còn 20 dòng phải thu và 25 dòng phải trả lệch với hóa đơn điện tử trong năm. Một số do một đơn vị có hai mã đối tượng (hóa đơn được gán cho mã đứng trước); phí ngân hàng BIDV có hóa đơn nhưng không theo dõi qua TK 331. Cần đối chiếu từng đối tượng trước khi kết luận.",
+   "Ghép đối tượng theo MST và tên rút gọn, chưa phải xác nhận công nợ."
+  ],
+  "KQ2_511_632_MatHang": [
+   "Đối chiếu được 511 với 632 dù không có sổ chi tiết mua hàng: cùng chứng từ 414/414; theo hóa đơn bán 408 chứng từ khớp ngày, số, tiền.",
+   "6 chứng từ ghi sổ trước ngày lập hóa đơn cùng số, cùng tiền (2 năm 2024, 4 năm 2025): xét thời điểm lập hóa đơn theo ngày giao hàng.",
+   "Theo mặt hàng, nhóm lỗ và nhóm lãi gần bù trừ nhau (2024: 15 mặt hàng lỗ; 2025: 22 mặt hàng lỗ): cần kiểm tra việc gán mặt hàng, đơn giá xuất và số lượng xuất.",
+   "Chưa kiểm được giá nhập từng lần mua và số lượng bán: thiếu sổ chi tiết mua hàng, hóa đơn điện tử không có mặt hàng, số lượng."
+  ],
+  "KQ2_Kiem_tra_ton_kho": [
+   "41 mã có tồn đầu 2024 và không xuất cả 2024, 2025: 384.953.361. Một số mã vẫn mua thêm mà không xuất (ví dụ OT002 ống tôn mạ kẽm).",
+   "7 mã không xuất trong năm 2025: 165.011.230 (lớn nhất: MM001 thép mạ màu 84.847.028, PU001 PU cách nhiệt 47.352.279).",
+   "2 mã tồn cuối bằng từ một năm xuất trở lên: 61.048.373. Tổng tồn cuối 2025 là 2.866.885.448, khớp BCTC.",
+   "Chưa đủ để kết luận vi phạm: cần kiểm kê thực tế và giải trình."
+  ]
+ }
+}

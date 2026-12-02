@@ -98,7 +98,7 @@ ref_mau = """# Danh mục chi tiết 7 biểu mẫu Hồ sơ đi theo Kế hoạ
 ## 1. DI-02: Tờ trình ban hành QĐ kiểm tra / giám sát
 - **Mã file sạch:** `DI-02.docx`
 - **Người ký đề xuất:** Trưởng đoàn kiểm tra (Cán bộ đề xuất).
-- **Người duyệt:** Tổ trưởng Tổ Kiểm tra số 1 -> Phó Trưởng Thuế Cơ sở 3 (Phạm Đồng Xuân).
+- **Người duyệt:** Tổ trưởng Tổ Kiểm tra số 1 -> Phó Trưởng Thuế Cơ sở 3 (Nguyễn Thị Lệ An).
 - **Căn cứ chính:** QĐ 1614/QĐ-TCT, QĐ 1412/QĐ-DON, Luật 108/2025/QH15.
 
 ## 2. DI-03: Quyết định kiểm tra tại trụ sở NNT
@@ -117,7 +117,7 @@ ref_mau = """# Danh mục chi tiết 7 biểu mẫu Hồ sơ đi theo Kế hoạ
 
 ## 5. DI-07: Thư trao đổi thông tin với NNT
 - **Mã file sạch:** `DI-07.docx`
-- **Mục đích:** Thông báo số điện thoại lãnh đạo phụ trách (Ông Phạm Đồng Xuân: 0913.327.749) và Người giám sát (Ông Nguyễn Trường Giang: 0916.369.389).
+- **Mục đích:** Thông báo số điện thoại lãnh đạo phụ trách (Ông Nguyễn Thị Lệ An: 0913.327.749) và Người giám sát (Ông Nguyễn Trường Giang: 0916.369.389).
 
 ## 6. DI-04: Giấy xác nhận giao nhận Quyết định kiểm tra
 - **Mã file sạch:** `DI-04.docx` (Mẫu 3.1)

@@ -2,7 +2,7 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 16 agents · 44 skills · 1 workflows (1 bật) · 0 loops (0 bật) · 30 plugins (29 chạy)
+**Tổng quan:** 16 agents · 45 skills · 1 workflows (1 bật) · 0 loops (0 bật) · 30 plugins (29 chạy)
 
 ## Agents
 - **Chuyên viên công nợ và tiền mặt** (`chuyen-vien-cong-no-tien-mat`) - Quét chi tiền mặt 111, cụm HĐ cùng ngày, công nợ 131/331, sao kê 112. Ngưỡng K5 dùng >=. · skills: phan-tich-cong-no-tien-mat · tags: Tài chính
@@ -43,6 +43,7 @@
 ### Security
 - **Security Audit** (`security-audit`) - Rà soát bảo mật mã nguồn, API, dịch vụ: tìm lỗ hổng có bằng chứng, kiểm chứng độc lập từng lỗi, báo cáo kèm cách sửa. Từ Cloudflare.
 ### Tài chính
+- **Chuẩn hóa sổ đầu vào** (`chuan-hoa-so-dau-vao`) - Sắp xếp sổ công ty gửi, lập tệp cấu hình, kiểm đọc, đối khớp; xử lý bố cục phần mềm mới trước Lệnh 1, 2.
 - **Đối chiếu doanh thu 511 và giá vốn 632** (`doi-chieu-511-632`) - Đối chiếu sổ chi tiết TK 511 với TK 632 theo Tool_DC_511_632: khớp HĐ/ngày CT/mặt hàng, lãi gộp và bán dưới giá.
 - **Đối chiếu tờ khai GTGT và TNDN chuẩn CBRR** (`doi-chieu-gtgt-tndn-cbrr`) - Đối chiếu Bảng kê - Tờ khai GTGT - Quyết toán TNDN - HĐĐT chuẩn 2 sheet CBRR, bóc tách nguyên nhân trọng yếu và xuất Excel.
 - **Đối chiếu mặt hàng mua vào bán ra** (`doi-chieu-mat-hang-mua-ban`) - Đối chiếu mặt hàng mua-bán HĐĐT theo tiền, số lượng, đơn giá; lọc HĐ hủy, cắt kỳ chồng, bắt chuỗi trung gian.
@@ -74,7 +75,7 @@
 - **Xử phạt vi phạm hành chính về thuế và hóa đơn** (`xu-phat-vphc-thue-hoa-don`) · [TẮT] - Xử phạt VPHC thuế và hóa đơn: NĐ 125, NĐ 310, NĐ 291, NĐ 68: sai thời điểm, không lập HĐ, trốn thuế, trao đổi thông tin QT, xử lý DN 03-06.
 
 ## Workflows
-- **Phân tích hồ sơ thuế 3 giai đoạn** (`phan-tich-ho-so-thue-3-giai-doan`) - active · 8 bước [thu-ho-so-kiem-ke -> truong-phong-phan-tich-ho-so -> chuyen-vien-du-lieu-dau-vao -> phan-tich-vien-cqt -> phan-tich-vien-so-cty -> phan-tich-vien-so-sach-dn -> kiem-tra-doc-lap -> truong-phong-phan-tich-ho-so] · Chuỗi Lệnh 1-3 quy trình 1.4 vòng 2: KQ1 rồi KQ2.1/KQ2.2 rồi KQ3 + phụ lục GĐ3; phòng 7 vai.
+- **Phân tích hồ sơ thuế 3 giai đoạn** (`phan-tich-ho-so-thue-3-giai-doan`) - active · 9 bước [thu-ho-so-kiem-ke -> truong-phong-phan-tich-ho-so -> chuyen-vien-du-lieu-dau-vao -> phan-tich-vien-cqt -> phan-tich-vien-so-cty -> phan-tich-vien-so-sach-dn -> phan-tich-vien-so-sach-dn -> kiem-tra-doc-lap -> truong-phong-phan-tich-ho-so] · Chuỗi Lệnh 1-3 quy trình 1.4 vòng 2: KQ1 rồi KQ2.1/KQ2.2 rồi KQ3 + phụ lục GĐ3; phòng 7 vai.
 
 ## Loops
 _(chưa có)_

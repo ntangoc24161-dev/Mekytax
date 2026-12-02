@@ -1,7 +1,10 @@
 {
   "mst": "<MST>",
   "ten": "<Tên người nộp thuế>",
-  "ky": [2024, 2025],
+  "ky": [
+    2024,
+    2025
+  ],
   "thu_muc_ho_so": "<thư mục gốc hồ sơ, chỉ đọc>",
   "thu_muc_ket_qua": ".",
   "nguon": {
@@ -18,13 +21,28 @@
     "bctc": {
       "2024": "2. HO SO NNT CUNG CAP/2.1.*/2024_*BCTC*.xml",
       "2025": "2. HO SO NNT CUNG CAP/2.1.*/2025_*BCTC*.xml"
-    }
+    },
+    "chi_phi": "2. HO SO NNT CUNG CAP/2.2.*/{nam}_*chi phí*.xls*"
   },
   "tk_kho": "152",
   "bi_danh": {},
   "nguyen_tac": {},
   "so_quy_tac": 80,
   "tep_ket_qua": {
-    "kq3": "<tên tệp KQ3 hiện hành>.xlsx"
+    "kq1_3": "<tên tệp KQ1.3>.xlsx",
+    "kq2_1": "<tên tệp KQ2.1 có MST>.xlsx",
+    "kq2_2": "<tên tệp KQ2.2 có MST>.xlsx",
+    "kq3": "<tên tệp KQ3 có MST>.xlsx"
+  },
+  "boc_tach": {
+    "thue_suat_quy_doi": 8,
+    "nguong_ung_truoc": 1000000000,
+    "nguong_tien_mat": [
+      [
+        "2025-07-01",
+        5000000
+      ]
+    ],
+    "cau_hoi_rieng": []
   }
 }

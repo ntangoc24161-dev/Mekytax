@@ -43,7 +43,7 @@ MST = "3603883505"
 COMPANY_NAME = "Công ty TNHH Thương mại Dịch vụ T&T Biên Hòa"
 SO_QD_BLANK = "              /QĐ-TCS3"
 SIGN_BLANK_LINES = 5
-SIGNER_NAMES = {"Phạm Đồng Xuân", "Nguyễn Trường Giang", "Nguyễn Thị Ánh Ngọc", "Trịnh Thị Thanh Hương"}
+SIGNER_NAMES = {"Nguyễn Thị Lệ An", "Nguyễn Trường Giang", "Nguyễn Thị Ánh Ngọc", "Trịnh Thị Thanh Hương"}
 CHUC_DANH_MARKERS = (
     "KT. TRƯỞNG",
     "PHÓ TRƯỞNG",

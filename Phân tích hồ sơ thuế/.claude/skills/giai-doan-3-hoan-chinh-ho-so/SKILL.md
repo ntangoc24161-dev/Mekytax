@@ -139,3 +139,15 @@ Hoàn chỉnh GĐ3 hồ sơ <FOLDER> MST <MST> kỳ <KY> loại hình <LOẠI H�
 ## Khấu hao và thuế suất khi có sổ (TN20)
 Có sổ TSCĐ, sổ công cụ dụng cụ: chạy `skills/khau-hao-tscđ/scripts/kiem_khau_hao.py` từng năm, kèm `--tk214` từ sổ cái. KH01 đến KH07 là điểm cần xem của TN20, không tự đổi mức hay cộng số tiền truy thu. Đối chiếu chỉ tiêu B4 tờ khai trước khi nêu phần không được trừ.
 Khi có phát sinh thu nhập tính thuế tăng thêm: xác định thuế suất và giảm thuế theo skill `giam-thue-tndn`.
+
+## Đầu ra thêm sau KQ3 (N09, N10)
+1. Sheet `Boc_tach_TNDN` và `Boc_tach_Cau_thanh` trong KQ3 kết luận.
+2. Bản gửi công ty (tệp riêng), kiểm bằng `kiem_ban_gui.py`.
+Cách làm, ba mức, lỗi cần tránh (B1 đến B8): `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Số tham gia là dự kiến để yêu cầu giải trình, không phải số truy thu.
+
+## Chạy bằng script (đọc tệp cấu hình)
+`python skills/giai-doan-3-hoan-chinh-ho-so/scripts/lap_kq3.py <cau_hinh_ho_so.json> --ver v1`
+
+Cần đã có KQ1.3, KQ2.1, KQ2.2. Lập KQ3 kết luận (80 quy tắc, 28 tiêu chí), danh sách dấu hiệu, tệp giải trình 10 sheet; không ghi đè.
+Giới hạn: mới ánh xạ BCTC Thông tư 133; mới chạy một hồ sơ thương mại; chưa có test riêng; chưa lập chuỗi bằng chứng 5 mắt xích, đề cương riêng, bóc tách TNDN, bản gửi công ty.
+Trước khi giao: kiểm lại các phát hiện lớn nhất bằng cách đọc thẳng tệp gốc (Q12).

@@ -139,3 +139,10 @@ TN20: skill `khau-hao-tscđ` bước 1, dùng BCTC và tờ khai. Thiếu chỉ 
 Sau khi điền xong số của KQ2.1, KQ2.2: viết nhận xét của hồ sơ vào `nhan_xet.json` (dạng `{"KQ2.1": {"tên sheet": ["câu"]}}`), rồi chạy cho từng tệp:
 `python skills/phan-tich-ho-so-thue/scripts/dien_giai_kq2.py ghi <tệp KQ2> --nhan-xet nhan_xet.json --ngay <ngày>`; sau đó mở Excel tính lại và lưu.
 Nội dung chung ở `references/dien-giai-kq2.json`. Nhận xét chỉ nêu số lấy từ sheet, gọi là điểm cần xác minh. Không chép nhận xét của hồ sơ khác. Dựng lại tệp thì chạy lại.
+
+## Chạy bằng script (đọc tệp cấu hình)
+`python skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/lap_kq2.py <cau_hinh_ho_so.json> --ver v1`
+
+Lập KQ2.1, KQ2.2 từ mẫu; không ghi đè. Sau đó viết `nhan_xet.json` của riêng hồ sơ, chạy `dien_giai_kq2.py ghi`, mở Excel tính lại.
+Giới hạn: tối đa 2 năm (2016-2025), tờ khai GTGT theo quý; 511-632 ghép theo chứng từ trên nhật ký chung; chưa lập thu nhập nhiều nguồn, tờ khai TNCN quý, sổ mua hàng, sao kê.
+Mới chạy trên một hồ sơ thương mại TT133; chưa có test riêng. Đối khớp doanh thu, giá vốn, kho với BCTC trước khi viết nhận xét.

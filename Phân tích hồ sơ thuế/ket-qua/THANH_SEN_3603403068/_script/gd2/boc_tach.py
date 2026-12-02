@@ -158,9 +158,9 @@ def dong_chi_tiet(d, truc_tiep_kho):
           "Là vấn đề TNCN; chỉ loại chi phí nếu không chứng minh được lao động, chi trả thật")
     luong(CHO, "Phụ lục 05-1 không có bảo hiểm được trừ", 2025, "05-1", "15 người", 1_656_800_000,
           "Không đóng bảo hiểm chưa phải căn cứ loại. Cần: hợp đồng, chấm công, bảng lương, chứng từ chi")
-    for y, v in ((2024, 242_042_340), (2025, 209_261_152)):
+    for y, v in ((2024, 236_822_333), (2025, 209_261_152)):
         v -= sum(r["gt"] for r in ra if r["y"] == y and r["tk"].startswith("635"))
-        them(CHO, "Chi phí lãi vay TK 635", y, "Sổ cái 635", "", "", "Phát sinh trừ chứng từ đã liệt kê", "635", v,
+        them(CHO, "Chi phí lãi vay TK 635", y, "Sổ cái 635", "", "", "Phát sinh thuần trừ chứng từ đã liệt kê", "635", v,
              "Cần: hợp đồng vay, tiến độ góp vốn điều lệ, lãi suất cho vay của cá nhân, mục đích vay")
     return ra, trung
 

@@ -1,7 +1,10 @@
 {
   "mst": "3603403068",
   "ten": "CÔNG TY TNHH MÔI TRƯỜNG ĐÔ THỊ THÀNH SEN",
-  "ky": [2024, 2025],
+  "ky": [
+    2024,
+    2025
+  ],
   "thu_muc_ho_so": "G:\\Other computers\\My Laptop\\1. CONG TAC KIEM TRA\\1- KIEM TRA\\1. KIEM TRA TAI TRU SO NNT\\2026\\Ke hoach nam\\Bo sung\\THANH_SEN_3603403068",
   "thu_muc_ket_qua": ".",
   "nguon": {
@@ -18,10 +21,13 @@
     "bctc": {
       "2024": "2. HO SO NNT CUNG CAP/2.1.*/2024_*BCTC*.xml",
       "2025": "2. HO SO NNT CUNG CAP/2.1.*/2025_*BCTC*.xml"
-    }
+    },
+    "chi_phi": "2. HO SO NNT CUNG CAP/2.2.*/{nam}_*chi phí*.xls*"
   },
   "tk_kho": "152",
-  "bi_danh": { "OH": "0318328265" },
+  "bi_danh": {
+    "OH": "0318328265"
+  },
   "nguyen_tac": {
     "bctc": "bản công ty ký 15/09/2026 (cán bộ chốt 30/11/2026, ngoại lệ so Q3, T7)",
     "ncc_mua_vao": "chỉ so sheet F0 (cán bộ chốt 30/11/2026)"
@@ -33,5 +39,16 @@
     "kq2_2": "KQ2.2_Phan_tich_ho_so_cty_3603403068_2024-2025_v2.xlsx",
     "kq3": "KQ3_Ket_luan_danh_gia_3603403068_2024-2025_v9.xlsx",
     "giai_trinh": "KQ3_NNT_Giai_trinh_Chi_tiet_3603403068_2024-2025_v9.xlsx"
+  },
+  "boc_tach": {
+    "thue_suat_quy_doi": 8,
+    "nguong_ung_truoc": 1000000000,
+    "nguong_tien_mat": [
+      [
+        "2025-07-01",
+        5000000
+      ]
+    ],
+    "cau_hoi_rieng": []
   }
 }

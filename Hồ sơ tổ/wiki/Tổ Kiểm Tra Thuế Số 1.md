@@ -20,7 +20,7 @@ Tổ Kiểm tra thuế số 1 (KT1) là tổ nghiệp vụ kiểm tra thuế c�
 - Tổ trưởng: Nguyễn Trường Giang
 - Tổ phó: Nguyễn Anh Quân, Nguyễn Hoàng Hà, Đoàn Thanh Tùng, Mai Ngọc Lân (từ 01/11/2026)
 - Người chấm công: Nguyễn Thị Ánh Ngọc (1988)
-- Lãnh đạo thuế cơ sở ký bảng công: Phạm Đồng Xuân
+- Lãnh đạo thuế cơ sở ký bảng công: Nguyễn Thị Lệ An
 - Trưởng thuế cơ sở (người nhận xét phiếu đánh giá): Lê Hữu Nghĩa
 
 Nguồn: [[tong-hop-nhan-su-kt1-2026-11-30]]

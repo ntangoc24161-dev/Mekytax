@@ -1,0 +1,247 @@
+"""Phần dùng chung cho bộ dựng KQ2. Không có số liệu của công ty nào ở đây; mọi thứ đọc theo cau_hinh_ho_so.json."""
+import collections
+import datetime as dt
+import sys
+from copy import copy
+from functools import cached_property
+from pathlib import Path
+from xml.etree import ElementTree as ET
+
+import openpyxl
+from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+
+sys.dont_write_bytecode = True
+BRAIN = Path(__file__).resolve().parents[3]
+for _p in ("phan-tich-ho-so-thue/scripts/bo_dung", "giai-doan-1-kiem-ke-danh-gia/scripts", "tong-hop-hddt-bang-ke-4-sheet/scripts"):
+    sys.path.insert(0, str(BRAIN / "skills" / _p))
+import lap_kq1 as K1  # noqa: E402
+import nguon as N  # noqa: E402
+import tong_hop_bang_ke as TH  # noqa: E402
+
+tv = N.tv
+MAU = K1.MAU
+MONEY = "#,##0;-#,##0;0"
+NA = "Chưa đủ nguồn"
+tag = tv.tag
+
+
+def so(v):
+    try:
+        return float(v or 0)
+    except ValueError:
+        return 0.0
+
+
+def quy(d):
+    return (d.month - 1) // 3 + 1
+
+
+class DuLieu:
+    def __init__(self, cfg):
+        self.h = N.HoSo(cfg)
+        self.h.kiem_dung_ho_so()
+        self.ky = self.h.ky
+        if len(self.ky) > 2 or self.ky[0] < 2016 or self.ky[-1] > 2025:
+            raise SystemExit("Mẫu KQ2 hiện chỉ dựng được tối đa 2 năm trong khoảng 2016-2025")
+        self.ghi_chu = []  # điều chưa làm được, in ra cuối
+
+    @cached_property
+    def hddt(self):
+        ra = []
+        for x in K1.in01(self.h):
+            if x["Tinh_vao_tong"] != "Có":
+                continue
+            ra.append(dict(chieu=x["Chieu"], nam=x["Nam"], ngay=x["Ngay_HD"], so=tv.so_hd(x["So_HD"]), mst=tv.mst(TH.bt6(x["MST_DoiTac_chuan"])),
+                           mst_hien=TH.bt6(x["MST_DoiTac_chuan"]), ten=x["Ten_NB"] if x["Chieu"] == "MUA" else x["Ten_NM"], hang=x["Mat_hang"],
+                           gt=x["GT_chua_thue"] or x["Tong_TT"], thue=x["Thue_GTGT"], tt=x["Tong_TT"]))
+        return ra
+
+    @cached_property
+    def bang_ke(self):
+        return [dict(chieu=x["Chieu"], nam=x["Nam"], ngay=x["Ngay_HD"], so=x["So_HD"], mst=tv.mst(TH.bt6(x["MST_chuan"])), mst_hien=TH.bt6(x["MST_chuan"]),
+                     ten=x["Ten_DoiTac"] or "", gt=x["GT_chua_thue"], thue=x["Thue_GTGT"]) for x in K1.in02(self.h)]
+
+    @cached_property
+    def to_khai_gtgt(self):
+        return tv.doc_to_khai_gtgt(self.h.tep("to_khai_xml", nhieu=True, bat_buoc=True))
+
+    @cached_property
+    def nkc(self):
+        return self.h.nkc()
+
+    @cached_property
+    def bctc(self):
+        """{năm: (CĐKT cuối năm, KQKD)} theo mã số, lấy từ tệp khai ở nguon.bctc."""
+        ra = {}
+        for y in self.ky:
+            p = self.h.tep("bctc", y)
+            if not p:
+                continue
+            t = K1.parse_xml(p)
+            if t is None or K1.nam_cua(t) != y:
+                raise SystemExit(f"BCTC khai cho năm {y} không đọc được hoặc khác năm: {p.name}")
+            doi = lambda d: {str(k).replace("ct", "").zfill(2): so(v) for k, v in d.items()}
+            ra[y] = (doi(t.bctc_cdkt_cuoi), doi(t.bctc_kqkd))
+        return ra
+
+    def bc(self, y, loai, ma):
+        return self.bctc.get(y, ({}, {}))[0 if loai == "CDKT" else 1].get(ma)
+
+    @cached_property
+    def to_khai_nam(self):
+        """{(mã tờ khai, năm): (số lần, gốc XML, tên tệp)} của bản có số lần cao nhất."""
+        ra = {}
+        for p in self.h.tep("to_khai_xml", nhieu=True, bat_buoc=True):
+            goc = ET.parse(p).getroot()
+            info = {tag(e): (e.text or "").strip() for e in goc.iter() if tag(e) in ("maTKhai", "kyKKhai", "soLan")}
+            if info.get("kyKKhai", "").isdigit():
+                k, lan = (info.get("maTKhai"), int(info["kyKKhai"])), int(info.get("soLan") or 0)
+                if k not in ra or lan > ra[k][0]:
+                    ra[k] = (lan, goc, p.name)
+        return ra
+
+    def doanh_thu_tndn(self, y):
+        """Chỉ tiêu [04] phụ lục 03-1A của tờ khai TNDN nộp sau cùng."""
+        for (ma, nam), (_, goc, _) in self.to_khai_nam.items():
+            if nam != y:
+                continue
+            pl = next((e for e in goc.iter() if tag(e) == "PLuc_03_1A_TNDN"), None)
+            if pl is not None:
+                v = next((x.text for x in pl.iter() if tag(x) == "ct04"), None)
+                if v:
+                    return so(v)
+        return None
+
+    def cong_no(self, tk, y):
+        """(đối tượng, tổng) từ bảng tổng hợp công nợ; None nếu không có tệp."""
+        p = self.h.tep(f"cong_no_{tk}", y)
+        if not p:
+            return None
+        ds, tong = tv.doc_cong_no(p, tk)
+        if tong is None:
+            tong = [sum(x["so"][i] for x in ds) for i in range(6)]
+        for i in (2, 3):
+            if abs(sum(x["so"][i] for x in ds) - tong[i]) > 5:
+                raise SystemExit(f"Công nợ {tk} năm {y}: cộng đối tượng khác dòng tổng")
+        return ds, tong
+
+    @cached_property
+    def danh_ba(self):
+        """{MST: {tên cột: giá trị}} từ danh bạ trạng thái; None nếu không có."""
+        mau = self.h.nguon.get("danh_ba")
+        p = tv.tim(self.h.goc, mau) if mau else None
+        if not p:
+            self.ghi_chu.append("Không có danh bạ trạng thái NNT")
+            return None
+        ns, ra = TH.NS, {}
+        for ws in ET.parse(p).getroot().findall(f"{ns}Worksheet"):
+            cot = None
+            for row in ws.iter(f"{ns}Row"):
+                o, i = {}, 0
+                for c in row.findall(f"{ns}Cell"):
+                    i = int(c.get(f"{ns}Index") or i + 1)
+                    d = c.find(f"{ns}Data")
+                    if d is not None:
+                        o[i] = "".join(d.itertext()).strip()
+                    i += int(c.get(f"{ns}MergeAcross") or 0)
+                if cot is None:
+                    if "Mã số thuế" in o.values():
+                        cot = o
+                    continue
+                dong = {cot[k]: v for k, v in o.items() if k in cot}
+                m = tv.mst(TH.bt6(dong.get("Mã số thuế", "")))
+                if m:
+                    ra.setdefault(m, dong)
+        return ra
+
+    @cached_property
+    def f0(self):
+        ra, ngay = TH.so_f0(self.h)
+        self.ngay_f0 = ngay
+        return ra
+
+
+# ------------------------------------------------------------------ ghi ô
+def put(ws, ref, v, fmt=None):
+    c = ws[ref]
+    c.value = v
+    if fmt:
+        c.number_format = fmt
+    elif isinstance(v, (dt.date, dt.datetime)):
+        c.number_format = "dd/mm/yyyy"
+    elif isinstance(v, (int, float)) and not isinstance(v, bool):
+        c.number_format = MONEY
+    f = c.font
+    c.font = Font(name="Times New Roman", size=f.size or 11, bold=f.bold, italic=f.italic, color=copy(f.color))
+    return c
+
+
+def hang(ws, r, vals, cot="ABCDEFGHIJKLMN", dang=None, ke=True):
+    """Ghi một dòng; None thì giữ nguyên ô (để công thức của mẫu)."""
+    canh = Side(style="thin", color="BFBFBF")
+    for i, v in enumerate(vals):
+        if v is None:
+            continue
+        c = put(ws, f"{cot[i]}{r}", v, (dang or {}).get(cot[i]))
+        if ke:
+            c.border = Border(left=canh, right=canh, top=canh, bottom=canh)
+
+
+def tieu_de(ws, r, text, cot=None):
+    if text:
+        ws.cell(r, 1, text).font = Font(name="Times New Roman", size=11, bold=True)
+    for i, h in enumerate(cot or [], 1):
+        c = ws.cell(r + 1, i, h)
+        c.font = Font(name="Times New Roman", size=11, bold=True)
+        c.fill = PatternFill("solid", fgColor="D9E1F2")
+        c.alignment = Alignment(wrap_text=True, vertical="center", horizontal="center")
+
+
+def ghi_chu(ws, ref, text):
+    c = ws[ref]
+    c.value = text
+    c.font = Font(name="Times New Roman", size=10, italic=True)
+    c.alignment = Alignment(wrap_text=False, vertical="top")
+
+
+def xoa_tu(ws, tu):
+    """Xóa mọi nội dung, định dạng, ô gộp từ dòng `tu` trở xuống để ghi lại các phần xếp chồng."""
+    for m in [m for m in ws.merged_cells.ranges if m.max_row >= tu]:
+        ws.unmerge_cells(str(m))
+    if ws.max_row >= tu:
+        ws.delete_rows(tu, ws.max_row - tu + 1)
+
+
+def thay_vung(wb, doi):
+    """Đổi vùng trong công thức tổng hợp: {chuỗi cũ: chuỗi mới}."""
+    ws = wb["KQ2_Tong_hop_co"]
+    da = collections.Counter()
+    for row in ws.iter_rows():
+        for c in row:
+            if isinstance(c.value, str) and c.value.startswith("="):
+                s = c.value
+                for a, z in doi.items():
+                    if a in s:
+                        da[a] += 1
+                        s = s.replace(a, z)
+                c.value = s
+    return da
+
+
+def dau_trang(wb, d, ver):
+    h, today = d.h, dt.date.today().strftime("%d/%m/%Y")
+    ky = f"{d.ky[0]}-{d.ky[-1]}"
+    mp = {"[MST]": h.mst, "[KY]": ky, "[NGAY]": today, "[NGÀY]": today, "[TÊN DOANH NGHIỆP]": h.ten, "[TEN DOANH NGHIEP]": h.ten,
+          "[Đủ | Một phần | Chưa có]": "Một phần", "Phiên bản KQ: v1": f"Phiên bản KQ: {ver}", "Phiên bản kết quả: v1": f"Phiên bản kết quả: {ver}"}
+    for ws in wb.worksheets:
+        for row in ws.iter_rows(max_row=6):
+            for c in row:
+                if isinstance(c.value, str) and not c.value.startswith("="):
+                    s = c.value
+                    for a, z in mp.items():
+                        s = s.replace(a, z)
+                    c.value = s
+
+
+def mo_mau(ten):
+    return openpyxl.load_workbook(MAU / f"{ten}.xlsx")

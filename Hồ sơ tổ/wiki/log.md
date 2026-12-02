@@ -15,3 +15,8 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 - Đã tạo: [[Tổ Kiểm Tra Thuế Số 1]], [[Danh Sách Thành Viên Tổ Kiểm Tra 1]], [[Lịch Sử Thành Viên Tổ Kiểm Tra 1]]
 - Insight: quân số hiện hành 19; Hoa Miên thay Minh từ 26/11; Đồng chuyển KT2; Lài ra từ T4; Trinh có trên QLCB nhưng không có trên chấm công 2026
 - File Excel vận hành: `nhan-su/Danh-sach-To-kiem-tra-1.xlsx` và sheet mới trên file G: `Danh sach cua Doi KT1.xlsx`
+
+## [2026-12-01] ingest | tự học từ chat
+
+Đã tạo:
+- [[Đánh Giá Xếp Loại Công Chức Thuế Theo Quy Chế 1416]]

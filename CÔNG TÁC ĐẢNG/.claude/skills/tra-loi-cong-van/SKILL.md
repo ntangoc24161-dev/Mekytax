@@ -34,7 +34,7 @@ Quy trình nghiệp vụ và chuẩn thể thức hành chính để lập hồ 
 - **Nhân sự phê duyệt ký chuẩn (Tổ Kiểm tra 1):**
   - Cán bộ đề xuất: **Nguyễn Thị Ánh Ngọc** (hoặc cán bộ thụ lý hồ sơ).
   - Lãnh đạo Tổ KTR1: Tổ trưởng **Nguyễn Trường Giang**.
-  - Lãnh đạo phê duyệt ký: Phó Trưởng thuế cơ sở **Phạm Đồng Xuân** (hoặc Lãnh đạo phụ trách).
+  - Lãnh đạo phê duyệt ký: Phó Trưởng thuế cơ sở **Nguyễn Thị Lệ An** (hoặc Lãnh đạo phụ trách).
 
 ## Quy trình thực hiện
 
@@ -111,7 +111,7 @@ Quy trình nghiệp vụ và chuẩn thể thức hành chính để lập hồ 
   - Bố trí ở nửa bên phải trang giấy và căn chính giữa khối chữ ký.
   - Khối 1: Cán bộ đề xuất (**Nguyễn Thị Ánh Ngọc**).
   - Khối 2: Lãnh đạo Tổ KTR1 (Tổ trưởng **Nguyễn Trường Giang**).
-  - Khối 3: Lãnh đạo phê duyệt (Phó Trưởng thuế cơ sở **Phạm Đồng Xuân**).
+  - Khối 3: Lãnh đạo phê duyệt (Phó Trưởng thuế cơ sở **Nguyễn Thị Lệ An**).
   - Khoảng cách giữa dòng chức danh và họ tên người ký là **đúng 5 dòng trống**.
 
 ### Bước 5: Lưu trữ hồ sơ & Dọn dẹp

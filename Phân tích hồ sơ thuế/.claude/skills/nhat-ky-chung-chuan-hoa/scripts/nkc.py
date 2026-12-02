@@ -16,10 +16,35 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "kiem-tra-cong-ho-s
 import thu_vien as tv  # noqa: E402
 
 
+def _nkc_hai_tang(p, rows, h):
+    """Tiêu đề hai tầng ("Phát sinh" gồm "Nợ", "Có"; "Chứng từ" gồm "Ngày", "Số"). Ngày, số chứng từ chỉ ghi ở dòng đầu bút toán."""
+    H, phu = rows[h], rows[h + 1]
+    c_gs, c_tk, c_du = tv.cot(H, "Ngày ghi sổ", "Ngày, tháng ghi sổ"), tv.cot(H, "Tài khoản"), tv.cot(H, "TK đối ứng", "Tài khoản đối ứng")
+    c_dg = tv.cot(H, "Diễn giải")
+    c_so, c_no, c_co = (next((i for i, c in enumerate(phu) if tv.chuan(c) == t), None) for t in ("số", "nợ", "có"))
+    thieu = [k for k, v in dict(gs=c_gs, tk=c_tk, du=c_du, dg=c_dg, ct=c_so, no=c_no, co=c_co).items() if v is None]
+    if thieu:
+        raise ValueError(f"{p.name}: không thấy cột {thieu} ở tiêu đề hai tầng")
+    out, gs, ct = [], None, ""
+    for i, r in enumerate(rows[h + 2:], h + 3):
+        d = tv.ngay(r[c_gs])
+        if d:
+            gs, ct = d, tv.chu(r[c_so])
+        tk = tv.chu(r[c_tk])
+        if gs and tk:
+            out.append(dict(dong=i, gs=gs, ct=ct, dg=tv.chu(r[c_dg]), tk=tk, du=tv.chu(r[c_du]),
+                            no=round(tv.so_tien(r[c_no])), co=round(tv.so_tien(r[c_co]))))
+    if not out:
+        raise ValueError(f"{p.name}: đọc được tiêu đề nhưng không có dòng bút toán nào")
+    return out
+
+
 def doc_nkc(p):
     rows = tv.cac_sheet(p)[0][1]
     h = next(i for i, r in enumerate(rows[:20]) if any(tv.chuan(c) == "diễn giải" for c in r))
     H = rows[h]
+    if any(tv.chuan(c) == "phát sinh" for c in H) and any(tv.chuan(c) == "nợ" for c in rows[h + 1]):
+        return _nkc_hai_tang(p, rows, h)
     c = dict(gs=tv.cot(H, "Ngày hạch toán", "Ngày, tháng ghi sổ"), ct=tv.cot(H, "Số chứng từ", "Số hiệu"), dg=tv.cot(H, "Diễn giải"),
              tk=tv.cot(H, "Tài khoản", "Số hiệu TK"), du=tv.cot(H, "TK đối ứng", "Tài khoản đối ứng"),
              no=tv.cot(H, "Phát sinh Nợ", "Nợ"), co=tv.cot(H, "Phát sinh Có", "Có"))

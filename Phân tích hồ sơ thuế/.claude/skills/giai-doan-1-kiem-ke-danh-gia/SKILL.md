@@ -133,3 +133,8 @@ Kiểm kê GĐ1 hồ sơ <FOLDER> MST <MST> kỳ <KY> xuất KQ1
 
 ## Nguyên tắc dùng chung
 Đọc `skills/phan-tich-ho-so-thue/so-nguyen-tac.md`. Khi nạp IN áp D01, D02, D05 (trạng thái hóa đơn, hóa đơn bán hàng, khớp dòng tổng). Xong KQ1 chạy cổng kiểm `kiem-tra-cong-ho-so` để biết nguồn đọc đúng.
+
+## Chạy bằng script (đọc tệp cấu hình)
+`python skills/giai-doan-1-kiem-ke-danh-gia/scripts/lap_kq1.py <cau_hinh_ho_so.json> --ver v1`
+
+Lập KQ1.1, KQ1.2, KQ1.3; không ghi đè bản đã có. Chạy skill chuan-hoa-so-dau-vao trước.

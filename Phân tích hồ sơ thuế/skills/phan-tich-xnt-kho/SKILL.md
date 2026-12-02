@@ -66,3 +66,8 @@ Khi có sổ chi tiết mua hàng:
 6. Sổ sách khớp nhau chưa chứng minh hàng có thật; còn cần phiếu xuất, định mức, biên bản kiểm kê.
 
 HĐĐT tải dạng danh sách không có dòng hàng, nên mặt hàng chỉ đối chiếu được qua sổ mua hàng.
+
+## Rà hàng tồn lâu chưa xuất (script)
+`python skills/phan-tich-xnt-kho/scripts/ton_kho_lau.py <cau_hinh_ho_so.json> --ghi`
+
+Đọc tổng hợp nhập xuất tồn từng năm (bố cục "Mã vt"; bố cục khác sẽ báo lỗi). Nhóm: không xuất cả kỳ, không xuất năm cuối, chưa hết tồn đầu kỳ, tồn bằng từ một năm xuất; kiểm liên tục số dư và tồn âm. Tuổi tồn là suy từ số lượng, phải kiểm kê mới kết luận.

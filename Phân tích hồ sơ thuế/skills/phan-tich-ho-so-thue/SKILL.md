@@ -248,3 +248,9 @@ Trước mọi hồ sơ: đọc `so-nguyen-tac.md` (cùng thư mục). Ngoại l
 **N06, N07** (sổ nguyên tắc): TN18 gồm cả lương ghi thẳng chi phí, dịch vụ ghi TK 811, lệ phí chi tiền mặt đạt ngưỡng, ghi "cần xem"; K8 giữ P03 10 triệu, P04 100 triệu.
 
 **Trước khi giao:** chạy skill `kiem-tra-cong-ho-so`. Có LỖI thì không giao. Sheet, cột bổ sung bắt buộc: `references/bieu-mau-bo-sung.md`.
+
+## Sau KQ3: bóc tách chi phí và bản gửi công ty
+Theo N09, N10: đọc `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Thứ tự: KQ3 chốt, bóc tách TNDN và cấu thành, bản gửi công ty, kiểm bằng `scripts/kiem_ban_gui.py`. Tệp giải trình 10 sheet chỉ dùng nội bộ.
+
+## Trước Lệnh 1, 2: kiểm đọc nguồn
+Skill `chuan-hoa-so-dau-vao`: sắp xếp, lập tệp cấu hình, `python skills/chuan-hoa-so-dau-vao/scripts/kiem_doc.py <cau_hinh_ho_so.json>`, đối khớp. Không phân tích khi còn LỖI.

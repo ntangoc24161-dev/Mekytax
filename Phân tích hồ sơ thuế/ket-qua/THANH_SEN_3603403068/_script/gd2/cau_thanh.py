@@ -78,6 +78,8 @@ def mo_rong(d, ra, nguoi, ten_vt):
         if x["ct"] == "Sổ cái 635":
             dung = {(r["y"], r["ct"]) for r in ra if r["tk"].startswith("635") and r["ct"] != "Sổ cái 635"}
             vs = [l for l in d["nkc"] if l["y"] == x["y"] and l["no"] and l["tk"].startswith("635") and (l["y"], l["so"]) not in dung]
+            giam = [l for l in d["nkc"] if l["y"] == x["y"] and l["co"] and l["tk"].startswith("635") and not str(l["du"]).startswith("911")]
+            vs += [dict(l, no=-l["co"], nd="Ghi giảm chi phí: " + l["nd"]) for l in giam]
             assert abs(sum(l["no"] for l in vs) - x["gt"]) <= 2, (x["y"], sum(l["no"] for l in vs), x["gt"])
             for l in vs:
                 out.append(dict(x, ct=l["so"], ten="Ngân hàng (xem sổ phụ)", gt=round(l["no"]), ngay=l["ngay"], noidung=l["nd"]))

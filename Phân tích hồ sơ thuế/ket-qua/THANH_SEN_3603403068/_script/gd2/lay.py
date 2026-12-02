@@ -19,9 +19,14 @@ for y in (2024, 2025):
     H = [str(x) for x in rows[h]]
     for r in rows[h+1:]:
         d = dict(zip(H, r))
-        if d.get("Số chứng từ") and d.get("Mã số thuế") not in (None, ""):
-            mua.append(dict(y=y, so=str(d["Số chứng từ"]).strip(), hd=str(d["Số hóa đơn"]), mst=re.sub(r"\D", "", str(d["Mã số thuế"])), ncc=str(d["Tên nhà cung cấp"]), ngay=d["Ngày hóa đơn"], gt=m.num(d["Giá trị mua"]) - m.num(d.get("Chiết khấu")) - m.num(d.get("Giá trị trả lại")) - m.num(d.get("Giá trị giảm giá")), ma=str(d.get("Mã hàng")), ten=str(d.get("Tên hàng"))))
+        if d.get("Số chứng từ") and (d.get("Mã số thuế") not in (None, "") or "OANH HẢI" in str(d.get("Tên nhà cung cấp")).upper()):
+            mua.append(dict(y=y, so=str(d["Số chứng từ"]).strip(), hd=str(d["Số hóa đơn"]), mst=re.sub(r"\D", "", str(d["Mã số thuế"] or "")), ma_ncc=str(d["Mã số thuế"]).strip(), ncc=str(d["Tên nhà cung cấp"]), ngay=d["Ngày hóa đơn"], gt=m.num(d["Giá trị mua"]) - m.num(d.get("Chiết khấu")) - m.num(d.get("Giá trị trả lại")) - m.num(d.get("Giá trị giảm giá")), ma=str(d.get("Mã hàng")), ten=str(d.get("Tên hàng"))))
 d = K.collect()
+# sổ mua hàng bỏ trống mã số thuế của Oanh Hải (HĐĐT, bảng kê có MST 0318328265)
+bo_sung = [x for x in mua if "OANH HẢI" in x["ncc"].upper() and not x["mst"].strip()]
+for x in bo_sung:
+    x["mst"] = "0318328265"
+print("dong mua bo sung MST theo ten:", len(bo_sung), round(sum(x["gt"] for x in bo_sung)))
 pickle.dump(dict(nkc=nkc, mua=mua, cash=d["cash"], clusters=d["clusters"], cash_buy=d["cash_buy"], status=d["status"], parts=d["parts"], id=d["id_issues"], stock=d["stock"], only_bk=d["only_bk"], so_cai={y: {k: d["so_cai"][y][k] for k in ("152","154") if k in d["so_cai"][y]} for y in (2024,2025)}), open(sys.argv[1], "wb"))
 print("nkc", len(nkc), "mua", len(mua), sum(x["gt"] for x in mua if x["y"]==2024), sum(x["gt"] for x in mua if x["y"]==2025))
 by = collections.defaultdict(list)

@@ -4,7 +4,7 @@ name: Chuẩn hóa dữ liệu
 slug: chuyen-vien-du-lieu-dau-vao
 role: Gộp HĐĐT, bảng kê, NLĐ, CD1 vào IN01 IN02 IN05 của KQ1.1/KQ1.2.
 group: Tài chính
-skills: [tong-hop-dau-vao-hddt-bang-ke-nld, lam-sach-cd1-mst-hoa-don, tong-hop-hddt-bang-ke-4-sheet, nhat-ky-chung-chuan-hoa]
+skills: [chuan-hoa-so-dau-vao, tong-hop-dau-vao-hddt-bang-ke-nld, lam-sach-cd1-mst-hoa-don, tong-hop-hddt-bang-ke-4-sheet, nhat-ky-chung-chuan-hoa]
 model: haiku
 updated: '2026-11-18'
 ---
@@ -36,3 +36,5 @@ Quy trình (6 bước):
 Thiếu 1 nguồn: ô trống, không điền 0.
 
 Cấm: trộn nguồn; số 0 giả; tệp chuyên đề giao riêng; em dash; ô Excel bắt đầu bằng `=`.
+
+Bước đầu tiên với công ty mới hoặc sổ mới: skill `chuan-hoa-so-dau-vao` (`python skills/chuan-hoa-so-dau-vao/scripts/kiem_doc.py <cau_hinh_ho_so.json>`). Còn LỖI thì dừng, bổ sung bộ đọc, chưa chuẩn hóa tiếp.

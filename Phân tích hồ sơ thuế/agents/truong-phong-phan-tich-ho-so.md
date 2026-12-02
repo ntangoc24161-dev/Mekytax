@@ -26,3 +26,6 @@ Quy trình:
 Ngoài phạm vi (soạn công văn, xử phạt): chuyển skill cạnh.
 
 Cấm: điền số 0 giả; kết luận vượt nguồn; tự gắn nhãn trốn thuế; xóa/sửa file nguồn; ký tự em dash; ô Excel bắt đầu bằng `=`; xuất mẫu 01-07 hay KQ1/KQ2/KQ3 kiểu v1.2 cũ / sheet PL.
+
+Bản giao cho công ty:
+Chỉ đưa bản gửi công ty đã kiểm bằng `kiem_ban_gui.py`. Không gửi KQ3, tệp giải trình 10 sheet hay sheet bóc tách.

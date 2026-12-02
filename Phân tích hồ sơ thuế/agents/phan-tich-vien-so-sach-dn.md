@@ -31,3 +31,8 @@ Tóm tắt số dòng theo kết quả, tổng W theo sắc thuế, IN còn thi�
 Cấm: tự gắn trốn thuế; số 0 giả; ghi đè bản cũ; tách lại sheet KQ3 kiểu De_cuong/Chuoi_bang_chung cũ; em dash; ô Excel bắt đầu bằng `=`.
 
 Có sổ TSCĐ: chạy script của skill `khau-hao-tscđ` cho TN20; thuế suất theo skill `giam-thue-tndn`.
+
+Sau KQ3 (N09, N10):
+Lập bóc tách chi phí TNDN, sheet cấu thành và bản gửi công ty theo `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Tệp giải trình 10 sheet chỉ dùng nội bộ.
+
+Dựng bằng `skills/phan-tich-ho-so-thue/scripts/bo_dung/chay.py <cau_hinh_ho_so.json>` (chạy `--thu` trước); chưa có tệp cấu hình thì lập từ mẫu cho đúng công ty đang làm. Không dùng script hay số của hồ sơ khác.

@@ -543,7 +543,7 @@ def fix_to_trinh_sign_gaps(doc, keep=4):
     pairs = [
         ("CÁN BỘ ĐỀ XUẤT", "Nguyễn Thị Ánh Ngọc"),
         ("TỔ TRƯỞNG", "Nguyễn Trường Giang"),
-        ("PHÓ TRƯỞNG THUẾ CƠ SỞ", "Phạm Đồng Xuân"),
+        ("PHÓ TRƯỞNG THUẾ CƠ SỞ", "Nguyễn Thị Lệ An"),
     ]
     end = None
     for i, p in enumerate(doc.paragraphs):
@@ -666,7 +666,7 @@ def main():
     print("TONG HOP pages (whole file)", pages)
 
     # Check to-trinh page by exporting? Use heuristic: if Phó name pushed far,
-    # shrink. Better: open Word and check page of paragraph Phạm Đồng Xuân.
+    # shrink. Better: open Word and check page of paragraph Nguyễn Thị Lệ An.
     try:
         import win32com.client  # type: ignore
 
@@ -675,16 +675,16 @@ def main():
         word.DisplayAlerts = 0
         wdoc = word.Documents.Open(str(LIVE), ReadOnly=False)
         wdoc.Repaginate()
-        # find "Phạm Đồng Xuân" first occurrence (to trinh)
+        # find "Nguyễn Thị Lệ An" first occurrence (to trinh)
         rng = wdoc.Content
         find = rng.Find
         find.ClearFormatting()
-        find.Text = "Phạm Đồng Xuân"
+        find.Text = "Nguyễn Thị Lệ An"
         found = find.Execute()
         overflow = False
         if found:
             page_pho = int(rng.Information(3))  # wdActiveEndPageNumber
-            print("first Phạm Đồng Xuân on page", page_pho)
+            print("first Nguyễn Thị Lệ An on page", page_pho)
             if page_pho > 1:
                 overflow = True
         if overflow:
@@ -702,9 +702,9 @@ def main():
             wdoc.Repaginate()
             rng = wdoc.Content
             find = rng.Find
-            find.Text = "Phạm Đồng Xuân"
+            find.Text = "Nguyễn Thị Lệ An"
             if find.Execute():
-                print("after shrink, Phạm Đồng Xuân page", int(rng.Information(3)))
+                print("after shrink, Nguyễn Thị Lệ An page", int(rng.Information(3)))
             wdoc.Close(False)
             word.Quit()
         else:

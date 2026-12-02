@@ -31,3 +31,9 @@ Chạy trước khi giao hoặc sau khi sửa số: skill `kiem-tra-cong-ho-so`,
 - Bản trước khi thêm: `sao-luu/kq3_truoc_boc_tach_20261130`.
 
 - Sheet `Boc_tach_Cau_thanh` (cấu thành từng khoản): chạy sau boc_tach.py bằng `_script/gd2/cau_thanh.py data.pkl <KQ3> <KQ2.1> <KQ2.2>`. Bản trước: `sao-luu/kq3_truoc_cau_thanh_20261130`.
+
+## Bản gửi công ty (01/12/2026)
+- `KQ3_Gui_NNT_Giai_trinh_..._v2.xlsx`: hướng dẫn, danh mục 24 câu, 6 sheet theo nội dung (A đến F). Dùng bản này để gửi; tệp `KQ3_NNT_Giai_trinh_Chi_tiet` chỉ dùng nội bộ (có thông tin F0).
+- Dựng lại: `_script/gd2/lay.py data.pkl` rồi `_script/gd2/gui_nnt.py data.pkl . <tệp xuất>`. Dựng lại sẽ mất nội dung công ty đã điền.
+- v1 (24 sheet phụ lục) đã chuyển vào `sao-luu/ban_gui_v1_20261201`.
+- Hai lỗi ở sheet Boc_tach_* đã sửa 01/12: lãi vay 2024 lấy số thuần 236.822.333; Oanh Hải (sổ mua hàng bỏ trống MST) đã vào nhóm nhà cung cấp trạng thái bất thường. Bản trước: `sao-luu/kq3_truoc_sua_hai_loi_20261201`.

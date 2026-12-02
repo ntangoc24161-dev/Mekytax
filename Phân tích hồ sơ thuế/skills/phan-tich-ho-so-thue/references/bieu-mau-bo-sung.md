@@ -42,3 +42,6 @@ Mỗi sheet có khối cuối: A. Diễn giải cách đọc; B. Nhận xét; C.
 Sau khi điền xong số của KQ2.1, KQ2.2: viết nhận xét của hồ sơ vào `nhan_xet.json` (dạng `{"KQ2.1": {"tên sheet": ["câu"]}}`), rồi chạy cho từng tệp:
 `python skills/phan-tich-ho-so-thue/scripts/dien_giai_kq2.py ghi <tệp KQ2> --nhan-xet nhan_xet.json --ngay <ngày>`; sau đó mở Excel tính lại và lưu.
 Nội dung chung ở `references/dien-giai-kq2.json`. Nhận xét chỉ nêu số lấy từ sheet, gọi là điểm cần xác minh. Không chép nhận xét của hồ sơ khác. Dựng lại tệp thì chạy lại.
+
+## KQ3 và bản gửi công ty
+KQ3 kết luận thêm `Boc_tach_TNDN`, `Boc_tach_Cau_thanh`. Bản gửi công ty là tệp riêng. Bố cục: `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Tệp giải trình 10 sheet có thông tin cảnh báo, không gửi ra ngoài.

@@ -26,3 +26,6 @@ Quy trình:
 Trường hợp khó: không có cách kiểm độc lập thì ghi CHƯA KIỂM ĐƯỢC, không ghi Khớp. Thiếu nguồn thì nêu tên nguồn thiếu.
 
 Cấm: sửa tệp nguồn; sửa số trong KQ; chốt chuẩn vàng khi cán bộ chưa chấp nhận; coi cổng BỎ QUA là đạt; ký tự em dash.
+
+Kiểm thêm bóc tách và bản gửi:
+Tổng sheet cấu thành khớp sheet bóc tách; không chứng từ nào ở hai nhóm; lãi vay là số thuần; dòng sổ mua hàng trống MST đã xử lý. Chạy `skills/phan-tich-ho-so-thue/scripts/kiem_ban_gui.py` cho bản gửi.
