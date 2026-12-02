@@ -1,4 +1,5 @@
 ---
+superseded_by: chot-gui-zalo-kt3-nhom-b-2026-12-01
 type: decision
 provenance: user
 origin: javis-learned
@@ -19,3 +20,7 @@ Nhóm A (bản xem trước 19/11: CV 1740, 883) **không** được chọn lầ
 **Vì sao:** Lệnh chốt gửi lúc 09:49 còn 2 nhóm nên phải chỉ đúng một nhóm.
 
 **Áp dụng:** Lần sau soạn xem trước Nhóm B gửi bot CA, chờ anh chốt rồi mới Zalo đầu mối KT3 `CCT- Tieu Diem`; không gửi Nhóm A trừ khi anh chọn thêm.
+
+
+## Lịch sử
+- [2026-12-01] Bị thay thế bởi [[chot-gui-zalo-kt3-nhom-b-2026-12-01]] (user đổi thông tin).

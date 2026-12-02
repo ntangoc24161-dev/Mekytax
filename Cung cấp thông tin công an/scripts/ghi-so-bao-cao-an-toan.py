@@ -216,12 +216,13 @@ def write_safe_xlsx(
     zipinfo_template: Optional[Dict[str, zipfile.ZipInfo]] = None,
 ) -> dict:
     """Đóng gói xlsx với ZipInfo Windows; trả báo cáo validate."""
-    # Always normalize sheet2 ns + SST counts before pack
-    if SHEET2 not in data or SST not in data:
-        raise HealthError("thiếu sheet2 hoặc sharedStrings")
+    # Always normalize sheet2 ns + SST counts before pack (SST có thể không tồn tại: sổ inlineStr)
+    if SHEET2 not in data:
+        raise HealthError("thiếu sheet2")
     data[SHEET2] = _ensure_sheet2_namespaces(data[SHEET2])
-    si = data[SST].count(b"<si>")
-    data[SST] = _fix_sst_header(data[SST], si)
+    if SST in data:
+        si = data[SST].count(b"<si>")
+        data[SST] = _fix_sst_header(data[SST], si)
 
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w") as zout:
@@ -260,18 +261,20 @@ def validate_bytes(raw: bytes) -> dict:
         for token in ("xmlns:r=", "xmlns:xr2=", "xmlns:xr3="):
             if token not in s2_head:
                 issues.append(f"sheet2 thiếu {token}")
-        sst = z.read(SST)
-        m = re.search(rb'count="(\d+)"[^>]*uniqueCount="(\d+)"', sst) or re.search(
-            rb"count='(\d+)'[^>]*uniqueCount='(\d+)'", sst
-        )
-        si = sst.count(b"<si>")
-        if not m:
-            issues.append("không đọc được count/uniqueCount SST")
-            c = u = None
-        else:
-            c, u = int(m.group(1)), int(m.group(2))
-            if not (c == u == si):
-                issues.append(f"SST lệch count={c} unique={u} si={si}")
+        m = None
+        c = u = si = None
+        if SST in names:
+            sst = z.read(SST)
+            m = re.search(rb'count="(\d+)"[^>]*uniqueCount="(\d+)"', sst) or re.search(
+                rb"count='(\d+)'[^>]*uniqueCount='(\d+)'", sst
+            )
+            si = sst.count(b"<si>")
+            if not m:
+                issues.append("không đọc được count/uniqueCount SST")
+            else:
+                c, u = int(m.group(1)), int(m.group(2))
+                if not (c == u == si):
+                    issues.append(f"SST lệch count={c} unique={u} si={si}")
         info = z.getinfo(SHEET2)
         if info.create_system != WIN_CREATE_SYSTEM:
             issues.append(f"ZipInfo create_system={info.create_system} (cần {WIN_CREATE_SYSTEM})")
@@ -283,6 +286,7 @@ def validate_bytes(raw: bytes) -> dict:
     return {
         "ok": ok,
         "issues": issues,
+        "text_mode": "sharedStrings" if SST in names else "inlineStr",
         "sst_count": c if m else None,
         "sst_unique": u if m else None,
         "sst_si": si,
@@ -319,22 +323,57 @@ def cmd_repair(args: argparse.Namespace) -> int:
     return 0 if report["ok"] else 2
 
 
+def _set_cell_inline(sheet2: bytes, ref: str, text: str, default_style: str = "38") -> bytes:
+    """Ghi ô chữ dạng inlineStr (sổ không có sharedStrings.xml), giữ style cũ nếu có."""
+    ref = ref.upper()
+    body = sheet2.decode("utf-8")
+    pattern = re.compile(
+        rf'<c r="{re.escape(ref)}"[^/]*/>|<c r="{re.escape(ref)}"[^>]*>.*?</c>',
+        re.S,
+    )
+    style = default_style
+    m = pattern.search(body)
+    if m:
+        sm = re.search(r'\bs="(\d+)"', m.group(0))
+        if sm:
+            style = sm.group(1)
+    space = ' xml:space="preserve"' if text != text.strip() else ""
+    new_cell = f'<c r="{ref}" s="{style}" t="inlineStr"><is><t{space}>{_xml_escape(text)}</t></is></c>'
+    if m:
+        body = body[: m.start()] + new_cell + body[m.end() :]
+        return body.encode("utf-8")
+    _, row = _col_row(ref)
+    row_re = re.compile(rf'(<row r="{row}"[^>]*>)(.*?)(</row>)', re.S)
+    rm = row_re.search(body)
+    if not rm:
+        raise HealthError(f"không thấy dòng {row} để ghi ô {ref}")
+    body = body[: rm.start()] + rm.group(1) + rm.group(2) + new_cell + rm.group(3) + body[rm.end() :]
+    return body.encode("utf-8")
+
+
 def _apply_text_cells(
     data: Dict[str, bytes],
     updates: Iterable[Tuple[str, str]],
 ) -> Dict[str, int]:
+    """Ghi ô chữ. Có SST thì dùng shared string; không có thì dùng inlineStr (applied = -1)."""
     sheet2 = data[SHEET2]
-    sst = data[SST]
+    inline = SST not in data
+    sst = data.get(SST)
     applied: Dict[str, int] = {}
     for ref, text in updates:
         ref = ref.upper()
-        sst, idx = _append_sst_string(sst, text)
         # style hint: column O thường s="40"
         style = "40" if ref.startswith("O") else "38"
-        sheet2 = _set_cell_shared(sheet2, ref, idx, default_style=style)
-        applied[ref] = idx
+        if inline:
+            sheet2 = _set_cell_inline(sheet2, ref, text, default_style=style)
+            applied[ref] = -1
+        else:
+            sst, idx = _append_sst_string(sst, text)
+            sheet2 = _set_cell_shared(sheet2, ref, idx, default_style=style)
+            applied[ref] = idx
     data[SHEET2] = sheet2
-    data[SST] = sst
+    if not inline:
+        data[SST] = sst
     return applied
 
 
