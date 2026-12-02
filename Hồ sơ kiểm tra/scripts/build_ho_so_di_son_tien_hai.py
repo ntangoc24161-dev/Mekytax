@@ -44,7 +44,7 @@ COMPANY_NAME = "Công ty TNHH Thương mại Sản xuất Sơn Tiền Hải"
 # Dự thảo chưa cấp số: khoảng trống trước /QĐ-TCS3 để điền tay sau.
 SO_QD_BLANK = "              /QĐ-TCS3"
 SIGN_BLANK_LINES = 5
-SIGNER_NAMES = {"Phạm Đồng Xuân", "Nguyễn Trường Giang", "Nguyễn Thị Ánh Ngọc", "Nguyễn Thành Đồng"}
+SIGNER_NAMES = {"Nguyễn Thị Lệ An", "Nguyễn Trường Giang", "Nguyễn Thị Ánh Ngọc", "Nguyễn Thành Đồng"}
 CHUC_DANH_MARKERS = (
     "KT. TRƯỞNG",
     "PHÓ TRƯỞNG",

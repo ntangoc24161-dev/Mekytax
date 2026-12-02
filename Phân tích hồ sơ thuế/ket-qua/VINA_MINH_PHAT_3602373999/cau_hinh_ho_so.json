@@ -1,0 +1,61 @@
+{
+  "mst": "3602373999",
+  "ten": "CÔNG TY TNHH VINA MINH PHÁT",
+  "ky": [
+    2024,
+    2025
+  ],
+  "che_do": "TT133",
+  "thu_muc_ho_so": "G:\\Other computers\\My Laptop\\1. CONG TAC KIEM TRA\\1- KIEM TRA\\1. KIEM TRA TAI TRU SO NNT\\2026\\Ke hoach nam\\Bo sung\\VINA_MINH_PHAT_3602373999",
+  "thu_muc_ket_qua": ".",
+  "nguon": {
+    "hddt_mua": "1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu/HDDT_MUAVAO*.xlsx",
+    "hddt_ban": "1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu/HDDT_BAN RA*.xlsx",
+    "to_khai_xml": "1. DU LIEU THO NGANH THUE/1.1. To khai XML/*.xml",
+    "bang_ke": "2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/*_Bang_ke_*.xlsx",
+    "nkc": "2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/{nam}_So_nhat_ky_chung.xlsx",
+    "so_chi_tiet": "2. HO SO NNT CUNG CAP/2.*/{nam}_So_chi_tiet_TK{tk}*.xlsx",
+    "cong_no_131": "2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/{nam}_Tong_hop_cong_no_phai_thu.xlsx",
+    "cong_no_331": "2. HO SO NNT CUNG CAP/2.1. So ke toan tong hop va chi tiet/{nam}_Tong_hop_cong_no_phai_tra.xlsx",
+    "ton_kho": "2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh/{nam}_Tong_hop_ton_kho_XNT.xlsx",
+    "bctc": {
+      "2024": "1. DU LIEU THO NGANH THUE/1.1. To khai XML/BCTC * 2024 chinh thuc*.xml",
+      "2025": "1. DU LIEU THO NGANH THUE/1.1. To khai XML/*BCTC-Y2025*.xml"
+    },
+    "danh_ba": "3. DU LIEU BO SUNG & TRA CUU QLT/3.2. Danh ba trang thai NNT/Danh ba NNT.xls"
+  },
+  "tk_kho": "156",
+  "bi_danh": {},
+  "nguyen_tac": {},
+  "so_quy_tac": 80,
+  "tep_ket_qua": {
+    "kq1_1": "KQ1.1_Kiem_ke_CQT_3602373999_2024-2025_v2.xlsx",
+    "kq1_2": "KQ1.2_Kiem_ke_ho_so_NNT_3602373999_2024-2025_v2.xlsx",
+    "kq1_3": "KQ1.3_Danh_gia_ho_so_3602373999_2024-2025_v2.xlsx",
+    "kq2_1": "KQ2.1_Phan_tich_CQT_3602373999_2024-2025_v3.xlsx",
+    "kq2_2": "KQ2.2_Phan_tich_ho_so_cty_3602373999_2024-2025_v4.xlsx",
+    "kq3": "KQ3_Ket_luan_danh_gia_3602373999_2024-2025_v1.xlsx",
+    "kq3_dau_hieu": "KQ3_Danh_gia_Dau_hieu_Bat_thuong_3602373999_2024-2025_v1.xlsx",
+    "kq3_giai_trinh": "KQ3_NNT_Giai_trinh_Chi_tiet_3602373999_2024-2025_v1.xlsx"
+  },
+  "boc_tach": {
+    "thue_suat_quy_doi": 8,
+    "nguong_ung_truoc": 1000000000,
+    "nguong_tien_mat": [
+      [
+        "2025-07-01",
+        5000000
+      ]
+    ],
+    "cau_hoi_rieng": [],
+    "mo_rong": true
+  },
+  "nguon_rui_ro": {
+    "cvcbrr": "G:\\Other computers\\My Laptop\\1. CONG TAC KIEM TRA\\2- HOA DON\\1. XU LY RUI RO\\00_SO THEO DOI & BAO CAO\\Theo doi CVCBRR\\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx",
+    "cong_an": "I:\\My Drive\\HS CONG AN-2025-2026\\HS CUNG CAP CA 2026\\Bao_cao_cong_van.xlsx"
+  },
+  "loai_hinh": "TNHH MTV cá nhân",
+  "chu_so_huu": "Trần Như Văn",
+  "nguon_chu_so_huu": "Cán bộ xác định loại hình TNHH một thành viên; lịch sử TMS: chuyển từ DNTN Trần Như Văn ngày 17/02/2021. Cần giấy đăng ký doanh nghiệp xác nhận chủ sở hữu.",
+  "von_dieu_le": 5000000000
+}

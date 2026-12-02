@@ -54,7 +54,7 @@ Giai đoạn đầu tiên và bắt buộc đối với mọi hồ sơ kiểm tr
 5. **IN04_BCTC_TNDN**: BCTC (CĐKT, KQKD, LCTT) và tờ khai QTT 03/TNDN (XML).
 6. **IN05_NLD_TNCN**: Danh sách người lao động trích từ phụ lục 05-1/BK-TNCN và 05-2/BK-TNCN.
 7. **IN06_QTT_TNCN**: Tờ khai QTT 02/QTT-TNCN hoặc 05/QTT-TNCN và các kỳ tạm tính quý.
-8. **IN07_NCC_CanhBao**: Danh mục NCC thuộc diện CVCBRR (F0, F1), Công an, ĐKKD bất thường.
+8. **IN07_NCC_CanhBao**: NCC thuộc sheet F0, NCC có ĐKKD bất thường; riêng NNT tra F0, F1, Công an (N03).
 9. **IN08_So_KeToan**: Sổ Nhật ký chung, Sổ Cái các tài khoản (PS Nợ 133, 111, 112, 131, 331).
 10. **IN09_Kho_GiaThanh**: Sổ XNT kho 152, 155, 156, Bảng tính giá thành 154/621/622/627, định mức.
 11. **IN10_Chi_tien_mat**: Sổ chi tiết tiền mặt TK 1111 (phiếu chi).
@@ -75,7 +75,7 @@ Giai đoạn đầu tiên và bắt buộc đối với mọi hồ sơ kiểm tr
    - Sheet `F1` (MST mua cột I index 8): nếu NNT nằm F1, ghi nhận để GĐ2 lập Phần 1 IN07 và **HD01 Cao**. Không kết luận vi phạm ở GĐ1.
    - Sổ Công an: kiểm NNT có trong danh sách CA không.
    - Kết quả âm vẫn ghi (NNT không F0/F1/CA). GĐ2 vẫn phải viết Phần 1 IN07.
-   - Rà NCC (F0 bên bán, F1 = NCC là bên mua tầng hai, ĐKKD danh bạ) là bước sau, không thay bước này.
+   - Rà NCC (chỉ sheet F0 và ĐKKD danh bạ, theo N03) là bước sau, không thay bước này.
 
 5. **Rà soát 80 quy tắc rủi ro:** Chiếu theo cột "Dữ liệu cần" của sheet `04_Quy_tac_rui_ro` để xác định từng quy tắc: `Chạy được ngay`, `Chạy một phần`, hay `Bị chặn`. Nêu rõ quy tắc bị chặn vì thiếu nguồn IN nào.
 
@@ -130,3 +130,11 @@ Chưa phân tích rủi ro ở bước này.
 ```text
 Kiểm kê GĐ1 hồ sơ <FOLDER> MST <MST> kỳ <KY> xuất KQ1
 ```
+
+## Nguyên tắc dùng chung
+Đọc `skills/phan-tich-ho-so-thue/so-nguyen-tac.md`. Khi nạp IN áp D01, D02, D05 (trạng thái hóa đơn, hóa đơn bán hàng, khớp dòng tổng). Xong KQ1 chạy cổng kiểm `kiem-tra-cong-ho-so` để biết nguồn đọc đúng.
+
+## Chạy bằng script (đọc tệp cấu hình)
+`python skills/giai-doan-1-kiem-ke-danh-gia/scripts/lap_kq1.py <cau_hinh_ho_so.json> --ver v1`
+
+Lập KQ1.1, KQ1.2, KQ1.3; không ghi đè bản đã có. Chạy skill chuan-hoa-so-dau-vao trước.

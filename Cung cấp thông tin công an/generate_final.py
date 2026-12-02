@@ -454,7 +454,7 @@ p_sig_name.alignment = WD_ALIGN_PARAGRAPH.CENTER
 p_sig_name.paragraph_format.space_before = Pt(0)
 p_sig_name.paragraph_format.space_after = Pt(0)
 p_sig_name.paragraph_format.line_spacing = 1.0
-r = p_sig_name.add_run("Phạm Đồng Xuân")
+r = p_sig_name.add_run("Nguyễn Thị Lệ An")
 r.font.name = "Times New Roman"
 r.font.size = Pt(14)
 r.bold = True
@@ -728,7 +728,7 @@ p = c3.add_paragraph()
 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 p.paragraph_format.space_before = Pt(0)
 p.paragraph_format.space_after = Pt(0)
-r = p.add_run("Phạm Đồng Xuân")
+r = p.add_run("Nguyễn Thị Lệ An")
 r.bold = True
 r.font.size = Pt(13)
 

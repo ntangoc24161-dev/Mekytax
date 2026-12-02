@@ -22,3 +22,10 @@ Theo bảng tỷ suất lợi nhuận do cơ quan thuế Đồng Nai ban hành, 
 ### 3. Nguyên tắc rà soát đối chiếu trong thanh tra, kiểm tra thuế
 - **Ngưỡng rủi ro cao:** Doanh nghiệp có tỷ suất LNTT/Doanh thu thấp hơn mức bình quân ngành trong 2 năm liên tiếp hoặc tỷ suất âm kéo dài (báo lỗ) trong khi doanh thu tăng trưởng [[TY SUAT LOI NHUAN 2017-2023_1.xls]].
 - **Ngưỡng cảnh báo trốn thuế/chuyển giá:** Khi tỷ suất lợi nhuận của doanh nghiệp lệch dưới 50% so với tỷ suất sàn của nhóm ngành tương ứng tại địa bàn tỉnh [[TY SUAT LOI NHUAN 2017-2023_1.xls]].
+
+## Mâu thuẫn
+(Ghi ngày 30/11/2026, thực tế tính đến thời điểm đó.)
+- Mục 3 ở trên nêu "ngưỡng rủi ro cao" (thấp hơn bình quân 2 năm liên tiếp) và "ngưỡng cảnh báo" (lệch dưới 50% so với tỷ suất sàn) kèm dẫn nguồn tệp `.xls`. Khi mở tệp đó chỉ thấy tiêu đề và bảng số, **không có hai ngưỡng này** (cần xác minh, không dùng như quy định).
+- Mục 1 ghi tỷ số có thể là lợi nhuận sau thuế trên doanh thu. Dữ liệu gốc `Ty suat tu nam 2014 den nam 2022.xlsx` cho thấy tử số là doanh thu thuần trừ giá vốn, chi phí bán hàng, chi phí quản lý.
+- Có hai bảng (Chi cục và Văn phòng Cục Thuế) khác nhau ở nhiều ô; trang này chỉ nêu khoảng của một bảng.
+- Xử lý hiện hành: skill `doi-chieu-ty-suat-sinh-loi` (N08).

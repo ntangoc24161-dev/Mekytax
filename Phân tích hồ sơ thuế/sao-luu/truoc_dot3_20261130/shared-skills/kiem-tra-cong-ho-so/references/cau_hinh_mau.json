@@ -1,0 +1,29 @@
+{
+  "mst": "<MST>",
+  "ten": "<Tên người nộp thuế>",
+  "ky": [2024, 2025],
+  "thu_muc_ho_so": "<thư mục gốc hồ sơ, chỉ đọc>",
+  "thu_muc_ket_qua": ".",
+  "nguon": {
+    "hddt_mua": "1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu/HDDT_MUAVAO*.xlsx",
+    "hddt_ban": "1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu/HDDT_BAN RA*.xlsx",
+    "to_khai_xml": "1. DU LIEU THO NGANH THUE/1.1. To khai XML/*.xml",
+    "bang_ke": "2. HO SO NNT CUNG CAP/2.5.*/Bang_ke*.xls",
+    "so_cai": "2. HO SO NNT CUNG CAP/2.1.*/{nam}_S03b*.xls",
+    "so_mua": "2. HO SO NNT CUNG CAP/2.1.*/{nam}_So_chi_tiet_mua_hang.xls*",
+    "cong_no_131": "2. HO SO NNT CUNG CAP/2.1.*/{nam}_*cong_no_phai_thu.xls*",
+    "cong_no_331": "2. HO SO NNT CUNG CAP/2.1.*/{nam}_*cong_no_phai_tra.xls*",
+    "ton_kho": "2. HO SO NNT CUNG CAP/2.2.*/{nam}_*ton_kho.xls*",
+    "bctc": {
+      "2024": "2. HO SO NNT CUNG CAP/2.1.*/2024_*BCTC*.xml",
+      "2025": "2. HO SO NNT CUNG CAP/2.1.*/2025_*BCTC*.xml"
+    }
+  },
+  "tk_kho": "152",
+  "bi_danh": {},
+  "nguyen_tac": {},
+  "so_quy_tac": 80,
+  "tep_ket_qua": {
+    "kq3": "<tên tệp KQ3 hiện hành>.xlsx"
+  }
+}

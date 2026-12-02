@@ -8,7 +8,7 @@ updated: 2026-10-07
 ---
 - **Trích yếu**: Tờ trình kiểm tra và Quyết định kiểm tra phải được căn giữa theo thể thức.
 - **Thời điểm ban hành** (địa danh, ngày tháng năm): Phải nằm bên phải, căn giữa thẳng với chức danh người ký.
-- **Tờ trình kiểm tra**: Khoảng cách giữa chức danh (cán bộ đề xuất, tổ trưởng, phó trưởng thuế cơ sở) và họ tên cán bộ (Nguyễn Thị Ánh Ngọc, Nguyễn Trường Giang, Phạm Đồng Xuân) phải được căn chỉnh hợp lý để toàn bộ tờ trình nằm gọn trong đúng 1 trang in.
+- **Tờ trình kiểm tra**: Khoảng cách giữa chức danh (cán bộ đề xuất, tổ trưởng, phó trưởng thuế cơ sở) và họ tên cán bộ (Nguyễn Thị Ánh Ngọc, Nguyễn Trường Giang, Nguyễn Thị Lệ An) phải được căn chỉnh hợp lý để toàn bộ tờ trình nằm gọn trong đúng 1 trang in.
 - **Khoảng ký**: Họ tên cách chức danh ký ít nhất **4 dòng**; nếu 4 dòng làm tràn sang trang mới thì tự giảm (3 hoặc 2) để giữ 1 trang.
 - **Quyết định kiểm tra & Quyết định giám sát**:
   - Để **trống ngày tháng ban hành** trên header QĐ khi trình ký (`Trấn Biên, ngày .... tháng .... năm ....`).

@@ -9,7 +9,7 @@ from models import ToKhai
 
 NS_HINT = "kekhaithue.gdt.gov.vn"
 
-MA_LOAI = {"842": "gtgt", "892": "tndn", "953": "tncn", "402": "bctc"}
+MA_LOAI = {"842": "gtgt", "892": "tndn", "953": "tncn", "402": "bctc", "683": "bctc"}
 
 
 def _ln(tag: str) -> str:

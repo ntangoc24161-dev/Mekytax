@@ -1,0 +1,3 @@
+﻿param([string]$Path,[string]$Pdf)
+$xl = New-Object -ComObject Excel.Application; $xl.Visible=$false; $xl.DisplayAlerts=$false
+try { $wb=$xl.Workbooks.Open($Path,0,$true); $xl.CalculateFull(); $s=$wb.Worksheets.Item('KQ2_511_632'); $ps=$s.PageSetup; $ps.Orientation=2; $ps.PaperSize=8; $ps.Zoom=$false; $ps.FitToPagesWide=1; $ps.FitToPagesTall=$false; $s.ExportAsFixedFormat(0,$Pdf); $wb.Close($false) } finally { $xl.Quit(); [void][System.Runtime.InteropServices.Marshal]::ReleaseComObject($xl) }

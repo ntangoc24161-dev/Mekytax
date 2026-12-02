@@ -344,7 +344,7 @@ r_cd2.font.name = "Times New Roman"
 r_cd2.font.size = Pt(13)
 r_cd2.font.bold = True
 
-r_sign = p_s1.add_run("Phạm Đồng Xuân")
+r_sign = p_s1.add_run("Nguyễn Thị Lệ An")
 r_sign.font.name = "Times New Roman"
 r_sign.font.size = Pt(14)
 r_sign.font.bold = True

@@ -20,6 +20,8 @@ skills:
 - luat-thuong-mai-dien-tu
 - quy-che-phoi-hop-kiem-tra-thue
 - luat-phong-chong-tham-nhung
+- giam-thue-tndn
+- khau-hao-tscđ
 model: ""
 updated: "2026-10-16"
 ---

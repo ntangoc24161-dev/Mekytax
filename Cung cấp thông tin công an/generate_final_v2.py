@@ -411,7 +411,7 @@ def create_tra_loi_doc(recipient_type="THUE_TP"):
     r_cd2.font.size = Pt(13)
     r_cd2.font.bold = True
 
-    r_sign = p_s1.add_run("Phạm Đồng Xuân")
+    r_sign = p_s1.add_run("Nguyễn Thị Lệ An")
     r_sign.font.name = "Times New Roman"
     r_sign.font.size = Pt(14)
     r_sign.font.bold = True
@@ -574,6 +574,22 @@ def create_to_trinh_doc():
     p_yk_ld.paragraph_format.space_after = Pt(2)
     p_yk_ld.add_run("Ý kiến phê duyệt của Lãnh đạo TCS3: ................................................................")
 
+    # Từ 01/12/2026: hai dòng ý kiến bổ sung ngay trước khối ký Lãnh đạo
+    p_nhat_tri = doc_tt.add_paragraph()
+    p_nhat_tri.paragraph_format.first_line_indent = Cm(1.25)
+    p_nhat_tri.paragraph_format.space_before = Pt(4)
+    p_nhat_tri.paragraph_format.space_after = Pt(0)
+    p_nhat_tri.add_run("- Nhất trí với ý kiến đề xuất của bộ phận giải quyết ")
+    r_box = p_nhat_tri.add_run("☐")
+    r_box.font.name = "MS Gothic"
+    r_box.font.size = Pt(13)
+
+    p_y_kien_khac = doc_tt.add_paragraph()
+    p_y_kien_khac.paragraph_format.first_line_indent = Cm(1.25)
+    p_y_kien_khac.paragraph_format.space_before = Pt(4)
+    p_y_kien_khac.paragraph_format.space_after = Pt(2)
+    p_y_kien_khac.add_run("- Ý kiến khác: " + "." * 62)
+
     tbl_sig3 = doc_tt.add_table(rows=1, cols=2)
     set_table_borders_none(tbl_sig3)
     set_header_table_properties(tbl_sig3, 4535, 4535, 0)
@@ -591,7 +607,7 @@ def create_to_trinh_doc():
     r3 = p.add_run("PHÓ TRƯỞNG THUẾ CƠ SỞ\n\n\n\n")
     r3.bold = True
     r3.font.size = Pt(12)
-    r4 = p.add_run("Phạm Đồng Xuân")
+    r4 = p.add_run("Nguyễn Thị Lệ An")
     r4.bold = True
     r4.font.size = Pt(13)
 

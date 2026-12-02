@@ -148,7 +148,7 @@ Mã_PH = `<Mã quy tắc>|<Khóa đối tượng>|<Kỳ>`. 0 ≤ W ≤ V; W < V 
 
 K1. Nguồn gốc theo thư mục cấp 1: `1. DU LIEU THO NGANH THUE` = CQT; `2. HO SO NNT CUNG CAP` = công ty. Đã biết: 1.1 tờ khai XML; 1.3 nghĩa vụ nộp thuế và thông báo (TMS, Excel); 2.5 bảng kê mua vào bán ra; 3.3 tra cứu đa nguồn; 4 kết quả phân tích. Thư mục khác chỉ phân loại theo nội dung thực tế.
 
-K2. F0 = công ty đang bị cảnh báo rủi ro hoặc có trong danh sách mua bán hóa đơn của công an. F1 = công ty mua hàng có dùng hóa đơn của F0. CA = danh sách của công an (coi là F0, giữ riêng nguồn CA). NCC thuộc F0 hoặc F1: mức Cao. NNT đang kiểm tra thuộc F1 là phát hiện Cao của HD01. IN07 có cột Nhom_F (F0|F1) và Nguon_F0 (CANH_BAO|CA).
+K2. N03 (30/11/2026): NCC mua vào CHỈ so sheet F0 của sổ CVCBRR; không lấy danh sách Công an, không xét sheet F1 cho NCC. Công ty đang xét (NNT) vẫn tra F0, F1 và danh sách Công an. HD01 = NNT nằm F1 hoặc danh sách Công an, hoặc mua từ NCC thuộc sheet F0. NCC trùng F0: mức Cao. IN07 tách phần NNT (F0, F1, CA) và phần NCC (F0). (Thay nội dung K2 cũ.)
 
 K3. Master 8 sheet tách ngoài: không dùng. Sheet `Danh_gia_28_tieu_chi_rui_ro` nằm trong KQ3 là chuẩn vòng 2.
 
@@ -232,3 +232,25 @@ Hỏi "xuất bản KQ2 có sheet PL" hoặc "xuất workbook trọn gói": từ
 - [2026-10-23] Chuẩn hóa bộ file giải trình NNT và dấu hiệu bất thường: bổ sung sheet EBITDA vào KQ2.1; sheet KQ2_511_632_Chi_tiet vào KQ2.2; bổ sung 2 file chi tiết GĐ3 (`KQ3_Danh_gia_Dau_hieu_Bat_thuong` và `KQ3_NNT_Giai_trinh_Chi_tiet` 10 sheet gồm sheet 00 tổng hợp chung); thêm Q20 quy chuẩn định dạng màu sắc nhận diện (#1F4E78) và cảnh báo rủi ro chuyên nghiệp.
 - [2026-10-23] Đồng bộ phòng 6 thư ký + playbook 3 giai đoạn / lệnh theo bước / tất cả skill; bỏ mô tả KQ3 một sheet và "28 TC chỉ khi yêu cầu".
 - [2026-11-27] Thêm module Bước 4b skill `loai-luong-chu-dntn-tnhh-mtv`: loại lương chủ DNTN và chủ TNHH MTV kiêm GĐ (3 trường hợp + DNTN); ghi `KQ2_TNCN_LD2`; chưa trừ 642 khi chưa chốt.
+
+## Quy tắc xử lý dữ liệu và sổ nguyên tắc
+
+Trước mọi hồ sơ: đọc `so-nguyen-tac.md` (cùng thư mục). Ngoại lệ chỉ áp đúng hồ sơ được ghi; muốn áp ngoại lệ mới phải hỏi cán bộ.
+
+- **D01** Chỉ loại hóa đơn đã bị thay thế (mã 4) và đã hủy (mã 6). Mã 1, 2, 3, 5 còn hiệu lực.
+- **D02** Hóa đơn bán hàng không có giá chưa thuế thì lấy tổng thanh toán làm giá trị.
+- **D03** Cùng MST, cùng tiền, ngày lệch tối đa 5 ngày: là ghi nhầm số. Không tính thiếu, không cộng hai lần.
+- **D04** Gộp bảng kê theo số, MST, ngày trước khi ghép với HĐĐT.
+- **D05** Bỏ dòng cộng của phần mềm; mỗi bảng nạp vào phải khớp dòng tổng của chính nó.
+- **D06** Công nợ xét số dư gộp theo từng đối tượng, không chỉ số thuần.
+- **D07** Mã đối tượng nội bộ ghép theo bí danh, MST, tên, đuôi MST; "không ghép được" phải dò lại trước khi gọi là không có hóa đơn.
+
+**N06, N07** (sổ nguyên tắc): TN18 gồm cả lương ghi thẳng chi phí, dịch vụ ghi TK 811, lệ phí chi tiền mặt đạt ngưỡng, ghi "cần xem"; K8 giữ P03 10 triệu, P04 100 triệu.
+
+**Trước khi giao:** chạy skill `kiem-tra-cong-ho-so`. Có LỖI thì không giao. Sheet, cột bổ sung bắt buộc: `references/bieu-mau-bo-sung.md`.
+
+## Sau KQ3: bóc tách chi phí và bản gửi công ty
+Theo N09, N10: đọc `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Thứ tự: KQ3 chốt, bóc tách TNDN và cấu thành, bản gửi công ty, kiểm bằng `scripts/kiem_ban_gui.py`. Tệp giải trình 10 sheet chỉ dùng nội bộ.
+
+## Trước Lệnh 1, 2: kiểm đọc nguồn
+Skill `chuan-hoa-so-dau-vao`: sắp xếp, lập tệp cấu hình, `python skills/chuan-hoa-so-dau-vao/scripts/kiem_doc.py <cau_hinh_ho_so.json>`, đối khớp. Không phân tích khi còn LỖI.

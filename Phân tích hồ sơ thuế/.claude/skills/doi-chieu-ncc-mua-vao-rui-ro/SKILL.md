@@ -1,6 +1,6 @@
 ---
 name: Đối chiếu NCC mua vào với CVCBRR và danh bạ
-description: Đối chiếu NCC từ Bảng kê + HĐĐT với CVCBRR F0/F1, Công an, danh bạ; ghi nguồn Bảng kê/HĐĐT/Chung; Bảng 2.3 theo kỳ.
+description: "NCC mua vào so sheet F0 và danh bạ; tra NNT với F0, F1, Công an; ghi nguồn Bảng kê/HĐĐT/Chung; Bảng 2.3 theo kỳ."
 group: Tài chính
 origin: javis-learned
 status: active
@@ -10,7 +10,7 @@ learned_updated: '2026-11-18'
 ---
 ## Khi nào dùng
 
-- Đối chiếu nhà cung cấp / bên bán trên **Bảng kê mua vào** và **HĐĐT mua vào (CQ thuế)** với Sổ CVCBRR (F0, F1), Sổ Công an (`Bao_cao_cong_van.xlsx`) và Danh bạ NNT.
+- Đối chiếu nhà cung cấp trên **Bảng kê mua vào** và **HĐĐT mua vào (CQ thuế)** với **sheet F0** của sổ CVCBRR và Danh bạ NNT. Sổ Công an (`Bao_cao_cong_van.xlsx`) và sheet F1 chỉ dùng để tra chính NNT.
 - Xuất Master sheet `Tong_hop_NCC_CVCBRR` hoặc file riêng `Tong_hop_NCC_mua_vao_CV_trang_thai_*.xlsx` (có Bảng 2.1 / 2.2 / 2.3 + Phần 3).
 - So khớp với bản chuẩn Vạn Phát Thành khi nghi file bị rút gọn.
 
@@ -38,22 +38,20 @@ Font **Times New Roman**. Mẫu: `thu-muc-mau-ho-so-doanh-nghiep/MAU_FILE_TONG_H
 
 ### 1. Sheet tổng hợp (`Tong_hop_NCC_CVCBRR` / `Tong_hop_doi_chieu` / `BM04_NCC_mua_vao`)
 
-- **Quy tắc xếp mức K2 + F0 cho NNT (chốt 11/11/2026):**
-  - **F0 = NCC (nhà cung cấp):** công ty bị cảnh báo rủi ro hoặc trong danh sách mua bán hóa đơn của Công an (CA). Đối chiếu tất cả NCC với sheet F0.
-  - **F1 = NCC (nhà cung cấp):** công ty mua hàng có sử dụng hóa đơn của F0 (tầng hai). Đối chiếu cả NCC để phát hiện F1.
-  - **F0 = NNT (người nộp thuế):** kiểm F0 TRƯỚC để xác định NNT có phải công ty bị cảnh báo không → ghi KQ1.3 + KQ3 mức rủi zo Cao từ đầu.
-  - **F1 = NNT (người nộp thuế):** kiểm F1 để phát hiện NNT có mua HĐ từ F0 không → ghi Phần 1 IN07/KQ2_NCC_mua_vao, phát hiện **HD01 mức Cao**.
-  - **Mức rủi zo NCC:** NCC thuộc F0 xếp **Cao**; NCC thuộc F1 (tầng hai) cũng xếp mức **Cao**. 
-  - IN07 ghi nhận cột `Nhom_F` (F0/F1) và `Nguon_F0` (CANH_BAO/CA); BM04 ghi cột S (`Nhóm F`) và T (`Mức rủi zo NCC`).
+- **Quy tắc đang áp dụng - N03 (30/11/2026): NCC mua vào CHỈ so sheet F0 của sổ CVCBRR; không lấy danh sách Công an, không xét sheet F1 cho NCC. Công ty đang xét (NNT) vẫn tra F0, F1 và danh sách Công an. HD01 = NNT nằm F1 hoặc danh sách Công an, hoặc mua từ NCC thuộc sheet F0.**
+  - **NCC:** chỉ có một cờ: thuộc sheet F0 (ghi số công văn, ngày, cơ quan). NCC trùng F0 xếp **Cao**.
+  - **NNT:** kiểm F0 trước (trùng thì ghi KQ1.3 và KQ3 mức Cao từ đầu), rồi F1, rồi danh sách Công an.
+  - IN07 phần NNT ghi riêng nguồn F0, F1, CA; phần NCC ghi số công văn F0.
+  - Sổ nguyên tắc: `skills/phan-tich-ho-so-thue/so-nguyen-tac.md`. Ngoại lệ ghi ở đó thắng quy tắc chung.
 - **Phần 1 (bắt buộc):** 
   - Kiểm **F0 của NNT trước**: NNT có nằm trong sheet F0 không? Nếu có, ghi rõ "NNT [tên] (MST [mst]) bị cảnh báo rủi zo thuế - Công văn [số]" (rủi zo NNT tự thân) → ghi KQ1.3 + KQ3 mức Cao từ đầu.
   - Kiểm **F1 của NNT tiếp**: NNT có nằm trong sheet F1 không? Nếu có, ghi rõ "NNT [tên] (MST [mst]) đã mua HĐ từ F0 [tên F0]" → phát hiện **HD01 mức Cao** (mua HĐ rủi zo).
   - Đối chiếu NNT với Sổ Công an: kiểm NNT có trong danh sách CA không?
   - Kết luận: an toàn / có cảnh báo / mục tiêu kiểm tra lớn.
 - **Phần 2 (1 khối duy nhất, gắn nguồn):**
-  - **Bảng 2.1 (F0/F1):** NCC dính công văn cảnh báo; có cột `Nguồn dữ liệu`, `Số dòng BK`, `Số dòng HĐĐT`, kỳ mua, CV/F0, ĐKKD...
+  - **Bảng 2.1 (F0):** NCC dính công văn cảnh báo; có cột `Nguồn dữ liệu`, `Số dòng BK`, `Số dòng HĐĐT`, kỳ mua, CV/F0, ĐKKD...
   - **Bảng 2.2:** Liệt kê **100% NCC** (union Bảng kê ∪ HĐĐT), có dòng **Tổng cộng toàn bộ**; đánh dấu nhóm trạng thái ĐKKD bất thường. **Cấm** chỉ giữ nhóm bất thường.
-  - **Bảng 2.3 (theo kỳ kê khai):** Từ NCC rủi ro đã chọn ở 2.1/2.2 (F0 / F1 / ĐKKD bất thường / chọn lọc), liệt kê chi tiết từng dòng HĐ theo **kỳ kê khai** tương ứng: MST/tên NCC, nguồn, kỳ, số HĐ, ngày HĐ, mặt hàng, giá trị chưa thuế, thuế GTGT, loại rủi ro, số CV, có trên Bảng kê?, có trên HĐĐT?, ghi chú. Một NCC có thể xuất hiện nhiều kỳ.
+  - **Bảng 2.3 (theo kỳ kê khai):** Từ NCC rủi ro đã chọn ở 2.1/2.2 (F0 / ĐKKD bất thường / chọn lọc), liệt kê chi tiết từng dòng HĐ theo **kỳ kê khai** tương ứng: MST/tên NCC, nguồn, kỳ, số HĐ, ngày HĐ, mặt hàng, giá trị chưa thuế, thuế GTGT, loại rủi ro, số CV, có trên Bảng kê?, có trên HĐĐT?, ghi chú. Một NCC có thể xuất hiện nhiều kỳ.
 - **Phần 3 (bắt buộc):** (1) Đánh giá rủi ro NNT, (2) Đánh giá rủi ro NCC theo nhóm, (3) Đề xuất trọng tâm kiểm tra chứng từ (ưu tiên NCC `Chung` lệch số liệu giữa 2 nguồn, NCC chỉ có một phía, cụm HĐ cùng ngày vượt ngưỡng tiền mặt).
 
 ### 2. Sheet / lớp chi tiết hóa đơn
@@ -74,10 +72,10 @@ Font **Times New Roman**. Mẫu: `thu-muc-mau-ho-so-doanh-nghiep/MAU_FILE_TONG_H
 - Chỉ chạy trên Bảng kê mà bỏ HĐĐT (hoặc ngược lại) khi cả hai nguồn đều có.
 - Tách thành 2 bảng riêng theo nguồn thay vì 1 bảng + cột `Nguồn dữ liệu`.
 - Nhầm F1 (bên mua) với F0 (bên bán).
-- Kích HD01 chỉ vì NCC là F1 (tầng hai). HD01 = NNT nằm F1 hoặc NNT mua từ NCC F0/CA. NCC F1 xếp Cao cho rủi ro NCC / HD03.
+- Lấy danh sách Công an hoặc sheet F1 để gắn cờ cho NCC (trái N03). HD01 = NNT nằm F1 hoặc Công an, hoặc mua từ NCC thuộc sheet F0.
 - Bỏ Phần 1 IN07 khi NNT không F0/F1/CA. Phần 1 bắt buộc, kể cả kết quả âm.
 - Đọc `Danh ba NNT.xls` bằng xlrd/pandas mặc định: file có thể là SpreadsheetML. Hàng 1 là tiêu đề, hàng 2 là header. MST = cột 4, trạng thái ĐKT tổ chức = cột 45, ngày cấp GCN = cột 33, ngày bắt đầu KD = cột 65. Cột 3 là mã NNT nội bộ, không phải MST.
-- F1 keyed nhầm theo MST bán rồi dán lên NCC. Sheet F1: MST bán = cột B (index 1), MST mua = cột I (index 8), `min_row=8`. `ncc_flag` = CA → F0 → F1; vừa F0 vừa F1 thì ghi F0.
+- Sheet F1 chỉ dùng tra NNT: MST bán = cột B (index 1), MST mua = cột I (index 8), `min_row=8`. Không dán cờ F1 lên NCC.
 - Khớp sót MST có/không gạch nhánh (chuẩn hóa 10 và 13 số; bổ sung 0 đầu theo CD1 BT6 trước khi map F0/danh bạ).
 - Sort chi tiết theo MST thay vì `Ngay_HD` / kỳ kê khai khi mục tiêu là truy ngược kỳ.
 - Ô text bắt đầu bằng `=` gây lỗi Removed Records Formula.

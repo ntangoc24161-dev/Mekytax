@@ -290,7 +290,7 @@ def clean_master_document_flow(doc):
                 parent.remove(p_el)
 
     keep_names = (
-        "Phạm Đồng Xuân",
+        "Nguyễn Thị Lệ An",
         "Nguyễn Trường Giang",
         "Nguyễn Thị Ánh Ngọc",
         "Nguyễn Thành Đồng",

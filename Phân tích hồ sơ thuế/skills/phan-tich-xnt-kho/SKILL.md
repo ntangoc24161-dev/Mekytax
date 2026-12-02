@@ -53,3 +53,21 @@ Hiển thị chuẩn VN: `.` hàng nghìn, `,` phần lẻ. Excel `#,##0` / `#,#
 - Lệch BCTC có số và nguyên nhân, không im lặng.
 - Sheet Master có nhận xét TC3.
 - Bước tiếp: `phan-tich-gia-thanh-dinh-muc`.
+
+## Nhập kho so sổ mua hàng và hóa đơn (bổ sung 30/11/2026)
+
+Khi có sổ chi tiết mua hàng:
+
+1. Nhập kho theo XNT, từng mã hàng, so với dòng mua ghi vào TK kho. Lấy tài khoản ghi Nợ từ sổ cái theo số chứng từ.
+2. Mua mã vật tư ghi thẳng 621, 632, 241 (không qua kho): lập danh sách, yêu cầu chứng từ giao nhận và nơi sử dụng.
+3. So ngày ghi nhập với ngày hóa đơn: ghi nhập trước ngày hóa đơn phải giải trình.
+4. Giá trị theo từng hóa đơn trên sổ mua so HĐĐT (nhớ trừ hàng trả lại).
+5. Đơn giá cùng mã, cùng đơn vị tính chênh bất thường: chênh vài chục lần thường là ghi số lượng 1 cho cả lô, làm số lượng tồn không đáng tin.
+6. Sổ sách khớp nhau chưa chứng minh hàng có thật; còn cần phiếu xuất, định mức, biên bản kiểm kê.
+
+HĐĐT tải dạng danh sách không có dòng hàng, nên mặt hàng chỉ đối chiếu được qua sổ mua hàng.
+
+## Rà hàng tồn lâu chưa xuất (script)
+`python skills/phan-tich-xnt-kho/scripts/ton_kho_lau.py <cau_hinh_ho_so.json> --ghi`
+
+Đọc tổng hợp nhập xuất tồn từng năm (bố cục "Mã vt"; bố cục khác sẽ báo lỗi). Nhóm: không xuất cả kỳ, không xuất năm cuối, chưa hết tồn đầu kỳ, tồn bằng từ một năm xuất; kiểm liên tục số dư và tồn âm. Tuổi tồn là suy từ số lượng, phải kiểm kê mới kết luận.

@@ -420,7 +420,7 @@ def create_cong_van():
     set_run_font(r, size=13, bold=True)
     r = p_s1.add_run("PHÓ TRƯỞNG THUẾ CƠ SỞ\n\n\n\n\n")
     set_run_font(r, size=13, bold=True)
-    r = p_s1.add_run("Phạm Đồng Xuân")
+    r = p_s1.add_run("Nguyễn Thị Lệ An")
     set_run_font(r, size=14, bold=True)
     return doc
 
@@ -574,7 +574,7 @@ def create_to_trinh():
             ("Trấn Biên, ngày     tháng    năm 2026\n", 12, False, True),
             ("KT. TRƯỞNG THUẾ CƠ SỞ\n", 12, True, False),
             ("PHÓ TRƯỞNG THUẾ CƠ SỞ\n\n\n\n", 12, True, False),
-            ("Phạm Đồng Xuân", 13, True, False),
+            ("Nguyễn Thị Lệ An", 13, True, False),
         ],
     )
     return doc

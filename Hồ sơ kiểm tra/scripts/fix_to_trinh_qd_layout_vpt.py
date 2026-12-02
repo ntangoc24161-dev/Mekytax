@@ -206,7 +206,7 @@ def fix_to_trinh(doc, start, end):
             date_idxs.append(i)
         if t in ("CÁN BỘ ĐỀ XUẤT", "TỔ TRƯỞNG", "KT. TRƯỞNG THUẾ CƠ SỞ", "PHÓ TRƯỞNG THUẾ CƠ SỞ"):
             title_idxs.append(i)
-        if t in ("Nguyễn Thị Ánh Ngọc", "Nguyễn Trường Giang", "Phạm Đồng Xuân"):
+        if t in ("Nguyễn Thị Ánh Ngọc", "Nguyễn Trường Giang", "Nguyễn Thị Lệ An"):
             name_idxs.append(i)
 
     for i in range(start, end):
@@ -275,7 +275,7 @@ def fix_to_trinh(doc, start, end):
     pairs = [
         ("CÁN BỘ ĐỀ XUẤT", "Nguyễn Thị Ánh Ngọc"),
         ("TỔ TRƯỞNG", "Nguyễn Trường Giang"),
-        ("PHÓ TRƯỞNG THUẾ CƠ SỞ", "Phạm Đồng Xuân"),
+        ("PHÓ TRƯỞNG THUẾ CƠ SỞ", "Nguyễn Thị Lệ An"),
     ]
     # Just report; blank count already roughly ok except can bo. Insert empties if needed.
     for title, name in pairs:

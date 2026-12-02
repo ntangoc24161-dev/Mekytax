@@ -2,13 +2,14 @@
 name: Theo dõi cung cấp hồ sơ Công an
 description: Bóc tách CV điều tra, tra cứu CQT quản lý, phân tổ KT (Vĩnh Cửu vào KT2; CQT khác ghi tên vào Tổ KT), gán CBQL KT1 và cập nhật Bao_cao_cong_van.xlsx.
 group: Tài chính
-updated: '2026-11-20'
-learned_updated: '2026-11-01'
+updated: '2026-12-01'
+learned_updated: '2026-12-01'
 ---
 ## Khi nào dùng
 - Khi tiếp nhận file PDF công văn yêu cầu cung cấp hồ sơ từ cơ quan Công an trong thư mục `CV MOI`.
 - Cần bóc tách thông tin, tra cứu CQT quản lý, địa bàn/người nộp thuế và ghi nhận vào sổ theo dõi `Bao_cao_cong_van.xlsx`.
 - Cần xuất danh sách tổng hợp chi tiết hồ sơ tài liệu hoặc rà soát đồng bộ thư mục đã hoàn tất có bản ký số (`-R`).
+- Cần đọc hoặc sửa KPI sheet `DASHBOARD` (công văn / công ty TCS3, bảng tiến độ tháng).
 
 ## Chuẩn bị
 - File theo dõi đích: `I:\My Drive\HS CONG AN-2025-2026\HS CUNG CAP CA 2026\Bao_cao_cong_van.xlsx` (sheet `NHAP_HO_SO`).
@@ -48,7 +49,8 @@ learned_updated: '2026-11-01'
    - Di chuyển file PDF vào thư mục tương ứng.
 5. **Cập nhật dữ liệu:**
    - Ghi thông tin công văn và danh sách doanh nghiệp vào file `Bao_cao_cong_van.xlsx` tại sheet `NHAP_HO_SO`.
-   - **Quy chuẩn ghi sổ từ VPS:** chỉ ghi chữ/số thô cột `A`–`Z`. Không đụng công thức `AE`–`AZ`, không đụng sheet `DASHBOARD`/chart. Kéo công thức phụ do máy Windows khi mở file.
+   - **Quy chuẩn ghi sổ từ VPS:** chỉ ghi chữ/số thô cột `A`–`Z`. Không đụng công thức `AE`–`BG`, không đụng sheet `DASHBOARD`/chart. Kéo công thức phụ do máy Windows khi mở file.
+   - **KPI DASHBOARD (chốt 01/12/2026):** công văn giữ số dư cũ (A9=218); từ 01/12 đếm CV khi **có ít nhất 1 DN TCS3**. Công ty theo mốc mới: TCS3 theo dòng (G9=482). Ô Tổ chức/HKD TCS3 vẫn MST duy nhất. Chi tiết: `references/dashboard-kpi-tcs3.md`.
    - **Linux/VPS (BẮT BUỘC):** dùng `scripts/ghi-so-bao-cao-an-toan.py`:
      - Ô chữ (MST, tên DN, tình trạng...): `set-cells --cell J903=<MST> --cell K903=<tên> ...` hoặc `--json-file`.
      - Đổi tình trạng cột O: `set-status --row N --status "..."`.
@@ -75,6 +77,7 @@ learned_updated: '2026-11-01'
 - Cán bộ quản lý chỉ gán cho doanh nghiệp thuộc KT1; các trường hợp khác để trống.
 - File `.md` xuất hiện đầy đủ trong `D:\HSO CONG AN FILE MD`.
 - Cột MST hiển thị đúng số 0 đầu/dấu gạch ngang như công văn gốc, không bị rút gọn thành số; cột STT không trùng giữa 2 dòng.
+- Khi đọc DASHBOARD: A9 = 218 công văn (chốt số cũ); G9 = 482 dòng công ty TCS3. Không kéo công ty về 701 mọi CQT và không cắt mốc bằng `DATE()`/`AI`.
 
 ## Lịch sử (tự học)
 - [2026-09-17] Chuẩn hóa toàn bộ quy trình: bóc tách độc lập file PDF đa công văn; trích xuất địa chỉ từ phụ lục hoặc tra cứu masothue.com; tra cứu cán bộ quản lý Tổ KT1 qua sheet KTR1 file DB NNT; quy định ngày phân công là ngày thực hiện lệnh; lưu PDF vào folder riêng theo STT và tập trung toàn bộ file .md tại D:\HSO CONG AN FILE MD.
@@ -89,3 +92,4 @@ learned_updated: '2026-11-01'
 - [2026-11-20] Cửa kiểm đóng Bao_cao + chờ Drive sync trước khi bóc tách/ghi sổ; chỉ giữ một file sống trên Drive.
 - [2026-11-20] VPS sau nhắc bot CA: tự đóng (best-effort) + tự chạy tiếp, không chờ chat; script `cua-kiem-dong-bao-cao.py`.
 - [2026-11-20] VPS bắt buộc `scripts/ghi-so-bao-cao-an-toan.py` (validate/set-status/set-cells) trước khi upload Drive.
+- [2026-12-01] DASHBOARD: công văn chốt 218 (trước 01/12 mọi CQT, từ 01/12 CV có ít nhất 1 DN TCS3). Công ty đổi theo mốc mới = 482 dòng TCS3. Ô Tổ chức/HKD = 374+10 MST. Chi tiết `references/dashboard-kpi-tcs3.md`.

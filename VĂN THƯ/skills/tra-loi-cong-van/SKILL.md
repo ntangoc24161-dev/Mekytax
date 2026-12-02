@@ -80,7 +80,7 @@ learned_updated: '2026-09-30'
    - **Bảng chữ ký cuối công văn:**
      - Bảng 2 cột không viền, rộng 16.5 cm, căn hàng trên (`top-aligned`).
      - Cột trái (7.5 cm): Nơi nhận (cỡ 12, in nghiêng đậm, các gạch đầu dòng cỡ 11 thường).
-     - Cột phải (9.0 cm): Quyền hạn chức vụ (cỡ 13, in đậm, căn giữa), khoảng cách 5 dòng trống chữ ký, họ tên Lãnh đạo phê duyệt (Phó Trưởng thuế cơ sở Phạm Đồng Xuân, cỡ 14, in đậm, căn giữa).
+     - Cột phải (9.0 cm): Quyền hạn chức vụ (cỡ 13, in đậm, căn giữa), khoảng cách 5 dòng trống chữ ký, họ tên Lãnh đạo phê duyệt (Phó Trưởng thuế cơ sở Nguyễn Thị Lệ An, cỡ 14, in đậm, căn giữa).
 3. **Soạn thảo Tờ trình lãnh đạo (`to trinh <Số CV>.docx`):**
    - Trình bày trọn vẹn trong 01 trang A4. Canh lề chuẩn: Trái 3.0 cm, Trên 2.5 cm, Dưới 1.0 cm, Phải 2.0 cm.
    - Khung Header mở rộng (cột 8.5 cm & 10.1 cm) để tên đơn vị và Quốc hiệu nằm trọn trên 1 dòng duy nhất.
@@ -90,7 +90,7 @@ learned_updated: '2026-09-30'
    - Có CV Thuế TP: `Về việc` và mục `- Nội dung công việc:` nêu **Công văn Thuế TP** trước, rồi nêu Công văn Công an gốc là căn cứ yêu cầu cung cấp.
    - Nội dung cỡ chữ 13, giãn dòng 1.15, before 3pt, thụt lề đầu dòng 1.25 cm.
    - Các phần ý kiến của Tổ trưởng và Lãnh đạo là các dòng văn bản độc lập toàn dòng thụt lề 1.25 cm trước từng khối ký, tuyệt đối không chia cột.
-   - Nhân sự ký duyệt: Cán bộ đề xuất Nguyễn Thị Ánh Ngọc, Tổ trưởng Tổ KT1 Nguyễn Trường Giang, Lãnh đạo phê duyệt Phó Trưởng thuế cơ sở Phạm Đồng Xuân.
+   - Nhân sự ký duyệt: Cán bộ đề xuất Nguyễn Thị Ánh Ngọc, Tổ trưởng Tổ KT1 Nguyễn Trường Giang, Lãnh đạo phê duyệt Phó Trưởng thuế cơ sở Nguyễn Thị Lệ An.
 4. **Quản lý tệp:** Lưu trực tiếp cả 2 file Word vào thư mục công văn tương ứng trên Drive, không tạo file sao lưu `.bak` tạm thời.
 
 ## Bẫy

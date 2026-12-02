@@ -238,7 +238,7 @@ def clean_master_document_flow(doc):
         if p.paragraph_format.space_before and p.paragraph_format.space_before.pt > 2:
             p.paragraph_format.space_before = Pt(0)
         t = p.text.strip()
-        if any(sig in t for sig in ['Phạm Đồng Xuân', 'Nguyễn Trường Giang', 'Nguyễn Thị Ánh Ngọc', 'Tô Quốc Thi', 'Trần Thị Thoan', 'Nguyễn Thành Đồng']):
+        if any(sig in t for sig in ['Nguyễn Thị Lệ An', 'Nguyễn Trường Giang', 'Nguyễn Thị Ánh Ngọc', 'Tô Quốc Thi', 'Trần Thị Thoan', 'Nguyễn Thành Đồng']):
             p.paragraph_format.space_before = Pt(0)
             p.paragraph_format.space_after = Pt(0)
             p.paragraph_format.line_spacing = 1.0

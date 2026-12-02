@@ -53,3 +53,9 @@ Skill này tổng hợp hóa đơn và đối tác từ cổng CQT (HĐĐT) và 
 - Font: Times New Roman thống nhất toàn bộ các sheet.
 - Số tiền định dạng `#,##0`. Dòng tổng cộng dùng công thức `SUM`.
 - Lưu tại `ket-qua/cau-thanh/Tong_hop_HDDT_BangKe_<MST>_<KY>.xlsx` và đồng bộ sang thư mục hồ sơ kiểm tra trên máy.
+
+## Chạy bằng script (đọc tệp cấu hình)
+`python skills/tong-hop-hddt-bang-ke-4-sheet/scripts/tong_hop_bang_ke.py <cau_hinh_ho_so.json>`
+
+Thêm vào cấu hình: `nguon.danh_ba`, `nguon_rui_ro.cvcbrr`, `nguon_rui_ro.cong_an`. Tệp ra ở `ket-qua/<HO_SO>/cau-thanh/`, không ghi đè.
+Khi đọc kết quả: bảng kê trống MST được gán theo HĐĐT cùng số, ngày; hai đối tác lệch bằng nhau, ngược dấu có thể là bảng kê ghi nhầm đối tác; không có cờ chưa phải là xác nhận an toàn.

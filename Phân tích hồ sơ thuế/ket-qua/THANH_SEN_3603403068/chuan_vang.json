@@ -1,0 +1,406 @@
+{
+ "chot_ngay": "2026-11-30",
+ "tep": "KQ3_Ket_luan_danh_gia_3603403068_2024-2025_v9.xlsx",
+ "quy_tac": {
+  "DQ01": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": null
+  },
+  "DQ02": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "DQ03": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 1000000
+  },
+  "DQ04": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": null
+  },
+  "DQ05": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "DQ06": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "DQ07": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "DQ08": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "GT01": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "GT02": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "GT03": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 15188600
+  },
+  "GT04": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 525703645
+  },
+  "GT05": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 13648770
+  },
+  "GT06": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 270270056
+  },
+  "GT07": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 3027363
+  },
+  "GT08": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 544677760
+  },
+  "GT09": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 28336281
+  },
+  "GT10": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": null
+  },
+  "GT11": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 138976704
+  },
+  "GT12": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "GT13": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "GT14": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 129056704
+  },
+  "GT15": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 440524831
+  },
+  "GT16": {
+   "trang_thai": "TREO",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TN01": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "TN02": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "TN03": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "TN04": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": null
+  },
+  "TN05": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 13269845828
+  },
+  "TN06": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 8773169584
+  },
+  "TN07": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "TN08": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "TN09": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 999595021
+  },
+  "TN10": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TN11": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TN12": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "TN13": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TN14": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TN15": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TN16": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TN17": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 2939404288
+  },
+  "TN18": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 1834030478
+  },
+  "TN19": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 403891359
+  },
+  "TN20": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "TN21": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 2056319472
+  },
+  "TN22": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": null
+  },
+  "HD01": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "HD02": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "HD03": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "HD04": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 22953489911
+  },
+  "HD05": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "HD06": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "HD07": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "HD08": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "HD09": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TT01": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 15333885758
+  },
+  "TT02": {
+   "trang_thai": "TREO",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TT03": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 8642390271
+  },
+  "TT04": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "TT05": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 8773169584
+  },
+  "TT06": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "KH01": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "KH02": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 2944444944
+  },
+  "KH03": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "KH04": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "KH05": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "KH06": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "KH07": {
+   "trang_thai": "TREO",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "DT01": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 163162451
+  },
+  "DT02": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 180065741
+  },
+  "DT03": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Không phát hiện",
+   "so_tien": null
+  },
+  "LD01": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "LD02": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "LD03": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 1775827763
+  },
+  "LD04": {
+   "trang_thai": "ĐÃ_CHẠY",
+   "ket_qua": "Có phát hiện",
+   "so_tien": 129414000
+  },
+  "LD05": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "LK01": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "LK02": {
+   "trang_thai": "KHÔNG_ĐỦ_DỮ_LIỆU",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "LS01": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  },
+  "LS02": {
+   "trang_thai": "CHƯA_TRIỂN_KHAI",
+   "ket_qua": "Chưa kết luận",
+   "so_tien": null
+  }
+ }
+}

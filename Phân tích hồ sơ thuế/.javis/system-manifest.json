@@ -62,7 +62,7 @@
     },
     "skills/tra-loi-cong-van": {
       "hash": "f8b741169e455ad3a792d3fb6d7f0dd178eb778d4fe6c3475129413e39471b33",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-cau-hoi-sinh-doi-cheat-sheet": {
       "hash": "63f3845eb6695e389cf2ef3c3c0215238792cd3b61ba33c42c6977b27b59dbd8",
@@ -94,7 +94,7 @@
     },
     "skills/doi-chieu-ncc-mua-vao-rui-ro/playbook-lenh.md": {
       "hash": "e4e269f57bda2d10887ab6eebd9c9ef276022c0ddbff0b0b1f4fbbb5db061b48",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/giai-doan-1-kiem-ke-danh-gia": {
       "hash": "9d91fd456337be41018edfb59312cc78eea892ebf823b7ecc058e8c8b17d45ed",
@@ -106,11 +106,11 @@
     },
     "skills/giai-doan-3-hoan-chinh-ho-so": {
       "hash": "f9b80b314eba971079323507f43f6f9386db6c6ea965282c9bc1be1b20173393",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-cong-no-tien-mat": {
       "hash": "720da4009a6ed5126d8672a9eb0e988f15c222d9ebf835b0c3bfc909ba673a75",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-cong-no-tien-mat/playbook-lenh.md": {
       "hash": "4c745eeceb546a7be0fa3f87a2f85e29f7d3d7ed1f64b8a4dee6ef0b7aa83cca",
@@ -158,7 +158,7 @@
     },
     "skills/phan-tich-ho-so-thue/engine/ingest/xml_tkhai.py": {
       "hash": "12eee951b6f379525003363dd82c27620abb2766ec6c2a5bc6963057aaa028b1",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/engine/mapping.yaml": {
       "hash": "a600aed67f9e764682cd8d96f6cf486a2f603c233ec5301b4230f7d9979f00e9",
@@ -182,11 +182,11 @@
     },
     "skills/phan-tich-ho-so-thue/playbook-3-giai-doan.md": {
       "hash": "42fb3aac74fe43005ed12c77731c6a58ddf2cfcadbb4c2bb4c294af20f79dce9",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/playbook-lenh-theo-buoc.md": {
       "hash": "7779093a9b726af6506cf0d77daebae189883693ab517004c8a890b6e0a7db39",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/playbook-tat-ca-skill.md": {
       "hash": "6a7d961ab1eefc8a6b66e38815c66ca3e3f04de156dd7528c214f5cadfc92432",
@@ -4074,5 +4074,5 @@
     }
   },
   "app_version": "0.593.0",
-  "synced_at": "2026-11-26T14:46:28+07:00"
+  "synced_at": "2026-12-02T10:12:34+07:00"
 }

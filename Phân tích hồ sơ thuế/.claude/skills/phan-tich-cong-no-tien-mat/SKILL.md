@@ -51,3 +51,14 @@ Hiển thị chuẩn VN: `.` hàng nghìn, `,` phần lẻ. Excel `#,##0` / `#,#
 - Sao kê PDF được ghi là PDF, không bịa thiếu UNC.
 - Sheet Master có kiến nghị.
 - Bước tiếp: Master 8 sheet + 28 TC trong `phan-tich-ho-so-thue`.
+
+## Công nợ theo đối tượng (bổ sung 30/11/2026)
+
+Số tổng trên sổ cái không đủ. Khi có bảng tổng hợp công nợ phải thu, phải trả:
+
+1. Đối chiếu trước: cộng dòng = dòng tổng; số thuần = sổ cái; số dư gộp = BCTC [131], [312], [132], [311]. Cổng C05 của `kiem-tra-cong-ho-so` làm việc này.
+2. Cờ TC20 dùng **dư Có gộp** TK 331, không dùng số thuần.
+3. Từng đối tượng: dư treo cả năm; nhận trước tiền không có hóa đơn bán; trả trước người bán không có hóa đơn mua; phát sinh khác tổng hóa đơn gồm thuế.
+4. Hai chiều hoàn tiền: chi quỹ trả khách (đối ứng 131), người bán trả lại (ghi Có 331 đối ứng tiền). Đã ứng qua ngân hàng mà thu, trả bằng tiền mặt thì nêu rõ.
+5. Tên không khớp: ghép theo bí danh, MST, tên, đuôi MST. "Không ghép được" phải dò lại trước khi gọi là "không có hóa đơn".
+6. Mọi dấu hiệu là câu hỏi giải trình, chưa phải kết luận.

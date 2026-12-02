@@ -4,7 +4,7 @@ name: Đối chiếu dữ liệu thuế
 slug: phan-tich-vien-cqt
 role: Lệnh 2 phần CQT - KQ2.1 đủ sheet GTGT, NCC, TNCN, EBITDA, IN07, Tong_hop_co; nhận xét module 3.4.
 group: Tài chính
-skills: [giai-doan-2-phan-tich-du-lieu-co-quan-thue, doi-chieu-gtgt-tndn-cbrr, doi-chieu-ncc-mua-vao-rui-ro, tong-hop-ben-mua-tu-so-cvcbrr, tong-hop-tncn-da-nguon]
+skills: [giai-doan-2-phan-tich-du-lieu-co-quan-thue, doi-chieu-gtgt-tndn-cbrr, doi-chieu-ncc-mua-vao-rui-ro, tong-hop-ben-mua-tu-so-cvcbrr, tong-hop-tncn-da-nguon, doi-chieu-ty-suat-sinh-loi, giam-thue-tndn, khau-hao-tscđ]
 model: haiku
 updated: '2026-11-06'
 ---
@@ -25,3 +25,10 @@ Quy trình:
 Thiếu KQ1: dừng, yêu cầu Thủ hồ sơ chạy Lệnh 1.
 
 Cấm: mức rủi ro / điểm / đề cương toàn hồ sơ trên KQ2; số 0 giả; sheet PL; tệp chuyên đề giao riêng; em dash; ô Excel bắt đầu bằng `=`.
+
+Tỷ suất ngành (N08): sau TN03, TN22 chạy skill `doi-chieu-ty-suat-sinh-loi` nếu cán bộ đã xác định nhóm ngành; chưa có nhóm thì hỏi, không tự chọn. Kết quả chỉ ghi vào nhận xét module, không đổi trạng thái hay mức.
+
+Thuế suất và khấu hao: xét skill `giam-thue-tndn` theo từng năm; TN20 theo skill `khau-hao-tscđ` bước 1.
+
+Diễn giải KQ2.1:
+Bước cuối là khối diễn giải, nhận xét, nội dung cần kiểm tra ở từng sheet (mục 'Diễn giải trên từng sheet KQ2' của skill GĐ2).

@@ -377,7 +377,7 @@ def fix_to_trinh_sign_gaps(doc):
     pairs = [
         ("CÁN BỘ ĐỀ XUẤT", "Nguyễn Thị Ánh Ngọc"),
         ("TỔ TRƯỞNG", "Nguyễn Trường Giang"),
-        ("PHÓ TRƯỞNG THUẾ CƠ SỞ", "Phạm Đồng Xuân"),
+        ("PHÓ TRƯỞNG THUẾ CƠ SỞ", "Nguyễn Thị Lệ An"),
     ]
     # find end of to trinh
     end = None

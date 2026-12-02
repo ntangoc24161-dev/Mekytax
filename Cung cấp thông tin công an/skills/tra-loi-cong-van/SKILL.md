@@ -87,7 +87,7 @@ learned_updated: '2026-11-01'
    - **Bảng chữ ký cuối công văn:**
      - Bảng 2 cột không viền, rộng 16.5 cm, căn hàng trên (`top-aligned`).
      - Cột trái (7.5 cm): Nơi nhận (cỡ 12, in nghiêng đậm, các gạch đầu dòng cỡ 11 thường).
-     - Cột phải (9.0 cm): Quyền hạn chức vụ (cỡ 13, in đậm, căn giữa), khoảng cách 5 dòng trống chữ ký, họ tên Lãnh đạo phê duyệt (Phó Trưởng thuế cơ sở Phạm Đồng Xuân, cỡ 14, in đậm, căn giữa).
+     - Cột phải (9.0 cm): Quyền hạn chức vụ (cỡ 13, in đậm, căn giữa), khoảng cách 5 dòng trống chữ ký, họ tên Lãnh đạo phê duyệt (Phó Trưởng thuế cơ sở Nguyễn Thị Lệ An, cỡ 14, in đậm, căn giữa).
 3. **Soạn thảo Tờ trình lãnh đạo (`to trinh <Số CV>.docx`):**
    - Trình bày trọn vẹn trong 01 trang A4. Canh lề chuẩn: Trái 3.0 cm, Trên 2.5 cm, Dưới 1.0 cm, Phải 2.0 cm.
    - Khung Header mở rộng (cột 8.5 cm & 10.1 cm) để tên đơn vị và Quốc hiệu nằm trọn trên 1 dòng duy nhất. Cột trái: `THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI` (cỡ 13, đứng) rồi `TỔ KIỂM TRA 1` (cỡ 13, in đậm) - đúng chữ trên mẫu `.doc`, không viết `TỔ KIỂM TRA THUẾ SỐ 1`.
@@ -102,9 +102,10 @@ learned_updated: '2026-11-01'
      2. Đoạn độc lập thụt đầu dòng 1.25 cm: **Ý kiến của lãnh đạo Tổ KTR1:** (không nhét vào bảng / ô gộp).
      3. Bảng: ngày + **TỔ TRƯỞNG** + 4 dòng trống + **Nguyễn Trường Giang**.
      4. Đoạn độc lập: **Ý kiến phê duyệt của Lãnh đạo TCS3:**
-     5. Bảng: ngày + **KT. TRƯỞNG THUẾ CƠ SỞ** / **PHÓ TRƯỞNG THUẾ CƠ SỞ** + 4 dòng trống + **Phạm Đồng Xuân**.
+     5. Bảng: ngày + **KT. TRƯỞNG THUẾ CƠ SỞ** / **PHÓ TRƯỞNG THUẾ CƠ SỞ** + 4 dòng trống + **Nguyễn Thị Lệ An**.
      Không để trống chức danh hoặc họ tên. Không đặt ý kiến Tổ KTR1 lên trên cán bộ đề xuất. Không lấy `to trinh 30291.docx` trên Drive làm mẫu sống (bản python-docx đã mất tên).
-   - Nhân sự ký duyệt: Cán bộ đề xuất Nguyễn Thị Ánh Ngọc, Tổ trưởng Tổ KT1 Nguyễn Trường Giang, Lãnh đạo phê duyệt Phó Trưởng thuế cơ sở Phạm Đồng Xuân.
+   - Nhân sự ký duyệt: Cán bộ đề xuất Nguyễn Thị Ánh Ngọc, Tổ trưởng Tổ KT1 Nguyễn Trường Giang, Lãnh đạo phê duyệt Phó Trưởng thuế cơ sở Nguyễn Thị Lệ An.
+   - **Từ 01/12/2026:** ngay trước khối ký Lãnh đạo phê duyệt (dưới đoạn `Ý kiến phê duyệt của Lãnh đạo TCS3:`) thêm 2 dòng: `- Nhất trí với ý kiến đề xuất của bộ phận giải quyết` + ô vuông ☐ để check, và `- Ý kiến khác: ....` (dòng chấm).
 4. **Quản lý tệp:** Lưu trực tiếp cả 2 file Word vào thư mục công văn tương ứng trên Drive, không tạo file sao lưu `.bak` tạm thời.
 
 ## Bẫy
@@ -162,3 +163,4 @@ learned_updated: '2026-11-01'
 - [2026-10-05] Cập nhật 5 chuẩn hóa nghiệp vụ & thể thức: (1) Header mở rộng Cột 1 (9.1 - 9.5 cm) đảm bảo "THUẾ THÀNH PHỐ ĐỒNG NAI" và "THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI" nằm trọn vẹn trên 1 dòng duy nhất không rớt dòng; (2) Phạm vi cung cấp chỉ gồm doanh nghiệp thuộc địa bàn Thuế cơ sở 3 (KT1, KT2, KT3), loại bỏ hoàn toàn DN ngoài địa bàn; (3) Tên doanh nghiệp nguyên bản từ CSDL, không kèm ghi chú khởi tố; (4) Tình trạng hoạt động ghi đúng nguyên văn theo cột "Trạng thái ĐKT tổ chức" tại DB NNT.xls, không thêm nội dung khác; (5) Tình hình rà soát xử lý vi phạm chuẩn hóa: "Công ty chưa bị xử phạt về thuế và hóa đơn."
 - [2026-10-05] Tờ trình: dòng `Về việc` viết thường không in đậm; ý kiến lãnh đạo Tổ KTR1 nằm dưới cán bộ đề xuất (bảng 3 hàng mẫu 30291); mục Nội dung công việc không liệt kê dài danh sách DN.
 - [2026-10-29] Tờ trình 23053 lệch mẫu `.doc` vì dựng bảng 3 hàng (clone 30291.docx) rồi để trống CÁN BỘ ĐỀ XUẤT / TỔ TRƯỞNG / PHÓ TRƯỞNG. Chốt lại: 3 bảng ký 2 cột có đủ tên Ngọc-Giang-Xuân; ý kiến là đoạn độc lập toàn dòng; header `TỔ KIỂM TRA 1`; `Về việc` chữ nghiêng không đậm.
+- [2026-12-01] Thay lãnh đạo phê duyệt ký từ 01/12/2026: Nguyễn Thị Lệ An → Nguyễn Thị Lệ An (Phó Trưởng thuế cơ sở, chức danh giữ như cũ). Tờ trình thêm 2 dòng ý kiến (nhất trí + ý kiến khác) trước khối ký Lãnh đạo. Văn bản đã ký trước ngày này giữ nguyên, không sửa lại.

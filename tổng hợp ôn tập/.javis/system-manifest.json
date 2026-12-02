@@ -62,7 +62,7 @@
     },
     "skills/tra-loi-cong-van": {
       "hash": "f8b741169e455ad3a792d3fb6d7f0dd178eb778d4fe6c3475129413e39471b33",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-cau-hoi-sinh-doi-cheat-sheet": {
       "hash": "63f3845eb6695e389cf2ef3c3c0215238792cd3b61ba33c42c6977b27b59dbd8",
@@ -4073,6 +4073,6 @@
       "status": "managed"
     }
   },
-  "app_version": "0.510.1",
-  "synced_at": "2026-11-11T09:51:12+07:00"
+  "app_version": "0.593.0",
+  "synced_at": "2026-12-02T10:12:38+07:00"
 }

@@ -187,7 +187,7 @@ def run_standardization():
     for p in t43.rows[0].cells[1].paragraphs:
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         for r in p.runs:
-            if any(k in r.text for k in ["KT. TRƯỞNG", "PHÓ TRƯỞNG", "Phạm Đồng Xuân"]):
+            if any(k in r.text for k in ["KT. TRƯỞNG", "PHÓ TRƯỞNG", "Nguyễn Thị Lệ An"]):
                 set_run_font(r, size_pt=13, bold=True, italic=False)
             else:
                 set_run_font(r, size_pt=13, bold=False, italic=False)

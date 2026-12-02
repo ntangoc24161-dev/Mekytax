@@ -30,7 +30,7 @@ Thực hiện phân tích toàn diện hồ sơ khi Người nộp thuế (NNT) 
 4. **IN04_BCTC_TNDN**: Tờ khai QTT TNDN (03/TNDN) và BCTC XML (TT200, TT133, TT99).
 5. **IN05_NLD_TNCN**: Bảng kê người lao động (05-1/BK-TNCN và 05-2/BK-TNCN XML).
 6. **IN06_QTT_TNCN**: Tờ khai quyết toán TNCN và 4 quý tạm tính XML.
-7. **IN07_NCC_CanhBao**: Danh sách cảnh báo rủi ro (CVCBRR F0/F1, danh bạ ĐKKD, Sổ Công an - có cột `Nhom_F` và `Nguon_F0`).
+7. **IN07_NCC_CanhBao**: NNT tra F0, F1, Sổ Công an; NCC mua vào chỉ cờ sheet F0, kèm danh bạ ĐKKD (N03).
 8. **IN12_GDLK**: Thông tin giao dịch liên kết (kèm tờ khai TNDN).
 9. **IN14_TMS_Nghia_vu**: Lịch sử tuân thủ từ hệ thống TMS (thư mục `1.3. Nghia vu nop thue & Thong bao` - Quyết định K10).
 
@@ -124,3 +124,25 @@ Giai đoạn 2 – Phân tích bằng dữ liệu cơ quan thuế cho <FOLDER>, 
 ```text
 Phân tích GĐ2 CQT <FOLDER> MST <MST> kỳ <KY> xuất KQ2
 ```
+
+## Nguyên tắc dùng chung
+Đọc `skills/phan-tich-ho-so-thue/so-nguyen-tac.md`. Áp D01 đến D07, N03. Bố cục bổ sung của KQ2.1, KQ2.2: `skills/phan-tich-ho-so-thue/references/bieu-mau-bo-sung.md`.
+
+## Tỷ suất ngành (N08)
+Bổ sung cho TN03, TN22: skill `doi-chieu-ty-suat-sinh-loi`. Nhóm ngành do cán bộ xác định. Chỉ ghi vào nhận xét module; chưa có chuẩn 2024-2025 nên ghi TẠM. HD07 vẫn TREO theo K13.
+
+## Thuế suất, giảm thuế và khấu hao (TN20)
+Trước khi kiểm tờ khai TNDN và thuế suất hóa đơn của từng năm: skill `giam-thue-tndn` (từ kỳ 2025 xét 15%, 17%; thời gian giảm GTGT).
+TN20: skill `khau-hao-tscđ` bước 1, dùng BCTC và tờ khai. Thiếu chỉ tiêu thì ghi chưa đủ dữ liệu, chuyển Giai đoạn 3; không tự kết luận.
+
+## Diễn giải trên từng sheet KQ2
+Sau khi điền xong số của KQ2.1, KQ2.2: viết nhận xét của hồ sơ vào `nhan_xet.json` (dạng `{"KQ2.1": {"tên sheet": ["câu"]}}`), rồi chạy cho từng tệp:
+`python skills/phan-tich-ho-so-thue/scripts/dien_giai_kq2.py ghi <tệp KQ2> --nhan-xet nhan_xet.json --ngay <ngày>`; sau đó mở Excel tính lại và lưu.
+Nội dung chung ở `references/dien-giai-kq2.json`. Nhận xét chỉ nêu số lấy từ sheet, gọi là điểm cần xác minh. Không chép nhận xét của hồ sơ khác. Dựng lại tệp thì chạy lại.
+
+## Chạy bằng script (đọc tệp cấu hình)
+`python skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/lap_kq2.py <cau_hinh_ho_so.json> --ver v1`
+
+Lập KQ2.1, KQ2.2 từ mẫu; không ghi đè. Sau đó viết `nhan_xet.json` của riêng hồ sơ, chạy `dien_giai_kq2.py ghi`, mở Excel tính lại.
+Giới hạn: tối đa 2 năm (2016-2025), tờ khai GTGT theo quý; 511-632 ghép theo chứng từ trên nhật ký chung; chưa lập thu nhập nhiều nguồn, tờ khai TNCN quý, sổ mua hàng, sao kê.
+Mới chạy trên một hồ sơ thương mại TT133; chưa có test riêng. Đối khớp doanh thu, giá vốn, kho với BCTC trước khi viết nhận xét.
