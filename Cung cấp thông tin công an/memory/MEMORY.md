@@ -126,3 +126,6 @@
 - [Chốt gửi Zalo KT3 CV 1740 ngày 01/12](facts/chot-gui-zalo-kt3-cv-1740-2026-12-01.md) - Anh chốt phân công: đã gửi CV 1740 Thịnh Vượng Phát cho KT3, dòng 811 sang Đang xử lý, giữ hạn 28/10.
 - [Nhánh A 12h 01/12 dừng ở xem trước KT1](facts/phan-cong-nhanh-a-12h-2026-12-01-b2-xem-truoc.md) - B2 đã gửi PDF xem trước bot CA cho dòng 886-887; chưa chốt in, 3 MST chưa gán Tổ, cột O còn Mới.
 - [Nhánh B 01/12 bản ký 22857 (CV 1155) chưa đóng sổ](facts/nhanh-b-22857-cv-1155-chua-dong-2026-12-01.md) - Việc t_5385a74202aa bị chặn: dòng 833 CV 1155 còn Đang xử lý, IMG_3321 chưa MOVE vào folder 293.
+- [Quét CV MOI 12h 02/12: 2 bản ký 22827 và 22859](facts/quet-cv-moi-12h-2026-12-02.md) - Không có nhánh A; nhánh B 22827 (44326 Biên Hòa) và 22859 (2051 Thành Phát, Hà Anh Phát).
+- [Nhánh B 02/12 bản ký 22827 và 22859 chưa qua kiểm chứng](facts/nhanh-b-22827-22859-chua-kiem-chung-2026-12-02.md) - Việc t_2331a520def9 đóng sổ 22827 (44326) và 22859 (2051) bị chặn sau 3 lượt kiểm chứng.
+- [CV 22302 (44898 Hưng Thịnh) bị đóng sổ trước khi chủ chốt mâu thuẫn](facts/cv-22302-dong-so-truoc-khi-chot-mau-thuan-2026-12-02.md) - Dòng 877-882 đã Đã hoàn thành và ghi W/X 22302 dù ô Số/ngày PDF trống và dấu đến 25/11 sau ngày ký 19/11.
