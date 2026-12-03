@@ -84,6 +84,21 @@ def ten_chuan(s):
 
 
 # ---------------------------------------------------------------- tệp
+TEP_HONG = []  # tệp XML toàn byte 0 (Drive chưa đồng bộ hoặc hỏng): bỏ qua, ghi tên để báo cáo
+
+
+def tep_hong(p):
+    if p.suffix.lower() != ".xml":
+        return False
+    with open(p, "rb") as f:
+        dau = f.read(64)
+    if dau and not dau.strip(b"\x00"):
+        if p.name not in TEP_HONG:
+            TEP_HONG.append(p.name)
+        return True
+    return False
+
+
 def tim(goc, mau, nhieu=False):
     """Tìm theo mẫu glob tương đối, không phân biệt hoa thường."""
     parts = mau.replace("\\", "/").split("/")
@@ -91,7 +106,7 @@ def tim(goc, mau, nhieu=False):
     for part in parts:
         rx = re.compile("^" + ".*".join(re.escape(x) for x in chuan(part).split("*")) + "$")
         cur = [c for d in cur if d.is_dir() for c in sorted(d.iterdir()) if rx.match(chuan(c.name))]
-    cur = [c for c in cur if c.is_file() and not c.name.startswith("~$")]
+    cur = [c for c in cur if c.is_file() and not c.name.startswith("~$") and not tep_hong(c)]
     if nhieu:
         return cur
     if len(cur) > 1:
@@ -104,6 +119,9 @@ def cac_sheet(p):
         return [(s.name, [s.row_values(i) for i in range(s.nrows)]) for s in xlrd.open_workbook(str(p)).sheets()]
     wb = openpyxl.load_workbook(p, read_only=True, data_only=True)
     try:
+        for ws in wb.worksheets:  # tệp kết xuất khai sai kích thước (1x1) sẽ đọc ra rỗng nếu không đặt lại
+            if ws.max_row in (None, 1) and ws.max_column in (None, 1):
+                ws.reset_dimensions()
         return [(ws.title, [["" if v is None else v for v in r] for r in ws.iter_rows(values_only=True)]) for ws in wb.worksheets]
     finally:
         wb.close()  # chế độ chỉ đọc giữ khóa tệp nguồn nếu không đóng
@@ -142,12 +160,14 @@ def gia_tri_hoa_don(chua_thue, tong_thanh_toan):
 
 
 def doc_hddt(p, ky, ban_ra=False):
-    rows = cac_sheet(p)[0][1]
+    sheets = cac_sheet(p)
+    can = ("bán ra", "ban ra") if ban_ra else ("mua vào", "mua vao")  # một tệp gồm cả hai chiều: chọn sheet theo tên
+    rows = next((r for t, r in sheets if len(sheets) > 1 and chuan(t) in can), sheets[0][1])
     h = dong_tieu_de(rows, "Số hóa đơn")
     H = rows[h]
-    c = dict(kh=cot(H, "Ký hiệu HĐ"), so=cot(H, "Số hóa đơn"), ngay=cot(H, "Ngày lập"),
+    c = dict(kh=cot(H, "Ký hiệu HĐ", "Ký hiệu hóa đơn"), so=cot(H, "Số hóa đơn"), ngay=cot(H, "Ngày lập"),
              mst=cot(H, "MST người mua" if ban_ra else "MST người bán"), ten=cot(H, "Tên người mua" if ban_ra else "Tên người bán"),
-             gt=cot(H, "Tiền chưa thuế", "Tổng tiền chưa thuế"), thue=cot(H, "Tiền thuế"), tt=cot(H, "Tổng thanh toán", "Tổng tiền thanh toán"),
+             gt=cot(H, "Tiền chưa thuế", "Tổng tiền chưa thuế"), thue=cot(H, "Tiền thuế", "Tổng tiền thuế"), tt=cot(H, "Tổng thanh toán", "Tổng tiền thanh toán"),
              stt=cot(H, "Tình trạng", "Trạng thái"))
     thieu = [k for k in ("so", "ngay", "mst", "gt", "stt") if c[k] is None]
     if thieu:
@@ -192,6 +212,23 @@ def _bang_ke_phang(p, rows, ky):
     return out
 
 
+def _bang_ke_chuan_hoa(p, rows, ky):
+    h = next(i for i, r in enumerate(rows[:10]) if any(chuan(c) == "so_hd" for c in r))
+    H = [chuan(x) for x in rows[h]]
+    c = {k: (H.index(v) if v in H else None) for k, v in dict(so="so_hd", ngay="ngay_hd", mst="mst_goc", gt="gt_chua_thue", thue="thue_gtgt",
+                                                             ten="ten_doitac", hang="mat_hang").items()}
+    thieu = [k for k, v in c.items() if v is None]
+    if thieu:
+        raise ValueError(f"{p.name}: bảng kê chuẩn hóa thiếu cột {thieu}")
+    out = []
+    for r in rows[h + 1:]:
+        d = ngay(r[c["ngay"]])
+        if d and d.year in ky:
+            out.append(dict(ngay=d, so=so_hd(r[c["so"]]), mst=mst(r[c["mst"]]), gt=so_tien(r[c["gt"]]), thue=so_tien(r[c["thue"]]),
+                            ten=chu(r[c["ten"]]), hang=chu(r[c["hang"]])))
+    return out
+
+
 def doc_bang_ke(paths, ky, ban_ra=False):
     out, khop_sheet = [], False
     for p in paths:
@@ -201,6 +238,13 @@ def doc_bang_ke(paths, ky, ban_ra=False):
             if ("vatra" if ban_ra else "vatvao") in theo_ten:
                 khop_sheet = True
                 out += _bang_ke_phang(p, theo_ten["bangke"], ky)
+            continue
+        phang = {chuan(t): rows for t, rows in sheets if chuan(t).startswith("bang_ke_")}
+        if phang:  # tệp đã chuẩn hóa (cột So_HD, Ngay_HD...): chỉ đọc sheet Bang_ke_, bỏ các sheet HĐĐT cùng tệp
+            rows = phang.get("bang_ke_ban_ra" if ban_ra else "bang_ke_mua_vao")
+            if rows:
+                khop_sheet = True
+                out += _bang_ke_chuan_hoa(p, rows, ky)
             continue
         for ten, rows in sheets:
             t = chuan(ten)
@@ -265,9 +309,50 @@ def doc_so_cai(p):
     return out
 
 
+def _so_chi_tiet_hai_cot(p, rows, tk):
+    """Sổ có cột "Phát sinh Nợ", "Phát sinh Có", "Dư Nợ", "Dư Có". Bản in nhiều trang lặp tiêu đề và đổi vị trí cột giữa các trang.
+    Kiểm: số dư đầu + phát sinh = số dư cuối; có dòng "Cộng" thì phát sinh phải khớp."""
+    cot_ps, dk, no, co, cuoi, cong = None, (0.0, 0.0), 0.0, 0.0, None, None
+    for r in rows:
+        if cot(r, "Phát sinh Nợ") is not None:
+            cot_ps = tuple(cot(r, x) for x in ("Phát sinh Nợ", "Phát sinh Có", "Dư Nợ", "Dư Có"))
+            if None in cot_ps:
+                raise ValueError(f"{p.name}: thiếu cột phát sinh hoặc số dư")
+            continue
+        if cot_ps is None:
+            continue
+        c_no, c_co, c_dn, c_dc = cot_ps
+        lay = lambda c: so_tien(r[c]) if c < len(r) else 0.0
+        nhan = next((chuan(x) for x in r[:8] if chuan(x).startswith(("số dư đầu", "số dư cuối", "cộng", "tổng cộng"))), "")
+        if nhan.startswith("số dư đầu"):
+            dk = (lay(c_dn), lay(c_dc))
+        elif ngay(r[0]):
+            no += lay(c_no)
+            co += lay(c_co)
+            cuoi = (lay(c_dn), lay(c_dc))
+        elif nhan in ("cộng", "tổng cộng"):
+            cong = (lay(c_no), lay(c_co))
+    if cot_ps is None:
+        raise ValueError(f"{p.name}: không thấy dòng tiêu đề cột")
+    cuoi = cuoi or dk
+    thieu = None
+    if cong and any(cong) and (abs(cong[0] - no) > 5 or abs(cong[1] - co) > 5):
+        # bản in mất dòng khi sang trang: chỉ nhận dòng "Cộng" khi nó khớp số dư đầu và cuối, và phải báo ra
+        if abs((dk[0] - dk[1]) + cong[0] - cong[1] - (cuoi[0] - cuoi[1])) > 5:
+            raise ValueError(f"{p.name}: cộng dòng khác dòng Cộng của sổ (Nợ {no - cong[0]:,.0f}, Có {co - cong[1]:,.0f})")
+        thieu = (cong[0] - no, cong[1] - co)
+        no, co = cong
+    lech = (dk[0] - dk[1]) + no - co - (cuoi[0] - cuoi[1])
+    if abs(lech) > 5:
+        raise ValueError(f"{p.name}: số dư đầu + phát sinh khác số dư cuối {lech:,.0f}")
+    return {tk: dict(dk=dk, ck=cuoi, cs=(no, co), thieu_dong=thieu)}
+
+
 def doc_so_chi_tiet(p, tk):
     """Sổ chi tiết một tài khoản (Số dư đầu, Cộng phát sinh, Số dư cuối; cột Phát sinh và Số dư tách Nợ, Có). Trả dạng như doc_so_cai."""
     rows = cac_sheet(p)[0][1]
+    if any(re.search(rf"tài khoản: ?{tk}(?!\d)", chuan(x)) for r in rows[:10] for x in r):
+        return _so_chi_tiet_hai_cot(p, rows, tk)
     if not any(re.search(rf"tài khoản {tk}(?!\d)", chuan(x)) for r in rows[:10] for x in r):
         raise ValueError(f"{p.name}: không phải sổ tài khoản {tk}")
     h = next(i for i, r in enumerate(rows[:20]) if any(chuan(c) == "diễn giải" for c in r))
@@ -291,9 +376,87 @@ def doc_so_chi_tiet(p, tk):
     return {tk: ra}
 
 
+NXT_NHAN = (("tồn đầu kỳ", "đầu kỳ"), ("nhập trong kỳ",), ("xuất trong kỳ",), ("tồn cuối kỳ", "cuối kỳ"))
+
+
+def _nxt_mot_sheet(rows):
+    """{mã: [8 số]} của một sheet NXT có tiêu đề 'TỒN ĐẦU KỲ | NHẬP TRONG KỲ | XUẤT TRONG KỲ | TỒN CUỐI KỲ' (mỗi nhóm SL, TT); None nếu không phải."""
+    h = next((i for i, r in enumerate(rows[:30]) if cot(r, "Mã hàng") is not None and cot(r, "Nhập trong kỳ") is not None), None)
+    if h is None:
+        return None
+    H = rows[h]
+    c_ma, dau = cot(H, "Mã hàng"), [cot(H, *n) for n in NXT_NHAN]
+    if None in dau:
+        return None
+    ra = {}
+    for r in rows[h + 2:]:
+        ma = chu(r[c_ma]) if c_ma < len(r) else ""
+        if not ma or chuan(ma).startswith(("tổng", "cộng")):
+            continue
+        so = [so_tien(r[s + k]) if s + k < len(r) and la_so(r[s + k]) else 0.0 for s in dau for k in (0, 1)]
+        if any(so):
+            ra[ma] = so
+    return ra
+
+
+NXT_THANG_THIEU = {}  # {tên tệp: [tháng không có sheet]} để báo cáo
+
+
+def _thang_sheet(ten, rows, nam_tep):
+    """(năm, tháng) của sheet NXT: tháng theo tên sheet ('01-24', '02', '03-23 dung'), năm theo hậu tố tên sheet,
+    không có thì theo dòng 'THÁNG mm/yyyy', không có nữa thì theo năm trong tên tệp."""
+    m = re.match(r"\s*(\d{1,2})(?:\s*[-_.]\s*(\d{2,4}))?", ten)
+    if not m or not 1 <= int(m.group(1)) <= 12:
+        return None
+    if m.group(2):
+        y = int(m.group(2))
+        return (y + 2000 if y < 100 else y), int(m.group(1))
+    tieu_de = next((re.search(r"tháng\s*\d{1,2}\s*/\s*(\d{4})", chuan(x)) for r in rows[:6] for x in r
+                    if re.search(r"tháng\s*\d{1,2}\s*/\s*\d{4}", chuan(x))), None)
+    return (int(tieu_de.group(1)) if tieu_de else nam_tep), int(m.group(1))
+
+
+def _nxt_theo_thang(p, sheets):
+    """Tệp NXT mỗi tháng một sheet: chỉ lấy sheet của năm ghi trong tên tệp, xếp theo tháng; đầu kỳ của tháng đầu,
+    nhập xuất cộng các tháng, cuối kỳ của tháng cuối. Tháng không có sheet ghi vào NXT_THANG_THIEU."""
+    nam = re.findall(r"(20\d{2})", p.stem)
+    nam = int(nam[-1]) if nam else None
+    theo = {}
+    for ten, rows in sheets:
+        t = _nxt_mot_sheet(rows)
+        k = _thang_sheet(ten, rows, nam) if t is not None else None
+        if k and (nam is None or k[0] == nam) and k not in theo:
+            theo[k] = t
+    if not theo:
+        raise ValueError(f"{p.name}: không có sheet tháng nào của năm {nam}")
+    thieu = [m for m in range(1, 13) if (nam, m) not in theo] if nam else []
+    if thieu:
+        NXT_THANG_THIEU[p.name] = thieu
+    thang = [theo[k] for k in sorted(theo)]
+    gom = {}
+    for i, t in enumerate(thang):
+        for ma, so in t.items():
+            g = gom.setdefault(ma, [0.0] * 8)
+            if i == 0:
+                g[0:2] = so[0:2]
+            g[2] += so[2]
+            g[3] += so[3]
+            g[4] += so[4]
+            g[5] += so[5]
+        for ma, g in gom.items():  # mặt hàng không còn trên sheet cuối thì cuối kỳ là 0
+            g[6:8] = t.get(ma, [0.0] * 8)[6:8]
+    items = [dict(ma=ma, so=so) for ma, so in gom.items() if any(so)]
+    if not items:
+        raise ValueError(f"{p.name}: không đọc được mặt hàng nào")
+    return items, [sum(x["so"][i] for x in items) for i in range(8)]
+
+
 def doc_ton_kho(p):
     """Trả (mặt hàng, dòng tổng). Mỗi dòng 8 số: ĐK, Nhập, Xuất, CK, mỗi nhóm (lượng, tiền)."""
-    rows = cac_sheet(p)[0][1]
+    sheets = cac_sheet(p)
+    if _nxt_mot_sheet(sheets[0][1]) is not None:
+        return _nxt_theo_thang(p, sheets)
+    rows = sheets[0][1]
     h = next((i for i, r in enumerate(rows[:30]) if cot(r, "Mã hàng", "Mã vt") is not None), None)
     if h is None:
         raise ValueError(f"{p.name}: không thấy cột Mã hàng hoặc Mã vt")
@@ -333,9 +496,52 @@ def doc_ton_kho(p):
     return items, tong
 
 
+def _cong_no_chi_tiet(p, rows, tk):
+    """Sổ chi tiết công nợ nhiều đối tượng (khối "Tên khách hàng: ..." hoặc "Tên nhà cung cấp: ..."). Trả dạng bảng tổng hợp."""
+    if not any(re.search(rf"tài khoản: ?{tk}(?!\d)", chuan(x)) for r in rows[:10] for x in r):
+        raise ValueError(f"{p.name}: tiêu đề không phải tài khoản {tk}")
+    h = next(i for i, r in enumerate(rows[:20]) if cot(r, "Diễn giải") is not None)
+    H, sub = rows[h], rows[h + 1]
+    c_nhom = [i for i, x in enumerate(sub) if chuan(x) in ("nợ", "có")]
+    if len(c_nhom) != 4:
+        raise ValueError(f"{p.name}: không thấy bốn cột Nợ, Có của phát sinh và số dư")
+    c_no, c_co, c_dn, c_dc = c_nhom
+    c_ngay = cot(H, "Ngày hạch toán")
+    out, cur = [], None
+    for r in rows[h + 2:]:
+        dau = next((chu(x) for x in r[:3] if chuan(x).startswith(("tên khách hàng", "tên nhà cung cấp", "tên đối tượng"))), "")
+        if dau and ":" in dau:
+            cur = dict(ten=re.sub(r"\s*\(\s*\d+\s*\)\s*$", "", dau.split(":", 1)[1]).strip(), dk=0.0, no=0.0, co=0.0, ck=None)  # bỏ số đếm dòng
+            out.append(cur)
+            continue
+        if any(chuan(x).startswith("số dòng") for x in r[:3]):
+            break
+        if cur is None:
+            continue
+        if any(chuan(x).startswith("số dư đầu") for x in r[:8]):
+            cur["dk"] = so_tien(r[c_dn]) - so_tien(r[c_dc])
+        elif ngay(r[c_ngay]):
+            cur["no"] += so_tien(r[c_no])
+            cur["co"] += so_tien(r[c_co])
+            cur["ck"] = so_tien(r[c_dn]) - so_tien(r[c_dc])
+    ra = []
+    for v in out:
+        if not (v["dk"] or v["no"] or v["co"]):
+            continue
+        ck = v["dk"] + v["no"] - v["co"]
+        if v["ck"] is not None and abs(ck - v["ck"]) > 5:
+            raise ValueError(f"{p.name}: đối tượng {v['ten'][:40]} số dư đầu + phát sinh khác số dư cuối")
+        ra.append(dict(ma=v["ten"], ten=v["ten"], so=[max(v["dk"], 0), max(-v["dk"], 0), v["no"], v["co"], max(ck, 0), max(-ck, 0)]))
+    if not ra:
+        raise ValueError(f"{p.name}: không đọc được đối tượng nào")
+    return ra, [sum(x["so"][i] for x in ra) for i in range(6)]
+
+
 def doc_cong_no(p, tk):
     """Bảng tổng hợp công nợ: mỗi đối tượng 6 số (ĐK Nợ, ĐK Có, PS Nợ, PS Có, CK Nợ, CK Có)."""
     rows = [r for _, rs in cac_sheet(p) for r in rs]
+    if any(chuan(x).startswith("chi tiết công nợ") for r in rows[:8] for x in r):
+        return _cong_no_chi_tiet(p, rows, tk)
     out, tong = [], None
     h = next((i for i, r in enumerate(rows[:20]) if r and chuan(r[0]) == "mã đt"), None)
     if h is not None:
@@ -352,6 +558,23 @@ def doc_cong_no(p, tk):
         if not out:
             raise ValueError(f"{p.name}: không đọc được đối tượng nào")
         return out, tong
+    h = next((i for i, r in enumerate(rows[:20]) if r and chuan(r[0]).startswith(("mã khách hàng", "mã nhà cung cấp", "mã ncc", "mã kh"))
+              and cot(r, "Dư đầu", "Đầu kỳ") is not None), None)
+    if h is not None:  # "BẢNG TỔNG HỢP CÔNG NỢ": Mã | Tên | Dư đầu (Nợ, Có) | Phát sinh (Nợ, Có) | Dư cuối (Nợ, Có)
+        if not any(re.search(rf"tài khoản\s*:?\s*\[?\s*{tk}", chuan(x)) for r in rows[:h] for x in r):
+            raise ValueError(f"{p.name}: tiêu đề không phải tài khoản {tk}")
+        H = rows[h]
+        cot_so = [cot(H, *lab) + k for lab in (("Dư đầu", "Đầu kỳ"), ("Phát sinh",), ("Dư cuối", "Cuối kỳ")) for k in (0, 1)]
+        for r in rows[h + 2:]:
+            if r and any(chuan(x).startswith(("tổng cộng", "cộng")) for x in r[:2]):
+                tong = [so_tien(r[j]) if j < len(r) else 0.0 for j in cot_so]
+                continue
+            so = [so_tien(r[j]) if j < len(r) and la_so(r[j]) else 0.0 for j in cot_so]
+            if r and chu(r[0]) and any(so):
+                out.append(dict(ma=chu(r[0]), ten=chu(r[1]), so=so))
+        if not out:
+            raise ValueError(f"{p.name}: không đọc được đối tượng nào")
+        return out, tong or [sum(x["so"][i] for x in out) for i in range(6)]
     for r in rows:
         v = [x for x in r if x not in (None, "")]
         if len(v) == 9 and chu(v[2]).split(".")[0] == tk:
@@ -373,21 +596,63 @@ def doc_bctc(p, ma=("131", "132", "140", "311", "312")):
     return out
 
 
+MA_GTGT = ("01", "842")
+
+
+CT_DAU_KY = ("ct22",)  # số chuyển từ kỳ trước: lấy của tháng đầu quý
+CT_CUOI_KY = ("ct43",)  # số chuyển kỳ sau: lấy của tháng cuối quý
+
+
+def gop_thang_thanh_quy(thang):
+    """{(năm, quý): lá XML gộp} từ {(năm, tháng): lá}. Chỉ tiêu phát sinh cộng ba tháng; ct22 lấy tháng đầu, ct43 tháng cuối.
+    Quý thiếu tháng ghi `thang_thieu` để người đọc biết số chưa đủ quý."""
+    nhom = {}
+    for (y, m), leaf in thang.items():
+        nhom.setdefault((y, (m - 1) // 3 + 1), {})[m] = leaf
+    ra = {}
+    for (y, q), ds in nhom.items():
+        ms = sorted(ds)
+        gop = dict(ds[ms[-1]])
+        for k in {k for leaf in ds.values() for k in leaf if re.fullmatch(r"ct\d+[a-z]?", k)}:
+            if k in CT_DAU_KY:
+                gop[k] = ds[ms[0]].get(k, "")
+            elif k in CT_CUOI_KY:
+                gop[k] = ds[ms[-1]].get(k, "")
+            else:
+                gop[k] = str(sum(so_tien(leaf.get(k)) for leaf in ds.values()))
+        gop["kyKKhai"] = f"{q}/{y}"
+        gop["kieuKy"] = "Q"
+        gop["loaiTKhai"] = "B" if any(leaf.get("loaiTKhai") == "B" for leaf in ds.values()) else "C"
+        gop["thang_goc"] = ",".join(map(str, ms))
+        thieu = [m for m in range(3 * q - 2, 3 * q + 1) if m not in ds]
+        if thieu:
+            gop["thang_thieu"] = ",".join(map(str, thieu))
+        ra[(y, q)] = gop
+    return ra
+
+
 def doc_to_khai_gtgt(paths):
-    """{(năm, quý): lá XML của bản có số lần bổ sung cao nhất}."""
-    best = {}
+    """{(năm, quý): lá XML của bản có số lần bổ sung cao nhất}. Kê khai theo tháng: lấy bản cao nhất từng tháng rồi gộp quý."""
+    best, best_m = {}, {}
     for p in paths:
         leaf = {}
         for e in ET.parse(p).getroot().iter():
             if len(e) == 0:
                 leaf.setdefault(tag(e), (e.text or "").strip())
-        m = re.fullmatch(r"([1-4])/(\d{4})", leaf.get("kyKKhai", ""))
-        if not m or "ct23" not in leaf or "ct34" not in leaf:
+        m = re.fullmatch(r"(\d{1,2})/(\d{4})", leaf.get("kyKKhai", ""))
+        # tờ khai TNCN quý cũng có kỳ "quý/năm" và ct23, ct34: chỉ nhận mã tờ khai GTGT khấu trừ
+        if not m or "ct23" not in leaf or "ct34" not in leaf or leaf.get("maTKhai", "842") not in MA_GTGT:
             continue
-        key, lan = (int(m.group(2)), int(m.group(1))), int(leaf.get("soLan") or 0)
-        if key not in best or lan > best[key][0]:
-            best[key] = (lan, leaf)
-    return {k: v[1] for k, v in best.items()}
+        so_ky, lan = int(m.group(1)), int(leaf.get("soLan") or 0)
+        theo_thang = leaf.get("kieuKy") == "M" or so_ky > 4
+        dich = best_m if theo_thang else best
+        key = (int(m.group(2)), so_ky)
+        if key not in dich or lan > dich[key][0]:
+            dich[key] = (lan, leaf)
+    ra = {k: v[1] for k, v in best.items()}
+    for k, v in gop_thang_thanh_quy({k: v[1] for k, v in best_m.items()}).items():
+        ra.setdefault(k, v)  # quý đã khai theo quý thì giữ tờ khai quý
+    return ra
 
 
 # ---------------------------------------------------------------- ghép

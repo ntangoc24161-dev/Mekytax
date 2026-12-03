@@ -144,5 +144,13 @@ Nội dung chung ở `references/dien-giai-kq2.json`. Nhận xét chỉ nêu s�
 `python skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/lap_kq2.py <cau_hinh_ho_so.json> --ver v1`
 
 Lập KQ2.1, KQ2.2 từ mẫu; không ghi đè. Sau đó viết `nhan_xet.json` của riêng hồ sơ, chạy `dien_giai_kq2.py ghi`, mở Excel tính lại.
-Giới hạn: tối đa 2 năm (2016-2025), tờ khai GTGT theo quý; 511-632 ghép theo chứng từ trên nhật ký chung; chưa lập thu nhập nhiều nguồn, tờ khai TNCN quý, sổ mua hàng, sao kê.
+Giới hạn: tối đa 6 năm (2016-2025). Kỳ trên 2 năm: mục NCC gộp hai giai đoạn và thêm cột từng năm. Sổ ghép theo số hóa đơn khi phiếu bán và phiếu xuất kho khác số; giá vốn thành phẩm kết chuyển gộp cuối năm thì ghi chưa đủ nguồn. Cấu hình `co_so_mua: "bang_ke"` khi HĐĐT không phủ đủ kỳ, tờ khai GTGT theo quý; 511-632 ghép theo chứng từ trên nhật ký chung; chưa lập thu nhập nhiều nguồn, tờ khai TNCN quý, sổ mua hàng, sao kê.
 Mới chạy trên một hồ sơ thương mại TT133; chưa có test riêng. Đối khớp doanh thu, giá vốn, kho với BCTC trước khi viết nhận xét.
+
+## So các lần nộp tờ khai, BCTC (bổ sung 03/12/2026)
+`python skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/so_lan_nop.py <cau_hinh_ho_so.json> --ver v1 [--moc YYYY-MM-DD]`
+
+Đọc mọi XML trong thư mục tờ khai, gom theo loại và kỳ (GTGT, TNDN, BCTC, TNCN, cho thuê tài sản), xếp theo ngày lập, so từng chỉ tiêu giữa các lần nộp. Ra `So_sanh_lan_nop_<MST>_<kỳ>_<ver>.xlsx`: sheet Tong_hop (lần đầu so lần cuối, chỉ tiêu chính), Chi_tiet_thay_doi (từng chỉ tiêu, từng lần), Tep_bo_qua (trùng nội dung, khác MST).
+- `--moc` (hoặc `moc_kiem_tra` trong cấu hình) là ngày công bố kế hoạch hoặc thông báo kiểm tra: lần nộp từ ngày đó được đánh dấu. Không biết ngày thì để trống, không đoán.
+- Chạy sau Lệnh 1, trước Lệnh 2. KQ2, KQ3 dùng bản nộp cuối; số lần đầu dùng để nêu nội dung công ty tự điều chỉnh (tăng thuế, giảm khấu trừ) và hỏi lý do.
+- Chỉ đặt tên cho chỉ tiêu chính của GTGT, TNDN, BCTC KQKD; các chỉ tiêu khác ghi mã. Tên chỉ tiêu PL 03-1A theo mẫu TT80, đối chiếu tờ khai khi mẫu khác.

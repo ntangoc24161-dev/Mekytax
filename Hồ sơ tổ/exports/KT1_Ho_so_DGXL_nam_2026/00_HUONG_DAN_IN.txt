@@ -1,0 +1,23 @@
+HỒ SƠ ĐÁNH GIÁ, XẾP LOẠI NĂM 2026 - TỔ KIỂM TRA THUẾ SỐ 1
+Ngày họp Tổ: 03/12/2026. Hạn gửi Tổ HCTH: trước 04/12/2026.
+
+IN CÁ NHÂN - MỖI LOẠI 02 BẢN (01 gửi phòng TCCB, 01 lưu TCS):
+In file 01 và 02, chọn Copies = 2. Không còn file 01b/02b.
+
+- 01_Mau03_xep_loai_nam_2026_KT1.docx  (20 người, mỗi người 1 trang A4; tiêu đề 13; Độc lập - Tự do - Hạnh phúc 14; giãn dòng 1,15; mục IV suất XS để chấm)
+- 02_Mau01_theo_doi_nam_2026_KT1.docx  (20 người, mỗi người 3 trang A4; Times New Roman 14; lề trên 3cm, dưới 2cm, trái 3cm, phải 2cm; mở Word ở chế độ Print Layout 100%)
+
+TẬP THỂ (01 bản):
+- 03_Bien_ban_hop_To_DGXL_nam_2026.docx
+- 04_DS_KQ_DGXL_cong_chuc_nam_2026_KT1.xlsx
+- Mẫu 02 T11-T12 và Mẫu 03 quý IV của Tổ: đã tổng hợp, không gửi lại.
+
+HTXSNV năm (04 suất, 20% theo Tổ): Nguyễn Trường Giang, Mai Ngọc Lân, Nguyễn Thị Ánh Ngọc (1988), Lê Thị Mai.
+16 người còn lại: HTTNV.
+Chủ trì: Nguyễn Thị Lệ An. Thư ký: Nguyễn Thị Ánh Ngọc (1990).
+Nguồn điểm: KQ theo doi DGXL 2026.xlsx.
+
+MAILMERGE (sửa dữ liệu rồi hợp nhất, giống đánh giá quý):
+- 05_Bo_phieu_Mau01_nam_2026_KT1.xlsx  (sheet MailMerge, 20 người)
+- 06_Mau01_nam_2026_MailMerge.docx  (phôi 1 người; nguồn = sheet MailMerge; sau hợp nhất 3 trang A4 / người)
+Mở phôi Word > Thư > Kết thúc và hợp nhất. Điểm mục 1 và điểm số mục 2 để trống trên sheet, điền khi thống nhất.

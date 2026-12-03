@@ -75,7 +75,7 @@
 - **Xử phạt vi phạm hành chính về thuế và hóa đơn** (`xu-phat-vphc-thue-hoa-don`) · [TẮT] - Xử phạt VPHC thuế và hóa đơn: NĐ 125, NĐ 310, NĐ 291, NĐ 68: sai thời điểm, không lập HĐ, trốn thuế, trao đổi thông tin QT, xử lý DN 03-06.
 
 ## Workflows
-- **Phân tích hồ sơ thuế 3 giai đoạn** (`phan-tich-ho-so-thue-3-giai-doan`) - active · 9 bước [thu-ho-so-kiem-ke -> truong-phong-phan-tich-ho-so -> chuyen-vien-du-lieu-dau-vao -> phan-tich-vien-cqt -> phan-tich-vien-so-cty -> phan-tich-vien-so-sach-dn -> phan-tich-vien-so-sach-dn -> kiem-tra-doc-lap -> truong-phong-phan-tich-ho-so] · Chuỗi Lệnh 1-3 quy trình 1.4 vòng 2: KQ1 rồi KQ2.1/KQ2.2 rồi KQ3 + phụ lục GĐ3; phòng 7 vai.
+- **Phân tích hồ sơ thuế 3 giai đoạn** (`phan-tich-ho-so-thue-3-giai-doan`) - active · 10 bước [chuyen-vien-du-lieu-dau-vao -> thu-ho-so-kiem-ke -> truong-phong-phan-tich-ho-so -> chuyen-vien-du-lieu-dau-vao -> phan-tich-vien-cqt -> phan-tich-vien-so-cty -> phan-tich-vien-so-sach-dn -> phan-tich-vien-so-sach-dn -> kiem-tra-doc-lap -> truong-phong-phan-tich-ho-so] · Chuẩn hóa, Lệnh 1-3, bóc tách và bản gửi, kiểm tra độc lập, chép kết quả; mỗi bước gọi script có sẵn.
 
 ## Loops
 _(chưa có)_

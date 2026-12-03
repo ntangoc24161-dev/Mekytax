@@ -23,6 +23,14 @@ updated: '2026-12-01'
 - Điền đúng công ty đang làm; không chép tệp của công ty khác mà không thay hết các trường.
 - Công ty Thông tư 133: thêm `"che_do": "TT133"`. Chỉ có sổ chi tiết từng tài khoản: khai `so_chi_tiet` (mẫu có `{nam}`, `{tk}`) thay cho `so_cai`.
 
+### 2b. Bảng kê công ty nhiều bố cục
+Bảng kê mỗi tháng một sheet (tiêu đề cột đổi giữa các tháng), danh sách hóa đơn kết xuất từ cổng HĐĐT, hoặc tệp tờ khai HTKK tháng (sheet PL 01-1 bán ra, PL 01-2 mua vào): khai `nguon.bang_ke_cty` (một hoặc nhiều mẫu) rồi chạy
+```
+python skills/chuan-hoa-so-dau-vao/scripts/chuan_hoa_bang_ke.py <cau_hinh_ho_so.json>          # xem trước
+python skills/chuan-hoa-so-dau-vao/scripts/chuan_hoa_bang_ke.py <cau_hinh_ho_so.json> --ghi    # ghi
+```
+Ra `4. KET QUA PHAN TICH/cau-thanh/Bang_ke_cty_chuan_hoa_<MST>_<ver>.xlsx` (sheet Bang_ke_mua_vao, Bang_ke_ban_ra, Tong_thang, Nhat_ky_doc). Khai tệp này vào `nguon.bang_ke`. So tổng bán ra từng năm với tờ khai [34] trước khi dùng.
+
 ### 3. Kiểm đọc và đối khớp
 ```
 python skills/chuan-hoa-so-dau-vao/scripts/kiem_doc.py <cau_hinh_ho_so.json>
@@ -54,9 +62,12 @@ Báo cho cán bộ: nguồn đọc được, nguồn lệch và vì sao, nguồn
 - Số chứng từ trùng giữa các người bán: không ghép chỉ theo số.
 - Đối khớp một nguồn với chính nó rồi coi là đã kiểm.
 - Bảng kê so tờ khai lệch do khác kỳ kê khai: chưa phải sai.
+- Sổ chỉ có một tháng mà tên tệp ghi cả năm: xem ngày đầu, ngày cuối và dòng cộng trước khi dùng. Sổ không đủ năm thì bỏ năm đó khỏi `nguon.nkc` (khai dạng {năm: mẫu}), ghi lý do ở `ghi_chu_nguon`, đề nghị bổ sung.
+- Tệp NXT mỗi tháng một sheet có thể lẫn sheet năm trước: bộ đọc chỉ lấy sheet đúng năm trong tên tệp và báo tháng thiếu.
+- Tệp XML toàn byte 0 (Drive chưa tải về): bộ tìm tệp bỏ qua, tên ghi ở `thu_vien.TEP_HONG`.
 
 ## Giới hạn
-Không tự đọc được mọi phần mềm. Chưa hỗ trợ tờ khai GTGT theo tháng, sổ PDF hoặc ảnh quét (dùng skill OCR trước).
+Không tự đọc được mọi phần mềm. Tờ khai GTGT theo tháng đã gộp quý ở `thu_vien.doc_to_khai_gtgt`. Chưa đọc: tệp xuất FoxPro chữ mã VNI (cột sh_ctu, tk_no, tk_co), sổ PDF hoặc ảnh quét (dùng skill OCR trước).
 
 ## Kiểm chứng
 - `kiem_doc.py` không còn LỖI; báo cáo lưu ở `_kiem/` của hồ sơ.

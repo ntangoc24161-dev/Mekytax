@@ -4,38 +4,40 @@ name: Phân tích hồ sơ thuế 3 giai đoạn
 slug: phan-tich-ho-so-thue-3-giai-doan
 status: active
 group: Tài chính
-description: "Chuỗi Lệnh 1-3 quy trình 1.4 vòng 2: KQ1 rồi KQ2.1/KQ2.2 rồi KQ3 + phụ lục GĐ3; phòng 7 vai."
+description: "Chuẩn hóa, Lệnh 1-3, bóc tách và bản gửi, kiểm tra độc lập, chép kết quả; mỗi bước gọi script có sẵn."
 steps:
-  - agent: thu-ho-so-kiem-ke
-    task: "Lệnh 1. Đọc {{input}}: folder tuyệt đối, MST, tên DN, kỳ kiểm tra, loại hình nếu có. Tổ chức cây 4 bước nếu chưa chuẩn. Sao mẫu KQ1.1 KQ1.2 KQ1.3 rồi điền IN00-IN05/IN08-IN14 (IN07 không ở KQ1.1; IN05 có Loai_dong; IN02 đủ mua+bán). Xuất KQ1.1, KQ1.2, KQ1.3 v1. Kết luận mức A-E. Không phân tích rủi ro, không xóa nguồn."
-  - agent: truong-phong-phan-tich-ho-so
-    task: "Đọc KQ1.3 từ {{prev}}. Công bố mức A-E. Mức không chặn GĐ2/GĐ3. Ghi rõ IN còn thiếu. Lệnh tiếp: chuẩn hóa dữ liệu đầu vào rồi Lệnh 2 (KQ2.1 + KQ2.2) rồi Lệnh 3. Không tự kiểm kê lại."
   - agent: chuyen-vien-du-lieu-dau-vao
-    task: "Chuẩn hóa dữ liệu: (0) Skill chuan-hoa-so-dau-vao: lập cau_hinh_ho_so.json cho đúng công ty, chạy kiem_doc.py; còn LỖI thì dừng và báo, ghi nguồn LỆCH, THIẾU. (1) Gộp HĐĐT + bảng kê + NLĐ → KQ1.1!IN01,IN05 và KQ1.2!IN02. (2) Chuẩn hóa MST (BT6): 10 chữ giữ; 9 chữ thêm 0 (602996707→0602996707); 12/13 chữ thêm dấu (602996707001→0602996707-001). Dùng skill lam-sach-cd1 → Doi_chieu_BT5_BT9_<MST>_<KY>.xlsx. (3) Dùng skill tong-hop-hddt-bang-ke-4-sheet xuất 1 file 4 sheet riêng Tong_hop_HDDT_BangKe_<MST>_<KY>.xlsx (HDDT Mua/Bán, Bảng kê Mua/Bán, 100% dòng, MST chuẩn). Thiếu 1 nguồn: ô trống, không điền 0. (4) Khi có sổ nhật ký chung trong 2.1: chạy skill nhat-ky-chung-chuan-hoa ngay trong bước này, xuất NHAT_KY_CHUNG_<MST>_<KY>.xlsx, kiểm đủ dòng và tổng Nợ/Có; không có sổ thì ghi thiếu nguồn và đi tiếp. Không đợi giao riêng."
-  - agent: phan-tich-vien-cqt
-    task: "Lệnh 2 phần KQ2.1. Sao mẫu KQ2.1. Lập IN07; điền GTGT, NCC 100% (giữ HD04), TNCN, EBITDA; Tong_hop_co bằng công thức. Được phép nhận xét module 3.4. Không ghi mức rủi ro/điểm/đề cương toàn hồ sơ. Ô thiếu nguồn để trống. Một phiên bản mới của KQ2.1. Chưa có KQ1 thì dừng."
-  - agent: phan-tich-vien-so-cty
-    task: "Lệnh 2 phần KQ2.2. Sao mẫu KQ2.2. Điền KQ2_511_632 (tổng hợp năm + đánh giá tuân thủ) và KQ2_511_632_Chi_tiet (bán dưới giá); kho; giá thành; công nợ tiền mặt (K5, P23). Nhận xét module 3.4. Không có sổ: ô trống, không suy từ tờ khai. Tong_hop_co bằng công thức. Một phiên bản mới của KQ2.2."
-  - agent: phan-tich-vien-so-sach-dn
-    task: "Lệnh 3 luôn chạy sau Lệnh 2, kể cả mức A/B. Sao KQ3: sheet KQ3 80 quy tắc + sheet Danh_gia_28_tieu_chi_rui_ro. Thiếu nguồn: KHÔNG_ĐỦ_DỮ_LIỆU / Chưa kết luận, cột AA. Chống trùng T1-T10. Xuất thêm KQ3_Danh_gia_Dau_hieu_Bat_thuong và KQ3_NNT_Giai_trinh_Chi_tiet (10 sheet có số liệu thật). Áp Q14-Q20. Không ghi đè bản cũ."
-  - agent: phan-tich-vien-so-sach-dn
-    task: "Sau KQ3 (N09, N10), theo references/boc-tach-tndn-va-ban-gui-nnt.md của skill phan-tich-ho-so-thue: thêm sheet Boc_tach_TNDN và Boc_tach_Cau_thanh vào KQ3 kết luận; lập bản gửi công ty là tệp riêng, gộp sheet theo nội dung, không có thông tin nội bộ, chạy kiem_ban_gui.py. Dùng scripts/bo_dung/chay.py với cau_hinh_ho_so.json của đúng công ty đang làm (chạy --thu trước). Thiếu sổ thì ghi thiếu nguồn và chuyển tiếp. Trả lại đường dẫn các tệp KQ của {{prev}} cùng tệp mới."
-  - agent: kiem-tra-doc-lap
-    task: "Kiểm bộ kết quả từ {{prev}} trước khi chốt: chạy cổng kiểm (skill kiem-tra-cong-ho-so) với cau_hinh_ho_so.json trong thư mục kết quả, dò lại 10 phát hiện điểm cao từ tệp gốc (Q12); đối tổng sheet cấu thành với sheet bóc tách và rà bản gửi công ty. Không sửa số. Trả bảng đối chiếu, đường dẫn báo cáo cổng kiểm, và kết luận ĐƯỢC GIAO, GIAO KÈM LƯU Ý hoặc KHÔNG GIAO; kèm lại đường dẫn KQ của bước trước."
+    task: "Chuẩn hóa đầu vào. Đọc {{input}}: thư mục tuyệt đối, MST, tên, kỳ, loại hình và chủ sở hữu nếu có. Skill chuan-hoa-so-dau-vao: tổ chức cây 4 bước nếu chưa chuẩn (không sửa, không xóa tệp gốc), lập ket-qua/<TEN>_<MST>/cau_hinh_ho_so.json cho đúng công ty (không chép cấu hình của công ty khác), chạy python skills/chuan-hoa-so-dau-vao/scripts/kiem_doc.py <cau_hinh>. Còn LỖI đọc thì DỪNG, nêu tệp và cột, báo cán bộ: bộ đọc phần mềm kế toán mới phải sửa mã. Trả đường dẫn cấu hình."
+  - agent: thu-ho-so-kiem-ke
+    task: "Lệnh 1 với cấu hình từ {{prev}}: python skills/giai-doan-1-kiem-ke-danh-gia/scripts/lap_kq1.py <cau_hinh> --ver v1 (đã có thì tăng ver). Rồi python skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/so_lan_nop.py <cau_hinh> --ver v1 (thêm --moc khi {{input}} có ngày công bố kiểm tra). Không tự điền tay mẫu. Trả mức A-E, IN còn thiếu, các kỳ nộp lại có chỉ tiêu chính thay đổi."
   - agent: truong-phong-phan-tich-ho-so
-    task: "Nếu bước kiểm tra độc lập ở {{prev}} kết luận KHÔNG GIAO thì không chốt, chỉ nêu lỗi cần sửa. Chốt: đường dẫn KQ1.1-KQ3 và 2 file phụ GĐ3, tổng cột W theo sắc thuế, 5-10 trọng tâm từ KQ3, hồ sơ còn thiếu. Sheet 28 tiêu chí nằm trong KQ3 là chuẩn. Từ chối sheet PL, workbook trọn gói, mẫu 01-07, Master 8 sheet tách ngoài. Font Times New Roman. Số tiền dấu chấm nghìn, phẩy lẻ."
-updated: 2026-12-01
+    task: "Đọc KQ1.3 và So_sanh_lan_nop từ {{prev}}. Công bố mức A-E (không chặn GĐ2, GĐ3), IN còn thiếu, kỳ công ty đã nộp lại. Không tự kiểm kê lại. Chuyển tiếp đường dẫn cấu hình."
+  - agent: chuyen-vien-du-lieu-dau-vao
+    task: "Chuẩn hóa dữ liệu với cấu hình từ {{prev}}: (1) MST theo BT6 bằng skill lam-sach-cd1 khi bảng kê có MST sai dạng. (2) python skills/tong-hop-hddt-bang-ke-4-sheet/scripts/tong_hop_bang_ke.py <cau_hinh> (thiếu một nguồn: ô trống, không điền 0). (3) Có sổ nhật ký chung: python skills/nhat-ky-chung-chuan-hoa/scripts/nkc.py <cau_hinh>, kiểm đủ dòng và tổng Nợ, Có; không có thì ghi thiếu nguồn và đi tiếp. Khai đường dẫn tệp tổng hợp vào nguon.bang_ke nếu HĐĐT không phủ đủ kỳ (co_so_mua: bang_ke)."
+  - agent: phan-tich-vien-cqt
+    task: "Lệnh 2: python skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/lap_kq2.py <cau_hinh> --ver v1 (lập cả KQ2.1, KQ2.2; đã có thì tăng ver). Đối khớp doanh thu, giá vốn, kho với BCTC; lệch lớn bất thường thì dừng, báo nghi lỗi đọc. Viết phần KQ2.1 của nhan_xet_kq2.json trong thư mục kết quả: chỉ nêu số lấy từ sheet, gọi là điểm cần xác minh, không ghi mức rủi ro."
+  - agent: phan-tich-vien-so-cty
+    task: "Hoàn tất KQ2.2 từ {{prev}}: viết phần KQ2.2 của nhan_xet_kq2.json (511-632, kho, giá thành, công nợ tiền mặt). Có báo cáo tồn kho dạng Mã vt: python skills/phan-tich-xnt-kho/scripts/ton_kho_lau.py <cau_hinh> --ghi. Rồi python skills/phan-tich-ho-so-thue/scripts/dien_giai_kq2.py ghi <tệp KQ2> --nhan-xet nhan_xet_kq2.json --ngay <ngày> cho từng tệp KQ2. Ghi rõ: cần mở Excel tính lại và lưu."
+  - agent: phan-tich-vien-so-sach-dn
+    task: "Lệnh 3 luôn chạy sau Lệnh 2: python skills/giai-doan-3-hoan-chinh-ho-so/scripts/lap_kq3.py <cau_hinh> --ver v1 (đã có thì tăng ver). Ra KQ3 kết luận (80 quy tắc, 28 tiêu chí), dấu hiệu bất thường, giải trình 10 sheet. Đọc kỳ nộp lại trong So_sanh_lan_nop và nêu ở cột ghi chú của quy tắc liên quan. Không ghi đè bản cũ."
+  - agent: phan-tich-vien-so-sach-dn
+    task: "Bóc tách và bản gửi: python skills/phan-tich-ho-so-thue/scripts/bo_dung/chay.py <cau_hinh> --thu <thư mục thử> trước, xem số, rồi chạy không có --thu. Thêm Boc_tach_TNDN, Boc_tach_Cau_thanh vào KQ3 kết luận và lập KQ3_Gui_NNT_Giai_trinh (tệp riêng, không thông tin nội bộ). Thiếu sổ thì ghi thiếu nguồn. Trả đường dẫn các tệp."
+  - agent: kiem-tra-doc-lap
+    task: "Kiểm tra độc lập: python skills/kiem-tra-cong-ho-so/scripts/kiem_doc_lap.py <cau_hinh>. Đọc báo cáo _kiem/Kiem_doc_lap_*.xlsx: xử lý từng CẢNH BÁO (là phát hiện đã có trong KQ, lỗi dữ liệu, hay bỏ qua có lý do); với mỗi phát hiện CHƯA KIỂM ĐƯỢC, dò tay từ tệp gốc theo cột chứng cứ nếu làm được, không thì để nguyên. Không sửa số. Trả kết luận ĐƯỢC GIAO, GIAO KÈM LƯU Ý hoặc KHÔNG GIAO kèm đường dẫn báo cáo."
+  - agent: truong-phong-phan-tich-ho-so
+    task: "Nếu {{prev}} kết luận KHÔNG GIAO: không chốt, chỉ nêu lỗi cần sửa. Ngược lại: python skills/phan-tich-ho-so-thue/scripts/chep_ket_qua.py <cau_hinh> (xem trước) rồi thêm --ghi; báo tệp đã chép, đã đưa vào sao-luu, tệp bị bỏ qua vì đang mở hoặc cán bộ đã sửa. Chốt: đường dẫn KQ1.1-KQ3, bản gửi công ty (chỉ tệp Gui_NNT gửi đi), 5-10 trọng tâm từ KQ3, hồ sơ còn thiếu, kỳ đã nộp lại, các lưu ý của bước kiểm tra. Font Times New Roman; số tiền dấu chấm nghìn."
+updated: 2026-12-03
 ---
-Chuỗi Lệnh 1 rồi Lệnh 2 rồi Lệnh 3 cho một doanh nghiệp, theo bộ mẫu v1.4 vòng 2.
+Chuỗi cho một doanh nghiệp, theo bộ mẫu v1.4 vòng 2. Mỗi bước gọi script có sẵn với `cau_hinh_ho_so.json` của đúng công ty; không điền tay mẫu.
 
-Phòng làm việc gọn **7 vai**: Kiểm kê hồ sơ (GĐ1), Chuẩn hóa dữ liệu, Đối chiếu dữ liệu thuế (KQ2.1), Soát sổ sách công ty (KQ2.2), Kết luận rủi ro (GĐ3), Kiểm tra độc lập, Trưởng phòng điều phối.
+Đầu vào bắt buộc trong {{input}}: thư mục tuyệt đối của DN, MST, kỳ kiểm tra. Tên, loại hình, chủ sở hữu (để loại lương chủ DNTN, TNHH một thành viên cá nhân), ngày công bố kiểm tra nếu có.
 
-Đầu vào bắt buộc trong {{input}}: folder tuyệt đối của DN, MST, kỳ kiểm tra. Tên DN và loại hình nếu có thì ghi luôn.
+Nguyên tắc: thư mục nguồn chỉ đọc; không xóa, bản cũ vào `sao-luu`; không ghi đè (đổi `--ver`). Mức A-E không chặn GĐ2, GĐ3. Thiếu nguồn: ô trống, không điền 0. KQ2 chỉ nêu số và điểm cần xác minh; kết luận mức, điểm chỉ ở KQ3.
 
-Mức A-E không chặn GĐ2/GĐ3. Thiếu nguồn: ô trống, không điền 0; quy tắc ghi TREO hoặc KHÔNG_ĐỦ_DỮ_LIỆU. KQ2 được nhận xét module 3.4; kết luận mức/điểm chỉ ở KQ3.
+Bước cần người: mở Excel tính lại và lưu sau bước 6 và bước 8 (agent không mở được Excel thì báo cán bộ); phần mềm kế toán mới làm bước 1 báo LỖI đọc thì phải sửa bộ đọc trước.
 
-Playbook: `skills/phan-tich-ho-so-thue/playbook-3-giai-doan.md`.
+Bổ sung sau khi đã giao (tô đỏ, không dựng lại): xem mục "Bổ sung phát hiện sau khi đã giao" trong skill `giai-doan-3-hoan-chinh-ho-so`.
 
-Trước khi chạy: đọc `skills/phan-tich-ho-so-thue/so-nguyen-tac.md` và `references/bieu-mau-bo-sung.md` của cùng skill. Nhật ký chung chạy trong bước chuẩn hóa dữ liệu (N05).
+Playbook: `skills/phan-tich-ho-so-thue/playbook-3-giai-doan.md`. Trước khi chạy: đọc `skills/phan-tich-ho-so-thue/so-nguyen-tac.md` và `references/bieu-mau-bo-sung.md`.
 
-Workflow đang `status: active`. Chạy từng DN khi có folder tuyệt đối, MST và kỳ. Không tự chạy hàng loạt.
+Workflow đang `status: active`. Chạy từng DN khi có thư mục tuyệt đối, MST và kỳ. Không tự chạy hàng loạt.

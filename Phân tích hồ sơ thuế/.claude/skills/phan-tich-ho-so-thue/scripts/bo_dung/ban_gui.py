@@ -81,7 +81,8 @@ def cau_hoi(h, d):
          "Biên bản giao nhận, vận chuyển, công trình sử dụng, người nhận",
          (("Năm", "Ngày ghi", "Chứng từ", "Số hóa đơn", "Người bán", "Giá trị", "Mặt hàng"), kho, (5,), None))
     thang = [(l["y"], l["gs"], l["ct"], l["tk"], l["no"], l["dg"]) for l in nkc if l["no"] and
-             ((l["tk"].startswith("154") and l["du"][:3] not in ("621", "622", "627")) or (l["tk"].startswith("632") and l["du"][:3] not in ("154", "155", "156", "157")))]
+             ((l["tk"].startswith("154") and (l["du"][:3] in ("331", "111", "112") if h.cfg.get("che_do") == "TT133" else l["du"][:3] not in ("621", "622", "627")))
+              or (l["tk"].startswith("632") and l["du"][:3] not in ("154", "155", "156", "157")))]
     them("C", "Giải trình các khoản ghi thẳng vào chi phí dở dang (154) hoặc giá vốn (632)", sum(x[4] for x in thang), CHUA,
          "Hóa đơn, hợp đồng, nghiệm thu, hợp đồng bán tương ứng",
          (("Năm", "Ngày", "Chứng từ", "TK ghi Nợ", "Số tiền", "Nội dung"), thang, (4,), None))

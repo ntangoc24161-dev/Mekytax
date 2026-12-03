@@ -31,14 +31,17 @@ def loai_luong_chu(ws, d, tncn):
     return kq
 
 
-def mat_hang_va_ngay(wb, d):
+def mat_hang_va_ngay(wb, d, theo_hd=False, kq22_khoa=None):
     ws = wb.create_sheet("KQ2_511_632_MatHang", wb.sheetnames.index("KQ2_511_632") + 1)
     ws["A1"].value = "DOANH THU - GIÁ VỐN THEO MẶT HÀNG VÀ CHỨNG TỪ LỆCH NGÀY VỚI HÓA ĐƠN"
     ws["A1"].font = Font(name="Times New Roman", size=12, bold=True)
     ghi_chu(ws, "A2", f"MST: {d.h.mst} | Tên mặt hàng lấy từ diễn giải nhật ký chung (phần sau dấu ' - '). Hóa đơn điện tử không có mặt hàng, số lượng nên chưa so được đơn giá.")
     tieu_de(ws, 3, "A. Theo mặt hàng", ["Năm", "Mặt hàng", "Doanh thu TK 511", "Giá vốn TK 632", "Lãi gộp", "Giá vốn / Doanh thu"])
     r, lo = 5, {}
-    for y in d.ky:
+    if theo_hd:
+        put(ws, "A5", "Chưa đủ nguồn: diễn giải nhật ký chung ghi tên khách hàng, không ghi tên hàng. Cần sổ chi tiết bán hàng theo mặt hàng.")
+        r = 6
+    for y in [] if theo_hd else d.ky:
         g = collections.OrderedDict()
         for l in d.nkc:
             if l["y"] != y or l["du"].startswith("911") or not l["tk"].startswith(("511", "632")):
@@ -63,15 +66,19 @@ def mat_hang_va_ngay(wb, d):
             ["Năm", "Số", "Ngày ghi sổ", "Ngày hóa đơn", "Số ngày hóa đơn sau sổ", "Doanh thu trên sổ", "Tiền trên hóa đơn"])
     r += 2
     lech, tong_khop = [], 0
-    for y in d.ky:
+    co_hd = {x["nam"] for x in d.hddt if x["chieu"] == "BAN"}
+    for y in [y for y in d.ky if y in co_hd]:
         g, hd = collections.defaultdict(float), collections.defaultdict(list)
         for l in d.nkc:
             if l["y"] == y and l["tk"].startswith("511") and not l["du"].startswith("911"):
-                g[(l["gs"], tv.so_hd(l["ct"]))] += l["co"] - l["no"]
+                g[(l["gs"], tv.so_hd(kq22_khoa(l) if theo_hd else l["ct"]))] += l["co"] - l["no"]
         for x in d.hddt:
             if x["chieu"] == "BAN" and x["nam"] == y:
                 hd[x["so"]].append(x)
+        dau_hd = min(x["ngay"] for x in d.hddt if x["chieu"] == "BAN" and x["nam"] == y)  # trước ngày này chưa dùng HĐĐT
         for (ngay, so), v in sorted(g.items()):
+            if ngay < dau_hd and theo_hd:
+                continue
             cung = [x for x in hd.get(so, []) if x["ngay"] == ngay]
             if cung:
                 tong_khop += abs(v - sum(x["gt"] for x in cung)) <= 1000

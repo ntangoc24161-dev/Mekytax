@@ -149,5 +149,13 @@ Cách làm, ba mức, lỗi cần tránh (B1 đến B8): `skills/phan-tich-ho-so
 `python skills/giai-doan-3-hoan-chinh-ho-so/scripts/lap_kq3.py <cau_hinh_ho_so.json> --ver v1`
 
 Cần đã có KQ1.3, KQ2.1, KQ2.2. Lập KQ3 kết luận (80 quy tắc, 28 tiêu chí), danh sách dấu hiệu, tệp giải trình 10 sheet; không ghi đè.
-Giới hạn: mới ánh xạ BCTC Thông tư 133; mới chạy một hồ sơ thương mại; chưa có test riêng; chưa lập chuỗi bằng chứng 5 mắt xích, đề cương riêng, bóc tách TNDN, bản gửi công ty.
-Trước khi giao: kiểm lại các phát hiện lớn nhất bằng cách đọc thẳng tệp gốc (Q12).
+Giới hạn: ánh xạ BCTC Thông tư 133 và Thông tư 200 (`doi_tt200` đổi mã B01-DN, B02-DN sang mã 133; TN07, TN08 chỉ chạy với TT200); đã chạy hồ sơ thương mại 2 năm và sản xuất 6 năm; quý không đủ HĐĐT thì không so; năm không có sổ nhật ký chung thì các phép kiểm dựa trên sổ (GT06, TN18, TT03, DT01-DT03) chỉ xét năm có sổ, không có năm nào thì KHÔNG_ĐỦ_DỮ_LIỆU; test mới phủ phần ánh xạ (`test_quy_tac.py`); chưa lập chuỗi bằng chứng 5 mắt xích và đề cương riêng (cột trong KQ3 để cán bộ điền).
+Bóc tách TNDN và bản gửi: `skills/phan-tich-ho-so-thue/scripts/bo_dung/chay.py <cau_hinh_ho_so.json>` (chạy `--thu <thư mục>` trước).
+Trước khi giao: `skills/kiem-tra-cong-ho-so/scripts/kiem_doc_lap.py <cau_hinh_ho_so.json>` (Q12).
+
+## Bổ sung phát hiện sau khi đã giao (tô đỏ)
+Khi cán bộ yêu cầu thêm một phát hiện vào bộ đã giao mà không dựng lại: làm trên bản sao, tô đỏ để phân biệt, đổi `--ver`.
+- Ghi nhập kho trước ngày lập hóa đơn: `python skills/giai-doan-3-hoan-chinh-ho-so/scripts/bo_sung_nhap_truoc.py <cau_hinh_ho_so.json> --gui <bản gửi hiện hành.xlsx> --ver v2`. Thêm sheet đỏ BS01 vào KQ3 kết luận, dòng đỏ vào danh sách dấu hiệu và câu hỏi đỏ vào bản gửi. Chỉ đọc sổ chi tiết TK 156 (doanh nghiệp thương mại); sản xuất nhập TK 152 thì chưa dùng được.
+- Công ty nộp lại tờ khai, BCTC (BS02): `python skills/giai-doan-3-hoan-chinh-ho-so/scripts/bo_sung_nop_lai.py <cau_hinh_ho_so.json> --gui <bản gửi hiện hành.xlsx> --ver v6 --ver-gui v2 [--moc YYYY-MM-DD]`. Thêm sheet đỏ Nop_lai_to_khai (lần đầu so lần cuối, chỉ tiêu chính), dòng BS02 vào KQ3, dòng đỏ vào dấu hiệu, câu hỏi đỏ và sheet G_Nop_lai_to_khai vào bản gửi. Năm nào chênh giá vốn sổ so BCTC (DT03) bằng đúng phần điều chỉnh khi nộp lại BCTC thì ghi chú đỏ vào DT03. Số tiền là thuế công ty tự điều chỉnh tăng (thuần), không cộng với quy tắc khác. Cổng C10 không đếm dòng BS vào 80 quy tắc.
+- Hàng tồn lâu chưa xuất: skill `phan-tich-xnt-kho`, `ton_kho_lau.py --ghi` thêm sheet KQ2_Kiem_tra_ton_kho vào KQ2.2.
+- Tệp người lập đã đổi tên (ví dụ bỏ tiền tố `KQ3_`): giữ tên đó, sửa trên bản sao, không dựng đè.

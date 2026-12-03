@@ -61,8 +61,8 @@ def ma_in(rel):
         return "IN08"
     if "/2.2" in r:
         return "IN09"
-    if "/2.3" in r:
-        return "IN11"
+    if "/2.3" in r:  # sổ tiền gửi của công ty không phải sao kê ngân hàng
+        return "IN11" if any(k in ten for k in ("sao kê", "sao ke", "sao_ke", "saoke", "statement")) else "IN08"
     if "/2.4" in r:
         return "IN08" if "tk214" in ten else "Khác"
     if "/3.1" in r or "/3.2" in r:
@@ -136,7 +136,9 @@ def in01(h):
     for key in ("hddt_mua", "hddt_ban"):
         p = h.tep(key, bat_buoc=True)
         chieu = "MUA" if key == "hddt_mua" else "BAN"
-        rows = tv.cac_sheet(p)[0][1]
+        sheets = tv.cac_sheet(p)
+        can = ("bán ra", "ban ra") if chieu == "BAN" else ("mua vào", "mua vao")  # một tệp gồm cả hai chiều
+        rows = next((r for t, r in sheets if len(sheets) > 1 and tv.chuan(t) in can), sheets[0][1])
         i = tv.dong_tieu_de(rows, "Số hóa đơn")
         cot = {}
         for j, v in enumerate(rows[i]):
@@ -156,7 +158,7 @@ def in01(h):
             ra.append(dict(Chieu=chieu, Nam=ngay.year, Quy=(ngay.month - 1) // 3 + 1, Thang=ngay.month, Ky_hieu_HD=g("Ký hiệu HĐ"), So_HD=tv.chu(g("Số hóa đơn")),
                            Ngay_HD=ngay, MST_NB=tv.chu(g("MST người bán")), Ten_NB=g("Tên người bán"), MST_NM=tv.chu(g("MST người mua")), Ten_NM=g("Tên người mua"),
                            MST_DoiTac_chuan=mst_dt, Mat_hang=g("Mặt hàng"), DVT=g("Đơn vị tính"), GT_chua_thue=tv.so_tien(g("Tiền chưa thuế", "Tổng tiền chưa thuế")),
-                           Thue_GTGT=tv.so_tien(g("Tiền thuế")), Tong_TT=tv.so_tien(g("Tổng thanh toán", "Tổng tiền thanh toán")), Trang_thai_HD=tv.chu(tt),
+                           Thue_GTGT=tv.so_tien(g("Tiền thuế", "Tổng tiền thuế")), Tong_TT=tv.so_tien(g("Tổng thanh toán", "Tổng tiền thanh toán")), Trang_thai_HD=tv.chu(tt),
                            Tinh_vao_tong="Không (đã thay thế hoặc hủy)" if tv.hoa_don_bi_loai(tt) else "Có",
                            Khoa_DC=f"{g('Ký hiệu HĐ')}|{tv.chu(g('Số hóa đơn'))}|{mst_dt}", File_nguon=p.name))
     return ra
@@ -345,6 +347,13 @@ def main(argv=None):
     mot_phan = {"IN05": "chỉ có tờ khai, chưa bóc danh sách người lao động", "IN07": "chỉ có danh bạ, chưa lập IN07 nhà cung cấp"}
     shutil.copy(MAU / "KQ1.3_Danh_gia_ho_so.xlsx", ten["kq1_3"])
     wb = openpyxl.load_workbook(ten["kq1_3"])
+    # kỳ phủ thật của từng nguồn, không mặc định cả kỳ kiểm tra
+    phu = {}
+    for ma, ds_ in (("IN01", d1), ("IN02", d2), ("IN03", d3), ("IN04", d4), ("IN05", d5), ("IN08", d8), ("IN09", d9), ("IN10", d10), ("IN13", d13)):
+        nam = sorted({int(x["Nam"]) for x in ds_ if str(x.get("Nam", "")).isdigit()})
+        if nam:
+            thieu_nam = [y for y in h.ky if y not in nam]
+            phu[ma] = ", ".join(map(str, nam)) + (f" (thiếu {', '.join(map(str, thieu_nam))})" if thieu_nam else "")
     chung = {"Mã số thuế": h.mst, "Tên người nộp thuế": h.ten, "Kỳ kiểm tra": ky, "Phiên bản kết quả": a.ver, "Ngày chạy": today, "Mức hồ sơ (A–E)": muc}
     ws = wb["KQ1_Kiem_ke"]
     thay(ws, ky_hieu)
@@ -356,7 +365,7 @@ def main(argv=None):
         n = so_dong.get(c, 0)
         muc_n = "Chưa nhận" if not n and not tep_in.get(c) else "Mỏng" if c in mot_phan or n < 12 and c not in ("IN09", "IN07") else "Đủ"
         kiem_ke.append({"STT": i, "Mã IN": c, "Loại hồ sơ": TEN_IN[c], "Tệp nguồn": "; ".join(sorted(tep_in.get(c, []))[:4]),
-                        "Nguồn gốc": "DN" if c in ("IN02", "IN08", "IN09", "IN10", "IN11", "IN12", "IN13") else "CQT", "Kỳ phủ": ky if n else "",
+                        "Nguồn gốc": "DN" if c in ("IN02", "IN08", "IN09", "IN10", "IN11", "IN12", "IN13") else "CQT", "Kỳ phủ": phu.get(c, ky) if n else "",
                         "Số dòng thực": n or None, "Mức": muc_n, "Lý do mức": mot_phan.get(c, f"{n} dòng đã nạp" if n else "không có tệp"),
                         "Trạng thái chuẩn hóa": "Đã chuẩn hóa" if n and c not in mot_phan else "Chưa chuẩn hóa"})
     ghi_bang(ws, hang, kiem_ke)

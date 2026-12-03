@@ -38,7 +38,7 @@ hoặc thư mục kế hoạch `...\KE HOACH\<TEN>_<MST>\`.
 - **Không tạo** file `.bak` / bản sao sổ trong `00. Theo doi chung\`.
 - Không dùng tên cũ `Danh sach kiem tra quyet toan - JAVIS PRO.xlsm` / `.xlsx`.
 
-**DB NNT:** `I:\My Drive\DB NNT.xls` (file lớn; ưu tiên parse SpreadsheetML / openpyxl, tránh Excel COM nếu chậm).
+**DB NNT:** bản làm việc `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\DB NNT.xls` (SpreadsheetML ~454 MB, sheet `NNT`). Bản `I:\My Drive\DB NNT.xls` là nguồn gốc. Parse regex/`<Cell ss:Index>`, không mở bằng Excel COM.
 
 **App xuất Word:** `D:\01. Cong tac kiem tra\HO SO KIEM TRA\app` - mở `chay.bat`, trang `http://127.0.0.1:8000`.
 
@@ -107,6 +107,7 @@ Có số thật thì thay `--qd` bằng số chính thức. Bỏ `--docs` thì l
 - Quên chuyển sheet sang `01_DA_BAN_HANH` khi tạo bộ hồ sơ đi: quy tắc đã chốt là tự động chuyển ngay khi tạo hồ sơ đi, không chờ có số QĐ.
 - Thiếu 6 cột công thức tiền bằng chữ `=DocSo(...)` khi thêm vụ mới trên `01_DA_BAN_HANH` làm trống số tiền bằng chữ khi Word trộn thư.
 - Xóa nhầm Dòng 1 ẩn trên `01_DA_BAN_HANH` làm Word Mail Merge mất tên trường chuẩn không dấu.
+- `openpyxl.save` thiếu `keep_vba=True` (hoặc lưu ra gói xlsx) sẽ tuột `xl/vbaProject.bin` nhưng vẫn để đuôi `.xlsm`. Excel báo *file format or file extension is not valid* và không mở được. Sau khi ghi sổ, kiểm tra ZIP còn `vbaProject.bin` và Content Type là `macroEnabled`; lệch thì gắn lại macro từ bản Excel còn VBA, không tạo bak trong `00. Theo doi chung`.
 
 ## Kiểm chứng
 
@@ -121,3 +122,5 @@ Có số thật thì thay `--qd` bằng số chính thức. Bỏ `--docs` thì l
 - [2026-11-12] Thống nhất vận hành duy nhất sổ macro `Danh sach kiem tra quyet toan pro.xlsm`, giữ file gốc `.xlsx`, cấm tạo `.bak` trong thư mục sổ; tự động chuyển sang sheet `01_DA_BAN_HANH` và chuyển thư mục sang `1. TD` ngay khi tạo xong hồ sơ đi trình ký.
 - [2026-11-13] Thiết lập Dòng 1 ẩn trên sheet `01_DA_BAN_HANH` chứa 58 mã trường chuẩn không dấu để kết nối Word Mail Merge trực tiếp và xóa bỏ hoàn toàn sheet đệm `DuLieuMerge`. Tự động sao chép 6 cột công thức chữ `=DocSo(...)` (cột 53 đến 58 / BA đến BF) khi thêm vụ mới hoặc đồng bộ số liệu từ `Bang tinh.xlsx`.
 - [2026-11-25] Chuẩn hóa sổ trước khi trộn: cột ngày (Ngay_cap_CCCD đến Ngay_QDXPHC) là ngày thật định dạng dd/mm/yyyy, cột tiền AN đến AY định dạng #.##0, Ngay_cong_bo phải được điền; thêm vụ mới cũng áp đúng định dạng này. Chi tiết trong `ho-so-kiem-tra-ke-hoach`.
+- [2026-12-02] Sổ `pro.xlsm` bị openpyxl ghi đè lúc 16:10, mất VBA, Excel không mở được. Đã ghép lại dữ liệu sheet hiện tại với `vbaProject.bin` từ `pro_bak.xlsm`; backup file hỏng để ở `backups/` của brain, không tạo bak trong `00. Theo doi chung`.
+- [2026-12-02] Nạp thông tin công ty còn thiếu trên `02_DANG_THUC_HIEN` từ DB NNT (G: `00. Theo doi chung`). Macro chuyển dòng `JavisStatusMove` gắn vào sổ đang dùng: đổi cột B thành `1. Đã ban hành` là chuyển sang `01_DA_BAN_HANH` (copy cột 1-52, khôi phục công thức AP/AS/AV/AW và `DocSo` BA-BF). Bản bak chỉ có `DocSo`, không có macro chuyển dòng.

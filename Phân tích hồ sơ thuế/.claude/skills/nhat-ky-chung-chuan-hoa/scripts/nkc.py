@@ -5,6 +5,7 @@
 Cấu hình cần nguon.nkc và nguon.so_cai (mẫu tên có {nam}). Xuất NKC_Doi_chieu_<MST>_<KY>.xlsx vào thư mục kết quả.
 """
 import json
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -39,10 +40,54 @@ def _nkc_hai_tang(p, rows, h):
     return out
 
 
+def _doi_ung_trong_chung_tu(ct):
+    """Gán TK đối ứng cho các dòng một chứng từ khi sổ không ghi cột đối ứng: ưu tiên dòng phía kia cùng số tiền,
+    không có thì dòng phía kia lớn nhất."""
+    for x in ct:
+        ben = [y for y in ct if (y["co"] if x["no"] else y["no"])]
+        if not ben:
+            continue
+        tien = x["no"] or x["co"]
+        cung = next((y for y in ben if (y["co"] or y["no"]) == tien), None)
+        x["du"] = (cung or max(ben, key=lambda y: y["co"] or y["no"]))["tk"]
+    return ct
+
+
+def _nkc_s03a(p, rows, h):
+    """Mẫu S03a-DN: dòng đầu chứng từ có ngày ghi sổ, số hiệu và tổng tiền; các dòng dưới chỉ có tài khoản và Nợ hoặc Có,
+    không có cột đối ứng (cột 'Số hiệu TK đối ứng' thật ra là tài khoản của dòng)."""
+    H, phu = rows[h], rows[h + 1]
+    c_gs, c_dg = tv.cot(H, "Ngày tháng ghi sổ", "Ngày, tháng ghi sổ"), tv.cot(H, "Diễn giải")
+    c_tk = tv.cot(H, "Số hiệu tk đối ứng", "Số hiệu tk")
+    c_so = next((i for i, c in enumerate(phu) if tv.chuan(c) == "số hiệu"), None)
+    c_no, c_co = (next((i for i, c in enumerate(phu) if tv.chuan(c) == t), None) for t in ("nợ", "có"))
+    thieu = [k for k, v in dict(gs=c_gs, dg=c_dg, tk=c_tk, ct=c_so, no=c_no, co=c_co).items() if v is None]
+    if thieu:
+        raise ValueError(f"{p.name}: mẫu S03a thiếu cột {thieu}")
+    out, ct, gs, so, dg = [], [], None, "", ""
+    for i, r in enumerate(rows[h + 2:], h + 3):
+        d = tv.ngay(r[c_gs]) if c_gs < len(r) else None
+        if d:
+            out += _doi_ung_trong_chung_tu(ct)
+            ct, gs, so, dg = [], d, tv.chu(r[c_so]), tv.chu(r[c_dg])
+            continue
+        tk = tv.chu(r[c_tk]) if c_tk < len(r) else ""
+        if gs and tk and re.fullmatch(r"\d{3,}\w*", tk):
+            ct.append(dict(dong=i, gs=gs, ct=so, dg=dg or tv.chu(r[c_dg]), tk=tk, du="",  # dòng chi tiết chỉ ghi tên tài khoản
+                           no=round(tv.so_tien(r[c_no])), co=round(tv.so_tien(r[c_co]))))
+    out += _doi_ung_trong_chung_tu(ct)
+    if not out:
+        raise ValueError(f"{p.name}: đọc được tiêu đề S03a nhưng không có dòng bút toán nào")
+    return out
+
+
 def doc_nkc(p):
     rows = tv.cac_sheet(p)[0][1]
     h = next(i for i, r in enumerate(rows[:20]) if any(tv.chuan(c) == "diễn giải" for c in r))
     H = rows[h]
+    if (any(tv.chuan(c) == "số phát sinh" for c in H) and tv.cot(H, "Tài khoản") is None
+            and tv.cot(H, "Số hiệu tk đối ứng") is not None and any(tv.chuan(c) == "nợ" for c in rows[h + 1])):
+        return _nkc_s03a(p, rows, h)
     if any(tv.chuan(c) == "phát sinh" for c in H) and any(tv.chuan(c) == "nợ" for c in rows[h + 1]):
         return _nkc_hai_tang(p, rows, h)
     c = dict(gs=tv.cot(H, "Ngày hạch toán", "Ngày, tháng ghi sổ"), ct=tv.cot(H, "Số chứng từ", "Số hiệu"), dg=tv.cot(H, "Diễn giải"),
@@ -136,7 +181,9 @@ def main(cfg_path):
     ky = [int(y) for y in cfg["ky"]]
     tom, le, cai, tu = [], [], [], []
     for y in ky:
-        p = tv.tim(goc, cfg["nguon"]["nkc"].replace("{nam}", str(y)))
+        mau = cfg["nguon"]["nkc"]  # một mẫu có {nam}, hoặc {năm: mẫu} khi tên tệp mỗi năm một kiểu
+        mau = mau.get(str(y), "") if isinstance(mau, dict) else mau.replace("{nam}", str(y))
+        p = tv.tim(goc, mau) if mau else None
         if not p:
             tom.append((y, "Không có sổ nhật ký chung", None, None))
             continue
@@ -153,9 +200,10 @@ def main(cfg_path):
                 (y, "Số tiền các dòng đó", sum(x["no"] + x["co"] for x in con), None)]
         le += [(y, x["gs"], x["ct"], x["dg"], x["tk"], x["du"], x["no"], x["co"], x["dong"]) for x in con]
         tu += [(y, x["gs"], x["ct"], x["dg"], x["tk"], x["du"], x["no"], x["co"], x["dong"]) for x in d if x["tk"] == x["du"]]
-        ps = tv.tim(goc, cfg["nguon"]["so_cai"].replace("{nam}", str(y)))
+        mau = cfg["nguon"].get("so_cai", "")
+        ps = tv.tim(goc, mau.replace("{nam}", str(y))) if mau else None
         if not ps:
-            tom.append((y, "Đối chiếu sổ cái", None, "Không có sổ cái"))
+            tom.append((y, "Đối chiếu sổ cái", None, "Không có sổ cái (sổ chi tiết tài khoản đối khớp ở bước kiểm đọc)"))
             continue
         rows, thieu = doi_chieu_so_cai(d, tv.doc_so_cai(ps))
         lech = [r for r in rows if r[3] or r[6]]

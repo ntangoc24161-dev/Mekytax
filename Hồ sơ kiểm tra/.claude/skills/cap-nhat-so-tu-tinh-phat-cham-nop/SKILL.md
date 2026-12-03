@@ -45,6 +45,7 @@ learned_updated: '2026-11-12'
 - **Làm tròn**: Bảng tính cộng số lẻ nên tổng có thể lệch 1 đồng so với sổ (sổ cộng các khoản đã làm tròn, vd 17.850.636 so với 17.850.637). Bọc `ROUND(...,0)` cho các ô tiền chậm nộp, tiền phạt 20% (cột K, N) và ô truy thu TNDN năm cuối trên sheet TINH PHAT; lưu bản sao vào `%TEMP%` trước khi sửa. Sau đó tổng phải bằng sổ.
 - Chốt mốc ngày chậm nộp với user (ngày ký BBKT), ghi vào cột D rồi mới so số.
 - Sổ đang mở trong Excel thì bị khóa ghi: yêu cầu user đóng Excel, sửa bằng Excel COM để giữ macro.
+- [2026-12-02] Ghi sổ bằng openpyxl mà tuột VBA làm Excel báo *file format or file extension is not valid*. Sau `wb.save` phải còn `xl/vbaProject.bin` và Content Type `macroEnabled`; thiếu thì dừng, không để user mở file hỏng.
 - Cột tiền AN đến AY của sổ định dạng `#.##0`, cột ngày là ngày thật `dd/mm/yyyy` (xem `ho-so-kiem-tra-ke-hoach`).
 
 ## Lệnh thực thi nhanh
