@@ -4,6 +4,7 @@ provenance: source
 origin: javis-learned
 created: 2026-12-01
 updated: 2026-12-01
+source: chat 2026-12-02 (b93f7c3a)
 ---
 Theo sổ 4 quý của Tổ KT1, đọc ngày 01/12/2026:
 
@@ -17,4 +18,4 @@ Theo sổ 4 quý của Tổ KT1, đọc ngày 01/12/2026:
 - Tổng là **15 lượt, 15 người**, mỗi người 1 quý. Câu trả lời trong chat ghi 14 là đếm sai so với chính bảng này.
 - Chưa từng HTXSNV năm 2026: Nguyễn Anh Quân, Phạm Nguyễn Thu Hiền, Võ Anh Tuấn, Nguyễn Văn Thông, Nguyễn Hoàng Minh. Hoa Miên và Phan Thị Trinh chưa có quý để xếp.
 - (cần xác minh) Suất thứ 4 của Q1 chưa đối chiếu lại với phiếu Q1 gốc.
-- Số suất HTXSNV **cả năm** 2026: ngày 01/12 Javis mới đề xuất 2 suất (Ánh Ngọc 1988, Lê Thị Mai), người dùng **chưa chốt**.
+- Số suất HTXSNV **cả năm** 2026: hồ sơ nộp HCTH lập 02/12 theo dự thảo 2 suất (Ánh Ngọc 1988, Lê Thị Mai); họp Tổ ghi ngày 03/12; Hội đồng TĐKT TCS3 07/12 chốt.

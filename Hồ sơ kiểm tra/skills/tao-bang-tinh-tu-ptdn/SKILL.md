@@ -1,12 +1,12 @@
 ---
 name: Tạo Bang tinh từ PTDN
-description: 'Tạo Bang tinh.xlsx trong 0. BIEN BAN từ mẫu: đổi header F5/F6/F7, xóa số mẫu; CDKT tùy chọn.'
+description: 'Tạo Bang tinh.xlsx trong 0. BIEN BAN từ mẫu: đổi header F5/F6/F7, xóa số mẫu; CDKT từ BCTC nộp sau cùng.'
 group: Tài chính
 origin: javis-learned
 status: active
 created: 2026-10-16
-updated: '2026-11-09'
-learned_updated: '2026-11-09'
+updated: '2026-12-02'
+learned_updated: '2026-12-02'
 ---
 # Tạo Bang tinh từ PTDN
 
@@ -15,7 +15,7 @@ Chiều **TẠO PHÔI** đứng trước [[nhap-bang-tinh-tu-bao-cao-hdkd]]: nh�
 ## Khi nào dùng
 
 - "tạo bảng tính", "copy Bang tinh", "lập phôi Bang tinh", "tạo 0. BIEN BAN".
-- "cập nhật CDKT", "đổ CDKT từ PTDN01" khi `0. BIEN BAN\Bang tinh.xlsx` đã có: mở file hiện có, không tạo workbook mới.
+- "cập nhật CDKT", "đổ CDKT từ BCTC", "đổ CDKT từ PTDN01" khi `0. BIEN BAN\Bang tinh.xlsx` đã có: mở file hiện có, không tạo workbook mới.
 - Vụ mới chưa có `0. BIEN BAN\Bang tinh.xlsx`.
 - Không dùng để nhập số liệu PTDN02/KQ2.1 (đó là `nhap-bang-tinh-tu-bao-cao-hdkd`).
 - Không dùng để bóc tách tỷ lệ / viết DI-01 (`boc-tach-bang-tinh-phan-tich`) hay xuất Word hồ sơ đi.
@@ -25,7 +25,7 @@ Chiều **TẠO PHÔI** đứng trước [[nhap-bang-tinh-tu-bao-cao-hdkd]]: nh�
 1. Xác định thư mục vụ (kế hoạch hoặc `1. TD\<số>. <TÊN>\`, hoặc `KE HOACH\<TEN>_<MST>\`).
 2. Mẫu chuẩn: `...\1. TD\BIEN BAN\Bang tinh.xlsx` (đủ sheet `KQKDSXKD`, `DTCHEP`, `KQKD`, `CĐKT`/`CDKT`, `GTGT`, `EBITDA`...).
 3. MST, tên NNT, thời kỳ kiểm tra do user nêu hoặc có trên sổ. Chưa có trên sổ thì không copy kỳ của vụ kế hoạch khác.
-4. Nếu user yêu cầu điền CDKT: cần thêm `PTDN01_*.xlsx`. Việc nhập KQKD/GTGT/EBITDA vẫn để skill nhập sau bước này.
+4. Nếu user yêu cầu điền CDKT: nguồn chính là BCTC XML của từng năm, báo cáo nộp sau cùng (`SoCuoiNam`). Không có BCTC năm đó thì mới lấy `PTDN01_*.xlsx`. Việc nhập KQKD/GTGT/EBITDA vẫn để skill nhập sau bước này.
 
 ## Quy trình
 
@@ -47,14 +47,14 @@ Nếu `KQKDSXKD!F5:F7` là công thức trỏ sang `CDKT`, sửa header ở `CDK
 
 Xóa số liệu công ty mẫu còn sót theo danh tính (tên/MST cũ, ví dụ Hoàng Danh Phát), không xóa theo mốc năm cố định. Không bịa số 0 vào năm/quý chưa có nguồn.
 
-### C. CDKT từ PTDN01 (chỉ khi user yêu cầu)
+### C. CDKT từ BCTC nộp sau cùng (chỉ khi user yêu cầu)
 
 1. Header ghi ở `CDKT!F5:F8`:
    - `F5` = `Từ năm YYYY đến năm YYYY` (đúng kỳ user yêu cầu, không mở rộng thành mọi năm PTDN có số)
    - `F6` = MST
    - `F7` = tên NNT
    - `F8` = địa bàn / cơ quan thuế lấy từ header PTDN01, không bịa
-2. Phôi `CDKT` là form TT133, PTDN01 là form TT200. Map theo tên chỉ tiêu. Không copy theo số thứ tự dòng và không bịa bảng mã.
+2. Nguồn từng năm: file BCTC (`maTKhai` 402) của năm đó, nộp sau cùng (`ngayNop` mới nhất, `chinh thuc 2` thắng `chinh thuc 1`, `Lxx` cao hơn). Số lấy `CDKT_HoatDongLienTuc/SoCuoiNam`, không lấy `NamTruoc`. Không có BCTC thì mới đọc PTDN01. Phôi `CDKT` là form TT133, BCTC/PTDN01 thường là TT200: map theo tên chỉ tiêu (200←270, 500←440). Form nguồn đã là TT133 thì ghi 1-1 theo mã. Không copy theo số thứ tự dòng.
 3. Trước khi ghi số: đặt định dạng số cho ô đích. Ô phôi để định dạng ngày thì số lớn lưu thành `#VALUE!` (vụ Thanh Thanh Phương, MST 3600840461, lần ghi 09/11/2026). Gán number format rồi ghi lại. Không bàn giao file còn `#VALUE!`.
 4. Điền sheet `CDKT` và sheet `CĐKT ` (có dấu, có thể thừa dấu cách cuối) chỉ ở các cột năm phôi đã có. Năm không có cột thì nói rõ, không tự chèn cột. User yêu cầu tường minh tạo cột năm thiếu thì chèn ngay sau cột năm cuối, trước `Dọc - Ngang`; copy merge 2 dòng và định dạng số từ cột năm liền trước. Chỉ chèn khi user ra lệnh rõ (ví dụ "tạo cột 2025"): chèn sau cột năm cuối, trước `Dọc - Ngang`, copy merge 2 dòng và định dạng `#,##0`, đổ cùng nguồn đã có trên `CDKT`.
 5. Đối chiếu từng năm: Tổng tài sản = Nợ phải trả + Vốn chủ sở hữu. Lệch thì dừng, không bàn giao.
@@ -63,7 +63,7 @@ Xóa số liệu công ty mẫu còn sót theo danh tính (tên/MST cũ, ví d�
 ### D. Bàn giao
 
 1. Báo đường dẫn tuyệt đối `...\0. BIEN BAN\Bang tinh.xlsx`.
-2. Chạy tiếp [[nhap-bang-tinh-tu-bao-cao-hdkd]] để đổ KQKDSXKD từ PTDN02 (thiếu thì bù BCTC `NamNay`); có `KQ2.1_*_FINAL` thì đổ thêm GTGT và EBITDA.
+2. Chạy tiếp [[nhap-bang-tinh-tu-bao-cao-hdkd]] để đổ KQKDSXKD từ tờ khai TNDN kỳ cuối (PL 03-1A); có `KQ2.1_*_FINAL` thì đổ thêm GTGT và EBITDA.
 3. Sau nhập: [[boc-tach-bang-tinh-phan-tich]] để tỷ lệ chi phí và Mục III DI-01.
 
 ## Phân vai với skill khác
@@ -85,7 +85,7 @@ Xóa số liệu công ty mẫu còn sót theo danh tính (tên/MST cũ, ví d�
 - Tạo file trống hoặc copy sai mẫu thiếu sheet: DTCHEP/GTGT/EBITDA hỏng ở bước sau.
 - Phôi CDKT hoặc `CĐKT ` thiếu cột năm (đã gặp 2014-2015, và cột 2025 trên sheet `CĐKT `): mặc định điền năm còn cột, báo năm thiếu, không tự chèn. User bảo tạo cột thì chèn sau năm cuối, trước `Dọc - Ngang`, clone merge 2 dòng (vụ Đại Huy Hoàng MST 3602179712, 09/11/2026). User bảo tạo cột thì mới chèn.
 - Ô CDKT định dạng ngày: ghi số lớn ra `#VALUE!`. Gán định dạng số trước khi ghi.
-- Map TT200 (PTDN01) sang TT133 (phôi) theo tên chỉ tiêu, không theo vị trí dòng.
+- Map TT200 (BCTC/PTDN01) sang TT133 (phôi) theo tên chỉ tiêu, không theo vị trí dòng. BCTC nộp lại thường vẫn `soLan=0` `loaiTKhai=C`: chọn theo `ngayNop` và tên `chinh thuc 2`. Bản `2.1` có thể mới hơn `1.1` (vụ Thành Sen 2025).
 - PTDN01 không luôn là TT200: vụ Nông sản Lưu Hoài Anh (MST 3603057410, 09/11/2026) xuất form TT133 (mã 200/300/400/500). Nhận form trước khi map; form TT133 thì ghi 1-1 theo mã, không cộng mã TT200 (270/440) vì sẽ ra 0 và lệch cân đối.
 - MST chưa có trên sổ: không copy kỳ của vụ kế hoạch vừa làm. Phôi Thanh Thanh Phương 09/11/2026 để 2022-2025 theo Nhất Vinh và Huy Thành Phát; user sửa thành 2021-2025.
 - Sau khi đẩy bản sao Drive/Sheet: nhắc user F5 nếu còn cache bản cũ.
@@ -104,3 +104,4 @@ Xóa số liệu công ty mẫu còn sót theo danh tính (tên/MST cũ, ví d�
 - [2026-11-09] Vụ Đại Huy Hoàng (MST 3602179712): user yêu cầu tạo cột 2025 trên `CĐKT `. Chèn sau 2024, trước `Dọc - Ngang`, clone merge 2 dòng, đổ `SoCuoiNam` BCTC 2025. Tổng TS = NV 34.145.950.083.
 - [2026-11-09] Vụ Thành Sen MST 3603403068: user bảo tạo cột 2025 cho CDKT. Sheet `CDKT` đã có O=2025. Sheet `CĐKT ` chèn P sau O=2024, trước Dọc-Ngang, copy merge 2 dòng, đổ số từ CDKT/BCTC `SoCuoiNam`. Tổng tài sản 2025 = 37.260.675.631, lệch 0.
 - [2026-11-09] Vụ Huy Khang MST 3603755214: user bảo tạo cột 2025 trên `CĐKT `. Chèn P sau O=2024, trước `Dọc - Ngang`, clone merge 2 dòng, đổ BCTC `SoCuoiNam` (đã khớp CDKT). Tổng TS 2025 = 2.674.407.729, lệch 0.
+- [2026-12-02] User chốt nguồn mới: CDKT lấy BCTC của năm đó, báo cáo nộp sau cùng (`SoCuoiNam`). Vụ Thành Sen MST 3603403068: 2024 `BCTC 11320260415655721 2024 chinh thuc 2` (nộp 16/09/2026) TS = 25.404.355.193; 2025 bản NNT `2.1` nộp 16/09/2026 TS = 28.462.930.541, lệch 0.

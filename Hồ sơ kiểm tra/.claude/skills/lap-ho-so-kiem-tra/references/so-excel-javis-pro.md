@@ -33,7 +33,7 @@ Hạn công bố QĐ, Hạn ký biên bản KT, Hạn nộp tiền, Tình trạn
 
 - Cột `Thông báo quá hạn` báo khi quá hạn mà chưa thực hiện.
 - Font Times New Roman toàn file.
-- Layout hiện tại khoảng **50 cột** (nhóm thông tin công ty đã bổ sung lại).
+- Layout hiện tại: sheet `02` **52 cột** (đến AZ cảnh báo), sheet `01` **58 cột** (thêm BA-BF `=DocSo(...)`). Macro chuyển dòng copy cột 1-52 rồi gắn lại công thức STT/Mã CQT/AP/AS/AV/AW và DocSo khi sang `01`.
 
 ## Script tái tạo
 

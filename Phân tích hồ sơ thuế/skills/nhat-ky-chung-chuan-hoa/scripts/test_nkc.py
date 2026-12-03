@@ -37,5 +37,32 @@ class SoCai(unittest.TestCase):
         self.assertEqual(thieu, [])
 
 
+
+class MauS03a(unittest.TestCase):
+    def test_doc_va_gan_doi_ung(self):
+        import tempfile
+        from pathlib import Path
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "NKC 2024.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.append(["NHẬT KÝ CHUNG"])
+            ws.append(["Ngày tháng ghi sổ", "Chứng từ", "", "Diễn giải", "Đã ghi sổ cái", "STT dòng", "Số hiệu Tk Đối ứng", "Số phát sinh", ""])
+            ws.append(["", "Số hiệu", "Ngày tháng", "", "", "", "", "Nợ", "Có"])
+            ws.append(["02/01/2024", "PT01", "02/01/2024", "Bán hàng lẻ", "", "", "", 110, 110])
+            ws.append(["", "", "", "Tiền mặt", "", "", "1111", 110, 0])
+            ws.append(["", "", "", "Doanh thu", "", "", "5111", 0, 100])
+            ws.append(["", "", "", "Thuế GTGT", "", "", "33311", 0, 10])
+            ws.append(["03/01/2024", "PC01", "03/01/2024", "Mua hàng", "", "", "", 50, 50])
+            ws.append(["", "", "", "Hàng hóa", "", "", "1561", 50, 0])
+            ws.append(["", "", "", "Tiền mặt", "", "", "1111", 0, 50])
+            wb.save(p)
+            d = nkc.doc_nkc(p)
+        self.assertEqual([(x["tk"], x["du"], x["no"], x["co"]) for x in d],
+                         [("1111", "5111", 110, 0), ("5111", "1111", 0, 100), ("33311", "1111", 0, 10), ("1561", "1111", 50, 0), ("1111", "1561", 0, 50)])
+        self.assertEqual(d[0]["dg"], "Bán hàng lẻ")
+        self.assertEqual(d[0]["ct"], "PT01")
+
 if __name__ == "__main__":
     unittest.main()

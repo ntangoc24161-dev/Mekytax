@@ -41,8 +41,8 @@ class DuLieu:
         self.h = N.HoSo(cfg)
         self.h.kiem_dung_ho_so()
         self.ky = self.h.ky
-        if len(self.ky) > 2 or self.ky[0] < 2016 or self.ky[-1] > 2025:
-            raise SystemExit("Mẫu KQ2 hiện chỉ dựng được tối đa 2 năm trong khoảng 2016-2025")
+        if len(self.ky) > 6 or self.ky[0] < 2016 or self.ky[-1] > 2025:
+            raise SystemExit("Bộ dựng KQ2 nhận tối đa 6 năm trong khoảng 2016-2025")
         self.ghi_chu = []  # điều chưa làm được, in ra cuối
 
     @cached_property
@@ -59,7 +59,35 @@ class DuLieu:
     @cached_property
     def bang_ke(self):
         return [dict(chieu=x["Chieu"], nam=x["Nam"], ngay=x["Ngay_HD"], so=x["So_HD"], mst=tv.mst(TH.bt6(x["MST_chuan"])), mst_hien=TH.bt6(x["MST_chuan"]),
-                     ten=x["Ten_DoiTac"] or "", gt=x["GT_chua_thue"], thue=x["Thue_GTGT"]) for x in K1.in02(self.h)]
+                     ten=x["Ten_DoiTac"] or "", gt=x["GT_chua_thue"], thue=x["Thue_GTGT"], tt=x["GT_chua_thue"] + x["Thue_GTGT"]) for x in K1.in02(self.h)]
+
+    def co_so(self, chieu):
+        """Cơ sở hóa đơn theo đối tác: HĐĐT; cấu hình `co_so_mua: "bang_ke"` khi HĐĐT không phủ đủ kỳ."""
+        ds = self.bang_ke if self.h.cfg.get("co_so_mua") == "bang_ke" else self.hddt
+        return [x for x in ds if x["chieu"] == chieu]
+
+    @cached_property
+    def ten_co_so(self):
+        return "bảng kê" if self.h.cfg.get("co_so_mua") == "bang_ke" else "HĐĐT"
+
+    @cached_property
+    def so_tk(self):
+        """{năm: {tài khoản: số dư, phát sinh}} từ sổ chi tiết hoặc sổ cái; năm không có sổ thì để trống."""
+        ra = {}
+        for y in self.ky:
+            ra[y] = {}
+            if "so_cai" in self.h.nguon:
+                ra[y] = tv.doc_so_cai(self.h.tep("so_cai", y, bat_buoc=True))
+                continue
+            mau = self.h.nguon.get("so_chi_tiet", "")
+            for tk in self.h.cfg.get("tk_so_chi_tiet", ["156", "152", "154", "621", "635"]):
+                p = tv.tim(self.h.goc, mau.replace("{nam}", str(y)).replace("{tk}", tk)) if mau else None
+                if p:
+                    ra[y].update(tv.doc_so_chi_tiet(p, tk))
+        return ra
+
+    def ps_nkc(self, y, tk, ben="no"):
+        return sum(l[ben] for l in self.nkc if l["y"] == y and l["tk"].startswith(tk) and not l["du"].startswith("911"))
 
     @cached_property
     def to_khai_gtgt(self):
@@ -68,6 +96,12 @@ class DuLieu:
     @cached_property
     def nkc(self):
         return self.h.nkc()
+
+    @cached_property
+    def nam_nkc(self):
+        """Năm có sổ nhật ký chung. Năm không có: ô để trống, không ghi 0."""
+        self.nkc  # noqa: B018 (đọc sổ để biết năm)
+        return self.h.nam_nkc
 
     @cached_property
     def bctc(self):

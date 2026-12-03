@@ -1,0 +1,64 @@
+{
+ "KQ2.1": {
+  "KQ2_Tong_hop_co": [
+   "Điểm cần xác minh chính của KQ2.1: hóa đơn mua 915.163.000 không thấy trong tệp hóa đơn điện tử; hóa đơn bán 2024 cao hơn bảng kê và tờ khai; mua vào tập trung ở 2 người bán (86%).",
+   "Hóa đơn điện tử không phủ đủ kỳ (không có 2020; bán ra bắt đầu từ 2022): các cờ lệch giữa hóa đơn điện tử và nguồn khác ở những năm này không phải chênh lệch thực."
+  ],
+  "KQ2_Doi_chieu_GTGT": [
+   "Doanh thu bảng kê, tờ khai GTGT, tờ khai TNDN và BCTC khớp hoặc chênh nhỏ (2021: bảng kê cao hơn tờ khai 6.950.000; 2025: chênh 5 đồng).",
+   "Năm 2024 hóa đơn điện tử bán ra 16.644.728.338, cao hơn doanh thu kê khai và hạch toán 227.370.008. Quý 3/2024 có 9 hóa đơn 213.501.889 không có trên bảng kê; 7 hóa đơn có bút toán cùng số tiền nhưng khác số, 2 hóa đơn số 188, 189 (161.703.308) chưa thấy trên sổ doanh thu.",
+   "Quý 3/2024 hóa đơn số 1419 ngày 30/09/2024 của Công ty B&T, 915.163.000, có trên bảng kê và đã ghi TK 154 nhưng không có trong tệp hóa đơn điện tử: cần tra cứu trên cổng hóa đơn.",
+   "Thuế đầu vào theo bảng kê, tờ khai và TK 133 có chênh ở một số quý (lớn nhất quý 3 và quý 4/2020, bù trừ giữa hai quý)."
+  ],
+  "KQ2_NCC_mua_vao": [
+   "89 người bán theo bảng kê, giá trị mua 75.306.391.461; 5 người bán lớn nhất chiếm 93,3%.",
+   "Công ty B&T chiếm 44,3% (33.372.328.124) và Mốp Xốp Nguyễn Thịnh 41,6% (31.310.177.600): cần xem quan hệ, giá mua, giao nhận và thanh toán.",
+   "Không có người bán trùng sheet F0. Chưa có danh bạ trạng thái đăng ký thuế nên mục trạng thái chưa đủ nguồn."
+  ],
+  "KQ2_NCC_chi_tiet_HD": [
+   "Chi tiết hóa đơn mua vào để tra cứu. Với năm 2020-2021 cơ sở là bảng kê."
+  ],
+  "IN07_NCC_CanhBao": [
+   "Người nộp thuế không có trong F0, F1, sổ Công an (sổ cảnh báo ngày 30/11/2026); không có người bán trùng sheet F0."
+  ],
+  "KQ2_TNCN_LD2": [
+   "Số lao động trên quyết toán: 15 (2021), 9 (2022), 11 (2023), 10 (2024), 9 (2025). Chưa đọc được quyết toán 2020 (mẫu cũ).",
+   "Thu nhập chịu thuế trên quyết toán thấp hơn phát sinh Có TK 334: 838.410.384 so 947.560.385 (2021); 1.097.000.000 so 1.252.423.077 (2024); 1.113.000.000 so 2.019.934.613 (2025). Cần bảng đối chiếu lương.",
+   "Phụ lục 05-1 không ghi bảo hiểm được trừ cho người nào, trong khi sổ có trích bảo hiểm từ 2021: cần danh sách đóng BHXH.",
+   "Chưa có tệp tra cứu thu nhập nhiều nguồn; tờ khai TNCN quý chưa đối chiếu."
+  ]
+ },
+ "KQ2.2": {
+  "KQ2_Tong_hop_co": [
+   "Điểm cần xác minh chính: giá vốn thành phẩm kết chuyển gộp cuối năm; chi phí sản xuất ghi thẳng TK 154 không qua kho; giá vốn sổ lệch BCTC; chi tiền mặt lớn, chủ yếu trả lương."
+  ],
+  "KQ2_511_632": [
+   "Doanh thu trên sổ khớp BCTC cả 6 năm.",
+   "Từ 2022 đến 2025 giá vốn thành phẩm được kết chuyển một bút toán cuối năm: không kiểm được lãi lỗ từng hóa đơn. Cần bảng tính giá thành và phiếu xuất kho theo từng lần bán.",
+   "Năm 2020 có 66 hóa đơn và 2021 có 42 hóa đơn giá vốn không thấp hơn doanh thu.",
+   "Năm 2025 có hóa đơn số 210 bán cho bà Lê Thị Hằng (chủ doanh nghiệp), doanh thu bằng giá vốn: xét giao dịch với người liên quan."
+  ],
+  "KQ2_511_632_MatHang": [
+   "Diễn giải sổ không ghi tên hàng nên chưa phân tích theo mặt hàng."
+  ],
+  "KQ2_Kho_Gia_thanh": [
+   "Tồn kho theo sổ chi tiết cao hơn BCTC 846.513.937 (2022). Năm 2024 sổ khớp BCTC nộp lại ngày 18/11/2026 (bản nộp lần đầu thấp hơn sổ 154.057.278). Năm 2023 thiếu sổ TK 152 nên chưa so được; 2025 không có sổ chi tiết kho.",
+   "Báo cáo nhập xuất tồn chỉ có năm 2020."
+  ],
+  "KQ2_NhapKho_HoaDon": [
+   "Từ 2022 sổ không phát sinh mua vào TK 152. Chưa có sổ chi tiết mua hàng."
+  ],
+  "KQ2_Gia_thanh_va_Dinh_muc": [
+   "Từ 2022 đến 2025 phần lớn chi phí ghi thẳng Nợ TK 154 đối ứng phải trả người bán (13,9 tỷ năm 2022; 11,1 tỷ năm 2023; 12,1 tỷ năm 2024; 13,9 tỷ năm 2025), không qua kho nguyên liệu: cần phiếu giao nhận, định mức tiêu hao, bảng tính giá thành.",
+   "Giá vốn trên sổ so BCTC (bản nộp sau cùng): thấp hơn 102.836.560 (2022), thấp hơn 1.600.097.273 (2025): cần giải trình. Năm 2023, 2024 khớp BCTC nộp lại ngày 16/11 và 18/11/2026; bản nộp lần đầu lệch sổ 48.399.279 (2023) và 938.908.605 (2024), đúng bằng phần công ty tự điều chỉnh."
+  ],
+  "KQ2_Cong_no_Tien_mat": [
+   "91 phiếu chi tiền mặt đạt ngưỡng, tổng 11.903.421.054; trong đó đối ứng TK 334 là 8.980.421.054 (trả lương), TK 3388 1.629.000.000, TK 3411 1.150.000.000. Đây không phải chủ yếu là chi mua hàng.",
+   "12 cụm hóa đơn mua cùng ngày, cùng người bán đạt ngưỡng, tổng thanh toán 2.077.824.727: cần chứng từ ngân hàng."
+  ],
+  "KQ2_CongNo_DoiTuong": [
+   "Bảng theo đối tượng chỉ lập được cho 2020 và 2025.",
+   "Năm 2025 số dư theo sổ chi tiết thấp hơn BCTC: phải trả người bán 6.690.807.386 so 7.730.557.523; BCTC còn ghi trả trước người bán 734.455.656 trong khi sổ bằng 0."
+  ]
+ }
+}

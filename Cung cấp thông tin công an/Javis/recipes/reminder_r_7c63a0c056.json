@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "job": "reminder:r_7c63a0c056",
+ "task_sha": "fe26e87e47e9675bbe187cf1",
+ "mode": "full",
+ "skeleton": "[{\"args\": {\"queries\": [{\"use_case\": \"list files in a google drive folder by folder id\"}], \"session\": {\"generate_id\": true}}, \"tool\": \"composio__COMPOSIO_SEARCH_TOOLS\"}]",
+ "slots": [],
+ "days": [
+  "2026-12-02"
+ ],
+ "observations": 1,
+ "replays": 0,
+ "fails": 0,
+ "recorded_at": 1796196950,
+ "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
+}

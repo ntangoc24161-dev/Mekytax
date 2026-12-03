@@ -39,3 +39,5 @@
 - [Hồ sơ đánh giá lãnh đạo quản lý 2026 theo Phụ lục 6 mới](facts/cb13-ho-so-danh-gia-ldql-phu-luc-6-2026.md) - Lãnh đạo quản lý tự chấm điểm theo mẫu Phụ lục 6 mới 10 trang, giữ nguyên PL9, bỏ PL7
 - [Chi bộ 13 và Chi ủy đề xuất xếp loại HTXSNV năm 2026](facts/cb13-xep-loai-chi-uy-chi-bo-2026-htxsnv.md) - Chi ủy và Chi bộ 13 tự nhận mức HTXSNV năm 2026 trong Phụ lục 8, Phiếu bầu Mẫu 11 và Biên bản họp chi bộ; hạn nộp 27/11/2026.
 - [Số liệu chốt Biên bản kiểm phiếu đánh giá xếp loại 2026 Chi bộ 13](facts/cb13-bien-ban-kiem-phieu-danh-gia-2026-so-lieu-chot.md) - Biên bản kiểm phiếu Hội nghị Chi bộ 13 năm 2026 ghi cột SL '107/108' và % là '99,07' cho cả 110 đối tượng
+- [Bộ hồ sơ HTXS lãnh đạo quản lý 2026 của Nguyễn Trường Giang](facts/cb13-ho-so-htxs-lanh-dao-quan-ly-nguyen-truong-giang-2026.md) - Nguyễn Trường Giang đề xuất HTXSNV, tự chấm 94/100, lưu tại HO SO DANG VIEN
+- [Phụ lục 6 lãnh đạo quản lý phải dùng ngôn ngữ ngành thuế, không dùng BHXH](facts/cb13-phu-luc-6-lanh-dao-doi-sang-linh-vuc-thue.md) - Mẫu Phụ lục 6 gốc còn cụm BHXH/BHYT/BHTN, user chốt đổi sang lĩnh vực thuế ở cả bản HTXS và HTT

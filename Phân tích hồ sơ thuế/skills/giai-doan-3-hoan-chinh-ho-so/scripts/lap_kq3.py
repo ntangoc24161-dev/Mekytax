@@ -186,13 +186,40 @@ def dau_sheet(ws, text, ghi_chu, rong):
 def ngoai_quy_tac(d, o):
     """Dấu hiệu rút từ sổ nhưng không thuộc 80 quy tắc: [(dấu hiệu, số liệu, số tiền, chứng từ, câu hỏi)]."""
     ra = []
-    ys = d.ky
+    ys_bc = d.ky
+    ys = [y for y in d.ky if y in d.nam_nkc]  # dấu hiệu rút từ sổ: chỉ năm có sổ nhật ký chung
     L = o["L"]
     luong = {y: sum(l["co"] for l in d.nkc if l["y"] == y and l["tk"].startswith("334")) for y in ys}
-    if not any(luong.values()):
+    qtt = {}
+    for y in ys:
+        k = d.to_khai_nam.get(("953", y))
+        if k:
+            m = {e.tag.split("}")[-1]: e.text for e in next(e for e in k[1].iter() if e.tag.split("}")[-1] == "CTieuTKhaiChinh").iter()}
+            qtt[y] = so(m.get("ct23"))
+    lech_luong = {y: round(luong[y] - v) for y, v in qtt.items() if luong[y] and abs(luong[y] - v) > 50_000_000}
+    if lech_luong:
+        ra.append(("Tiền lương trên sổ cao hơn thu nhập chịu thuế trên quyết toán TNCN", "; ".join(f"{y}: sổ {vn(luong[y])}, quyết toán {vn(qtt[y])}" for y in lech_luong),
+                   sum(v for v in lech_luong.values() if v > 0), "Bảng lương, hợp đồng lao động, chứng từ chi, danh sách BHXH, bảng đối chiếu lương",
+                   "Giải trình chênh lệch giữa tiền lương hạch toán và thu nhập kê khai trên quyết toán thuế TNCN."))
+    if o["gop"]:
+        ra.append(("Giá vốn thành phẩm kết chuyển một bút toán cuối năm", "; ".join(f"{y}: {vn(v)}" for y, v in sorted(o["gop"].items())), sum(o["gop"].values()),
+                   "Bảng tính giá thành, định mức, phiếu xuất kho theo từng lần bán", "Cung cấp bảng tính giá thành và chi tiết giá vốn theo từng hóa đơn bán."))
+    ghi154 = {y: sum(l["no"] for l in d.nkc if l["y"] == y and l["tk"].startswith("154") and l["du"].startswith("331")) for y in ys}
+    tong154 = {y: sum(l["no"] for l in d.nkc if l["y"] == y and l["tk"].startswith("154") and l["no"]) for y in ys}
+    nang = [y for y in ys if tong154[y] and ghi154[y] / tong154[y] > 0.5]
+    if nang:
+        ra.append(("Chi phí sản xuất ghi thẳng TK 154 từ phải trả người bán, không qua kho", "; ".join(f"{y}: {vn(ghi154[y])}" for y in nang), sum(ghi154[y] for y in nang),
+                   "Phiếu giao nhận, phiếu cân, định mức tiêu hao, hợp đồng mua, bảng tính giá thành", "Giải trình nguyên vật liệu mua không nhập kho: giao nhận, tiêu hao, kiểm soát số lượng."))
+    gv_bc = {y: round(sum(l["no"] for l in d.nkc if l["y"] == y and l["tk"].startswith("632") and not l["du"].startswith("911")) - o["L"][y]["11"]) for y in ys}
+    gv_lech = {y: v for y, v in gv_bc.items() if abs(v) > 1_000_000}
+    if gv_lech and o["theo_hd"]:
+        ra.append(("Giá vốn trên sổ khác BCTC", "; ".join(f"{y}: {vn(v)}" for y, v in gv_lech.items()), sum(abs(v) for v in gv_lech.values()),
+                   "BCTC, sổ cái TK 632, bút toán điều chỉnh sau khi nộp", "Giải trình chênh lệch giá vốn giữa sổ kế toán và BCTC đã nộp."))
+    if ys and not any(luong.values()):
         ra.append(("Gần như không có lao động, tiền lương so với quy mô doanh thu",
                    "Doanh thu " + "; ".join(f"{y}: {vn(L[y]['01'])}" for y in ys) + "; sổ không phát sinh TK 334", None,
                    "Danh sách BHXH, hợp đồng lao động hoặc thuê ngoài, tờ khai TNCN quý", "Ai thực hiện mua bán, giao nhận, giữ kho, kế toán; chi phí được hạch toán ở đâu?"))
+    ys = ys_bc  # phần dưới chỉ dùng BCTC
     ton = {y: o["B"][y]["110"] for y in ys}
     vay = {y: o["B"][y]["316"] for y in ys}
     quy = collections.defaultdict(float)
@@ -203,7 +230,7 @@ def ngoai_quy_tac(d, o):
         for e in ET.parse(p).getroot().iter():
             if e.tag.split("}")[-1] == "SoDuCuoiKy":
                 sc[y] = next((so(x.text) for x in e.iter() if x.tag.split("}")[-1] == "ct111"), None)
-    if any(sc.get(y) and vay[y] for y in ys):
+    if any((sc.get(y) or 0) > 1_000_000_000 and vay[y] for y in ys):
         ra.append(("Tồn quỹ tiền mặt rất lớn trong khi đang vay", "Dư TK 111 cuối năm " + "; ".join(f"{y}: {vn(sc.get(y) or 0)}" for y in ys)
                    + ". Vay [316] " + "; ".join(f"{y}: {vn(vay[y])}" for y in ys) + ". Chi phí tài chính [22] " + "; ".join(f"{y}: {vn(L[y]['22'])}" for y in ys),
                    sc.get(ys[-1]), "Biên bản kiểm quỹ, sổ quỹ, hợp đồng vay, sao kê", "Vì sao tồn quỹ lớn mà vẫn vay; kiểm kê quỹ cuối năm?"))
@@ -271,7 +298,7 @@ def giai_trinh(d, o, thay, them, dich):
              L[y]["11"] / L[y]["10"] if L[y]["10"] else None] for y in ys]
     nxt = bang(ws, 4, "Theo năm", ["Năm", "Doanh thu sổ 511", "Giá vốn sổ 632", "BCTC [01]", "BCTC [11]", "BCTC [20]", "Giá vốn / DT"], data, tien=(2, 3, 4, 5, 6), pt=(7,))
     mh = collections.defaultdict(lambda: [0.0, 0.0])
-    for l in d.nkc:
+    for l in [] if o["theo_hd"] else d.nkc:  # diễn giải ghi tên khách thì không lập bảng theo mặt hàng
         if l["tk"].startswith(("511", "632")) and not l["du"].startswith("911"):
             k = (l["y"], " ".join((l["dg"] or "").split(" - ", 1)[-1].split()).lower())
             mh[k][0 if l["tk"].startswith("511") else 1] += (l["co"] - l["no"]) if l["tk"].startswith("511") else (l["no"] - l["co"])
@@ -331,7 +358,8 @@ def giai_trinh(d, o, thay, them, dich):
         k = d.to_khai_nam.get(("953", y))
         if k:
             m = {x.tag.split("}")[-1]: x.text for x in next(e for e in k[1].iter() if e.tag.split("}")[-1] == "CTieuTKhaiChinh").iter()}
-            data.append([str(y), so(m.get("ct16")), so(m.get("ct23")), round(sum(l["co"] for l in d.nkc if l["y"] == y and l["tk"].startswith("334"))), None])
+            co334 = round(sum(l["co"] for l in d.nkc if l["y"] == y and l["tk"].startswith("334"))) if y in d.nam_nkc else None
+            data.append([str(y), so(m.get("ct16")), so(m.get("ct23")), co334, None if y in d.nam_nkc else "Không có sổ nhật ký chung"])
     nxt = bang(ws, 4, "Quyết toán theo năm", ["Năm", "Số lao động [16]", "Thu nhập chịu thuế [23]", "Phát sinh Có TK 334", GT], data, tien=(3, 4))
     chu = d.h.cfg.get("chu_so_huu")
     nxt = bang(ws, nxt, "Tài liệu đề nghị cung cấp", ["Tài liệu", "Tình trạng"],

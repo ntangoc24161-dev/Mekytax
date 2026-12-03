@@ -61,11 +61,11 @@
       "status": "managed"
     },
     "skills/javis-builder": {
-      "hash": "683cf672761acbc4c82a8522f22f0acf6d7c95cd3f67fae6e2a16124b63fe702",
+      "hash": "2807c9a1ca0af4889add78c870c80fa7ca148900ca81e6a6b6093c36c9a244ed",
       "status": "managed"
     },
     "skills/lint-wiki": {
-      "hash": "68e678ad331e4a93bfa5fb0e8b173ea9fa9be83a0e47315d64c41346b9dd9e60",
+      "hash": "ef4e46f9e2dff0230d220436c6a18f9d1a1c61e10a7796a1163f89b2f0af397e",
       "status": "managed"
     },
     "skills/notes": {
@@ -3957,7 +3957,7 @@
       "status": "managed"
     },
     "skills/query-wiki": {
-      "hash": "e02eb3ba911b3bd7f1ef79447e5b37d8f7368f3c4793504af0851272f6325d4d",
+      "hash": "7bd28c55ebe765f4bc804194c869577b610ddcd97387f5972c1eb44ec6f47240",
       "status": "managed"
     },
     "skills/security-audit": {
@@ -4073,6 +4073,6 @@
       "status": "user-modified"
     }
   },
-  "app_version": "0.593.0",
-  "synced_at": "2026-12-02T10:11:50+07:00"
+  "app_version": "0.692.0",
+  "synced_at": "2026-12-03T17:32:14+07:00"
 }

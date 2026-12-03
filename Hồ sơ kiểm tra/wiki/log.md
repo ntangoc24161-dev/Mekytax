@@ -238,3 +238,8 @@ Liên quan: [[Chuẩn định dạng TONG HOP hồ sơ kiểm tra thuế]], [[K�
 
 Đã tạo:
 - [[Hạn chế kỹ thuật và giải pháp tối ưu quy trình Mail Merge hồ sơ kiểm tra thuế]]
+
+## [2026-12-02] ingest | tự học từ chat
+
+Đã tạo:
+- [[Nguồn bóc tách số liệu CDKT và KQKDSXKD trên Bảng tính kiểm tra thuế]]

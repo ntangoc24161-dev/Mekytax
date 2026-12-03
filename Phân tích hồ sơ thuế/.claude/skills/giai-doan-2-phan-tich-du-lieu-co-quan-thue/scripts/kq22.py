@@ -21,30 +21,57 @@ def ten_gon(s):
     return re.sub(r"^\W*(CÔNG TY|CTY|CT)(?!\w)", "", s).strip()
 
 
+def khoa_hoa_don(l):
+    m = re.search(r"h(?:óa|oá) đơn(?: số)? *0*(\d+)", unicodedata.normalize("NFC", l["dg"] or ""), re.I)
+    return f"HĐ {m[1]}" if m else l["ct"]
+
+
 def sheet_511(ws, d):
     hd = collections.defaultdict(set)
     for x in d.hddt:
         if x["chieu"] == "BAN":
             hd[(x["ngay"], x["so"])].add(x["ten"])
+    dong_nk = [l for l in d.nkc if l["tk"].startswith(("511", "632")) and not l["du"].startswith("911")]  # bỏ kết chuyển
+    a = {(l["gs"], l["ct"]) for l in dong_nk if l["tk"].startswith("511")}
+    b = {(l["gs"], l["ct"]) for l in dong_nk if l["tk"].startswith("632")}
+    # phiếu bán và phiếu xuất kho khác số: ghép theo số hóa đơn ghi trong diễn giải
+    theo_hd = len(a & b) < len(a) / 2
+    ngay_ban = {}  # ghép theo số hóa đơn: lấy ngày ghi doanh thu, ngày xuất kho có thể khác
+    if theo_hd:
+        for l in dong_nk:
+            if l["tk"].startswith("511"):
+                ngay_ban.setdefault((l["y"], khoa_hoa_don(l)), l["gs"])
+    # giá vốn thành phẩm kết chuyển gộp cuối kỳ không phải một lần bán: tách riêng, không ghép
+    la_gop = lambda l: (l["tk"].startswith("632") and l["du"].startswith("155") and "giá vốn" in unicodedata.normalize("NFC", l["dg"] or "").lower()
+                        and "đơn" not in l["dg"].lower())
+    gop = collections.defaultdict(float)
+    for l in dong_nk:
+        if la_gop(l):
+            gop[l["y"]] += l["no"] - l["co"]
+    dong_nk = [l for l in dong_nk if not la_gop(l)]
     g = {}
-    for l in d.nkc:
+    for l in dong_nk:
         tk = l["tk"]
-        if not tk.startswith(("511", "632")) or l["du"].startswith("911"):  # bỏ kết chuyển
-            continue
-        k = (l["y"], l["gs"], l["ct"])
+        kh_ = khoa_hoa_don(l) if theo_hd else l["ct"]
+        k = (l["y"], ngay_ban.get((l["y"], kh_), l["gs"]), kh_)
         s = g.setdefault(k, dict(dt=0.0, gv=0.0, dg=[]))
         if tk.startswith("511"):
             s["dt"] += l["co"] - l["no"]
         else:
             s["gv"] += l["no"] - l["co"]
         ten = l["dg"].split(" - ", 1)[-1].strip()
+        if theo_hd:
+            ten = re.sub(r"\s*theo h(?:óa|oá) đơn.*$", "", re.sub(r"^(Bán hàng( cho)?|Xuất kho bán hàng|Thu tiền bán hàng)\s*", "", ten, flags=re.I), flags=re.I)
         if ten and ten not in s["dg"]:
             s["dg"].append(ten)
     dong = sorted(g.items(), key=lambda kv: (kv[0][0], kv[0][1], str(kv[0][2])))
-    tong = {y: [sum(s["dt"] for k, s in dong if k[0] == y), sum(s["gv"] for k, s in dong if k[0] == y)] for y in d.ky}
+    tong = {y: [sum(s["dt"] for k, s in dong if k[0] == y), sum(s["gv"] for k, s in dong if k[0] == y) + gop.get(y, 0)] for y in d.ky}
 
     dau, cuoi = 21, 20 + len(dong)
-    ws["A19"].value = "II. BẢNG CHI TIẾT ĐỐI CHIẾU THEO CHỨNG TỪ BÁN HÀNG (nhật ký chung; doanh thu và giá vốn cùng ngày, cùng số chứng từ)"
+    ws["A19"].value = ("II. BẢNG CHI TIẾT ĐỐI CHIẾU (nhật ký chung; doanh thu và giá vốn cùng ngày, "
+                       + ("cùng số hóa đơn ghi trong diễn giải)" if theo_hd else "cùng số chứng từ)"))
+    if theo_hd:
+        ws["A19"].value = "II. BẢNG CHI TIẾT ĐỐI CHIẾU (nhật ký chung; doanh thu và giá vốn ghép theo số hóa đơn ghi trong diễn giải, trong cùng năm)"
     ws["B20"].value, ws["E20"].value = "Chứng từ", "Giá vốn TK 632"
     ws["J20"].value, ws["J20"]._style = "Mặt hàng", copy(ws["I20"]._style)
     kieu = [copy(ws.cell(21, c)._style) for c in range(1, 10)]
@@ -55,19 +82,20 @@ def sheet_511(ws, d):
         for c in range(1, 10):
             ws.cell(r, c)._style = copy(kieu[c - 1])
         co_dt, co_gv = round(s["dt"]) != 0, round(s["gv"]) != 0
-        tt = "KHỚP_CT" if co_dt and co_gv else "KHÔNG_CÓ_632" if co_dt else "KHÔNG_CÓ_511"
+        tt = "KHỚP_CT" if co_dt and co_gv else ("GV_GỘP_CUỐI_NĂM" if gop.get(y) else "KHÔNG_CÓ_632") if co_dt else "KHÔNG_CÓ_511"
         khong[(y, tt)] += 1
         if tt == "KHỚP_CT" and s["dt"] - s["gv"] <= 0:
             duoi[y][0] += 1
             duoi[y][1] += s["dt"]
             duoi[y][2] += s["gv"]
-        kh = "; ".join(sorted(hd.get((ngay, tv.so_hd(ct)), ())))
+        kh = "; ".join(sorted(hd.get((ngay, tv.so_hd(ct)), ()))) or ("; ".join(s["dg"])[:120] if theo_hd else "")
         hang(ws, r, [y, f"{ct} ngày {ngay:%d/%m/%Y}", kh or None, round(s["dt"]) if co_dt else "", round(s["gv"]) if co_gv else ""], dang={"A": "0"})
         ws[f"F{r}"] = f'=IF(COUNT(D{r},E{r})<2,"",D{r}-E{r})'
         ws[f"F{r}"].number_format = MONEY
         put(ws, f"G{r}", tt)
         ws[f"H{r}"] = f'=IF(COUNTA(A{r}:C{r})=0,"",IF(F{r}="","Chưa đủ nguồn",IF(F{r}<=0,"Có","Không")))'
-        put(ws, f"I{r}", None if kh else "Không thấy HĐĐT bán cùng ngày, cùng số")
+        co_hd_nam = any(k_[0].year == y for k_ in hd)
+        put(ws, f"I{r}", None if kh else "Không thấy HĐĐT bán cùng ngày, cùng số" if co_hd_nam else "Năm không có HĐĐT")
         put(ws, f"J{r}", "; ".join(s["dg"])[:120])
 
     for r in range(5, 18):
@@ -75,8 +103,18 @@ def sheet_511(ws, d):
             ws[f"{col}{r}"].value = None
     put(ws, "B5", "Tổng cộng (kỳ kiểm tra)")
     rng = lambda c: f"${c}${dau}:${c}${cuoi}"
-    for col, y in zip("CD", d.ky):
+    cot_nam = "CDEFGH"[:len(d.ky)]
+    if len(d.ky) > 2:
+        for col in cot_nam[2:]:
+            for r in range(5, 17):
+                ws[f"{col}{r}"]._style = copy(ws[f"D{r}"]._style)
+            ws.column_dimensions[col].width = 18
+    for col, y in zip(cot_nam, d.ky):
         put(ws, f"{col}5", y, "0")
+        if y not in d.nam_nkc:  # năm không có sổ: để trống, ghi lý do
+            put(ws, f"{col}6", "Không có sổ NKC")
+            tong[y] = [None, None]
+            continue
         put(ws, f"{col}6", round(tong[y][0]))
         put(ws, f"{col}7", round(tong[y][1]))
         put(ws, f"{col}8", f"={col}6-{col}7", MONEY)
@@ -86,19 +124,23 @@ def sheet_511(ws, d):
         put(ws, f"{col}15", f'=COUNTIFS({rng("A")},{col}$5,{rng("G")},"KHỚP_CT",{rng("H")},"Có")', "0")
         put(ws, f"{col}16", f'=IF({col}6=0,"",SUMIFS({rng("D")},{rng("A")},{col}$5,{rng("G")},"KHỚP_CT",{rng("H")},"Có")/{col}6)', "0.00%")
     for r in (6, 7, 8, 13, 14, 15):
-        put(ws, f"B{r}", f"=SUM(C{r}:D{r})", MONEY if r < 13 else "0")
+        put(ws, f"B{r}", f"=SUM(C{r}:{cot_nam[-1]}{r})", MONEY if r < 13 else "0")
     put(ws, "B9", '=IF(B6=0,"",B8/B6)', "0.00%")
-    ghi_chu(ws, "A17", "Dòng 10-12 để trống: sổ không tách mặt hàng đủ để ghép từng dòng; đã ghép theo chứng từ (bảng II).")
-    for col, w in zip("BCDEFGHIJ", (28, 44, 18, 18, 18, 18, 22, 36, 50)):
+    ghi_chu(ws, "A17", "Dòng 10-12 để trống: sổ không tách mặt hàng đủ để ghép từng dòng; đã ghép theo chứng từ (bảng II)."
+            + (" Giá vốn kết chuyển gộp cuối năm (có trong dòng 7, không có trong bảng II): "
+               + "; ".join(f"{y}: {v:,.0f}".replace(",", ".") for y, v in sorted(gop.items())) if gop else ""))
+    for col, w in zip("BCDEFGHIJ", (28, 44, 18, 18, 18, 18, 22, 36, 50)):  # độ rộng đủ cho cả bảng I và II
         ws.column_dimensions[col].width = max(w, 16)
-    return dict(dau=dau, cuoi=cuoi, n=len(dong), tong=tong, duoi=dict(duoi), khong=khong)
+    return dict(dau=dau, cuoi=cuoi, n=len(dong), tong=tong, duoi=dict(duoi), khong=khong, theo_hd=theo_hd, gop=dict(gop))
 
 
 def kho_gia_thanh(wb, d):
     ws, wg = wb["KQ2_Kho_Gia_thanh"], wb["KQ2_Gia_thanh_va_Dinh_muc"]
     tk = d.h.cfg.get("tk_kho", "152")
     thuong_mai = tk == "156"
-    sc = d.h.so_cai()
+    sc = d.so_tk
+    if not thuong_mai:
+        ws["B33"].value = "Tồn kho NVL và hàng hóa TK 152 + 156 (CK, thành tiền)"
     if thuong_mai:
         ws["A5"].value = "PHẦN 1. NHẬP – XUẤT – TỒN KHO HÀNG HÓA (TK 156)"
         ws["B33"].value = "Tồn kho hàng hóa TK 156 (CK, thành tiền)"
@@ -110,7 +152,10 @@ def kho_gia_thanh(wb, d):
         put(ws, f"A{r3}", y, "0")
         tong = None
         if p:
-            _, tong = tv.doc_ton_kho(p)
+            try:
+                _, tong = tv.doc_ton_kho(p)
+            except (ValueError, StopIteration) as e:
+                d.ghi_chu.append(f"Không đọc được tồn kho {y}: {e}")
         if tong:
             for col, v in zip("BCDEFGHI", tong):
                 put(ws, f"{col}{r}", v, MONEY if col in "CEGI" else "#,##0.00")
@@ -118,33 +163,57 @@ def kho_gia_thanh(wb, d):
             put(ws, f"L{r}", "Dòng tổng báo cáo tồn kho (số lượng cộng nhiều đơn vị tính)")
         else:
             put(ws, f"L{r}", NA)
+        du = lambda t: (lambda v: v[0] - v[1] if v else None)(sc[y].get(t, {}).get("ck"))
         so_kho = sc[y].get(tk, {}).get("ck")
         htk = d.bc(y, "CDKT", "140")
-        if so_kho:
-            put(ws, f"B{r3}", so_kho[0] - so_kho[1])
-        put(ws, f"C{r3}", 0)
-        put(ws, f"K{r3}", 0)
+        if thuong_mai:
+            if so_kho:
+                put(ws, f"B{r3}", so_kho[0] - so_kho[1])
+            put(ws, f"C{r3}", 0)
+            put(ws, f"K{r3}", 0)
+        else:
+            nvl = [v for v in (du("152"), du("156")) if v is not None]
+            for col, v in (("B", sum(nvl) if nvl else None), ("C", du("155")), ("K", du("154"))):
+                if v is not None:
+                    put(ws, f"{col}{r3}", v)
         if htk is not None:
             put(ws, f"E{r3}", htk)
         dt10 = d.bc(y, "KQKD", "10")
         if dt10 is not None:
             put(ws, f"G{r3}", dt10)
-        put(ws, f"J{r3}", f"Sổ chi tiết TK {tk}" if so_kho else NA)
+        put(ws, f"J{r3}", (f"Sổ chi tiết TK {tk}" if so_kho else NA) if thuong_mai else
+            ("Sổ chi tiết kho các tài khoản" if sc[y] else "Năm không có sổ chi tiết tài khoản kho"))
         kq[y] = dict(xnt=tong, so=so_kho, htk=htk, dt=dt10)
 
-        gv = round(sum(l["no"] for l in d.nkc if l["y"] == y and l["tk"].startswith("632") and not l["du"].startswith("911")))
+        co_so = y in d.nam_nkc
+        gv = round(sum(l["no"] for l in d.nkc if l["y"] == y and l["tk"].startswith("632") and not l["du"].startswith("911"))) if co_so else None
         r2 = 21 + i
         put(wg, f"A{r2}", y, "0")
         put(wg, f"A{7 + i}", y, "0")
         if thuong_mai:
             put(wg, f"K{7 + i}", "Doanh nghiệp thương mại: không tập hợp 621, 622, 627, 154")
+        if not co_so:
+            put(wg, f"K{7 + i}", "Năm không có sổ nhật ký chung: chưa tập hợp được chi phí")
+            kq_ngoai = None
+        elif not thuong_mai:
+            nk154 = [l for l in d.nkc if l["y"] == y and l["tk"].startswith("154") and l["no"] and not l["du"].startswith("154")]
+            nvl = sum(l["no"] for l in nk154 if l["du"].startswith("152"))
+            nc = sum(l["no"] for l in nk154 if l["du"].startswith("334"))
+            tong154 = sum(l["no"] for l in nk154)
+            ngoai = sum(l["no"] for l in nk154 if l["du"].startswith(("331", "111", "112")))
+            for col, v in (("C", nvl), ("E", nc), ("G", tong154 - nvl - nc), ("H", tong154)):
+                put(wg, f"{col}{7 + i}", round(v))
+            put(wg, f"K{7 + i}", f"Nợ TK 154 trên nhật ký chung. Trong cột chi phí chung có {ngoai:,.0f} ghi thẳng từ 331, 111, 112, không qua kho".replace(",", "."))
+            kq_ngoai = ngoai
+        else:
+            kq_ngoai = None
         put(wg, f"B{r2}", gv)
         for col, ma in (("C", "11"), ("E", "10"), ("F", "20")):
             v = d.bc(y, "KQKD", ma)
             if v is not None:
                 put(wg, f"{col}{r2}", v)
         put(wg, f"J{r2}", "Cột B: phát sinh Nợ TK 632 trên nhật ký chung. BCTC lấy mã 11, 10, 20.")
-        kq[y].update(gv=gv, gv_bc=d.bc(y, "KQKD", "11"))
+        kq[y].update(gv=gv, gv_bc=d.bc(y, "KQKD", "11"), ngoai=kq_ngoai)
     ws.column_dimensions["L"].width = ws.column_dimensions["J"].width = 55
 
     w = wb["KQ2_NhapKho_HoaDon"]
@@ -153,7 +222,7 @@ def kho_gia_thanh(wb, d):
     tieu_de(w, 4, "A. Tổng hợp theo năm", ["Năm", "Chỉ tiêu", "Nhập kho theo XNT", f"Phát sinh Nợ TK {tk}", "Chênh XNT - sổ", "Ghi chú"])
     for i, y in enumerate(d.ky):
         r = 6 + i
-        cs = sc[y].get(tk, {}).get("cs")
+        cs = sc[y].get(tk, {}).get("cs") or ((d.ps_nkc(y, tk), 0) if y in d.nam_nkc else None)
         nhap = kq[y]["xnt"][3] if kq[y]["xnt"] else None
         kq[y].update(nhap=nhap, no_kho=cs[0] if cs else None)
         hang(w, r, [y, "Hàng nhập trong năm", nhap, cs[0] if cs else None], dang={"A": "0"})
@@ -172,6 +241,13 @@ def cong_no_tien_mat(wb, d):
         r = 8 + i
         put(ws, f"A{r}", y, "0")
         a, b = cn[("131", y)], cn[("331", y)]
+        for t_, cot_ in (("131", ("B", "C", "D")), ("331", ("F", "G", "H"))):
+            s_ = d.so_tk[y].get(t_)
+            if not cn[(t_, y)] and s_:
+                no_co = s_["dk"][0] - s_["dk"][1]
+                vals = (no_co, s_["cs"][0], s_["cs"][1]) if t_ == "131" else (-no_co, s_["cs"][1], s_["cs"][0])
+                for col, v in zip(cot_, vals):
+                    put(ws, f"{col}{r}", v)
         if a:
             t = a[1]
             for col, v in (("B", t[0] - t[1]), ("C", t[2]), ("D", t[3])):
@@ -266,12 +342,13 @@ def cong_no_doi_tuong(ws, d, cn):
         r += 2
         tieu_de(ws, r, chu, ["Năm", "Mã đối tượng", "Tên đối tượng", "Dư Nợ đầu năm", "Dư Có đầu năm", "Phát sinh Nợ", "Phát sinh Có",
                              "Dư Nợ cuối năm", "Dư Có cuối năm", "HĐĐT trong năm (gồm thuế)", cot_k, "Dấu hiệu"])
+        ws.cell(r + 1, 10).value = f"Hóa đơn theo {d.ten_co_so} trong năm (gồm thuế)"
         r += 2
         lech = []
         for y in d.ky:
             if not cn[(tk, y)]:
                 continue
-            cua_nam = [dict(x, ten=ten_gon(x["ten"])) for x in d.hddt if x["chieu"] == chieu and x["nam"] == y]
+            cua_nam = [dict(x, ten=ten_gon(x["ten"])) for x in d.co_so(chieu) if x["nam"] == y]
             hd = collections.defaultdict(float)
             for x in cua_nam:
                 hd[x["mst"]] += x["tt"]
@@ -294,7 +371,7 @@ def cong_no_doi_tuong(ws, d, cn):
                 hang(ws, r, [y, x["ma"], x["ten"]] + [round(v2) for v2 in x["so"]] + [v, chenh_hd, "; ".join(dau)], dang={"A": "0", "B": "@"})
                 r += 1
             for m in sorted(set(hd) - da):
-                t = next(v["ten"] for v in d.hddt if v["mst"] == m and v["chieu"] == chieu)
+                t = next(v["ten"] for v in d.co_so(chieu) if v["mst"] == m)
                 hang(ws, r, [y, m, t, 0, 0, 0, 0, 0, 0, round(hd[m]), -round(hd[m]), "Có HĐĐT nhưng không có trên bảng công nợ"], dang={"A": "0", "B": "@"})
                 lech.append((y, m, t, -round(hd[m])))
                 r += 1
@@ -322,7 +399,7 @@ def dung(d, dich, ver):
     a = sheet_511(wb["KQ2_511_632"], d)
     k = kho_gia_thanh(wb, d)
     c = cong_no_tien_mat(wb, d)
-    mh = kq2_them.mat_hang_va_ngay(wb, d)
+    mh = kq2_them.mat_hang_va_ngay(wb, d, a["theo_hd"], khoa_hoa_don)
     try:
         ton_kho_lau.them_sheet(wb, d.h, ton_kho_lau.phan_tich(d.h), "KQ2_Kho_Gia_thanh")
     except (ValueError, N.SaiHoSo) as e:

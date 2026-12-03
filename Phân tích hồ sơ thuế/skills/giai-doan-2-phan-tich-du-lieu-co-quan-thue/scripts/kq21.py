@@ -1,5 +1,6 @@
 """KQ2.1: đối chiếu GTGT, doanh thu, mua vào; người bán; TNCN."""
 import collections
+from copy import copy
 
 import kq2_them
 
@@ -35,7 +36,7 @@ def gtgt(ws, d):
             ws.row_dimensions[r].hidden = True
 
     ws["A154"].value, ws["A155"].value = "Kỳ", "Quý / Năm"
-    for r in range(156, 168):
+    for r in range(156, max(168, 156 + 5 * len(d.ky))):
         for col in ("A", "B", "C", "D", "E", "F", "G", "H", "I", "T", "U", "V", "W", "AA", "AB", "AC", "AG"):
             ws[f"{col}{r}"].value = None
     tong_quy = []
@@ -52,7 +53,8 @@ def gtgt(ws, d):
                         F=so(x.get("ct34")) if x else None, G=so(x.get("ct35")) if x else None)
             vals.update(T=f"Q{q}/{y}", U=tong(hm, "gt"), V=tong(bm, "gt"), W=so(x.get("ct23")) if x else None, AA=tong(hm, "thue"),
                         AB=tong(bm, "thue"), AC=so(x.get("ct24")) if x else None,
-                        AG=round(sum(l["no"] for l in d.nkc if l["y"] == y and quy(l["gs"]) == q and l["tk"].startswith("133"))))
+                        AG=round(sum(l["no"] for l in d.nkc if l["y"] == y and quy(l["gs"]) == q and l["tk"].startswith("133")))
+                        if y in d.nam_nkc else None)
             for col, v in vals.items():
                 if v is not None:
                     put(ws, f"{col}{r}", v, None if col in ("A", "T") else MONEY)
@@ -67,9 +69,56 @@ def gtgt(ws, d):
                 put(ws, f"{col}{t}", v)
         ws[f"J{t}"] = (f'=IF(COUNT(B{t},D{t},F{t},H{t},I{t})<5,"Chưa đủ nguồn",'
                        f'IF(AND(B{t}=D{t},D{t}=F{t},F{t}=H{t},H{t}=I{t}),"Khớp","Lệch"))')
-    for r in range(156 + 5 * len(d.ky), 166):
+    for r in range(156 + 5 * len(d.ky), 166):  # ẩn dòng mẫu thừa khi kỳ ngắn
         ws.row_dimensions[r].hidden = True
     return tong_quy
+
+
+def noi_them_ky(wb, d):
+    """Phần II, III mẫu chỉ có 10 dòng (2 năm): thêm dòng, chép định dạng, công thức, định dạng có điều kiện, vùng của bảng tổng hợp."""
+    from copy import copy
+
+    from openpyxl.formula.translate import Translator
+    cuoi = 155 + 5 * len(d.ky)
+    if cuoi <= 165:
+        return
+    ws = wb["KQ2_Doi_chieu_GTGT"]
+    ghi = ws["A169"].value
+    for m in [m for m in ws.merged_cells.ranges if m.min_row >= 166]:
+        ws.unmerge_cells(str(m))
+    for r in range(166, max(cuoi, 169) + 4):
+        for c in range(1, ws.max_column + 1):
+            ws.cell(r, c).value = None
+    for r in range(166, cuoi + 1):
+        for c in range(1, ws.max_column + 1):
+            goc, o = ws.cell(156, c), ws.cell(r, c)
+            o._style = copy(goc._style)
+            if isinstance(goc.value, str) and goc.value.startswith("="):
+                o.value = Translator(goc.value, origin=goc.coordinate).translate_formula(o.coordinate)
+    if ghi:
+        o = ws.cell(cuoi + 3, 1, ghi)
+        o._style = copy(ws["A168"]._style)
+    cu = list(ws.conditional_formatting)
+    ws.conditional_formatting = type(ws.conditional_formatting)()
+    for cf in cu:
+        vung = str(cf.sqref).replace("165", str(cuoi))
+        for rule in cf.rules:
+            ws.conditional_formatting.add(vung, rule)
+    th = wb["KQ2_Tong_hop_co"]
+    for row in th.iter_rows():
+        for c in row:
+            if isinstance(c.value, str) and "KQ2_Doi_chieu_GTGT!" in c.value:
+                c.value = c.value.replace("$165", f"${cuoi}")
+
+
+def nhom_cot(d):
+    """Mẫu NCC có hai cột năm: kỳ dài thì gộp thành hai giai đoạn."""
+    n = (len(d.ky) + 1) // 2
+    return [d.ky[:n], d.ky[n:]] if len(d.ky) > 1 else [d.ky]
+
+
+def ten_nhom(ys):
+    return str(ys[0]) if len(ys) == 1 else f"{ys[0]}-{ys[-1]}"
 
 
 def trang_thai(dong):
@@ -100,11 +149,12 @@ def ncc(wb, d):
         put(ws, f"F{r}", f"Tra ngày lập; sổ cảnh báo sửa ngày {d.ngay_f0}" if r < 8 else "Sổ công văn Công an")
     # gộp theo người bán
     g = {}
-    ghep = tv.ghep_hoa_don([dict(x) for x in d.hddt if x["chieu"] == "MUA"], [dict(x) for x in d.bang_ke if x["chieu"] == "MUA"])
+    co_hd = {x["nam"] for x in d.hddt if x["chieu"] == "MUA"}  # chỉ so hai nguồn ở năm có HĐĐT
+    ghep = tv.ghep_hoa_don([dict(x) for x in d.hddt if x["chieu"] == "MUA"], [dict(x) for x in d.bang_ke if x["chieu"] == "MUA" and x["nam"] in co_hd])
     mot_nguon = collections.Counter(x["mst"] for x in ghep["chi_hddt"] + ghep["chi_bang_ke"])
-    nguon_hd = [x for x in d.hddt if x["chieu"] == "MUA"]
+    nguon_hd = d.co_so("MUA")
     co_hddt = {x["mst"] for x in nguon_hd}
-    them = [x for x in d.bang_ke if x["chieu"] == "MUA" and x["mst"] not in co_hddt]
+    them = [] if d.ten_co_so == "bảng kê" else [x for x in d.bang_ke if x["chieu"] == "MUA" and x["mst"] not in co_hddt]
     for x in nguon_hd + them:
         s = g.setdefault(x["mst"] or x["ten"], dict(mst=x["mst_hien"], khoa=x["mst"], ten=x["ten"], n=0, nam=collections.defaultdict(float), thue=0.0, ds=[]))
         s["n"] += 1
@@ -112,23 +162,43 @@ def ncc(wb, d):
         s["thue"] += x["thue"]
         s["ds"].append(x)
     xep = sorted(g.values(), key=lambda s: -sum(s["nam"].values()))
-    if len(xep) > 200:
-        raise SystemExit("Hơn 200 người bán: mẫu KQ2_NCC_mua_vao không đủ dòng")
-    for col, y in zip("EF", d.ky):
-        ws[f"{col}17"].value = f"Mua {y}"
-    for i, s in enumerate(xep):
+    for s in xep:  # tra trạng thái cho mọi người bán, kể cả người không hiện riêng một dòng
+        s["cv"] = f0.get(s["khoa"]) if f0 is not None else None
+        s["tt"] = trang_thai(db.get(s["khoa"])) if db is not None else "Chưa tra"
+    hien = xep
+    if len(xep) > 200:  # mẫu có 200 dòng: 199 người bán lớn nhất, dòng cuối gộp phần còn lại (chi tiết ở KQ2_NCC_chi_tiet_HD)
+        con = xep[199:]
+        nam = collections.defaultdict(float)
+        for s in con:
+            for y, v in s["nam"].items():
+                nam[y] += v
+        gop = dict(mst="", khoa=None, ten=f"Các người bán còn lại ({len(con)} người, xem KQ2_NCC_chi_tiet_HD)", n=sum(s["n"] for s in con),
+                   nam=nam, thue=sum(s["thue"] for s in con), ds=[], tt="", cv=[c for s in con for c in (s["cv"] or [])] or None)
+        hien = xep[:199] + [gop]
+        d.ghi_chu.append(f"KQ2_NCC_mua_vao: {len(xep)} người bán, dòng 200 gộp {len(con)} người bán nhỏ")
+    nhom_y = nhom_cot(d)
+    for col, ys in zip("EF", nhom_y):
+        ws[f"{col}17"].value = f"Mua {ten_nhom(ys)}"
+    if len(d.ky) > 2:  # chi tiết từng năm ở bên phải bảng
+        for j, y in enumerate(d.ky):
+            o = ws.cell(17, 15 + j, f"Mua {y}")
+            o._style = copy(ws["E17"]._style)
+            ws.column_dimensions[o.column_letter].width = 16
+    for i, s in enumerate(hien):
         r = 18 + i
-        cv = f0.get(s["khoa"]) if f0 is not None else None
-        s["cv"], s["tt"] = cv, trang_thai(db.get(s["khoa"])) if db is not None else "Chưa tra"
+        cv = s["cv"]
         hang(ws, r, [i + 1, s["mst"], s["ten"], s["n"]], dang={"A": "0", "B": "@", "D": "0"})
-        for col, y in zip("EF", d.ky):
-            put(ws, f"{col}{r}", round(s["nam"].get(y, 0)))
+        for col, ys in zip("EF", nhom_y):
+            put(ws, f"{col}{r}", round(sum(s["nam"].get(y, 0) for y in ys)))
+        if len(d.ky) > 2:
+            for j, y in enumerate(d.ky):
+                put(ws, ws.cell(r, 15 + j).coordinate, round(s["nam"].get(y, 0)))
         put(ws, f"H{r}", round(s["thue"]))
         put(ws, f"I{r}", ws[f"I{r}"].value, "0.00%")
         put(ws, f"J{r}", NA if f0 is None else "Có" if cv else "Không")
         put(ws, f"K{r}", "; ".join(cv) if cv else None)
         put(ws, f"M{r}", mot_nguon.get(s["khoa"], 0), "0")
-    for r in range(18 + len(xep), 218):
+    for r in range(18 + len(hien), 218):
         ws.row_dimensions[r].hidden = True
     # IV. trạng thái
     xau = [s for s in xep if la_bat_thuong(s["tt"])]
@@ -137,13 +207,13 @@ def ncc(wb, d):
         nhom.setdefault(s["tt"], []).append(s)
     if len(nhom) > 2 or len(nhom) > 7 or len(xau) > 29:
         d.ghi_chu.append(f"Mục IV: {len(nhom)} trạng thái bất thường; mẫu chỉ có hai cặp cột, trạng thái từ thứ ba dồn vào cặp thứ hai")
-    for col, y in zip("EF", d.ky):
-        ws[f"{col}221"].value = f"Mua {y}"
+    for col, ys in zip("EF", nhom_y):
+        ws[f"{col}221"].value = f"Mua {ten_nhom(ys)}"
     for i, (tt, ds) in enumerate(list(nhom.items())[:7]):
         r = 222 + i
         hang(ws, r, [i + 1, f"Trạng thái {i + 1}", tt, len(ds)], dang={"A": "0", "D": "0"})
-        for col, y in zip("EF", d.ky):
-            put(ws, f"{col}{r}", round(sum(s["nam"].get(y, 0) for s in ds)))
+        for col, ys in zip("EF", nhom_y):
+            put(ws, f"{col}{r}", round(sum(s["nam"].get(y, 0) for s in ds for y in ys)))
         put(ws, f"G{r}", round(sum(sum(s["nam"].values()) for s in ds)))
         put(ws, f"H{r}", round(sum(s["thue"] for s in ds)))
     if not nhom:
@@ -252,11 +322,16 @@ def tncn(ws, d):
     ghi_chu(ws, "A93", "Không có tờ khai quý và chỉ tiêu chi phí lương riêng trên BCTC: cột B, C, J để trống.")
 
     r_tong, r_ct = 132, 138
+    if len(kq) > 2:
+        ghi_chu(ws, "H130", "Bảng tổng hợp theo năm chỉ ghi các dòng có người có dấu hiệu.")
     for y, v in kq.items():
         for dau, ds in (("05-1 không có bảo hiểm được trừ", [x for x in v["a"] if not x["bh"]]),
                         ("05-2 không khấu trừ thuế (TNCT từ 2 triệu)", [x for x in v["c"] if x["tnct"] >= 2_000_000 and not x["thue"]])):
             pl = v["a"] if dau.startswith("05-1") else v["c"]
-            if not pl:
+            if not pl or (len(kq) > 2 and not ds):
+                continue
+            if r_tong > 136:
+                d.ghi_chu.append("Phần VII: bảng tổng hợp không đủ dòng cho mọi năm")
                 continue
             hang(ws, r_tong, [y, dau, len(pl), len(ds), round(sum(x["tnct"] for x in ds))], dang={"A": "0", "C": "0", "D": "0"})
             r_tong += 1
@@ -272,6 +347,7 @@ def tncn(ws, d):
 
 def dung(d, dich, ver):
     wb = mo_mau("KQ2.1_Phan_tich_CQT")
+    noi_them_ky(wb, d)
     quy_so = gtgt(wb["KQ2_Doi_chieu_GTGT"], d)
     kn = ncc(wb, d)
     kt = tncn(wb["KQ2_TNCN_LD2"], d)
