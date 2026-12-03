@@ -6,3 +6,7 @@
 - Bản trả lời đã ký của CV nhiều DN có thể chỉ phủ phần DN thuộc Thuế cơ sở 3; đếm MST trong PDF và so với số dòng của folder trong sổ trước khi set-status.
 - Cột F trong `NHAP_HO_SO` có thể là số đến iOffice (vd "14555 (cần đối chiếu)"), không phải số trả lời. Đừng coi nó là số hiệu CV trả lời khi bản ký trống ô Số.
 - Bản ký ở dạng ảnh chụp bản giấy (JPG) không có chữ ký số để kiểm; phải kiểm ngày viết tay có hợp lý so với ngày CV gốc, và so số DN trả lời với số DN TCS3 trong sổ, trước khi đóng.
+- Sổ NHAP_HO_SO có sẵn cột W (số CV trả lời) và X (ngày ban hành); ghi bằng set-cells và set-dates, ô ngày dùng `--style-row` của một dòng đã có ngày dạng mm-dd-yy (vd 823), không lấy dòng có ô ngày để General.
+- File `NNNNNYC-CSHS.pdf` trong folder có thể là gói nhiều CV liên tiếp lấy số đầu làm tên; đối chiếu số CV từng trang với các dòng sổ liền kề trước khi kết luận tên file sai.
+- Hub không upload được file local lên Drive. Muốn ghi sổ từ VPS, tải sổ sống vào sandbox Composio, vá XML bằng cách sao ô W/X của một dòng mẫu, upload bằng s3key, rồi tải lại kiểm md5 và đếm chart. Đừng gõ tay base64 dài vào code, sẽ lỗi CRC.
+- Ảnh JPG bản trả lời bị cắt mất chữ ký người ký, hoặc không có chữ ký số, thì chỉ bóc tách .md và ghi "chưa xác minh ký số", giữ `Đang xử lý` và xin chủ bản đủ chữ ký.

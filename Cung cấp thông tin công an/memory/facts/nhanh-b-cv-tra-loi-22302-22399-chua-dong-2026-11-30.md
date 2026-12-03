@@ -1,4 +1,5 @@
 ---
+superseded_by: cv-22302-dong-so-truoc-khi-chot-mau-thuan-2026-12-02
 type: business
 provenance: assistant
 origin: javis-learned
@@ -14,3 +15,7 @@ Thực tế tính đến ~12:26 30/11/2026: quét `CV MOI` (Drive id `1CANEGTj5K
 File Excel `File theo doi hs CUNG CAP CA-01.04.2025......xls` (Drive id `1zQH-bOEqkiFtkqmP0B5DOgq36G9a9RJQ`) không phải nhánh A/B.
 
 **Áp dụng:** Lượt sau xử lý đúng 2 file này, không quét cả năm, không soạn thảo; bóc `.md`, MOVE vào 307/292, rồi mới ghi sổ.
+
+
+## Lịch sử
+- [2026-12-02] Bị thay thế bởi [[cv-22302-dong-so-truoc-khi-chot-mau-thuan-2026-12-02]] (user đổi thông tin).

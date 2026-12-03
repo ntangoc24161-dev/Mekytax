@@ -1148,7 +1148,95 @@
           "msg": "Worker tự báo chưa đóng: sổ dòng 833 CV 1155 vẫn Đang xử lý (chưa set-status/UPLOAD_UPDATE), chưa MOVE IMG_3321 vào folder 293 đã có, nhật ký 00-xu-ly chỉ còn phân loại 12h chứ chưa ghi kết quả nhánh B 22857"
         }
       ]
+    },
+    {
+      "id": "t_2331a520def9",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh B 02/12: CV trả lời đã ký 22827 (44326 Biên Hòa) và 22859 (2051 Thành Phát, Hà Anh Phát)",
+      "intent": "Nhánh B 02/12 (cron 12h): đóng sổ đúng 2 CV trả lời đã ký vừa thấy trong Drive CV MOI 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6 (account googledrive_ralph-urbane). (1) 22827/TCS3-KTr2 ngày 30/11/2026, ký Nguyễn Thị Lệ An, trả lời 44326/YC-CSHS Cty TNHH Xây Dựng TM DV Biên Hòa MST 3603528363, PDF id 1OHNP8nf45vCVqftXxcVeHRcXNjgjF9qu, vault pdf/ban-quet-2026-12-02-1.pdf, OCR md/TMP-OCR-082358.txt. (2) 22859/TCS3-KTr2 ngày 30/11/2026, ký Nguyễn Thị Lệ An, trả lời 2051/YC-ANĐT-Đ2 Thành Phát MST 3603446449 và Hà Anh Phát MST 3603776888, PDF id 1mwpxPW34o4xcyVuaAF8VHq5YI4InXb-_, vault pdf/ban-quet-2026-12-02-2.pdf, OCR md/TMP-OCR-082308.txt. Bóc .md nếu chưa đủ, khớp NHAP_HO_SO, MOVE 2 PDF khỏi CV MOI vào folder hồ sơ đã có, đổi Đang xử lý → Đã hoàn thành bằng scripts/ghi-so-bao-cao-an-toan.py, UPLOAD_UPDATE fileId sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph. Không soạn thảo, không quét cả năm, không đụng IMG_3321/22857, JPEG 22399, Excel theo dõi 23/11.",
+      "route": "wf:theo-doi-cv-tra-loi-da-ky",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "blocked",
+      "needs_approval": false,
+      "block_kind": "transient",
+      "block_reason": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Việc đóng dòng 877-882 chưa đạt. (1) Số CV 22302 chỉ lấy từ tên file, ô Số và ô ngày trong PDF để trống. Dấu đến 25/11 muộn hơn ngày ký 19/11. Đây là mâu thuẫn giữa các nguồn, theo quy tắc phải hỏi chủ trước, nhưng sổ đã chuyển 'Đã hoàn thành' và ghi W/X. (2) Không dùng `ghi-so-bao-cao-an-toan.py se. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_by": "chat",
+      "chat_id": "web:mwlp8ddhcfj9yn08",
+      "idempotency_key": "",
+      "attempts": 2,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1796189661.3645878,
+      "current_run_id": "",
+      "result": "\n[[NEEDS_INPUT]] Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Việc đóng dòng 877-882 chưa đạt. (1) Số CV 22302 chỉ lấy từ tên file, ô Số và ô ngày trong PDF để trống. Dấu đến 25/11 muộn hơn ngày ký 19/11. Đây là mâu thuẫn giữa các nguồn, theo quy tắc phải hỏi chủ trước, nhưng sổ đã chuyển 'Đã hoàn thành' và ghi W/X. (2) Không dùng `ghi-so-bao-cao-an-toan.py se. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_at": 1796188242.4904454,
+      "updated_at": 1796189661.3645878,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance": [
+          "Hai PDF 22827 (id 1OHNP8nf45vCVqftXxcVeHRcXNjgjF9qu) và 22859 (id 1mwpxPW34o4xcyVuaAF8VHq5YI4InXb-_) không còn trong CV MOI 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6 và đã MOVE vào folder hồ sơ tương ứng đã có trên Drive",
+          "Sheet NHAP_HO_SO: các dòng khớp 44326/Biên Hòa MST 3603528363 và 2051/Thành Phát MST 3603446449 + Hà Anh Phát MST 3603776888 đổi Đang xử lý → Đã hoàn thành qua scripts/ghi-so-bao-cao-an-toan.py; workbook sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph đã UPLOAD_UPDATE, không openpyxl.save cả workbook",
+          "File .md bóc tách đủ cho cả 2 bản (dùng/bổ sung md/TMP-OCR-082358.txt và md/TMP-OCR-082308.txt trong ho-so-cv-moi-2026-12) khớp số CV, ngày, người ký, MST",
+          "Không đụng IMG_3321 (22857 / t_5385a74202aa), JPEG 22399 (t_aff3a5bbbc0a), Excel theo dõi 23/11; không soạn thảo, không quét cả năm"
+        ],
+        "specifier": "ai",
+        "agent": {
+          "slug": "theo-doi-cv-tra-loi-da-ky",
+          "name": "Theo dõi CV trả lời đã ký",
+          "key": ""
+        }
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-02 05:10",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-02 05:10",
+          "msg": "claimed by worker:27:67249f7e"
+        },
+        {
+          "ts": "2026-12-02 05:11",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-02 05:11",
+          "msg": "claimed by worker:27:6752f89e"
+        },
+        {
+          "ts": "2026-12-02 05:24",
+          "msg": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Báo cáo tự nêu rằng sau lần UPLOAD_UPDATE cuối chưa chạy lại validate, nên chưa xác nhận validate/charts DASHBOARD còn nguyên, và đây là điều kiện bắt buộc của Cổng 1. Tôi không mở file thật nên các số liệu dòng 825, 826, 870 và md5 chỉ là lời tự báo cáo. Danh sách tổng hợp làm bằng openpyxl chứ khô. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-02 05:25",
+          "msg": "blocked -> ready: incident retry by Javis Core"
+        },
+        {
+          "ts": "2026-12-02 05:25",
+          "msg": "claimed by worker:27:9f47d3df"
+        },
+        {
+          "ts": "2026-12-02 05:34",
+          "msg": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Việc đóng dòng 877-882 chưa đạt. (1) Số CV 22302 chỉ lấy từ tên file, ô Số và ô ngày trong PDF để trống. Dấu đến 25/11 muộn hơn ngày ký 19/11. Đây là mâu thuẫn giữa các nguồn, theo quy tắc phải hỏi chủ trước, nhưng sổ đã chuyển 'Đã hoàn thành' và ghi W/X. (2) Không dùng `ghi-so-bao-cao-an-toan.py se. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        }
+      ]
     }
   ],
-  "updated": 1796103924.4932625
+  "updated": 1796189661.4206517
 }
