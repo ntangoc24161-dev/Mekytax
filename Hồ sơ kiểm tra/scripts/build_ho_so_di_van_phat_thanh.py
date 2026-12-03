@@ -459,7 +459,7 @@ def render_di07(doc, data=DATA):
     add_p(doc, "Thuế Cơ sở 3 Thành phố Đồng Nai đề nghị Người nộp thuế: Trong quá trình thực hiện các thủ tục hành chính thuế cũng như quá trình làm việc với Đoàn kiểm tra, nếu phát hiện công chức thuế có hành vi sách nhiễu, phiền hà, tiêu cực hoặc vi phạm Quy chế làm việc, đề nghị phản ánh ngay cho cơ quan thuế.", align=WD_ALIGN_PARAGRAPH.JUSTIFY, space_before=0, space_after=4, size_pt=13)
     add_p(doc, "Mọi thông tin phản ánh của Người nộp thuế xin gửi về hòm thư điện tử và số điện thoại của Lãnh đạo bộ phận thanh tra, kiểm tra thuế; Lãnh đạo bộ phận kiểm tra nội bộ và Tổ trưởng tổ giám sát hoặc người giám sát là người được người ra quyết định thanh tra, kiểm tra thuế giao thực hiện nhiệm vụ giám sát, Cụ thể:", align=WD_ALIGN_PARAGRAPH.JUSTIFY, space_before=0, space_after=4, size_pt=13)
     
-    add_p(doc, "- Phó Trưởng Thuế cơ sở: Ông Nguyễn Thị Lệ An. Số điện thoại: 0913.327.749. Email: pdxuanbho.don@gdt.gov.vn", align=WD_ALIGN_PARAGRAPH.JUSTIFY, space_before=2, space_after=2, size_pt=13)
+    add_p(doc, "- Phó Trưởng Thuế cơ sở: Bà Nguyễn Thị Lệ An. Số điện thoại: 0913.327.749. Email: ntlan@gdt.gov.vn", align=WD_ALIGN_PARAGRAPH.JUSTIFY, space_before=2, space_after=2, size_pt=13)
     add_p(doc, "- Tổ trưởng Tổ Kiểm tra thuế 1 (giám sát đoàn kiểm tra): Ông Nguyễn Trường Giang. Số điện thoại: 0918.423.955. Email: ntgiang.don@gdt.gov.vn", align=WD_ALIGN_PARAGRAPH.JUSTIFY, space_before=2, space_after=6, size_pt=13)
     
     add_p(doc, "Thuế Cơ sở 3 Thành phố Đồng Nai trân trọng cảm ơn sự hợp tác của Quý Doanh nghiệp, Người nộp thuế!", align=WD_ALIGN_PARAGRAPH.JUSTIFY, space_before=2, space_after=10, size_pt=13)

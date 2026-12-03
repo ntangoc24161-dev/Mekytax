@@ -4,7 +4,9 @@ Dùng cho hồ sơ không có sổ chi tiết mua hàng, doanh thu - giá vốn 
 Câu hỏi gửi công ty viết trung tính, không đưa danh sách cảnh báo, mức, mã quy tắc (N10).
 """
 import collections
+import re
 import sys
+import unicodedata
 from pathlib import Path
 
 SK = Path(__file__).resolve().parents[3]
@@ -48,26 +50,48 @@ def so_mua_tu_nkc(h, o):
     for (y, s, m, ngay), ds in bk.items():
         theo_so[(y, s)].append(dict(mst=m, ngay=ngay, gt=sum(v["gt"] for v in ds), ten=ds[0]["ten"]))
     but = collections.defaultdict(float)
-    ten_hang, tk_no = {}, {}
+    ten_hang, tk_no, dien_giai = {}, {}, {}
     for l in d.nkc:
         if l["no"] and l["du"].startswith(("331", "111", "112")) and l["tk"][:1] in "126" and not l["tk"].startswith(("111", "112", "133", "131")):
             k = (l["y"], l["ct"], l["gs"])
             but[k] += l["no"]
             tk_no.setdefault(k, l["tk"])
+            dien_giai.setdefault(k, l["dg"] or "")
             ten_hang.setdefault(k, (l["dg"] or "").split(" - ", 1)[-1].strip())
     ra, da = [], set()
     for (y, ct, gs), v in sorted(but.items(), key=lambda a: (a[0][0], a[0][2], str(a[0][1]))):
-        ung = [(i, c) for i, c in enumerate(theo_so.get((y, tv.so_hd(ct)), [])) if abs(c["gt"] - v) <= 1000 and (y, tv.so_hd(ct), i) not in da]
+        # số hóa đơn ghi trong diễn giải (phần mềm đánh số chứng từ riêng); không có thì dùng số chứng từ
+        m_ = re.search(r"h(?:óa|oá) đơn(?: số)? *0*(\d+)", unicodedata.normalize("NFC", dien_giai[(y, ct, gs)]), re.I)
+        so_hd = m_[1] if m_ else tv.so_hd(ct)
+        ung = [(i, c) for i, c in enumerate(theo_so.get((y, so_hd), [])) if abs(c["gt"] - v) <= 1000 and (y, so_hd, i) not in da]
         if not ung:
             continue
         i, c = ung[0]
-        da.add((y, tv.so_hd(ct), i))
-        ra.append(dict(y=y, so=ct, hd=tv.so_hd(ct), mst=c["mst"], thieu_mst=not c["mst"], ncc=c["ten"], ghi=gs, ngay=c["ngay"], ten=ten_hang[(y, ct, gs)], gt=v, tk=tk_no[(y, ct, gs)]))
+        da.add((y, so_hd, i))
+        ra.append(dict(y=y, so=ct, hd=so_hd, mst=c["mst"], thieu_mst=not c["mst"], ncc=c["ten"], ghi=gs, ngay=c["ngay"], ten=ten_hang[(y, ct, gs)], gt=v, tk=tk_no[(y, ct, gs)]))
     h.thieu.append(f"sổ chi tiết mua hàng: người bán suy từ nhật ký chung và bảng kê, ghép được {len(ra)}/{sum(len(v) for v in theo_so.values())} hóa đơn")
     return ra
 
 
 CUM = "Hóa đơn cùng ngày đạt ngưỡng, chưa có sao kê"
+
+
+def so_cai(h, o):
+    """Sổ kho theo từng năm. Hồ sơ sản xuất hoặc năm thiếu sổ: tỷ lệ vào giá vốn ước theo BCTC = giá vốn / (giá vốn + tồn kho cuối năm)."""
+    d = o["d"]
+    ra, uoc = {}, []
+    for y in h.ky:
+        s = dict(d.so_tk[y])
+        san_xuat = h.cfg.get("tk_kho") != "156"
+        if san_xuat or "156" not in s:
+            gv, htk = d.bc(y, "KQKD", "11") or 0, d.bc(y, "CDKT", "140") or 0
+            for tk in ("152", "154", "156"):
+                s[tk] = dict(dk=(0.0, 0.0), ck=(htk, 0.0), cs=(gv + htk, gv))
+            uoc.append(y)
+        ra[y] = s
+    if uoc:
+        h.thieu.append("tỷ lệ vào giá vốn ước theo BCTC (giá vốn / (giá vốn + tồn kho cuối)) cho năm " + ", ".join(map(str, uoc)) + "; thay bằng bảng tính giá thành khi có")
+    return ra
 
 
 def them_dong(h, o, ra, d):
@@ -152,7 +176,7 @@ def cau_hoi(h, o):
     them("C", "Giải trình các chứng từ bán có giá vốn không thấp hơn doanh thu; phương pháp tính giá xuất kho", sum(s["gv"] - s["dt"] for s in lo),
          "Giá vốn trừ doanh thu", "Phiếu xuất kho (số lượng, đơn giá), bảng tính giá xuất kho, hợp đồng bán",
          (("Chứng từ", "Ngày", "Mặt hàng", "Doanh thu", "Giá vốn"), [(s["ct"], s["ngay"], "; ".join(s["mh"])[:100], round(s["dt"]), round(s["gv"])) for s in lo], (3, 4), None))
-    ton = sorted((x for x in o["ton"]["ds"] if x["nhom"]), key=lambda x: -x["ckt"])
+    ton = sorted((x for x in o["ton"]["ds"] if x["nhom"]), key=lambda x: -x["ckt"]) if o["ton"] else []
     them("C", "Giải trình hàng tồn kho lâu không xuất bán: tình trạng, nơi để, kết quả kiểm kê", sum(x["ckt"] for x in ton), "Giá trị tồn cuối kỳ",
          "Biên bản kiểm kê, phiếu nhập, hóa đơn mua lô hàng",
          (("Mã hàng", "Tên hàng", "ĐVT", f"SL tồn cuối {ky[-1]}", "Giá trị tồn"), [(x["ma"], x["ten"], x["dvt"], round(x["ck"], 2), round(x["ckt"])) for x in ton], (4,), None))
@@ -166,6 +190,44 @@ def cau_hoi(h, o):
         them("D", "Giải trình số dư tiền mặt lớn trong khi công ty đang vay; cung cấp biên bản kiểm quỹ cuối năm", None, KHAC,
              "Biên bản kiểm quỹ, sổ quỹ, hợp đồng vay, chứng từ nhận và trả nợ",
              (("Năm", "Tiền trên báo cáo tài chính", "Vay trên báo cáo tài chính", "Chi phí tài chính", "Tiền mặt tăng giảm trong năm"), sc, (), None))
+    g = sorted(o["ghep_BAN"]["chi_hddt"], key=lambda x: (x["ngay"], x["so"]))
+    them("A", "Giải trình hóa đơn bán ra có trên hóa đơn điện tử nhưng chưa thấy trên bảng kê bán ra: đã kê khai, ghi doanh thu hay chưa", sum(x["gt"] for x in g), CHUA,
+         "Hóa đơn, biên bản hủy hoặc thay thế, chứng từ ghi doanh thu, tờ khai bổ sung nếu có",
+         (("Số hóa đơn", "Ngày", "MST người mua", "Tên người mua", "Giá trị"), [(x["so"], x["ngay"], x["mst_hien"], x["ten"], x["gt"]) for x in g], (4,), None))
+    if o["gop"]:
+        them("C", "Cung cấp bảng tính giá thành và chi tiết giá vốn theo từng hóa đơn bán đối với giá vốn kết chuyển một lần cuối năm", sum(o["gop"].values()), CHUA,
+             "Bảng tính giá thành, định mức, phiếu nhập kho thành phẩm, phiếu xuất kho",
+             (("Năm", "Giá vốn kết chuyển cuối năm"), sorted((y, round(v)) for y, v in o["gop"].items()), (1,), None))
+    gv = []
+    for y in ky:
+        so_ = round(sum(l["no"] for l in d.nkc if l["y"] == y and l["tk"].startswith("632") and not l["du"].startswith("911")))
+        bc = d.bc(y, "KQKD", "11")
+        if bc is not None and abs(so_ - bc) > 1_000_000:
+            gv.append((y, so_, bc, round(so_ - bc)))
+    them("C", "Giải trình chênh lệch giá vốn giữa sổ kế toán và báo cáo tài chính đã nộp", sum(abs(r[3]) for r in gv), "Chênh lệch tuyệt đối",
+         "Sổ cái TK 632, bút toán điều chỉnh, báo cáo tài chính", (("Năm", "Sổ kế toán", "Báo cáo tài chính", "Chênh lệch"), gv, (), None))
+    ton_bc = []
+    for y in ky:
+        s = d.so_tk[y]
+        if all(t in s for t in ("152", "154", "155")):
+            v = sum(s[t]["ck"][0] - s[t]["ck"][1] for t in ("152", "154", "155", "156") if t in s)
+            bc = d.bc(y, "CDKT", "140")
+            if bc is not None and abs(v - bc) > 1_000_000:
+                ton_bc.append((y, round(v), bc, round(v - bc)))
+    them("C", "Giải trình chênh lệch hàng tồn kho giữa sổ chi tiết và báo cáo tài chính", sum(abs(r[3]) for r in ton_bc), "Chênh lệch tuyệt đối",
+         "Biên bản kiểm kê, sổ chi tiết kho, báo cáo nhập xuất tồn", (("Năm", "Sổ chi tiết (152, 154, 155, 156)", "Báo cáo tài chính", "Chênh lệch"), ton_bc, (), None))
+    lg = []
+    for y in ky:
+        k = d.to_khai_nam.get(("953", y))
+        if not k:
+            continue
+        m = {e.tag.split("}")[-1]: e.text for e in next(e for e in k[1].iter() if e.tag.split("}")[-1] == "CTieuTKhaiChinh").iter()}
+        so_ = round(sum(l["co"] for l in d.nkc if l["y"] == y and l["tk"].startswith("334")))
+        if so_ and abs(so_ - so(m.get("ct23"))) > 50_000_000:
+            lg.append((y, so_, so(m.get("ct23")), round(so_ - so(m.get("ct23")))))
+    them("E", "Giải trình chênh lệch giữa tiền lương hạch toán và thu nhập chịu thuế trên quyết toán thuế TNCN", sum(abs(r[3]) for r in lg), "Chênh lệch tuyệt đối",
+         "Bảng lương, hợp đồng lao động, chứng từ chi, danh sách đóng bảo hiểm, bảng đối chiếu",
+         (("Năm", "Phát sinh Có TK 334", "Thu nhập chịu thuế trên quyết toán", "Chênh lệch"), lg, (), None))
     luong = {y: round(sum(l["co"] for l in d.nkc if l["y"] == y and l["tk"].startswith("334"))) for y in ky}
     if not any(luong.values()):
         them("E", "Trình bày bộ máy thực hiện mua bán, giao nhận, kế toán khi sổ sách không phát sinh tiền lương", None, KHAC,

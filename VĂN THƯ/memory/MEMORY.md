@@ -39,3 +39,8 @@
 - [Thu gọn trợ lý VĂN THƯ phương án A (23/11/2026)](facts/thu-gon-tro-ly-phuong-an-a-2026-11-23.md) - Archive phân tích/soạn HS; giữ lõi Văn thư-công văn; xóa conflict
 - [Tiến độ dự thảo thông báo mời lần 2 chuyên đề trường học 2026](facts/tien-do-thong-bao-lan-2-chuyen-de-truong-hoc-2026.md) - Dự thảo thông báo mời lần 2 đã tạo cho 2 trường học chuyên đề với lịch hẹn 02/12/2026
 - [Vướng mắc dự thảo thông báo mời lần 2 nhóm KHBS 2026](facts/vuong-mac-du-thao-thong-bao-lan-2-khbs-2026.md) - Chưa thể tạo thông báo mời lần 2 cho 4 DN KHBS do thiếu phôi và trạng thái sổ Master chưa khớp
+- [File theo dõi kiểm tra quyết toán pro.xlsm](facts/file-theo-doi-kiem-tra-quyet-toan-pro-xlsm.md) - Danh sach kiem tra quyet toan pro.xlsm ở 00. Theo doi chung: đối chiếu DN đã/chưa ban hành, thư mục DB NNT cạnh đó
+- [Cách rà soát danh sách giao kiểm tra 2026](facts/quy-tac-ra-soat-danh-sach-giao-kiem-tra-2026.md) - Rà toàn bộ 23 DN, DN chưa ban hành đưa vào sheet đang thực hiện, bổ sung thông tin từ DB NNT, chưa rõ thì hỏi lại
+- [Cây thư mục CONG TAC KIEM TRA và hộp thư VAN THU](facts/cay-thu-muc-cong-tac-kiem-tra-5-nhom.md) - Thư mục công tác kiểm tra chia 5 nhóm lớn; người dùng muốn Javis giúp chuyển file trong VAN THU về đúng chỗ
+- [Map loại việc công tác kiểm tra](facts/map-loai-viec-cong-tac-kiem-tra.md) - Map loại việc → thư mục đích; đã chốt CBRR=`HO SO MOI`, Công an=`0. CV MOI`, QĐ điện tử=`1. TD`
+- [Sắp xếp, di chuyển file: chưa chắc thì hỏi lại](facts/preference-sap-xep-file-chua-chac-thi-hoi.md) - Khi sắp xếp file, chuyển các file đã rõ đích, file chưa chắc thì giữ nguyên và hỏi người dùng

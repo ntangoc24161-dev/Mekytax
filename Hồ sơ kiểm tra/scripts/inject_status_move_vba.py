@@ -23,8 +23,6 @@ Option Explicit
 Private Const COL_STATUS As Long = 2
 Private Const COL_MST As Long = 4
 Private Const COL_TEN As Long = 5
-Private Const HEADER_ROW As Long = 4
-Private Const COL_LAST As Long = 50
 Private Const SHEET_BAN_HANH As String = "01_DA_BAN_HANH"
 Private Const SHEET_DANG_THUC_HIEN As String = "02_DANG_THUC_HIEN"
 
@@ -33,12 +31,13 @@ Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
     Dim statusCell As Range
     Dim newStatus As String
     Dim srcRow As Long
+    Dim headerLast As Long
 
     On Error GoTo CleanFail
 
     If Sh.Name <> SHEET_BAN_HANH And Sh.Name <> SHEET_DANG_THUC_HIEN Then Exit Sub
     If Target Is Nothing Then Exit Sub
-    If Target.Cells.CountLarge > 50 Then Exit Sub
+    If Target.Cells.CountLarge > 80 Then Exit Sub
 
     Set area = Intersect(Target, Sh.Columns(COL_STATUS))
     If area Is Nothing Then Exit Sub
@@ -46,9 +45,15 @@ Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
     Application.EnableEvents = False
     Application.ScreenUpdating = False
 
+    If Sh.Name = SHEET_BAN_HANH Then
+        headerLast = 5
+    Else
+        headerLast = 4
+    End If
+
     For Each statusCell In area.Cells
         srcRow = statusCell.Row
-        If srcRow <= HEADER_ROW Then GoTo NextCell
+        If srcRow <= headerLast Then GoTo NextCell
         If Trim$(CStr(Sh.Cells(srcRow, COL_MST).Value & "")) = "" And _
            Trim$(CStr(Sh.Cells(srcRow, COL_TEN).Value & "")) = "" Then GoTo NextCell
 
@@ -119,18 +124,28 @@ Public Sub MoveRowByStatus(ByVal sheetName As String, ByVal srcRow As Long, ByVa
     Set destWs = ThisWorkbook.Worksheets(destName)
     destRow = NextEmptyDataRow(destWs)
 
-    For c = 1 To 50
+    For c = 1 To 52
         destWs.Cells(destRow, c).Value = sh.Cells(srcRow, c).Value
         destWs.Cells(destRow, c).NumberFormat = sh.Cells(srcRow, c).NumberFormat
     Next c
 
     destWs.Cells(destRow, 2).Value = newStatus
-    destWs.Cells(destRow, 1).Formula = "=IF(D" & destRow & "<>"""",ROW()-4,"""")"
+    If destName = JAVIS_SHEET_BAN_HANH Then
+        destWs.Cells(destRow, 1).Formula = "=IF(D" & destRow & "<>"""",ROW()-5,"""")"
+        destWs.Cells(destRow, 53).Formula = "=DocSo(AP" & destRow & ")"
+        destWs.Cells(destRow, 54).Formula = "=DocSo(AS" & destRow & ")"
+        destWs.Cells(destRow, 55).Formula = "=DocSo(AV" & destRow & ")"
+        destWs.Cells(destRow, 56).Formula = "=DocSo(AW" & destRow & ")"
+        destWs.Cells(destRow, 57).Formula = "=DocSo(AX" & destRow & ")"
+        destWs.Cells(destRow, 58).Formula = "=DocSo(AY" & destRow & ")"
+    Else
+        destWs.Cells(destRow, 1).Formula = "=IF(D" & destRow & "<>"""",ROW()-4,"""")"
+    End If
     destWs.Cells(destRow, 8).Formula = "=IFERROR(VLOOKUP(G" & destRow & ",DANH_MUC!$A$3:$B$15,2,FALSE),"""")"
-    destWs.Cells(destRow, 40).Formula = "=IF(OR(AL" & destRow & "<>"""",AM" & destRow & "<>""""),AL" & destRow & "+AM" & destRow & ","""")"
-    destWs.Cells(destRow, 43).Formula = "=IF(OR(AO" & destRow & "<>"""",AP" & destRow & "<>""""),AO" & destRow & "+AP" & destRow & ","""")"
-    destWs.Cells(destRow, 46).Formula = "=IF(OR(AR" & destRow & "<>"""",AS" & destRow & "<>""""),AR" & destRow & "+AS" & destRow & ","""")"
-    destWs.Cells(destRow, 47).Formula = "=IF(OR(AN" & destRow & "<>"""",AQ" & destRow & "<>"""",AT" & destRow & "<>""""),IF(AN" & destRow & "="""",0,AN" & destRow & ")+IF(AQ" & destRow & "="""",0,AQ" & destRow & ")+IF(AT" & destRow & "="""",0,AT" & destRow & "),"""")"
+    destWs.Cells(destRow, 42).Formula = "=IF(OR(AN" & destRow & "<>"""",AO" & destRow & "<>""""),AN" & destRow & "+AO" & destRow & ","""")"
+    destWs.Cells(destRow, 45).Formula = "=IF(OR(AQ" & destRow & "<>"""",AR" & destRow & "<>""""),AQ" & destRow & "+AR" & destRow & ","""")"
+    destWs.Cells(destRow, 48).Formula = "=IF(OR(AT" & destRow & "<>"""",AU" & destRow & "<>""""),AT" & destRow & "+AU" & destRow & ","""")"
+    destWs.Cells(destRow, 49).Formula = "=IF(OR(AP" & destRow & "<>"""",AS" & destRow & "<>"""",AV" & destRow & "<>""""),IF(AP" & destRow & "="""",0,AP" & destRow & ")+IF(AS" & destRow & "="""",0,AS" & destRow & ")+IF(AV" & destRow & "="""",0,AV" & destRow & "),"""")"
 
     sh.Rows(srcRow).Delete
     Application.StatusBar = "Javis: moved to [" & destName & "] row " & destRow
@@ -224,18 +239,28 @@ Public Sub MoveRowByStatus(ByVal sheetName As String, ByVal srcRow As Long, ByVa
     Set destWs = ThisWorkbook.Worksheets(destName)
     destRow = NextEmptyDataRow(destWs)
 
-    For c = 1 To 50
+    For c = 1 To 52
         destWs.Cells(destRow, c).Value = sh.Cells(srcRow, c).Value
         destWs.Cells(destRow, c).NumberFormat = sh.Cells(srcRow, c).NumberFormat
     Next c
 
     destWs.Cells(destRow, 2).Value = newStatus
-    destWs.Cells(destRow, 1).Formula = "=IF(D" & destRow & "<>"""",ROW()-4,"""")"
+    If destName = JAVIS_SHEET_BAN_HANH Then
+        destWs.Cells(destRow, 1).Formula = "=IF(D" & destRow & "<>"""",ROW()-5,"""")"
+        destWs.Cells(destRow, 53).Formula = "=DocSo(AP" & destRow & ")"
+        destWs.Cells(destRow, 54).Formula = "=DocSo(AS" & destRow & ")"
+        destWs.Cells(destRow, 55).Formula = "=DocSo(AV" & destRow & ")"
+        destWs.Cells(destRow, 56).Formula = "=DocSo(AW" & destRow & ")"
+        destWs.Cells(destRow, 57).Formula = "=DocSo(AX" & destRow & ")"
+        destWs.Cells(destRow, 58).Formula = "=DocSo(AY" & destRow & ")"
+    Else
+        destWs.Cells(destRow, 1).Formula = "=IF(D" & destRow & "<>"""",ROW()-4,"""")"
+    End If
     destWs.Cells(destRow, 8).Formula = "=IFERROR(VLOOKUP(G" & destRow & ",DANH_MUC!$A$3:$B$15,2,FALSE),"""")"
-    destWs.Cells(destRow, 40).Formula = "=IF(OR(AL" & destRow & "<>"""",AM" & destRow & "<>""""),AL" & destRow & "+AM" & destRow & ","""")"
-    destWs.Cells(destRow, 43).Formula = "=IF(OR(AO" & destRow & "<>"""",AP" & destRow & "<>""""),AO" & destRow & "+AP" & destRow & ","""")"
-    destWs.Cells(destRow, 46).Formula = "=IF(OR(AR" & destRow & "<>"""",AS" & destRow & "<>""""),AR" & destRow & "+AS" & destRow & ","""")"
-    destWs.Cells(destRow, 47).Formula = "=IF(OR(AN" & destRow & "<>"""",AQ" & destRow & "<>"""",AT" & destRow & "<>""""),IF(AN" & destRow & "="""",0,AN" & destRow & ")+IF(AQ" & destRow & "="""",0,AQ" & destRow & ")+IF(AT" & destRow & "="""",0,AT" & destRow & "),"""")"
+    destWs.Cells(destRow, 42).Formula = "=IF(OR(AN" & destRow & "<>"""",AO" & destRow & "<>""""),AN" & destRow & "+AO" & destRow & ","""")"
+    destWs.Cells(destRow, 45).Formula = "=IF(OR(AQ" & destRow & "<>"""",AR" & destRow & "<>""""),AQ" & destRow & "+AR" & destRow & ","""")"
+    destWs.Cells(destRow, 48).Formula = "=IF(OR(AT" & destRow & "<>"""",AU" & destRow & "<>""""),AT" & destRow & "+AU" & destRow & ","""")"
+    destWs.Cells(destRow, 49).Formula = "=IF(OR(AP" & destRow & "<>"""",AS" & destRow & "<>"""",AV" & destRow & "<>""""),IF(AP" & destRow & "="""",0,AP" & destRow & ")+IF(AS" & destRow & "="""",0,AS" & destRow & ")+IF(AV" & destRow & "="""",0,AV" & destRow & "),"""")"
 
     sh.Rows(srcRow).Delete
     Application.StatusBar = "Javis: moved to [" & destName & "] row " & destRow
@@ -438,10 +463,79 @@ def run_roundtrip_test():
         excel.Quit()
 
 
+def patch_existing_xlsm(xlsm_path=None):
+    """Gan Workbook_SheetChange + JavisStatusMove vao file .xlsm hien tai.
+
+    Giu nguyen Module1 (DocSo). Khong mo file .xlsx, khong SaveAs de.
+    """
+    xlsm = Path(xlsm_path or XLSM_PATH)
+    if not xlsm.exists():
+        raise FileNotFoundError(str(xlsm))
+
+    excel = win32.Dispatch("Excel.Application")
+    excel.Visible = False
+    excel.DisplayAlerts = False
+    excel.EnableEvents = False
+    try:
+        excel.AutomationSecurity = 1
+    except Exception:
+        pass
+
+    try:
+        _ = excel.VBE
+    except Exception as exc:
+        try:
+            excel.Quit()
+        except Exception:
+            pass
+        raise RuntimeError(
+            "Excel chua cho phep truy cap VBA project. "
+            "File > Options > Trust Center > Macro Settings > "
+            "bat 'Trust access to the VBA project object model'."
+        ) from exc
+
+    wb = excel.Workbooks.Open(str(xlsm))
+    try:
+        names = []
+        for i in range(1, wb.VBProject.VBComponents.Count + 1):
+            names.append(wb.VBProject.VBComponents.Item(i).Name)
+        print("VBComponents before:", names)
+
+        this_wb = wb.VBProject.VBComponents("ThisWorkbook")
+        clear_component_code(this_wb)
+        this_wb.CodeModule.AddFromString(VBA_THISWORKBOOK)
+
+        for i in range(wb.VBProject.VBComponents.Count, 0, -1):
+            comp = wb.VBProject.VBComponents.Item(i)
+            if comp.Name == "JavisStatusMove":
+                wb.VBProject.VBComponents.Remove(comp)
+                break
+        mod = ensure_std_module(wb, "JavisStatusMove")
+        clear_component_code(mod)
+        mod.CodeModule.AddFromString(build_module_vba())
+
+        try:
+            update_dashboard_note(wb)
+        except Exception as exc:
+            print("dashboard note skip:", exc)
+
+        wb.Save()
+        names2 = []
+        for i in range(1, wb.VBProject.VBComponents.Count + 1):
+            names2.append(wb.VBProject.VBComponents.Item(i).Name)
+        print("VBComponents after:", names2)
+        print("Patched VBA on", xlsm)
+    finally:
+        wb.Close(SaveChanges=True)
+        excel.Quit()
+
+
 if __name__ == "__main__":
     import sys
     if len(sys.argv) > 1 and sys.argv[1] == "--test":
         run_roundtrip_test()
+    elif len(sys.argv) > 1 and sys.argv[1] == "--patch":
+        patch_existing_xlsm()
     else:
         inject()
         run_roundtrip_test()

@@ -1,0 +1,61 @@
+{
+ "KQ2.1": {
+  "KQ2_Tong_hop_co": [
+   "Điểm cần xác minh chính của KQ2.1: doanh thu tờ khai GTGT 2025 cao hơn BCTC 454.545.453; quý 4/2025 bảng kê bán ra cao hơn hóa đơn điện tử 142.389.293; thuế đầu vào quý 2, quý 3/2023 lệch giữa bảng kê và tờ khai; 4 lao động không có bảo hiểm được trừ.",
+   "Năm 2020 chỉ có tờ khai GTGT quý 4 và không có quyết toán TNCN; hóa đơn điện tử chưa phủ năm 2020-2022 đầy đủ nên các cờ lệch ở những năm này cần đọc thận trọng."
+  ],
+  "KQ2_Doi_chieu_GTGT": [
+   "Doanh thu tờ khai TNDN khớp BCTC các năm 2021-2025. Bảng kê bán ra khớp tờ khai [34] từ quý 2/2023 đến quý 4/2025.",
+   "Năm 2025 tờ khai GTGT [34] cộng 8.547.033.850, cao hơn doanh thu BCTC và TNDN 8.092.488.397 là 454.545.453. Quý 4/2025 bảng kê và tờ khai 2.438.439.356 cao hơn hóa đơn điện tử 2.296.050.063 là 142.389.293: cần danh sách hóa đơn quý 4/2025 và giải trình.",
+   "Quý 4/2023 hóa đơn điện tử bán ra 2.692.759.945 cao hơn bảng kê 2.657.061.889 là 35.698.056: cần xác định hóa đơn chưa kê khai.",
+   "Quý 2/2023 bảng kê thuế vào 170.618.773 cao hơn tờ khai 161.224.596; quý 3/2023 ngược lại, tờ khai [23] 1.889.225.957 và [24] 157.855.441 cao hơn bảng kê 1.448.301.894 và 121.297.779: kiểm tra kê khai lệch kỳ. Các quý từ 2024 thuế vào bảng kê, tờ khai và TK 133 khớp hoặc lệch nhỏ."
+  ],
+  "KQ2_NCC_mua_vao": [
+   "107 người bán, giá trị mua 34.711.225.450; 5 người bán lớn nhất chiếm 49,6%. Không có người bán trùng sheet F0.",
+   "6 người bán đổi trạng thái (tạm ngừng hoặc ngừng hoạt động) nhưng đều sau ngày hóa đơn cuối cùng, không có hóa đơn từ ngày đổi trạng thái; lớn nhất Công ty TNHH Thanh Long Đồng Nai 907.956.548 (tạm ngừng từ 05/05/2026)."
+  ],
+  "KQ2_NCC_chi_tiet_HD": [
+   "Chi tiết hóa đơn mua vào để tra cứu; 1.113 hóa đơn chỉ có ở một nguồn (bảng kê hoặc hóa đơn điện tử)."
+  ],
+  "IN07_NCC_CanhBao": [
+   "Người nộp thuế không có trong F0, F1, sổ Công an; không có người bán trùng sheet F0."
+  ],
+  "KQ2_TNCN_LD2": [
+   "Mỗi năm 2021-2025 quyết toán TNCN kê 4 lao động, thu nhập chịu thuế 222.320.000 (2021), 285.984.000 (2022), 309.984.000 (2023), 336.384.000 (2024), 350.784.000 (2025). Không có quyết toán 2020.",
+   "Cả 4 người trên phụ lục 05-1 không có bảo hiểm được trừ ở mọi năm: cần danh sách đóng BHXH và hợp đồng lao động.",
+   "Chưa có tệp tra cứu thu nhập nhiều nguồn và tờ khai TNCN quý."
+  ]
+ },
+ "KQ2.2": {
+  "KQ2_Tong_hop_co": [
+   "Sổ nhật ký chung chỉ dùng được 2023-2025 (sổ 2021, 2022 chỉ có tháng 12, mã VNI; không có sổ 2020): các ô năm 2020-2022 để trống, cần đề nghị bổ sung sổ đủ 12 tháng.",
+   "Điểm cần xác minh chính: chi tiền mặt đạt ngưỡng 140 phiếu 11.739.223.041; góp vốn 6 tỷ bằng tiền mặt ngày 01/04/2024; người bán trả lại tiền 17 lần 4.376.585.644."
+  ],
+  "KQ2_511_632": [
+   "Doanh thu và giá vốn trên sổ khớp BCTC 2023-2025 (doanh thu 7.046.479.163; 10.129.235.122; 8.092.488.397). Giá vốn 2024 khớp BCTC bản nộp lại 9.824.640.398 (bản đầu thấp hơn 158.687.984).",
+   "Không có hóa đơn bán dưới giá vốn. Giá vốn không ghi theo từng chứng từ bán (530, 420, 407 chứng từ doanh thu không kèm bút toán 632 các năm 2023-2025) nên chưa kiểm được lãi lỗ từng hóa đơn."
+  ],
+  "KQ2_511_632_MatHang": [
+   "Không tìm thấy mặt hàng bán lỗ trong các năm có sổ."
+  ],
+  "KQ2_Kho_Gia_thanh": [
+   "Tồn kho cuối năm theo báo cáo nhập xuất tồn TK 156 khớp BCTC 2021-2025 (lệch làm tròn 1 đến 2 đồng). Nhập kho theo báo cáo khớp phát sinh Nợ TK 156 năm 2023, 2024; năm 2025 sổ cao hơn báo cáo 8.966.484.",
+   "Năm 2020 không có báo cáo nhập xuất tồn; năm 2021-2022 không có sổ nên chưa đối chiếu được nhập kho và giá vốn."
+  ],
+  "KQ2_NhapKho_HoaDon": [
+   "Chỉ đối chiếu được 2023-2025. Năm không có sổ nhật ký chung để trống."
+  ],
+  "KQ2_Gia_thanh_va_Dinh_muc": [
+   "Doanh nghiệp thương mại (TK 156), không có giá thành sản xuất. Năm không có sổ nhật ký chung chưa tập hợp được chi phí."
+  ],
+  "KQ2_Cong_no_Tien_mat": [
+   "140 phiếu chi tiền mặt đạt ngưỡng, tổng 11.739.223.041; 41 cụm hóa đơn mua cùng ngày, cùng người bán đạt ngưỡng, tổng 2.607.806.697: cần chứng từ thanh toán qua ngân hàng, xét điều kiện khấu trừ thuế đầu vào.",
+   "Ngày 01/04/2024 ghi nhận góp vốn 6.000.000.000 bằng tiền mặt (chứng từ HT04.001): cần biên bản góp vốn, phiếu thu và nguồn tiền.",
+   "Chi trả lại khách hàng 5 lần 364.940.000; người bán trả lại tiền 17 lần 4.376.585.644: cần hồ sơ hàng trả lại hoặc hủy giao dịch."
+  ],
+  "KQ2_CongNo_DoiTuong": [
+   "Số dư công nợ 131, 331 theo sổ chi tiết khớp BCTC 2023-2025.",
+   "Đối chiếu công nợ với hóa đơn theo đối tượng có 97 trường hợp lệch ở TK 131 và 114 ở TK 331, phần lớn do sổ dùng mã nội bộ (NM, NB) chưa gắn mã số thuế; lớn nhất mã NB0009 năm 2024 lệch 3.709.410.000. Cần danh mục mã đối tượng kèm mã số thuế."
+  ]
+ }
+}

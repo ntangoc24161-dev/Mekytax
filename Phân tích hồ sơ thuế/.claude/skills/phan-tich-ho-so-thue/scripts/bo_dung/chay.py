@@ -27,7 +27,11 @@ def chi_bang_ke(bang_ke, hddt):
 
 def gom(h):
     h.kiem_dung_ho_so()
-    d = dict(nkc=h.nkc(), so_cai=h.so_cai())
+    if h.tc.get("mo_rong"):
+        import mo_rong
+        d = dict(nkc=h.nkc(), so_cai={y: {} for y in h.ky})  # điền sau khi đọc sổ theo từng năm, năm thiếu sổ không làm dừng
+    else:
+        d = dict(nkc=h.nkc(), so_cai=h.so_cai())
     d["hddt"], d["bang_ke"] = h.hoa_don_mua()
     ten = {}
     for x in d["hddt"]:
@@ -37,6 +41,7 @@ def gom(h):
     if h.tc.get("mo_rong"):
         import mo_rong
         d["mo_rong"] = mo_rong.thu_thap(h)
+        d["so_cai"] = mo_rong.so_cai(h, d["mo_rong"])
     if d["mo_rong"] and "so_mua" not in h.nguon:
         d["so_mua"] = mo_rong.so_mua_tu_nkc(h, d["mo_rong"])
     else:
@@ -51,10 +56,17 @@ def gom(h):
     d["kq2"] = h.tu_kq2()
     if d["mo_rong"]:  # người không có thu nhập thì không hỏi hồ sơ chi trả
         d["kq2"]["bao_hiem"] = [r for r in d["kq2"]["bao_hiem"] if N.loc_so(r.get("Thu nhập chịu thuế tại công ty"))]
+        if len(d["kq2"]["bao_hiem"]) >= 20:  # mẫu KQ2 chỉ có 20 dòng: danh sách bị cắt thì không dùng
+            d["kq2"]["bao_hiem"] = []
+            h.thieu.append("lao động không có bảo hiểm trên 05-1: bảng KQ2 chỉ chứa 20 dòng, không đưa vào bóc tách và bản gửi")
         d["kq2"]["dinh_danh"] = [r for r in d["kq2"]["dinh_danh"] if r.get("Năm") in h.ky]  # bảng trống thì bộ đọc lấn sang bảng sau
     d["do_dang"] = h.chi_phi_do_dang()
     ps = h.tep("to_khai_xml", nhieu=True)
     d["to_khai"] = N.tv.doc_to_khai_gtgt(ps) if ps else {}
+    if d["mo_rong"]:  # chỉ so hóa đơn điện tử với tờ khai, bảng kê ở quý đã dùng đủ hóa đơn điện tử
+        phu = d["mo_rong"]["phu"]["MUA"]
+        d["to_khai"] = {k: v for k, v in d["to_khai"].items() if k in phu}
+        d["chi_bang_ke"] = d["mo_rong"]["ghep_MUA"]["chi_bang_ke"]
     return d
 
 

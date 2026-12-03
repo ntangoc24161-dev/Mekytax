@@ -76,7 +76,8 @@ class Kiem:
             inv, loai = data
             khoa = defaultdict(int)
             for x in inv:
-                khoa[(x["kh"], x["so"], x["mst"] if not ban else "")] += 1
+                # tệp không có cột ký hiệu: số hóa đơn đánh lại mỗi năm, nên lấy năm thay ký hiệu
+                khoa[(x["kh"] or x["ngay"].year, x["so"], x["mst"] if not ban else "")] += 1
             trung = [k for k, n in khoa.items() if n > 1]
             self.ghi("C01", LOI if trung else DAT, f"HĐĐT {ten}: {len(inv)} hóa đơn tính vào tổng, loại {loai} (thay thế, hủy)",
                      f"Trùng ký hiệu + số: {trung[:5]}" if trung else "")
@@ -261,8 +262,12 @@ class Kiem:
         if kq3 is None:
             self.ghi("C10", BO, "Không khai tệp KQ3")
             return
+        bs = [m for m in kq3 if str(m).startswith("BS")]  # phát hiện bổ sung tô đỏ, ngoài bộ quy tắc
+        kq3 = {m: v for m, v in kq3.items() if m not in bs}
         thieu = [m for m, v in kq3.items() if not v["trang_thai"]]
         n = int(self.cfg.get("so_quy_tac", 80))
+        if bs:
+            self.ghi("C10", DAT, f"KQ3: {len(bs)} dòng bổ sung ngoài bộ quy tắc", ", ".join(bs))
         self.ghi("C10", DAT if len(kq3) == n and not thieu else LOI, f"KQ3: {len(kq3)}/{n} quy tắc, {len(thieu)} chưa có trạng thái", ", ".join(thieu[:8]))
 
     def chuan_vang_path(self):

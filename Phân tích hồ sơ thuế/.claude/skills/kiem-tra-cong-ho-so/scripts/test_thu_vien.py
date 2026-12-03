@@ -1,6 +1,7 @@
 """Chạy: python -m unittest test_thu_vien -v   (trong thư mục scripts). Dữ liệu giả, không dùng hồ sơ thật."""
 import datetime as dt
 import unittest
+from pathlib import Path
 
 import thu_vien as tv
 
@@ -28,6 +29,22 @@ class HoaDon(unittest.TestCase):
         self.assertEqual(tv.gia_tri_hoa_don("", 500000), (500000.0, "lấy tổng thanh toán"))
         self.assertEqual(tv.gia_tri_hoa_don(0, 500000), (0.0, None))  # số 0 ghi rõ thì giữ 0
         self.assertEqual(tv.gia_tri_hoa_don(None, None), (0.0, "không có giá trị"))
+
+    def test_doc_ky_hieu_hai_cach_ghi(self):
+        """Tệp ghi 'Ký hiệu hóa đơn' (không phải 'Ký hiệu HĐ') vẫn đọc được ký hiệu; cột 'Ký hiệu mẫu số' không bị nhận nhầm."""
+        import tempfile
+        import openpyxl
+        wb = openpyxl.Workbook()
+        ws = wb.active
+        ws.append(["STT", "Ký hiệu mẫu số", "Ký hiệu hóa đơn", "Số hóa đơn", "Ngày lập", "MST người bán", "Tên người bán",
+                   "Tổng tiền chưa thuế", "Tổng tiền thuế", "Tổng tiền thanh toán", "Trạng thái hóa đơn"])
+        ws.append([1, "1", "C25TAA", "7", "02/01/2025", "0100000001", "Người bán A", 1000, 100, 1100, "Hóa đơn mới"])
+        ws.append([2, "1", "C25TBB", "7", "03/01/2025", "0100000001", "Người bán A", 2000, 200, 2200, "Hóa đơn mới"])
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "hddt.xlsx"
+            wb.save(p)
+            inv, _ = tv.doc_hddt(p, {2025})
+        self.assertEqual(sorted(x["kh"] for x in inv), ["C25TAA", "C25TBB"])
 
 
 class GhepHoaDon(unittest.TestCase):
@@ -69,6 +86,50 @@ class GhepDoiTuong(unittest.TestCase):
     def test_ten_viet_tat(self):
         self.assertEqual(len(tv.ghep_doi_tuong("X", "CÔNG TY TRÁCH NHIỆM HỮU HẠN THƯƠNG MẠI DỊCH VỤ KỸ THUẬT MẪU MỘT", self.inv)), 1)
 
+
+
+class NxtThangVaCongNo(unittest.TestCase):
+    def _nxt(self, ws, thang, dk, nhap, xuat):
+        ws.append(["BẢNG NHẬP XUẤT TỒN KHO HÀNG HÓA 156"])
+        ws.append([f"THÁNG {thang}"])
+        ws.append(["STT", "Mã hàng", "TÊN SẢN PHẨM", "Đơn vt", "TỒN ĐẦU KỲ", "", "NHẬP TRONG KỲ", "", "XUẤT TRONG KỲ", "", "TỒN CUỐI KỲ", ""])
+        ws.append(["", "", "", "", "SL", "TT", "SL", "TT", "SL", "TT", "SL", "TT"])
+        ws.append([1, "156.A", "Hàng A", "Cái", 1, dk, 1, nhap, 1, xuat, 1, dk + nhap - xuat])
+
+    def test_nxt_moi_thang_mot_sheet_loc_dung_nam(self):
+        import tempfile
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "NXT 156 2023.xlsx"
+            wb = openpyxl.Workbook()
+            self._nxt(wb.active, "12/2022", 0, 999, 0)
+            wb.active.title = "12-22"  # sheet năm trước nằm lẫn trong tệp: phải bỏ
+            for m, (dk, n, x) in ((1, (100, 50, 30)), (2, (120, 10, 20))):
+                self._nxt(wb.create_sheet(f"{m:02d}-23"), f"{m:02d}/2023", dk, n, x)
+            wb.save(p)
+            items, tong = tv.doc_ton_kho(p)
+        self.assertEqual(tong[1::2], [100, 60, 50, 110])
+        self.assertEqual(tv.NXT_THANG_THIEU[p.name], list(range(3, 13)))
+
+    def test_bang_tong_hop_cong_no(self):
+        import tempfile
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "cn.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.append(["BẢNG TỔNG HỢP CÔNG NỢ"])
+            ws.append(["Tài Khoản : [1311 - Phải thu của khách hàng VND] "])
+            ws.append(["Mã Khách hàng", "Tên Khách hàng", "Dư đầu", "", "Phát sinh", "", "Dư cuối", "", "Tài khoản"])
+            ws.append(["", "", "Nợ", "Có", "Nợ", "Có", "Nợ", "Có"])
+            ws.append(["K1", "Công ty A", 10, 0, 100, 90, 20, 0])
+            ws.append(["K2", "Công ty B", 0, 5, 0, 0, 0, 5])
+            wb.save(p)
+            out, tong = tv.doc_cong_no(p, "131")
+            self.assertEqual([x["so"] for x in out], [[10, 0, 100, 90, 20, 0], [0, 5, 0, 0, 0, 5]])
+            self.assertEqual(tong, [10, 5, 100, 90, 20, 5])
+            with self.assertRaises(ValueError):
+                tv.doc_cong_no(p, "331")
 
 if __name__ == "__main__":
     unittest.main()

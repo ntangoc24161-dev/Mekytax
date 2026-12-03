@@ -24,7 +24,7 @@ P7 thay thế P0-P6, khối Q cũ, hợp đồng KQ1/KQ2/KQ3 một-hai file, và
 - GĐ1: `giai-doan-1-kiem-ke-danh-gia` (Lệnh 1: KQ1.1, KQ1.2, KQ1.3).
 - GĐ2: `giai-doan-2-phan-tich-du-lieu-co-quan-thue` (Lệnh 2: KQ2.1, KQ2.2).
 - GĐ3: `giai-doan-3-hoan-chinh-ho-so` (Lệnh 3: KQ3 2 sheet + dấu hiệu + giải trình NNT 10 sheet). Công ty gửi thêm: Lệnh 4.
-- Phòng điều phối: 6 thư ký (`thu-ho-so-kiem-ke`, `chuyen-vien-du-lieu-dau-vao`, `phan-tich-vien-cqt`, `phan-tich-vien-so-cty`, `phan-tich-vien-so-sach-dn`, `truong-phong-phan-tich-ho-so`); workflow 7 bước.
+- Phòng điều phối: 6 thư ký (`thu-ho-so-kiem-ke`, `chuyen-vien-du-lieu-dau-vao`, `phan-tich-vien-cqt`, `phan-tich-vien-so-cty`, `phan-tich-vien-so-sach-dn`, `truong-phong-phan-tich-ho-so`), thêm `kiem-tra-doc-lap`; workflow `phan-tich-ho-so-thue-3-giai-doan` 10 bước, mỗi bước gọi script có sẵn.
 
 Skill A0-B3 là module nội bộ: một lệnh tạo đúng một phiên bản mới của tệp đích, ghi đúng sheet mục 4.6 quy trình, không xuất tệp chuyên đề.
 
@@ -251,6 +251,10 @@ Trước mọi hồ sơ: đọc `so-nguyen-tac.md` (cùng thư mục). Ngoại l
 
 ## Sau KQ3: bóc tách chi phí và bản gửi công ty
 Theo N09, N10: đọc `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Thứ tự: KQ3 chốt, bóc tách TNDN và cấu thành, bản gửi công ty, kiểm bằng `scripts/kiem_ban_gui.py`. Tệp giải trình 10 sheet chỉ dùng nội bộ.
+
+## Kiểm tra độc lập và giao kết quả
+1. `python skills/kiem-tra-cong-ho-so/scripts/kiem_doc_lap.py <cau_hinh_ho_so.json>`: cổng kiểm, tính lại từ tệp gốc, dò 10 phát hiện điểm cao, đối tổng bóc tách, rà bản gửi. KHÔNG GIAO thì sửa rồi chạy lại.
+2. `python skills/phan-tich-ho-so-thue/scripts/chep_ket_qua.py <cau_hinh_ho_so.json>` xem trước, rồi thêm `--ghi`: chép bản hiện hành sang `4. KET QUA PHAN TICH` của hồ sơ, bản cũ ở đó vào `sao-luu/ket-qua-cu_<ngày>` kèm nhật ký mã băm; `--don-brain` dọn bản cũ trong thư mục kết quả. Tệp đang mở hoặc ở hồ sơ mới hơn trong brain (cán bộ có thể đã sửa) thì bỏ qua và báo. Không xóa, không ghi đè.
 
 ## Trước Lệnh 1, 2: kiểm đọc nguồn
 Skill `chuan-hoa-so-dau-vao`: sắp xếp, lập tệp cấu hình, `python skills/chuan-hoa-so-dau-vao/scripts/kiem_doc.py <cau_hinh_ho_so.json>`, đối khớp. Không phân tích khi còn LỖI.

@@ -45,3 +45,4 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Quy chuẩn ngày tháng các văn bản trong bộ hồ sơ kiểm tra thuế]] - Trong bộ hồ sơ kiểm tra thuế, các mốc thời gian giữa các văn bản phải tuân thủ l
 - [[Quy cách trình bày số liệu Nghĩa vụ với Ngân sách nhà nước trong biên bản kiểm tra thuế]] - 1. **Nguồn số liệu**: Số liệu Mục III Nghĩa vụ với Ngân sách nhà nước (thuế TNDN
 - [[Hạn chế kỹ thuật và giải pháp tối ưu quy trình Mail Merge hồ sơ kiểm tra thuế]] - Quy trình lập hồ sơ kiểm tra thuế bằng mô hình Hybrid Mail Merge qua thực tế tri
+- [[Nguồn bóc tách số liệu CDKT và KQKDSXKD trên Bảng tính kiểm tra thuế]] - Sheet `CDKT` của [[Quy trình khởi tạo Bảng tính và thư mục Biên bản vụ kiểm tra

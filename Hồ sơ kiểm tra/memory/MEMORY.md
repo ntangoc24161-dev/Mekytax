@@ -93,7 +93,7 @@
 - [Hùng Anh Phát đã đổ CDKT 2021-2025 và tô đỏ mã 70-71](facts/ho-so-kiem-tra-mst-3602451559-cdkt-to-do-2021-2025.md) - MST 3602451559: CDKT 2021-2025 đã cân, KQKDSXKD mã 70 và 71 tô đỏ vì không có nguồn.
 - [Cột 2025 Thanh Thanh Phương ghi từ BCTC và khớp PTDN](facts/ho-so-kiem-tra-mst-3600840461-cot-2025-khop-bctc.md) - MST 3600840461: cột 2025 đã ghi đè từ BCTC XML, số khớp PTDN, không lệch.
 - [Ô Bảng tính chưa có nguồn thì tô đỏ](facts/preference-to-do-o-chua-co-nguon-bang-tinh.md) - Ô Bang tinh không có nguồn để trống và tô đỏ; số 0 có trên nguồn giữ chữ đen.
-- [Hồ sơ kiểm tra MST 3603403068 - Thành Sen](facts/ho-so-kiem-tra-mst-3603403068-thanh-sen.md) - Bang tinh kỳ 2024-2025 đã đổ; NNT bổ sung sổ 2024-2025 đã xếp vào 2.1/2.2/2.4.
+- [Hồ sơ kiểm tra MST 3603403068 - Thành Sen](facts/ho-so-kiem-tra-mst-3603403068-thanh-sen.md) - Sổ dòng 21 `01_DA_BAN_HANH`, thư mục `1. TD\15. THANH SEN_3603403068`, TONG HOP Mail Merge bản ghi 20; Tầng 2 chưa đổ.
 - [Hồ sơ kiểm tra MST 3603057410 - Nông sản Lưu Hoài Anh](facts/ho-so-kiem-tra-mst-3603057410-nong-san-luu-hoai-anh.md) - Bang tinh kỳ 2022-2025 đã đổ KQKDSXKD và CDKT; sổ chưa có MST; chưa có KQ2.1.
 - [Tiến độ hồ sơ kiểm tra Phát Hoàng Long (MST 3600974507) và điều kiện chuyển bước](facts/ho-so-kiem-tra-mst-3600974507-phat-hoang-long-tien-do-bang-t.md) - Phát Hoàng Long đã nhập xong KQKDSXKD 2022-2025, đủ điều kiện bóc tách Bảng tính Mục III DI-01
 - [Chi tiết loại lương Nguyễn Văn Kiên vụ Tâm Hoàng Phát (MST 3603721832)](facts/ho-so-kiem-tra-mst-3603721832-chi-tiet-loai-luong-nguyen-van.md) - Loại lương 3 năm 2023-2025 tổng 100.041.923 đ, CCCD 044090000152; sheet nội bộ và tờ khai lệch MST năm 2024-2025.
@@ -137,3 +137,8 @@
 - [Định dạng cột ngày và số tiền trên sổ JAVIS PRO phục vụ Mail Merge](facts/dinh-dang-cot-ngay-va-tien-tren-so-pro-phuc-vu-mail-merge.md) - Sổ pro.xlsm định dạng dd/mm/yyyy và tiền #.##0 để Word Mail Merge đọc đúng chuỗi
 - [Xử lý trường Mail Merge ngày và số tiền trên phôi TONG HOP khi nguồn đã format](facts/xu-ly-truong-merge-ngay-va-tien-tren-tong-hop-khi-so-da-dinh.md) - Bỏ switch format \@ và \# trên Word khi nguồn Excel đã trả về chuỗi ngày và tiền chuẩn
 - [Hạn chế và đề xuất cải tiến Mail Merge và phôi hồ sơ kiểm tra](facts/han-che-va-de-xuat-cai-tien-mail-merge-va-phoi-ho-so-kiem-tr.md) - 8 hạn chế về Mail Merge (Word treo, ngày tách tĩnh, khóa Excel, lệch index cột) và quy trình phôi hồ sơ
+- [Nguồn số liệu sheet CDKT và KQKDSXKD trên Bảng tính](facts/preference-nguon-so-lieu-cdkt-va-kqkdsxkd-bang-tinh.md) - CDKT lấy BCTC của năm đó nộp sau cùng; KQKDSXKD lấy tờ khai TNDN của năm đó, tờ kỳ cuối cùng.
+- [Phôi mẫu thống nhất hồ sơ kiểm tra](facts/phoi-mau-thong-nhat-ho-so-kiem-tra.md) - chỉ dùng bản trong templates/ Hồ sơ kiểm tra; các bản copy là trùng cần dọn
+- [Sổ pro.xlsm bị ghi đè mất macro, không mở được ngày 02/12/2026](facts/so-pro-xlsm-hong-mat-vba-2026-12-02.md) - 16:10 ngày 02/12/2026 file bị openpyxl ghi đè, mất vbaProject.bin; chờ người dùng chọn cách khôi phục
+- [Chuyển dòng sang đã ban hành bằng trạng thái cột B, không copy-paste](facts/chuyen-dong-sang-da-ban-hanh-bang-trang-thai-cot-b.md) - Người dùng muốn chuyển nhanh dòng công ty đã phân tích xong sang sheet đã ban hành; macro JavisStatusMove chạy khi chọn 1. Đã ban hành
+- [Lưu ý khi nạp ngày cấp ĐKKD và CCCD vào sổ qua Excel COM](facts/luu-y-nap-ngay-cap-va-cccd-vao-so-qua-excel-com.md) - Ghi qua COM từng làm ngày cấp lệch một ngày và CCCD mất số 0 đầu

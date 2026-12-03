@@ -128,13 +128,17 @@ class Kiem:
                 if not tv.tim(h.goc, m.replace("{nam}", str(y)), True):
                     continue
                 so.update(self.thu(f"Sổ chi tiết TK {tk}", "so_chi_tiet", y, lambda p, tk=tk: (tv.doc_so_chi_tiet(p, tk), "đọc được"), mau=m) or {})
+                thieu = (so.get(tk) or {}).get("thieu_dong")
+                if thieu:
+                    self.ghi(f"Sổ chi tiết TK {tk}: dòng chi tiết", y, LECH,
+                             f"Tệp thiếu dòng so với dòng Cộng của chính nó (Nợ {vn(thieu[0])}, Có {vn(thieu[1])}); dùng dòng Cộng. Đề nghị kết xuất lại sổ")
             if not so:
                 self.ghi("Sổ chi tiết tài khoản", y, THIEU, "Không thấy sổ chi tiết tài khoản nào")
         else:
             self.ghi("Sổ cái", y, THIEU, "Chưa khai 'so_cai' hoặc 'so_chi_tiet'")
         if k:
             lech, dem = [], 0
-            for tk in TK_SO:
+            for tk in h.cfg.get("tk_so_chi_tiet", TK_SO):
                 cs = (so.get(tk) or {}).get("cs")
                 if not cs:
                     continue

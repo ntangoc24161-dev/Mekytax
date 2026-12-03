@@ -136,7 +136,8 @@ def chi_tiet(h, d):
     for k, gia in sorted(kho.items()):
         chung_tu(GT, "Mua vật tư không qua kho", k, "Chỉ lấy phần mã vật tư. Cần: giao nhận, nơi sử dụng, hợp đồng nhận vật tư", gia, ten_vt[k])
     for l in nkc:
-        if l["no"] and l["tk"].startswith("154") and l["du"][:3] not in ("621", "622", "627"):
+        # Thông tư 133 tập hợp thẳng TK 154 từ 152, 334, 214 là bình thường: chỉ xét khoản từ mua ngoài, không qua kho
+        if l["no"] and l["tk"].startswith("154") and (l["du"][:3] in ("331", "111", "112") if h.cfg.get("che_do") == "TT133" else l["du"][:3] not in ("621", "622", "627")):
             chung_tu(GT, "Ghi thẳng chi phí dở dang TK 154", (l["y"], l["ct"]), "Cần: hợp đồng, nghiệm thu, hợp đồng được phục vụ")
     thang = collections.defaultdict(float)
     for l in nkc:

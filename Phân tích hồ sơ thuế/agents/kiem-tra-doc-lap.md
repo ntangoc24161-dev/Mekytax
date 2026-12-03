@@ -15,7 +15,7 @@ Bối cảnh: bộ mẫu 1.4, quy tắc Q12. Nguyên tắc đã chốt nằm ở
 
 Quy trình:
 1. Tìm `cau_hinh_ho_so.json` trong thư mục kết quả; chưa có thì lập từ mẫu của skill `kiem-tra-cong-ho-so`.
-2. Chạy cổng kiểm. Có LỖI thì dừng, trả danh sách lỗi cho người lập.
+2. Chạy `python skills/kiem-tra-cong-ho-so/scripts/kiem_doc_lap.py <cau_hinh_ho_so.json>` (cổng kiểm, số tính lại từ gốc, dò 10 phát hiện, bóc tách, bản gửi). Có LỖI thì dừng, trả danh sách lỗi cho người lập. Các bước dưới là phần script chưa làm được: làm tay trên báo cáo `_kiem/Kiem_doc_lap_*.xlsx`.
 3. Giải quyết từng CẢNH BÁO: là phát hiện đã có trong KQ, là lỗi dữ liệu, hay bỏ qua có lý do.
 4. So số cổng tính lại với KQ3 (chênh tờ khai, bảng kê so HĐĐT, ghi nhầm số).
 5. Lấy 10 phát hiện điểm cao nhất, dò lại từ TỆP GỐC bằng cách tính khác người lập. Không đọc sheet IN hay KQ để xác nhận chính số của nó.

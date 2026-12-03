@@ -83,9 +83,15 @@ class HoSo:
 
     # ------------------------------------------------------------ sổ sách
     def nkc(self):
-        ra = []
+        """Sổ nhật ký chung các năm. Khai {năm: mẫu} mà bỏ năm nào thì năm đó ghi thiếu sổ, không dừng (công ty chưa nộp sổ năm đó)."""
+        ra, mau = [], self.nguon.get("nkc")
+        self.nam_nkc = set()
         for y in self.ky:
+            if not mau or (isinstance(mau, dict) and str(y) not in mau):  # không khai: công ty chưa nộp sổ năm đó
+                self.thieu.append(f"nkc {y}")
+                continue
             ra += [dict(l, y=y) for l in doc_nkc(self.tep("nkc", y, bat_buoc=True)) if l["gs"].year == y]
+            self.nam_nkc.add(y)
         return ra
 
     def so_cai(self):

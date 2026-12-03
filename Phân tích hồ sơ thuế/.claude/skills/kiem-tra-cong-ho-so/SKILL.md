@@ -11,6 +11,16 @@ updated: '2026-11-30'
 - "kiểm hồ sơ", "chạy cổng kiểm", "số có khớp nguồn không", "sửa script xong thử lại".
 - Khi nhận dữ liệu mới của doanh nghiệp: chạy trước khi phân tích để biết nguồn có đọc đúng không.
 
+## Kiểm tra độc lập trước khi giao (bước 7 workflow)
+`python scripts/kiem_doc_lap.py "<đường dẫn>/cau_hinh_ho_so.json"`
+- Tự lấy bản KQ hiện hành (`_vN` lớn nhất), chạy các cổng dưới đây.
+- Tính lại từ tệp gốc: chỉ tiêu tờ khai bản nộp cuối (bộ đọc XML riêng của `so_lan_nop.py`), HĐĐT theo quý và năm, chênh lệch giữa các cặp cùng bản chất (HĐĐT so [34], BCTC so tờ khai...).
+- Dò 10 phát hiện điểm cao của KQ3 với số tính lại: Khớp nguồn hoặc CHƯA KIỂM ĐƯỢC (kèm chứng cứ để dò tay). Không ghi Khớp khi chưa dò được.
+- Đối tổng sheet cấu thành với bảng B, C của sheet bóc tách; chứng từ nằm ở hai mức là LỖI. Rà bản gửi bằng `kiem_ban_gui.py`.
+- C05, C07 lệch giữa các nguồn được hạ thành CẢNH BÁO: là phát hiện về dữ liệu, KQ phải nêu.
+- Kết luận KHÔNG GIAO, GIAO KÈM LƯU Ý, ĐƯỢC GIAO; báo cáo `_kiem/Kiem_doc_lap_*.xlsx`; mã thoát 1 khi KHÔNG GIAO.
+- Giới hạn: phát hiện từ sổ sách (tiền mặt, 511-632, kho, lương) chưa có cách tính lại, sẽ ra CHƯA KIỂM ĐƯỢC; HĐĐT dùng chung bộ đọc với người lập.
+
 ## Chuẩn bị
 1. Một tệp `cau_hinh_ho_so.json` đặt trong thư mục kết quả của hồ sơ. Chép từ `references/cau_hinh_mau.json` rồi sửa MST, kỳ, đường dẫn, mẫu tên tệp, bí danh, tên tệp KQ.
 2. Python có `openpyxl`, `xlrd`.
