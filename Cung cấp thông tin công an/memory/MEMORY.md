@@ -129,3 +129,5 @@
 - [Quét CV MOI 12h 02/12: 2 bản ký 22827 và 22859](facts/quet-cv-moi-12h-2026-12-02.md) - Không có nhánh A; nhánh B 22827 (44326 Biên Hòa) và 22859 (2051 Thành Phát, Hà Anh Phát).
 - [Nhánh B 02/12 bản ký 22827 và 22859 chưa qua kiểm chứng](facts/nhanh-b-22827-22859-chua-kiem-chung-2026-12-02.md) - Việc t_2331a520def9 đóng sổ 22827 (44326) và 22859 (2051) bị chặn sau 3 lượt kiểm chứng.
 - [CV 22302 (44898 Hưng Thịnh) bị đóng sổ trước khi chủ chốt mâu thuẫn](facts/cv-22302-dong-so-truoc-khi-chot-mau-thuan-2026-12-02.md) - Dòng 877-882 đã Đã hoàn thành và ghi W/X 22302 dù ô Số/ngày PDF trống và dấu đến 25/11 sau ngày ký 19/11.
+- [Dự thảo trả lời CV 38393/YC-CSKT (folder 256) còn 3 mục chưa xác định](facts/du-thao-cv-38393-cho-bo-sung-2026-12-03.md) - CV 38393 đã có dự thảo công văn và tờ trình ngày 03/12/2026; còn chờ tờ khai TMS, bảng kê HĐĐT và hồ sơ thanh tra, kiểm tra
+- [Dự thảo trả lời CV 14291/PC03 (folder 258) còn mục chưa xác định](facts/du-thao-cv-14291-cho-bo-sung-2026-12-03.md) - Đã tạo dự thảo CV + tờ trình 14291 ngày 03/12/2026; 2/11 DN thuộc TCS3; còn mục tô đỏ chờ kết xuất TMS/HĐĐT

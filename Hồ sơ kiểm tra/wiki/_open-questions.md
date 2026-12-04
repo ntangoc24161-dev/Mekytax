@@ -64,3 +64,5 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-11-25) [[Chuẩn định dạng TONG HOP hồ sơ kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-11-25 (dedup) - status: open
 
 - [ ] (2026-11-25) [[Kỹ thuật định dạng trường Mail Merge ngày tháng và số tiền từ Excel sang Word]]: provenance=assistant (Javis tự nói, cần xác minh) - status: open
+
+- [ ] (2026-12-04) [[Quy chuẩn trình bày Biên bản kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-04 (dedup) - status: open

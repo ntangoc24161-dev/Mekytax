@@ -331,3 +331,8 @@ Bổ sung DNTN vào cùng điều luật với chủ TNHH MTV; skill `loai-luong
 
 Đã tạo:
 - [[Kỹ thuật tổng hợp Nhật ký chung từ sổ kế toán doanh nghiệp theo mẫu S03a-DN]]
+
+## [2026-12-04] ingest | tự học từ chat
+
+Đã tạo:
+- [[Cách tính chỉ tiêu giảm lỗ khi kiểm tra quyết toán thuế TNDN]]

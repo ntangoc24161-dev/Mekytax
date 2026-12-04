@@ -1,0 +1,58 @@
+{
+ "KQ2.1": {
+  "KQ2_Tong_hop_co": [
+   "Điểm cần xác minh chính của KQ2.1: doanh thu BCTC 2023 cao hơn tờ khai GTGT 715.609.940; hóa đơn điện tử mua vào lớn hơn nhiều so với bảng kê mua vào ở hầu hết các quý; quý 2/2024 bảng kê mua vào cao hơn tờ khai 3.426.777.121; 1 người bán trùng sheet F0; ngày 26-27/11/2026 công ty nộp bổ sung quyết toán TNCN 2022-2025 (lao động tăng từ 1-5 lên 43-97 người), tờ khai TNDN và BCTC 2025, tờ khai GTGT tháng 7/2025.",
+   "Hồ sơ không có sổ kế toán, kho, công nợ nên mọi đối chiếu chỉ dựa trên tờ khai, bảng kê, hóa đơn điện tử và BCTC. Hóa đơn điện tử bán ra chỉ có từ quý 2/2022; thiếu tệp tờ khai GTGT tháng 10/2022."
+  ],
+  "KQ2_Doi_chieu_GTGT": [
+   "Doanh thu bảng kê bán ra khớp tờ khai GTGT [34] từ quý 3/2022 đến hết 2025. Quý 2/2022 bảng kê 23.717.998.781 cao hơn tờ khai 23.257.525.649 là 460.473.132. Quý 4/2022 tờ khai chỉ cộng được 2 tháng (thiếu tệp tháng 10).",
+   "Doanh thu BCTC khớp tổng bảng kê năm 2022 (109.628.544.502) và tờ khai năm 2025 (48.761.620.262). Năm 2023 BCTC 31.626.226.210 cao hơn tờ khai 30.910.616.270 là 715.609.940; năm 2024 cao hơn 2.559.000, đúng bằng phần hóa đơn điện tử quý 3/2024 cao hơn bảng kê.",
+   "Hóa đơn điện tử mua vào lớn hơn bảng kê mua vào ở hầu hết các quý (quý 4/2022: 65.558.800.692 so 39.786.403.313; quý 4/2024: 32.133.733.103 so 22.877.332.266; quý 1/2025: 21.168.532.313 so 9.102.531.567): cần xác định hóa đơn chưa kê khai, hóa đơn bị điều chỉnh, hủy hoặc kê khai sang kỳ khác.",
+   "Quý 2/2024 bảng kê mua vào 10.221.093.943, thuế 593.047.174 cao hơn tờ khai [23] 6.794.316.822 và [24] 381.119.743; quý 3/2024 tờ khai [23] lại cao hơn bảng kê 572.322.948: kiểm tra kê khai lệch kỳ. Quý 1/2022 bảng kê thuế vào 941.489.741 cao hơn tờ khai 812.253.231.",
+   "Tờ khai GTGT tháng 7/2025 bổ sung lần 1: giảm giá trị mua vào [23] 12.198.230 và thuế được khấu trừ [24][25] 1.219.823. Sau bổ sung, thuế đầu vào quý 3/2025 trên tờ khai (590.115.477) khớp hóa đơn điện tử, còn bảng kê mua vào vẫn là 8.458.378.437, thuế 591.335.300: cần bảng kê bổ sung đi kèm."
+  ],
+  "KQ2_NCC_mua_vao": [
+   "215 người bán; 5 người bán lớn nhất chiếm 63,2% giá trị mua. Bảng hiện 199 người bán lớn nhất, phần còn lại cộng vào một dòng.",
+   "Nhiều người bán đã ngừng hoạt động hoặc tạm ngừng sau thời điểm giao dịch: cần đối chiếu ngày hóa đơn với ngày đổi trạng thái ở cột trạng thái."
+  ],
+  "KQ2_NCC_chi_tiet_HD": [
+   "Chi tiết hóa đơn mua vào để tra cứu. Không có sổ kế toán nên chưa đối chiếu được hạch toán từng hóa đơn."
+  ],
+  "IN07_NCC_CanhBao": [
+   "Người nộp thuế không có trong F0, F1, sổ Công an.",
+   "Người bán 3801307782 Công ty TNHH Phát triển và Đầu tư Trịnh Dinh thuộc F0 (CV 8409/TCS10-QLDN ngày 11/12/2025), giá trị mua 72.916.667: cần hồ sơ giao dịch, chứng từ thanh toán và xem xét thuế đầu vào đã khấu trừ."
+  ],
+  "KQ2_TNCN_LD2": [
+   "Quyết toán TNCN bổ sung lần 1 (lập 26-27/11/2026) thay bản đầu: số lao động 97 (2022), 79 (2023), 43 (2024), 68 (2025), trước đó chỉ 5, 1, 1, 1; thu nhập chịu thuế 6.745.914.987 (2022), 4.867.616.584 (2023), 3.435.978.951 (2024), 6.487.160.893 (2025). Thuế đã khấu trừ chỉ có năm 2022 là 2.749.620.",
+   "Thu nhập chịu thuế tăng gấp 11 đến 55 lần sau khi được kiểm tra: cần danh sách lao động, bảng lương, hợp đồng lao động, chứng từ chi lương và đối chiếu với chi phí lương đã đưa vào giá vốn, chi phí quản lý trên BCTC; xem xét xử phạt khai sai quyết toán TNCN lần đầu.",
+   "Chưa có tệp tra cứu thu nhập nhiều nguồn, tờ khai TNCN quý và chỉ tiêu chi phí lương trên BCTC nên chưa đối chiếu được."
+  ]
+ },
+ "KQ2.2": {
+  "KQ2_Tong_hop_co": [
+   "Công ty không cung cấp sổ kế toán, sổ kho, sổ công nợ (thư mục 2.1 đến 2.4 trống): toàn bộ KQ2.2 chưa đủ nguồn. Cần đề nghị bổ sung sổ nhật ký chung hoặc sổ cái, báo cáo nhập xuất tồn TK 152, 155, sổ chi tiết công nợ 131, 331 và sổ quỹ 111."
+  ],
+  "KQ2_511_632": [
+   "Không có sổ kế toán: chưa đối chiếu được doanh thu, giá vốn theo từng hóa đơn."
+  ],
+  "KQ2_511_632_MatHang": [
+   "Không có sổ kế toán: chưa phân tích theo mặt hàng."
+  ],
+  "KQ2_Kho_Gia_thanh": [
+   "Không có báo cáo nhập xuất tồn. Hàng tồn kho trên BCTC: 35,6 tỷ (2022), 32,0 tỷ (2023), 32,1 tỷ (2024), 37,8 tỷ (2025, theo BCTC nộp lại 27/11/2026): cần báo cáo nhập xuất tồn để đối chiếu.",
+   "BCTC và TNDN 2025 bổ sung: giá vốn giảm từ 44.373.074.438 xuống 42.449.631.100, lợi nhuận trước thuế tăng từ 163.316.146 lên 170.480.446 (+7.164.300); doanh thu không đổi 48.761.620.262. Cần giải trình phần giá vốn giảm và tồn kho cuối năm tương ứng."
+  ],
+  "KQ2_NhapKho_HoaDon": [
+   "Không có sổ kho: chưa đối chiếu nhập kho với hóa đơn mua vào."
+  ],
+  "KQ2_Gia_thanh_va_Dinh_muc": [
+   "Không có sổ chi phí sản xuất và bảng tính giá thành: chưa kiểm được định mức tiêu hao."
+  ],
+  "KQ2_Cong_no_Tien_mat": [
+   "Không có sổ quỹ tiền mặt: chưa quét được chi tiền mặt đạt ngưỡng. Theo hóa đơn có 140 cụm hóa đơn mua cùng ngày, cùng người bán, tổng 35,4 tỷ: cần chứng từ thanh toán qua ngân hàng."
+  ],
+  "KQ2_CongNo_DoiTuong": [
+   "Không có sổ chi tiết công nợ: chưa lập được bảng theo đối tượng."
+  ]
+ }
+}

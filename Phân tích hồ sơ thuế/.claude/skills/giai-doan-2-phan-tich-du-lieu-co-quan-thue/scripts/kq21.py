@@ -2,8 +2,9 @@
 import collections
 from copy import copy
 
-import kq2_them
+from openpyxl.styles import Alignment, Font, PatternFill
 
+import kq2_them
 from kq2_chung import MONEY, NA, TH, dau_trang, ghi_chu, hang, mo_mau, put, quy, so, tag, thay_vung, tv
 
 HOAT_DONG = ("NNT đang hoạt động",)
@@ -271,6 +272,86 @@ def ncc(wb, d):
                 mot_nguon=sum(mot_nguon.values()), f0_chua_tra=f0 is None)
 
 
+SHEET_DN = "KQ2_TNCN_Da_nguon"
+
+
+def da_nguon(ws, d):
+    """Phần II (người có thu nhập nơi khác) và phần V (người trên bảng kê không thấy trong tra cứu) của KQ2_TNCN_LD2,
+    đủ danh sách ở sheet KQ2_TNCN_Da_nguon. Mẫu có 25 dòng phần II (24-48), 16 dòng phần V (96-111)."""
+    dn = d.da_nguon
+    nguoi = [(y, x) for y in sorted(dn) for x in dn[y]["nguoi"]]
+    uu = {"sai_ten": 0, "trung_ma": 1, "sai_ma": 2, "khong_thay": 3}  # phần V chỉ 16 dòng: mã của người khác lên trước
+    thieu = sorted(((y, b) for y in sorted(dn) for b in dn[y]["sai_lech"]), key=lambda t: (uu.get(t[1]["loai"], 9), t[0]))
+    for i, (y, x) in enumerate(nguoi[:25]):
+        hang(ws, 24 + i, [y, x["mst"], x["ten"], x["cccd"], x["noi_khac"][:250], x["mst_khac"], x["cqt_khac"], round(x["tnct_nnt"]), round(x["tnct_khac"]),
+                          None, round(x["gtgc"]), round(x["bh"]), round(x["thue_kt"])], dang={"A": "0", "B": "@", "D": "@", "F": "@"})
+    for i, (y, b) in enumerate(thieu[:16]):
+        hang(ws, 96 + i, [i + 1, b["ten"], b["mst"], b["cccd"], y, b["bk"], round(b["tnct"]), b["ten_tc"], b["mst_tc"], b["cccd_tc"], b["noi_dung"]],
+             cot="ABCDEFGHIJK", dang={"A": "0", "C": "@", "D": "@", "E": "0"})
+    nam = ", ".join(map(str, sorted(dn)))
+    ghi_chu(ws, "A21", f"Có tệp tra cứu thu nhập nhiều nơi năm {nam}. Phần II ghi {min(25, len(nguoi))}/{len(nguoi)} lượt người có thu nhập nơi khác, "
+                       f"phần V ghi {min(16, len(thieu))}/{len(thieu)} người trên bảng kê sai lệch với tra cứu; đủ danh sách ở sheet {SHEET_DN}. Chưa có tờ khai TNCN quý.")
+    if len(nguoi) > 25 or len(thieu) > 16:
+        d.ghi_chu.append(f"{SHEET_DN}: mẫu KQ2_TNCN_LD2 không đủ dòng, danh sách đầy đủ ở sheet riêng")
+    sheet_da_nguon(ws.parent, d, nguoi, thieu)
+
+
+def sheet_da_nguon(wb, d, nguoi, thieu):
+    ws = wb.create_sheet(SHEET_DN, wb.sheetnames.index("KQ2_TNCN_LD2") + 1)
+    dn = d.da_nguon
+    put(ws, "A1", f"{SHEET_DN}: THU NHẬP TNCN NHIỀU NƠI").font = Font(name="Times New Roman", size=12, bold=True)
+    put(ws, "A2", f"MST: {d.h.mst} | Kỳ: {d.ky[0]}-{d.ky[-1]} | Nguồn: tệp tra cứu của cơ quan thuế (mục 3.3) và phụ lục 05-1, 05-2 quyết toán bản nộp sau cùng.")
+
+    def dau(r, cots):
+        for i, t in enumerate(cots):
+            c = ws.cell(r, i + 1, t)
+            c.font = Font(name="Times New Roman", size=10, bold=True, color="FFFFFF")
+            c.fill = PatternFill("solid", fgColor="1F4E78")
+            c.alignment = Alignment(wrap_text=True, horizontal="center", vertical="center")
+
+    put(ws, "A4", "I. TỔNG HỢP THEO NĂM").font = Font(name="Times New Roman", size=11, bold=True)
+    dau(5, ["Năm", "Người trên bảng kê QTT", "Người thấy trong tra cứu", "TNCT tại công ty theo tra cứu", "Người có thu nhập nơi khác", "TNCT nơi khác",
+            "Ủy quyền QT thay nhưng có HĐLĐ nơi khác", "Thu nhập nơi khác lớn hơn", "Còn thuế phải nộp toàn quốc [42]",
+            "Mã thuộc người khác", "Một mã ghi cho nhiều người", "Khớp tên, sai mã", "Không thấy trong tra cứu", "TNCT các dòng sai lệch"])
+    r = 6
+    for y in sorted(dn):
+        t = dn[y]["tom"]
+        hang(ws, r, [y, t["so_bang_ke"], t["so_tra_cuu"], round(t["tnct_nnt_tra_cuu"]), t["nhieu_noi"], round(t["tnct_khac"]), t["uq_sai"], t["khac_lon_hon"],
+                     t["con_pn"], t["sai_ten"], t["trung_ma"], t["sai_ma"], t["khong_thay"], round(t["tnct_sai_lech"])], cot="ABCDEFGHIJKLMN",
+             dang={c: "0" for c in "ABCEGHIJKLM"})
+        r += 1
+    r += 1
+    put(ws, f"A{r}", "II. NGƯỜI CÓ THU NHẬP Ở NƠI KHÁC (cùng năm)").font = Font(name="Times New Roman", size=11, bold=True)
+    dau(r + 1, ["Năm", "MST cá nhân", "Họ và tên", "Số CCCD", "Nơi chi trả khác (MST, phụ lục)", "Số nơi khác", "TNCT tại công ty", "TNCT nơi khác",
+                "TNCT toàn quốc [20]", "Giảm trừ gia cảnh (mọi nơi)", "Ủy quyền QT thay cho công ty", "Còn thuế phải nộp [42]", "Dấu hiệu"])
+    r += 2
+    for y, x in nguoi or [(None, None)]:
+        if x is None:
+            put(ws, f"A{r}", "Không có")
+            r += 1
+            break
+        hang(ws, r, [y, x["mst"], x["ten"], x["cccd"], x["noi_khac"], x["so_noi_khac"], round(x["tnct_nnt"]), round(x["tnct_khac"]), round(x["tnct_tq"]),
+                     round(x["gtgc"]), "Có" if x["uq"] else "Không", round(x["con_pn"]), x["dau_hieu"] or "Chỉ ghi nhận"],
+             cot="ABCDEFGHIJKLM", dang={"A": "0", "B": "@", "D": "@", "F": "0"})
+        r += 1
+    r += 1
+    put(ws, f"A{r}", "III. NGƯỜI TRÊN BẢNG KÊ QUYẾT TOÁN SAI LỆCH VỚI TRA CỨU (mã của người khác, một mã nhiều người, không thấy)").font = Font(name="Times New Roman", size=11, bold=True)
+    dau(r + 1, ["Năm", "MST trên bảng kê", "Họ và tên trên bảng kê", "Số giấy tờ", "Phụ lục", "Ủy quyền QT thay", "TNCT trên bảng kê", "Họ tên theo tra cứu",
+                "MST theo tra cứu", "CCCD theo tra cứu", "Nội dung sai lệch", "Cần làm"])
+    r += 2
+    for y, b in thieu or [(None, None)]:
+        if b is None:
+            put(ws, f"A{r}", "Không có")
+            break
+        hang(ws, r, [y, b["mst"], b["ten"], b["cccd"], b["bk"], "Có" if b["uq"] else "Không", round(b["tnct"]), b["ten_tc"], b["mst_tc"], b["cccd_tc"],
+                     b["noi_dung"], "Đối chiếu CCCD bản chụp, HĐLĐ, bảng lương, chứng từ chi lương; xác minh người lao động thật"],
+             cot="ABCDEFGHIJKL", dang={"A": "0", "B": "@", "D": "@", "I": "@", "J": "@"})
+        r += 1
+    for c, w in zip("ABCDEFGHIJKLM", (7, 13, 24, 15, 48, 9, 15, 15, 15, 15, 12, 13, 40)):
+        ws.column_dimensions[c].width = w
+    ws.freeze_panes = "A6"
+
+
 def tncn(ws, d):
     kq = {}
     for i, y in enumerate(d.ky):
@@ -311,7 +392,10 @@ def tncn(ws, d):
             put(ws, f"D{r}", m.get("ct23", 0))
             ghi_chu(ws, f"H{r}", f"Tờ khai {y} không kèm phụ lục 05-1, 05-2: chưa bóc được người lao động")
             d.ghi_chu.append(f"Tờ khai TNCN {y} không kèm phụ lục chi tiết")
-    ghi_chu(ws, "A21", "Chưa có tệp tra cứu thu nhập nhiều nguồn, tờ khai TNCN quý: Phần II đến VI chưa đủ nguồn, để trống.")
+    if d.da_nguon:
+        da_nguon(ws, d)
+    else:
+        ghi_chu(ws, "A21", "Chưa có tệp tra cứu thu nhập nhiều nguồn, tờ khai TNCN quý: Phần II đến VI chưa đủ nguồn, để trống.")
 
     for i, y in enumerate(d.ky):
         r = 81 + i

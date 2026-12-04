@@ -580,7 +580,18 @@ def _lao_dong(d, o, R, P, add, ys, tm):
                         if v.get("ct07") and so(v.get("ct11")) >= 2_000_000 and not so(v.get("ct15")):
                             pl2.append(so(v.get("ct11")))
     add("LD03", RUN, bool(pl2), A="Người trên 05-2 từ 2 triệu không khấu trừ", Av=len(pl2), tax="TNCN", V=sum(pl2), src="Phụ lục 05-2", note="Năm không kèm phụ lục thì chưa xét được")
-    add("LD04", NODATA, tax="TNCN", missing="Tệp tra cứu thu nhập nhiều nguồn; phụ lục chi tiết năm cuối")
+    dn = getattr(d, "da_nguon", None) or {}
+    if dn:
+        t = {y: v["tom"] for y, v in sorted(dn.items())}
+        sai = sum(x["sai_ten"] + x["trung_ma"] for x in t.values())
+        uq = sum(x["uq_sai"] for x in t.values())
+        add("LD04", RUN, bool(sai or uq), tax="TNCN", label="Chắc",
+            A="Người trên 05-1 mang mã của người khác / một mã nhiều người", Av="; ".join(f"{y}: {x['sai_ten']}/{x['trung_ma']}" for y, x in t.items()),
+            B="Có thu nhập nơi khác / ủy quyền QT thay sai", Bv="; ".join(f"{y}: {x['nhieu_noi']}/{x['uq_sai']}" for y, x in t.items()),
+            V=sum(x["tnct_sai_lech"] for x in t.values()), src="Tra cứu thu nhập nhiều nơi (CQT); phụ lục 05-1, 05-2",
+            note="Số tiền: thu nhập chịu thuế trên các dòng bảng kê sai lệch với tra cứu. Năm có tệp tra cứu: " + ", ".join(map(str, t)))
+    else:
+        add("LD04", NODATA, tax="TNCN", missing="Tệp tra cứu thu nhập nhiều nguồn; phụ lục chi tiết năm cuối")
     add("LD05", NA_ if tm else NODATA, missing="Doanh nghiệp thương mại (xem dấu hiệu ngoài quy tắc về lao động)" if tm else "Sản lượng, danh sách BHXH", tax="TNCN")
     for code in ("LK01", "LK02"):
         add(code, NODATA, missing="Phụ lục giao dịch liên kết (IN12)", tax="TNDN")
