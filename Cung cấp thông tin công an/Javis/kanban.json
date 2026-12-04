@@ -741,7 +741,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -757,7 +757,7 @@
       "current_run_id": "",
       "result": "Bắt đầu bàn giao phân công đợt CV MOI 26/11: nạp skill, kiểm tra file xem trước và sổ, rồi gửi Zalo KT3/KT2 và in KT1.MCP Hub không hiện trong phiên này. Đọc bản xem trước 01/12 và tìm cách gửi Zalo/Drive qua script hoặc CLI.MCP Hub không có tool. Tiếp theo sẽ dùng CLI Zalo/Drive và đọc script in phân công.Đang tìm CLI Zalo, cách gọi Drive và dữ liệu dòng sổ của đợt 26/11.Zalo CLI chưa đăng nhập. Đang tìm credential và cách gọi hub Javis/Composio từ VPS.Hub Javis có Composio và Zalo. Bắt đầu gọi tool qua hub: liệt kê tool, copy PDF, gửi Zalo.Đã thấy tool Zalo và Composio. Tiếp theo lấy schema Drive, copy PDF, rồi gửi tin.Sổ local đã cũ. Copy PDF, tải sổ sống Drive, rồi gửi Zalo.PDF đã copy. Đang gửi Zalo KT3 rồi KT2 trong một phiên MCP.Đã tải sổ sống. Đang đọc dòng đợt 26/11 và tạo PDF phiếu in KT1.2296 đã Đã hoàn thành (trùng dòng 866). In phiếu KT1 cho 9 dòng Mới bó 44321, rồi gửi Telegram.Cửa kiểm xong. Đang ghi trạng thái Đang xử lý trên bản tạm, rồi đẩy lên Drive.File đã vá, md5 khớp. Đang UPLOAD_UPDATE sổ sống trên Drive.Đã bàn giao đợt CV MOI 26/11. Không soạn thảo trả lời. Không gửi lại 1806/2126/9372.\n\n### Zalo KT3 - CCT- Tieu Diem\nthreadId `5588572486369282885` type 0. 8 DN, mẫu 3 dòng/DN.\n\n- Tin chữ msgId **8548175244549**\n- PDF 44842 msgId **8548175278343**\n- PDF 44898 msgId **8548175301382**\n- PDF 18250 msgId **8548175315522**\n- PDF 24495 (kèm folder 308) msgId **8548175334016**\n\nFile copy: `exports/gui-phan-cong-zalo/` từ `exports/xem-truoc-telegram-2026-12-01/pdf/`.\n\n### Zalo KT2 - CCT- Nga- TT\nthreadId `973578993300096841` type 0.\n\n- Tin chữ msgId **8548175351231**\n- PDF 44326 (trang 7-8 bó 44321) msgId **8548175371267**\n- PDF 45499 msgId **8548175371498**\n\n### In KT1\n9 dòng Mới bó 44321 (đã chốt 44324/44331/44333). Không in 2296: dòng 866 folder 296 đã **Đã hoàn thành**, STT 310 đã xóa trùng 27/11.\n\n| Cán bộ | CV | Trang |\n|---|---|---|\n| LÊ THỊ MAI | 44321 | 2 |\n| NGUYỄN ANH QUÂN | 44324, 44325, 44327-44331 | 14 |\n| NGUYỄN TRẦN THU HÀ | 44333 | 2 |\n\nTổng **18 trang chẵn**. Telegram bot CA gửi đủ 4 file, `ok=True`.\n\n- `exports/in-phan-cong-kt1/Phan cong xu ly KT1 tu dong 867 den dong 876 ngay in 01-12-2026.pdf`\n- `exports/in-phan-cong-kt1/LE_THI_MAI.pdf`\n- `exports/in-phan-cong-kt1/NGUYEN_ANH_QUAN.pdf`\n- `exports/in-phan-cong-kt1/NGUYEN_TRAN_THU_HA.pdf`\n\n### Sổ sống Drive\nfileId `1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph`, account `googledrive_ralph-urbane`.\n\nĐã `cua-kiem-dong-bao-cao.py` rồi đổi **Đang xử lý** các dòng **867, 868, 869, 870, 871, 872, 873, 874, 875, 876** (KT1 bó 44321 + KT2 44326). `UPLOAD_UPDATE` thành công. Tải lại: md5 `b0d6e29a292a20ec37d4f56083f1072c` khớp, còn 2 chart DASHBOARD.\n\nKhông đổi:\n\n- 865 (44842) đã **Đã hoàn thành**\n- 866 (2296) đã **Đã hoàn thành**\n- 877-883 (44898 6 DN + 18250) đã **Đang xử lý**\n- 884 sổ ghi **45419**, Tổ **Trước bạ**, đã **Đang xử lý** (Zalo vẫn gửi 45499 đúng bản xem trước 01/12)\n\nJAVIS_LESSON: Sổ sống hiện dùng ô O kiểu inlineStr, không có sharedStrings.xml nên `ghi-so-bao-cao-an-toan.py set-status` lỗi KeyError; vá đúng thẻ O rồi giữ ZipInfo gốc, kiểm chart trước khi UPLOAD_UPDATE.\nJAVIS_LESSON: CV 2296 chỉ còn dòng 866 folder 296 Đã hoàn thành; không in/ghi lại STT 310.",
       "created_at": 1796094398.576414,
-      "updated_at": 1796095250.6926653,
+      "updated_at": 1796354454.2191403,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -830,6 +830,10 @@
         {
           "ts": "2026-12-01 03:20",
           "msg": "done"
+        },
+        {
+          "ts": "2026-12-04 03:20",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -940,7 +944,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -956,7 +960,7 @@
       "current_run_id": "",
       "result": "B2 dừng ở bước xem trước. Mình chưa in và chưa đổi cột O (vẫn là \"Mới\").\n\n**Đã gửi qua bot CA (`@Kiem_soat_dieu_phoi_bot`):** PDF xem trước KT1, 4 trang, mỗi cán bộ chẵn trang. Tệp nằm ở `exports/in-phan-cong-kt1/Phan cong xu ly KT1 tu dong 886 den dong 887 ngay in 01-12-2026 (XEM TRUOC).pdf`.\n\n| Dòng | CV | MST | Cán bộ | Số trang |\n|---|---|---|---|---|\n| 886 | 19186/CSKT-Đ2 | 3603989685 (Trường Anh Nguyên) | ĐOÀN THANH TÙNG | 2 (1 trang CV + 1 trang trắng) |\n| 887 | C46027/CSKT-Đ7 | 3604025330 (Phạm Hùng Food) | NGUYỄN HOÀNG HÀ | 2 |\n\n**Chưa phân công được:**\n- **Dòng 885** (Hoàng Vân Thái Bình, 1001286522): MST không có trong DB NNT, tra cứu ra Hưng Yên. Tổ KT đang `[CHƯA XÁC ĐỊNH]`.\n- **Dòng 888** (HKD Phạm Văn Hùng 3, `8473699011-001`): API trả mã khác với mã ghi trên CV, nên cần xác minh MST trước.\n- **Dòng 889** (Mai VT, 3604060818): ứng viên KT3 vì ở Trấn Biên, nhưng chưa chốt Tổ. CV 1752 có hạn 30/11/2026, đã quá hạn.\n- **Dòng 890-902**: các DN này thuộc TCS4/5/6/7/9/10, không thuộc địa bàn mình. Không phân công.\n- **KT2/KT3 Zalo**: chưa có hồ sơ nào đã gán Tổ, nên chưa có gì để gửi.\n\n**Việc cần sếp quyết:**\n1. Trả lời \"chốt in\" để in dòng 886 và 887. Sau đó mình mới ghi O = Đang xử lý, bằng `ghi-so-bao-cao-an-toan.py set-status` kèm `validate`, rồi UPLOAD_UPDATE. Trước khi ghi mình sẽ chạy cửa kiểm sổ.\n2. Xác nhận năm của CV C46027 (đọc được 2025, nhưng nhiều khả năng là 2026). Dòng 887 đang `[CHƯA XÁC ĐỊNH]` ở cột D, và tên tệp in không bị ảnh hưởng.\n3. Chốt Tổ KT cho dòng 885, 888 và 889.\n\nWorkflow dừng ở đây, mình không soạn thảo gì thêm.",
       "created_at": 1796101681.5985885,
-      "updated_at": 1796103924.4374208,
+      "updated_at": 1796363127.250556,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1044,6 +1048,10 @@
         {
           "ts": "2026-12-01 05:45",
           "msg": "done"
+        },
+        {
+          "ts": "2026-12-04 05:45",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -1238,5 +1246,5 @@
       ]
     }
   ],
-  "updated": 1796189661.4206517
+  "updated": 1796363127.256522
 }
