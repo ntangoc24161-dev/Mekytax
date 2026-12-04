@@ -17,6 +17,7 @@ for _p in ("phan-tich-ho-so-thue/scripts/bo_dung", "giai-doan-1-kiem-ke-danh-gia
 import lap_kq1 as K1  # noqa: E402
 import nguon as N  # noqa: E402
 import tong_hop_bang_ke as TH  # noqa: E402
+import da_nguon as DN  # noqa: E402
 
 tv = N.tv
 MAU = K1.MAU
@@ -132,6 +133,29 @@ class DuLieu:
                 k, lan = (info.get("maTKhai"), int(info["kyKKhai"])), int(info.get("soLan") or 0)
                 if k not in ra or lan > ra[k][0]:
                     ra[k] = (lan, goc, p.name)
+        return ra
+
+    def nld(self, y):
+        """Người lao động trên phụ lục 05-1, 05-2 của quyết toán TNCN nộp sau cùng năm y: [dict(ten, mst, cccd, tnct, uq, bk)]."""
+        k = self.to_khai_nam.get(("953", y))
+        if not k:
+            return []
+        _, ds = K1.nld_tncn(k[1])
+        return [dict(ten=x["Ho_ten"], mst=x.get("MST_CN") or "", cccd=x.get("CCCD") or "", tnct=x.get("Tong_TNCT") or 0.0,
+                     uq=x.get("Ghi_chu") == "Ủy quyền quyết toán thay", bk=x["Nguon_BK"]) for x in ds]
+
+    @cached_property
+    def da_nguon(self):
+        """{năm: da_nguon.phan_tich(...)} cho năm có tệp tra cứu thu nhập nhiều nơi (nguồn "tncn_da_nguon"). Không khai nguồn: {}."""
+        if not self.h.nguon.get("tncn_da_nguon"):
+            return {}
+        ra = {}
+        for y in self.ky:
+            p = self.h.tep("tncn_da_nguon", nam=y)
+            if not p:
+                continue
+            rows = tv.cac_sheet(p)[0][1]
+            ra[y] = DN.phan_tich(DN.doc_tra_cuu(rows), self.nld(y), self.h.mst)
         return ra
 
     def doanh_thu_tndn(self, y):

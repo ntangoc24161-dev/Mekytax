@@ -3,15 +3,15 @@ type: decision
 provenance: user
 origin: javis-learned
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 source: chat 2026-12-03 (b93f7c3a)
 ---
 Hồ sơ ĐGXL năm 2026 Tổ KT1: họp Tổ ghi 03/12/2026, gửi HCTH trước 04/12; HĐ TĐKT TCS3 07/12 chốt.
 
-**Vì sao:** Tổ chốt 4 suất HTXSNV năm (20% theo Tổ, theo cách làm biên bản 2025). Điểm Q1-Q4 lấy từ `KQ theo doi DGXL 2026.xlsx`. Ánh Ngọc (1990) TB năm 95,83 cao nhất nhóm chuyên môn nhưng không lấy suất.
+**Vì sao:** Tổ chốt 4 suất HTXSNV năm (20% theo Tổ, theo cách làm biên bản 2025). Điểm Q1-Q4 lấy từ `KQ theo doi DGXL 2026.xlsx`. Ngày 04/12/2026 đổi suất HTXSNV sang Nguyễn Thị Ánh Ngọc (1990) (TB năm 95,83 cao nhất nhóm chuyên môn) thay Lê Thị Mai (94,28 chuyển về HTTNV).
 
 **Áp dụng:**
-- HTXSNV năm: Nguyễn Trường Giang 96,13; Mai Ngọc Lân 94,23; Nguyễn Thị Ánh Ngọc (1988) 95,23; Lê Thị Mai 94,28. 16 người còn lại HTTNV. Tỷ lệ 4/20 = 20%.
+- HTXSNV năm: Nguyễn Trường Giang 96,13; Mai Ngọc Lân 94,23; Nguyễn Thị Ánh Ngọc (1988) 95,23; Nguyễn Thị Ánh Ngọc (1990) 95,83. 16 người còn lại HTTNV (trong đó Lê Thị Mai 94,28). Tỷ lệ 4/20 = 20%.
 - Giang chỉ có 1 quý HTXSNV (Q1); Lân chỉ có 1 quý (Q2). Điều 22 ưu tiên người có nhiều quý HTXSNV hơn; Tổ vẫn chốt 2 suất lãnh đạo này theo chỉ đạo 02/12.
 - Chủ trì họp: Nguyễn Thị Lệ An. Thư ký: Nguyễn Thị Ánh Ngọc (1990).
 - Cá nhân: Mẫu 03 + Mẫu 01, mỗi loại 2 bản (Copies = 2). Mục 3 Mẫu 01 = TB năm Mẫu 03. Mục 1 còn trống (ghi nhận 02/12). Mục 2/4/5 Mẫu 01 điền từ phôi Quý 3 (chốt 23:39 02/12).
