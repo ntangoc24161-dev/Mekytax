@@ -22,9 +22,10 @@
       "2024": "1. DU LIEU THO NGANH THUE/1.1. To khai XML/BCTC 11320250307223499 2024*.xml",
       "2025": "1. DU LIEU THO NGANH THUE/1.1. To khai XML/3600974507000-200_BCTC-01012025_31122025*.xml"
     },
-    "danh_ba": "3. DU LIEU BO SUNG & TRA CUU QLT/3.2. Danh ba trang thai NNT/Danh ba NNT.xls"
+    "danh_ba": "3. DU LIEU BO SUNG & TRA CUU QLT/3.2. Danh ba trang thai NNT/Danh ba NNT.xls",
+    "tncn_da_nguon": "3. DU LIEU BO SUNG & TRA CUU QLT/3.3*/{nam}.XLSX"
   },
-  "ghi_chu_nguon": "Kỳ theo QĐ kiểm tra: 2022-2025. Công ty chưa cung cấp sổ kế toán, kho, công nợ, lương (thư mục 2.1-2.4 trống, 2.1 chỉ có báo cáo HĐĐT dạng zip). Bảng kê công ty chuẩn hóa từ 2.5 (2022 mỗi tháng một sheet; 2023-2025 danh sách HĐ cổng HĐĐT). HĐĐT: hai thư mục 1.2 có cùng tệp HDDT.xlsx (trùng byte), dùng một.",
+  "ghi_chu_nguon": "Kỳ theo QĐ kiểm tra: 2022-2025. Công ty chưa cung cấp sổ kế toán, kho, công nợ, lương (thư mục 2.1-2.4 trống, 2.1 chỉ có báo cáo HĐĐT dạng zip). Bảng kê công ty chuẩn hóa từ 2.5 (2022 mỗi tháng một sheet; 2023-2025 danh sách HĐ cổng HĐĐT). HĐĐT: hai thư mục 1.2 có cùng tệp HDDT.xlsx (trùng byte), dùng một. Tra cứu thu nhập TNCN nhiều nơi 2022-2025 bổ sung ngày 03/12/2026 tại mục 3.3 (mỗi năm một tệp).",
   "tk_kho": "152",
   "bi_danh": {},
   "so_quy_tac": 80,
@@ -44,13 +45,13 @@
   },
   "loai_hinh": "Công ty TNHH (chưa xác định số thành viên)",
   "tep_ket_qua": {
-    "kq1_1": "KQ1.1_Kiem_ke_CQT_3600974507_2022-2025_v1.xlsx",
-    "kq1_2": "KQ1.2_Kiem_ke_ho_so_NNT_3600974507_2022-2025_v1.xlsx",
-    "kq1_3": "KQ1.3_Danh_gia_ho_so_3600974507_2022-2025_v1.xlsx",
-    "kq2_1": "KQ2.1_Phan_tich_CQT_3600974507_2022-2025_v1.xlsx",
-    "kq2_2": "KQ2.2_Phan_tich_ho_so_cty_3600974507_2022-2025_v1.xlsx",
-    "kq3": "KQ3_Ket_luan_danh_gia_3600974507_2022-2025_v2.xlsx",
-    "kq3_dau_hieu": "KQ3_Danh_gia_Dau_hieu_Bat_thuong_3600974507_2022-2025_v2.xlsx",
-    "kq3_giai_trinh": "KQ3_NNT_Giai_trinh_Chi_tiet_3600974507_2022-2025_v2.xlsx"
+    "kq1_1": "KQ1.1_Kiem_ke_CQT_3600974507_2022-2025_v3.xlsx",
+    "kq1_2": "KQ1.2_Kiem_ke_ho_so_NNT_3600974507_2022-2025_v3.xlsx",
+    "kq1_3": "KQ1.3_Danh_gia_ho_so_3600974507_2022-2025_v3.xlsx",
+    "kq2_1": "KQ2.1_Phan_tich_CQT_3600974507_2022-2025_v5.xlsx",
+    "kq2_2": "KQ2.2_Phan_tich_ho_so_cty_3600974507_2022-2025_v5.xlsx",
+    "kq3": "KQ3_Ket_luan_danh_gia_3600974507_2022-2025_v7.xlsx",
+    "kq3_dau_hieu": "KQ3_Danh_gia_Dau_hieu_Bat_thuong_3600974507_2022-2025_v7.xlsx",
+    "kq3_giai_trinh": "KQ3_NNT_Giai_trinh_Chi_tiet_3600974507_2022-2025_v7.xlsx"
   }
 }

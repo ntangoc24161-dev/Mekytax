@@ -183,6 +183,25 @@ def dau_sheet(ws, text, ghi_chu, rong):
     ws.sheet_properties.pageSetUpPr.fitToPage = True
 
 
+def chinh_qtt(goc):
+    """{chỉ tiêu: text} của phần CTieuTKhaiChinh trong tờ khai XML."""
+    return {x.tag.split("}")[-1]: x.text for x in next(e for e in goc.iter() if e.tag.split("}")[-1] == "CTieuTKhaiChinh").iter()}
+
+
+def tncn_bo_sung(to_khai_nam, ys):
+    """Quyết toán TNCN (mã 953) bản nộp sau cùng là bản bổ sung (số lần > 0) và còn thuế phải nộp [40]:
+    [(năm, số lần, lao động [16], thu nhập chịu thuế [23], thuế phải khấu trừ [38], thuế còn phải nộp [40])]."""
+    ra = []
+    for y in ys:
+        k = to_khai_nam.get(("953", y))
+        if not k or not k[0]:
+            continue
+        m = chinh_qtt(k[1])
+        if so(m.get("ct40")) > 0:
+            ra.append((y, k[0], so(m.get("ct16")), so(m.get("ct23")), so(m.get("ct38")), so(m.get("ct40"))))
+    return ra
+
+
 def ngoai_quy_tac(d, o):
     """Dấu hiệu rút từ sổ nhưng không thuộc 80 quy tắc: [(dấu hiệu, số liệu, số tiền, chứng từ, câu hỏi)]."""
     ra = []
@@ -219,7 +238,13 @@ def ngoai_quy_tac(d, o):
         ra.append(("Gần như không có lao động, tiền lương so với quy mô doanh thu",
                    "Doanh thu " + "; ".join(f"{y}: {vn(L[y]['01'])}" for y in ys) + "; sổ không phát sinh TK 334", None,
                    "Danh sách BHXH, hợp đồng lao động hoặc thuê ngoài, tờ khai TNCN quý", "Ai thực hiện mua bán, giao nhận, giữ kho, kế toán; chi phí được hạch toán ở đâu?"))
-    ys = ys_bc  # phần dưới chỉ dùng BCTC
+    ys = ys_bc  # phần dưới chỉ dùng BCTC và tờ khai
+    bs = tncn_bo_sung(d.to_khai_nam, ys)
+    if bs:
+        ra.append(("Quyết toán TNCN khai bổ sung phát sinh thuế còn phải nộp",
+                   "; ".join(f"{y}: bổ sung lần {lan}, {vn(ld)} lao động, thu nhập chịu thuế {vn(tn)}, thuế còn phải nộp [40] {vn(con)}" for y, lan, ld, tn, _, con in bs),
+                   sum(x[5] for x in bs), "Giấy nộp tiền số thuế khai bổ sung và tiền chậm nộp, bảng lương, hợp đồng lao động, danh sách lao động từng năm",
+                   "Đã nộp số thuế khai bổ sung và tiền chậm nộp chưa, ngày nộp? Vì sao quyết toán lần đầu kê khai ít lao động và thu nhập hơn?"))
     ton = {y: o["B"][y]["110"] for y in ys}
     vay = {y: o["B"][y]["316"] for y in ys}
     quy = collections.defaultdict(float)
@@ -352,15 +377,31 @@ def giai_trinh(d, o, thay, them, dich):
          [[o["ten_mst"].get(c["mst"], (c["mst"], ""))[0], c["n"], round(c["gt"]), o["ten_mst"].get(c["mst"], ("", ""))[1], c["ngay"], round(c["thue"]), round(c["gt"] + c["thue"]), None] for c in o["cum"]], tien=(3, 6, 7))
 
     ws = S[ten[9]]
-    dau_sheet(ws, f"THUẾ TNCN, NGƯỜI LAO ĐỘNG - {head}", "Nguồn: quyết toán 05/QTT-TNCN bản nộp sau cùng.", (30, 18, 22, 22, 22, 30))
+    dau_sheet(ws, f"THUẾ TNCN, NGƯỜI LAO ĐỘNG - {head}", "Nguồn: quyết toán 05/QTT-TNCN bản nộp sau cùng.", (30, 18, 22, 22, 22, 22, 22, 30))
     data = []
     for y in ys:
         k = d.to_khai_nam.get(("953", y))
         if k:
-            m = {x.tag.split("}")[-1]: x.text for x in next(e for e in k[1].iter() if e.tag.split("}")[-1] == "CTieuTKhaiChinh").iter()}
+            m = chinh_qtt(k[1])
             co334 = round(sum(l["co"] for l in d.nkc if l["y"] == y and l["tk"].startswith("334"))) if y in d.nam_nkc else None
-            data.append([str(y), so(m.get("ct16")), so(m.get("ct23")), co334, None if y in d.nam_nkc else "Không có sổ nhật ký chung"])
-    nxt = bang(ws, 4, "Quyết toán theo năm", ["Năm", "Số lao động [16]", "Thu nhập chịu thuế [23]", "Phát sinh Có TK 334", GT], data, tien=(3, 4))
+            lan = f"bổ sung lần {k[0]}" if k[0] else "lần đầu"
+            data.append([f"{y} ({lan})", so(m.get("ct16")), so(m.get("ct23")), so(m.get("ct38")), so(m.get("ct40")), co334,
+                         None if y in d.nam_nkc else "Không có sổ nhật ký chung"])
+    nxt = bang(ws, 4, "Quyết toán theo năm", ["Năm (bản nộp)", "Số lao động [16]", "Thu nhập chịu thuế [23]", "Thuế phải khấu trừ [38]", "Thuế còn phải nộp [40]",
+                                               "Phát sinh Có TK 334", GT], data, tien=(3, 4, 5, 6))
+    dn = d.da_nguon
+    if dn:
+        nxt = bang(ws, nxt, "Đối chiếu tra cứu thu nhập nhiều nơi (chi tiết: KQ2.1, sheet KQ2_TNCN_Da_nguon)",
+                   ["Năm", "Người trên bảng kê", "Thấy trong tra cứu", "Có thu nhập nơi khác", "Ủy quyền QT thay sai", "Mã của người khác",
+                    "Một mã nhiều người", "Không thấy", "TNCT các dòng sai lệch"],
+                   [[str(y), x["so_bang_ke"], x["so_tra_cuu"], x["nhieu_noi"], x["uq_sai"], x["sai_ten"], x["trung_ma"], x["khong_thay"], round(x["tnct_sai_lech"])]
+                    for y, x in ((y, v["tom"]) for y, v in sorted(dn.items()))], tien=(9,))
+        ds = [[str(y), b["ten"], b["mst"], b["ten_tc"], b["mst_tc"], round(b["tnct"]), b["noi_dung"]]
+              for y, v in sorted(dn.items()) for b in v["sai_lech"] if b["loai"] in ("sai_ten", "trung_ma")]
+        ds += [[str(y), x["ten"], x["mst"], "", x["mst_khac"], round(x["tnct_nnt"]), x["dau_hieu"]]
+               for y, v in sorted(dn.items()) for x in v["nguoi"] if "Ủy quyền" in x["dau_hieu"]]
+        nxt = bang(ws, nxt, "Người cần xác minh: mã của người khác, một mã nhiều người, ủy quyền quyết toán thay sai",
+                   ["Năm", "Họ tên trên bảng kê", "MST trên bảng kê", "Họ tên theo tra cứu", "MST theo tra cứu / nơi khác", "TNCT tại công ty", "Nội dung"], ds, tien=(6,))
     chu = d.h.cfg.get("chu_so_huu")
     nxt = bang(ws, nxt, "Tài liệu đề nghị cung cấp", ["Tài liệu", "Tình trạng"],
                [["Danh sách đóng BHXH, hợp đồng lao động, bảng lương", "Chưa nhận"], ["Tờ khai 05/KK-TNCN các quý", "Chưa có tệp"],

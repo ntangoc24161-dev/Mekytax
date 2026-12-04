@@ -23,3 +23,5 @@ Ngày 02/12/2026 user bảo đổ GTGT/EBITDA dù chưa có `KQ2.1_*_FINAL`. Đ�
 Ngày 02/12/2026: xóa GTGT 2022-2023 mẫu công ty khác; xóa số loại trừ cũ trên DTCHEP (E282 -78.475.200, E312 -117.712.800, liên kết BANG KE / LOẠI LƯƠNG) và số gõ cứng 2025 247.658.136.
 
 Chưa bóc tách DI-01. Tầng 2 BBXN/BBKT chưa đổ (phôi còn số mẫu). CCCD kế toán trống.
+
+- 2026-12-03: Dự thảo hồ sơ đi: TONG HOP.docx đã thay số mẫu bằng số báo cáo 2024-2025 (DI-01, BBXN, BBKT), bỏ khối 2022-2023; số kiểm tra, chênh lệch, giải trình, Mục III NSNN để trống (sheet QHNS còn số công ty khác). Đã xuất 2 file dự thảo QĐKT, QĐGS trong `0. BIEN BAN`. Chưa mở Word kiểm trình bày.

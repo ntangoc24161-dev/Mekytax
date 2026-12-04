@@ -13,6 +13,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
+from xml.etree import ElementTree as ET
 
 import openpyxl
 from openpyxl.styles import Font
@@ -72,6 +73,19 @@ def ma_in(rel):
 
 def loai_nguon(rel):
     return "CQT" if rel.startswith("1.") else "DN" if rel.startswith("2.") else "Tra cứu, bổ sung" if rel.startswith("3.") else "Khác"
+
+
+def cong_thuc_in05(rows, dau=3):
+    """Thêm công thức tỷ lệ khấu trừ (K), đề xuất khấu trừ cam kết (M), trùng CCCD (O) cho dòng NLD; dòng dữ liệu bắt đầu ở hàng `dau`."""
+    cuoi = dau + len(rows) - 1
+    ra = []
+    for i, r in enumerate(rows, dau):
+        if r.get("Loai_dong") == "NLD":
+            r = dict(r, Ty_le_KT_thuc_te=f'=IF(OR(H{i}="",H{i}=0),"",I{i}/H{i})',
+                     De_xuat_KT_cam_ket=f'=IF(F{i}="","",IF(AND(F{i}="05-2",J{i}="Không"),"Có","Không"))',
+                     Trung_CCCD=f'=IF(D{i}="","",IF(COUNTIFS($D${dau}:$D${cuoi},D{i},$B${dau}:$B${cuoi},B{i})>1,"Có","Không"))')
+        ra.append(r)
+    return ra
 
 
 def ghi_bang(ws, header_row, rows):
@@ -190,8 +204,43 @@ def nam_cua(t):
     return int(m[0]) if m else 0
 
 
+def _so(x):
+    try:
+        return float(str(x).replace(",", ""))
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def nld_tncn(goc):
+    """Quyết toán 05/QTT-TNCN (gốc XML): (chỉ tiêu tờ khai chính, dòng IN05 loại NLD của phụ lục 05-1 và 05-2)."""
+    tag = lambda e: e.tag.split("}")[-1]  # noqa: E731
+    chinh = next((e for e in goc.iter() if tag(e) == "CTieuTKhaiChinh"), None)
+    m = {tag(x): x.text for x in chinh.iter() if len(x) == 0} if chinh is not None else {}
+    ra = []
+    for pl, bk in (("PLuc_05_1_BK_QTT", "05-1"), ("PLuc_05_2_BK_QTT", "05-2")):
+        for p in (e for e in goc.iter() if tag(e) == pl):
+            for e in (x for x in p.iter() if tag(x) == "BKeCTietCNhan"):
+                v = {tag(x): (x.text or "").strip() for x in e.iter() if len(x) == 0}
+                if not v.get("ct07"):
+                    continue
+                r = dict(Loai_dong="NLD", Ho_ten=v["ct07"], MST_CN=v.get("ct08") or None, CCCD=v.get("ct09") or None, Nguon_BK=bk)
+                if bk == "05-1":
+                    r.update(Loai_thu_nhap="Tiền lương, tiền công (HĐLĐ từ 3 tháng)", Tong_TNCT=_so(v.get("ct12")), Thue_da_KT=_so(v.get("ct22")),
+                             Co_trich_10="Không áp dụng (05-1)", Co_HDLD="Có", Ca_nhan_cu_tru="Có",
+                             Tong_giam_tru=sum(_so(v.get(k)) for k in ("ct17", "ct18", "ct19", "ct20")), TN_tinh_thue=_so(v.get("ct21")),
+                             Thue_con_phai_nop=_so(v.get("ct26")), Ghi_chu="Ủy quyền quyết toán thay" if v.get("ct10") == "1" else None)
+                else:
+                    thue = _so(v.get("ct15"))
+                    r.update(Loai_thu_nhap="Không HĐLĐ hoặc HĐLĐ dưới 3 tháng", Tong_TNCT=_so(v.get("ct11")), Thue_da_KT=thue,
+                             Co_trich_10="Có" if thue else "Không", Co_HDLD="Không")
+                ra.append(r)
+    return m, ra
+
+
 def in03_04_05(h, ds):
     r3, r4, r5 = [], [], []
+    nld_nam = {}
+    duong = {p.name: p for p in h.tep("to_khai_xml", nhieu=True, bat_buoc=True)}
     moi = collections.defaultdict(int)
     for t, _ in ds:
         moi[(t.loai, str(t.nam), str(t.ky))] = max(moi[(t.loai, str(t.nam), str(t.ky))], int(t.so_lan or 0))
@@ -212,7 +261,21 @@ def in03_04_05(h, ds):
             for ma, v in t.chi_tieu.items():
                 r4.append(dict(Nam=nam_cua(t), Bao_cao=f"TNDN (QTT){'' if hieu_luc == 'Có' else ' - bản bị thay thế'}", Ma_so=ma, So_nam_nay=v, File_nguon=ten))
         elif t.loai == "tncn":
-            r5.append(dict(Loai_dong="QTT", Nam=nam_cua(t), Ghi_chu="Tờ khai TNCN đã nạp; danh sách người lao động chưa bóc", File_nguon=ten))
+            y = nam_cua(t)
+            try:
+                m, nld = nld_tncn(ET.parse(duong[ten]).getroot())
+            except (KeyError, ET.ParseError):
+                m, nld = {}, []
+            ban = f"{'bản hiệu lực' if hieu_luc == 'Có' else 'bản bị thay thế'}, {'lần đầu' if not int(t.so_lan or 0) else f'bổ sung lần {t.so_lan}'}"
+            r5.append(dict(Loai_dong="QTT", Nam=y, Mau_TK="05/QTT-TNCN", So_LD=_so(m.get("ct16")) if m else None, Tong_TNCT=_so(m.get("ct23")) if m else None,
+                           Thue_da_KT=_so(m.get("ct31")) if m else None, So_nguoi_UQ=_so(m.get("ct35")) if m else None,
+                           Thue_con_phai_nop=_so(m.get("ct40")) if m else None,
+                           Ghi_chu=f"{ban}; {len(nld)} người trên phụ lục" + ("" if hieu_luc == "Có" else ", không đưa vào danh sách"), File_nguon=ten))
+            if hieu_luc == "Có":
+                nld_nam[y] = [dict(r, Nam=y, File_nguon=ten) for r in nld]
+    r5.sort(key=lambda x: (x["Nam"], x["Ghi_chu"]))
+    for y in sorted(nld_nam):
+        r5.extend(nld_nam[y])
     return (sorted(r3, key=lambda x: (x["Nam"], str(x["Ky"]), int(x["Lan_BS"] or 0))), r4, r5)
 
 
@@ -338,6 +401,8 @@ def main(argv=None):
         wb = openpyxl.load_workbook(ten[key])
         for s, rows in sheets.items():
             thay(wb[s], ky_hieu)
+            if s == "IN05_NLD_TNCN":
+                rows = cong_thuc_in05(rows)
             ghi_bang(wb[s], 2, rows)
         wb.save(ten[key])
 
@@ -345,6 +410,8 @@ def main(argv=None):
     co = {k: v > 0 for k, v in so_dong.items()}
     muc, ly_do = muc_ho_so(co)
     mot_phan = {"IN05": "chỉ có tờ khai, chưa bóc danh sách người lao động", "IN07": "chỉ có danh bạ, chưa lập IN07 nhà cung cấp"}
+    if any(x["Loai_dong"] == "NLD" for x in d5):
+        mot_phan.pop("IN05")
     shutil.copy(MAU / "KQ1.3_Danh_gia_ho_so.xlsx", ten["kq1_3"])
     wb = openpyxl.load_workbook(ten["kq1_3"])
     # kỳ phủ thật của từng nguồn, không mặc định cả kỳ kiểm tra
