@@ -44,3 +44,4 @@
 - [Cây thư mục CONG TAC KIEM TRA và hộp thư VAN THU](facts/cay-thu-muc-cong-tac-kiem-tra-5-nhom.md) - Thư mục công tác kiểm tra chia 5 nhóm lớn; người dùng muốn Javis giúp chuyển file trong VAN THU về đúng chỗ
 - [Map loại việc công tác kiểm tra](facts/map-loai-viec-cong-tac-kiem-tra.md) - Map loại việc → thư mục đích; đã chốt CBRR=`HO SO MOI`, Công an=`0. CV MOI`, QĐ điện tử=`1. TD`
 - [Sắp xếp, di chuyển file: chưa chắc thì hỏi lại](facts/preference-sap-xep-file-chua-chac-thi-hoi.md) - Khi sắp xếp file, chuyển các file đã rõ đích, file chưa chắc thì giữ nguyên và hỏi người dùng
+- [Sổ theo dõi văn bản quy định](facts/so-theo-doi-van-ban-quy-dinh.md) - Sổ So_theo_doi_van_ban_quy_dinh.xlsx đặt ở thư mục gốc 1. CONG TAC KIEM TRA, còn văn bản thì lưu theo năm/tháng trong 5- QUY DINH
