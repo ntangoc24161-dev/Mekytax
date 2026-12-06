@@ -95,7 +95,7 @@ Không dùng nhầm `Ngay_ky_BBKT` cho các mục trên.
 - Cỡ chữ: nội dung 13, bảng số liệu các năm 12, tiêu đề 14, phần còn lại giữ như phôi; Times New Roman toàn file; bỏ dòng trắng thừa giữa các bảng năm.
 - Số QĐKT/QĐGS/ngày QĐ đã có trên sổ: điền ngay, không để trống (chỉ dự thảo chưa có số mới để trống).
 - Khi thay chữ trong dòng Word, giữ nguyên `rPr` (nghiêng, cỡ) và `xml:space="preserve"`; không ghi lại cả đoạn bằng một run mới (làm mất nghiêng và dính `số7516`).
-- **Công văn cam kết doanh thu, chi phí và tiền lương** (khi user yêu cầu): thêm cuối TONG HOP, trang riêng, từ `templates/MAU CAM KET DOANH THU VA CHI PHI.docx`; đổi tên công ty, MST, địa chỉ, người ký, ngành nghề (câu mô tả hàng hóa) sang trường Mail Merge; số văn bản và ngày để trống cho DN điền.
+- **Công văn cam kết doanh thu, chi phí và tiền lương** (khi user yêu cầu): thêm cuối TONG HOP, trang riêng, từ `templates/MAU CAM KET DOANH THU VA CHI PHI.docx`; đổi tên công ty, MST, địa chỉ, người ký, ngành nghề (câu mô tả hàng hóa) sang trường Mail Merge; số văn bản và ngày để trống cho DN điền. Phôi đã gắn trường sẵn: chép khối cam kết cuối TONG HOP vụ T&T Biên Hòa (`1. TD\12. TT_BIEN_HOA_3603883505`), đổi địa danh dòng ngày và "Kính gửi: Phường ..." theo phường trụ sở. Địa chỉ dài làm rớt chữ ký sang trang mới: giãn dòng thân 1.0, sau đoạn 1pt, ô chữ ký giãn đơn; đoạn trống cuối file cỡ 1pt để khỏi sinh trang trắng; kiểm bằng Word trên bản sao tạm.
 
 ## Cảnh báo bắt buộc báo user (không chặn đổ số)
 
