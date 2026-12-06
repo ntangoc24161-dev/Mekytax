@@ -131,3 +131,4 @@
 - [CV 22302 (44898 Hưng Thịnh) bị đóng sổ trước khi chủ chốt mâu thuẫn](facts/cv-22302-dong-so-truoc-khi-chot-mau-thuan-2026-12-02.md) - Dòng 877-882 đã Đã hoàn thành và ghi W/X 22302 dù ô Số/ngày PDF trống và dấu đến 25/11 sau ngày ký 19/11.
 - [Dự thảo trả lời CV 38393/YC-CSKT (folder 256) còn 3 mục chưa xác định](facts/du-thao-cv-38393-cho-bo-sung-2026-12-03.md) - CV 38393 đã có dự thảo công văn và tờ trình ngày 03/12/2026; còn chờ tờ khai TMS, bảng kê HĐĐT và hồ sơ thanh tra, kiểm tra
 - [Dự thảo trả lời CV 14291/PC03 (folder 258) còn mục chưa xác định](facts/du-thao-cv-14291-cho-bo-sung-2026-12-03.md) - Đã tạo dự thảo CV + tờ trình 14291 ngày 03/12/2026; 2/11 DN thuộc TCS3; còn mục tô đỏ chờ kết xuất TMS/HĐĐT
+- [Nhánh A 06/12 B1 CV 46712/YC-CSHS chưa qua kiểm chứng](facts/nhanh-a-b1-cv-46712-chua-xong-2026-12-06.md) - B1 CV 46712 dừng sau 3 lượt: chưa ghi sổ, folder STT, MOVE PDF, cột B; thiếu Composio chỉ là trở ngại.

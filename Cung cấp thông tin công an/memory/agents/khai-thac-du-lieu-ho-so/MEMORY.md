@@ -11,3 +11,4 @@
 - Tra MST bổ sung qua api.vietqr.io/v2/business/{MST} có địa chỉ Cục Thuế, nhưng có thể lệch địa bàn CV (ví dụ 1001286522 ghi Hưng Yên). Đối chiếu trước khi gán Tổ.
 - Trước khi báo lỗi trùng STT, liệt kê lại folder năm trên Drive (`name contains`/folder_id) rồi mới báo; lần này lỗi STT 310 trước đó không còn tồn tại.
 - Đọc sổ sống không cần openpyxl: tải qua GOOGLEDRIVE_DOWNLOAD_FILE, curl s3url vào thư mục tạm riêng, rồi parse sheet2.xml và sharedStrings bằng zipfile/regex (`python3 -I`).
+- DB NNT 03.06 local: MST nằm trong sharedStrings, không grep được trong sheet. Sheet KTR1 cột I là CBQL, sheet NNT không có cột CBQL.
