@@ -85,7 +85,8 @@
 - [Chốt hoàn thành CV 244, 245, 204 trên sổ NHAP_HO_SO ngày 11/11/2026](facts/chot-hoan-thanh-cv-244-245-204-ngay-2026-11-11.md) - Người dùng xác nhận 244 (C34300), 245 (2088), 204 (14233) hoàn thành; 5 DN TCS6/TCS17 của 244 không cần trả lời.
 - [Các CV có folder -R nhưng chưa có trong sổ NHAP_HO_SO (đợt 11/11/2026)](facts/ton-dong-9-cv-chua-co-trong-so-nhap-ho-so-2026-11-11.md) - 9 folder -R chưa có trong sổ, chia 4 nhóm; 251 (CV 14353, PSAS) cần nhập mới; 16 folder -R không có PDF trả lời.
 - [Loop tự động đã xử lý 3 CV Công an mới ngày 09/11/2026](facts/loop-tu-chay-xu-ly-3-cv-ngay-2026-11-09.md) - Người dùng xác nhận hệ thống tự chạy: CV 4325 (CA Bắc Ninh, folder 284, KT1) và CV 21143 (CA Hưng Yên, folder 283).
-- [Tài khoản Drive có quyền ghi hồ sơ CA](facts/tai-khoan-drive-ghi-ho-so-ca.md) - Ghi Drive HS CA bằng googledrive_ralph-urbane; đẩy sổ qua workbench upload_local_file + UPLOAD_UPDATE_FILE.
+- [Brain mặc định Drive cungcapthongtin](facts/composio-drive-cungcapthongtin-mac-dinh-ho-so-ca.md) - Mọi thao tác Drive của brain này dùng `googledrive_ralph-urbane` (`cungcapthongtin.tcs3tdn@gmail.com`), luôn truyền rõ account.
+- [Tài khoản Drive có quyền ghi hồ sơ CA](facts/tai-khoan-drive-ghi-ho-so-ca.md) - Ghi Drive HS CA bằng googledrive_ralph-urbane; đẩy sổ qua UPLOAD_FILE / UPLOAD_UPDATE.
 - [Không đọc ảnh scan bằng công cụ xem ảnh trên bot](facts/khong-doc-anh-scan-bang-read-tren-bot.md) - Đọc CV scan bằng OCR, không render PNG để xem vì ảnh hiện lên hội thoại.
 - [CBQL SaiGonFA là Trịnh Thị Thanh Hương](facts/cbql-saigonfa-3603482743.md) - MST 3603482743 KT1, DB KTR1 03/06 ghi sai tên; lệch sổ cũ và DB thì hỏi lại.
 - [Sự cố mất công thức Dashboard và lọc ẩn dòng trên Bao_cao_cong_van ngày 17/11/2026](facts/sua-su-co-mat-cong-thuc-va-loc-trong-bao-cao-cong-van-2026-1.md) - Khôi phục 235 công thức Dashboard và gỡ lọc rỗng AutoFilter trên Bao_cao_cong_van.xlsx do lưu sai công cụ.
@@ -132,3 +133,10 @@
 - [Dự thảo trả lời CV 38393/YC-CSKT (folder 256) còn 3 mục chưa xác định](facts/du-thao-cv-38393-cho-bo-sung-2026-12-03.md) - CV 38393 đã có dự thảo công văn và tờ trình ngày 03/12/2026; còn chờ tờ khai TMS, bảng kê HĐĐT và hồ sơ thanh tra, kiểm tra
 - [Dự thảo trả lời CV 14291/PC03 (folder 258) còn mục chưa xác định](facts/du-thao-cv-14291-cho-bo-sung-2026-12-03.md) - Đã tạo dự thảo CV + tờ trình 14291 ngày 03/12/2026; 2/11 DN thuộc TCS3; còn mục tô đỏ chờ kết xuất TMS/HĐĐT
 - [Nhánh A 06/12 B1 CV 46712/YC-CSHS chưa qua kiểm chứng](facts/nhanh-a-b1-cv-46712-chua-xong-2026-12-06.md) - B1 CV 46712 dừng sau 3 lượt: chưa ghi sổ, folder STT, MOVE PDF, cột B; thiếu Composio chỉ là trở ngại.
+- [Quét CV MOI 12h 07/12: 5 CV nhánh A đã kích](facts/quet-cv-moi-12h-2026-12-07.md)
+- [Nhánh A 07/12 B1 năm CV mới chưa qua kiểm chứng](facts/nhanh-a-b1-5-cv-chua-xong-2026-12-07.md) - Việc t_f23d2262bf38 dừng ở B1 sau 3 lượt vì Drive 403; Cổng 1 chưa đạt.
+- [Sự cố tạm Drive ralph-urbane / baggy 403 (đã khôi phục 07/12)](facts/composio-drive-mat-ralph-urbane-baggy-403-2026-12.md) - Đầu 12/2026 từng mất ralph-urbane và 403 trên baggy; 07/12 đã ACTIVE lại, vẫn bắt buộc dùng ralph-urbane.
+
+- [Form báo cáo HĐ rủi ro: bảng + chỉ tiêu theo danh sách](facts/form-bao-cao-hd-rui-ro-bang-va-chi-tieu.md) - Bảng HĐ theo người mua; số HĐ/tiền lấy tổng danh sách; khai bổ sung Chờ đối chiếu.
+- [Folder Drive 259 CV 1625 và file danh sách hóa đơn](facts/folder-drive-259-cv-1625-va-file-danh-sach-hd.md) - Folder 259 trên Drive cungcapthongtin có file Danh sach HoaDon_12-2021_den_10-2023.xlsx; bản Word dự thảo sống trên Drive.
+- [Trạng thái dự thảo trả lời CV 1625 ngày 07/12/2026](facts/trang-thai-du-thao-cv-1625-2026-12-07.md) - CV 1625: dự thảo 24 DN TCS3; 18 DN có 52 HĐ; 6 DN không HĐ vẫn thuộc TCS3/HKD; form báo cáo đã ghi đè Drive.

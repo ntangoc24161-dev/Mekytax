@@ -71,3 +71,8 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Đối chiếu và xử lý công văn trùng trên sổ Bao_cao_cong_van]]
+
+## [2026-12-07] ingest | tự học từ chat
+
+Đã tạo:
+- [[Form báo cáo giải trình hóa đơn rủi ro trong công văn trả lời]]

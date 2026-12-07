@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "skills": {
+  "tra-loi-cong-van": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "xuat-danh-sach-ho-so-ca": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "dong-bo-thu-muc-ca": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "theo-doi-cung-cap-ca": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "doc-ocr": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "tra-cuu-nnt-tu-dong": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "query-wiki": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "xu-ly-rui-ro-thue-hoa-don": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "soan-thao-van-ban": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "javis-builder": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "tram-tai-lieu": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "tra-cuu-ioffice-dong-nai": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "xu-phat-vphc-thue-hoa-don": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "thue-tndn": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "hoa-don-dien-tu": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  }
+ }
+}

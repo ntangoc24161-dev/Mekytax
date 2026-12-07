@@ -1332,7 +1332,100 @@
           "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Kết quả tự nhận B1 chưa xong: chưa ghi dòng NHAP_HO_SO, chưa tạo folder STT, chưa MOVE PDF, chưa cập nhật cột B, chưa làm B2. Nhiệm vụ yêu cầu hoàn tất đủ checklist B1 mới được báo xong và ô chưa chắc vẫn phải ghi dòng với [CHƯA XÁC ĐỊNH]. Việc thiếu kết nối Composio ralph-urbane chỉ là trở ngại, kh. Quy trình dừng ở đây, không chạy tiếp các bước sau."
         }
       ]
+    },
+    {
+      "id": "t_f23d2262bf38",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh A 07/12: bóc tách + phân công 5 CV CA mới (1124, 677, 2552, C46028, 13047)",
+      "intent": "Cron 12h 07/12/2026 - Nhánh A: bóc tách + phân công 5 CV Công an mới trong Drive CV MOI (folderId 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6, account googledrive_ralph-urbane). Cửa kiểm sổ READY (scripts/cua-kiem-dong-bao-cao.py). Chỉ B1→B2, dừng sau phân công (xem trước bot CA rồi chờ chốt), không soạn thảo.\n\nDanh sách CV gốc (PDF CA) + thư chuyển tiếp Thuế TP đính kèm cùng cặp:\n\n1) 1124/CQĐT-CSKT-Đ2 (03/02/2026) - CQCSĐT Công an tỉnh Đồng Nai, V/v phối hợp cung cấp thông tin tài liệu.\n   - CA: document (67).pdf (id 1tpG94mAs4bvJdMSfIKNr8s5OXZbg9F75)\n   - Thư TP: document (66).pdf (id 1CXf71l5YnbqFJ261KQEJrVhn_F_HTnno) số 2854/DON-KTr1; hạn báo TP 25/02/2026; vault pdf/document-67.pdf + document-66.pdf\n\n2) 677/PC03-Đ3 (07/09/2026) - Cơ quan cảnh sát kinh tế Công an TP Đồng Nai, V/v phối hợp cung cấp hồ sơ DN (cover nêu Cty TNHH Xây dựng Hiệp Thương cho Phòng KTr3).\n   - CA: cv 677 (1).pdf (id 1pccPIr04B8AuY1P_gZ1DBHIDd7k33rjE)\n   - Thư TP: document (65).pdf (id 1NvJdZKzk4TFm6f8AT_Dfjncn7C--l3yB) số 17399/DON-KTr1; hạn 16/09/2026; vault pdf/cv-677.pdf + document-65.pdf\n\n3) 2552/CAP-PCTP (26/11/2026) - Công an phường Thuận Giao, Công an TP HCM, V/v cung cấp thông tin tài liệu phục vụ điều tra.\n   - CA: CV_CAPThuanGiao_ _112026_0013_signed (1) (1).pdf (id 1RMfyRvA4d-qs84zrsOU8XcFpq6u7cjlB) - chữ \"signed\" là chữ ký số của CA, KHÔNG phải bản trả lời /TCS3-KTr\n   - Thư TP: QLDN , TCS- Công văn phối hợp cung cấp thông tin- 2552.pdf (id 1NSl-qiiqZL16h8v1mN5nEUXKKwxlU2E5); hạn 10/12/2026; vault pdf/CV_CAPThuanGiao_signed.pdf + QLDN-2552.pdf\n\n4) C46028/CSKT-Đ7 (25/11/2026) - CQCSĐT Công an TP HCM, V/v cung cấp thông tin tài liệu phục vụ điều tra.\n   - CA: 6967.pdf (id 1iNY8A9sVhC7GKIUy-9JemsBPp7me6_rG)\n   - Thư TP: QLDN , TCS- Công văn phối hợp cung cấp thông tin- 46028.pdf (id 1T4x-4IjtRT5wqku8U3gLeuYq3tKEj10F) số ~26823/DON-KTr1; hạn 06/12/2026; vault pdf/6967.pdf + QLDN-46028.pdf\n\n5) 13047/CSKT-Đ3 (26/11/2026) - CQCSĐT Công an TP Đồng Nai, V/v cung cấp thông tin tài liệu phục vụ điều tra.\n   - CA: 6872.pdf (id 1G6bVIxkoUDsquZMw4sdLToT0ihbm2hCj) - PDF nhiều trang, có danh sách DN đính kèm\n   - Thư TP: QLDN , TCS- Công văn phối hợp cung cấp thông tin- 13047.pdf (id 1svhYi1KR4j_knMg5pAhlbEUWGG-QrcKc) số ~26826/DON-KTr1; hạn 10/12/2026; vault pdf/6872.pdf + QLDN-13047.pdf\n\nBắt buộc đủ checklist B1: ghi dòng NHAP_HO_SO (ô chưa chắc ghi [CHƯA XÁC ĐỊNH]), tạo folder STT, MOVE/COPY PDF CA (+ thư TP nếu cùng hồ sơ) khỏi CV MOI, cập nhật cột B, UPLOAD_UPDATE đúng fileId sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph. B2: KT1 in / KT2-KT3 Zalo - xem trước bot CA @Kiem_soat_dieu_phoi_bot rồi chờ chốt; sau bàn giao O=Đang xử lý. Báo kết quả về web:mwlp8ddhcfj9yn08.",
+      "route": "wf:quản-lý-công-văn-công-an",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "blocked",
+      "needs_approval": false,
+      "block_kind": "needs_input",
+      "block_reason": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_by": "chat",
+      "chat_id": "web:mwlp8ddhcfj9yn08",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1796620619.2482498,
+      "current_run_id": "",
+      "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_at": 1796619975.5068483,
+      "updated_at": 1796620619.2482498,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance_fixed": [
+          "Đã ghi đủ dòng NHAP_HO_SO cho 5 CV (1124, 677, 2552, C46028, 13047); ô chưa chắc có [CHƯA XÁC ĐỊNH]",
+          "Mỗi hồ sơ có folder STT; PDF CA (và thư TP cùng cặp nếu có) đã MOVE/COPY khỏi CV MOI; cột B đã gắn",
+          "UPLOAD_UPDATE sổ sống fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph thành công",
+          "B2 đã gửi xem trước phân công qua bot CA và dừng chờ chốt; chưa soạn thảo trả lời"
+        ],
+        "acceptance": [
+          "Đã ghi đủ dòng NHAP_HO_SO cho 5 CV (1124, 677, 2552, C46028, 13047); ô chưa chắc có [CHƯA XÁC ĐỊNH]",
+          "Mỗi hồ sơ có folder STT; PDF CA (và thư TP cùng cặp nếu có) đã MOVE/COPY khỏi CV MOI; cột B đã gắn",
+          "UPLOAD_UPDATE sổ sống fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph thành công",
+          "B2 đã gửi xem trước phân công qua bot CA và dừng chờ chốt; chưa soạn thảo trả lời"
+        ],
+        "specifier": "ai",
+        "handoff": [
+          "Chủ chốt phân công trên bot CA @Kiem_soat_dieu_phoi_bot",
+          "Sau chốt: gửi Zalo/in thật và ghi cột O = Đang xử lý"
+        ],
+        "agent": {
+          "slug": "khai-thac-du-lieu-ho-so",
+          "name": "Khai thác dữ liệu hồ sơ",
+          "key": ""
+        },
+        "qa": [
+          {
+            "q": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1796620619.2482038,
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+          }
+        ]
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-07 05:06",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-07 05:06",
+          "msg": "claimed by worker:37:e269ec36"
+        },
+        {
+          "ts": "2026-12-07 05:07",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-07 05:07",
+          "msg": "claimed by worker:37:988f8458"
+        },
+        {
+          "ts": "2026-12-07 05:16",
+          "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        }
+      ]
     }
   ],
-  "updated": 1796534047.24572
+  "updated": 1796620619.2843628
 }

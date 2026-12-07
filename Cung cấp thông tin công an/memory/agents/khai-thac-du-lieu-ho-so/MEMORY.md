@@ -12,3 +12,5 @@
 - Trước khi báo lỗi trùng STT, liệt kê lại folder năm trên Drive (`name contains`/folder_id) rồi mới báo; lần này lỗi STT 310 trước đó không còn tồn tại.
 - Đọc sổ sống không cần openpyxl: tải qua GOOGLEDRIVE_DOWNLOAD_FILE, curl s3url vào thư mục tạm riêng, rồi parse sheet2.xml và sharedStrings bằng zipfile/regex (`python3 -I`).
 - DB NNT 03.06 local: MST nằm trong sharedStrings, không grep được trong sheet. Sheet KTR1 cột I là CBQL, sheet NNT không có cột CBQL.
+- Trước khi chạy B1, gọi GOOGLEDRIVE_GET_FILE_METADATA trên sổ sống; nếu 403 scope thì dừng ngay và cấp link kết nối lại, vì tài khoản có thể active nhưng thiếu quyền Drive.
+- Cửa kiểm sổ chạy được trên VPS dù lệnh đóng Excel báo lỗi "không điều khiển máy chủ"; cảnh báo này bình thường, không phải lý do dừng B1.
