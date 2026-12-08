@@ -3,13 +3,19 @@ type: decision
 provenance: user
 origin: javis-learned
 created: 2026-11-05
-updated: 2026-11-18
-source: chat 2026-11-18 (mwlp8ddh)
+updated: 2026-12-08
+source: chat 2026-12-08
 ---
-**Quyết định:** Lệnh in hàng loạt "in phân công KT1" lấy công văn có Tổ KT = KT1, trạng thái = "Mới" từ sheet `NHAP_HO_SO` (file `Bao_cao_cong_van.xlsx`). Mỗi cán bộ nhận 1 phiếu PDF riêng, kèm toàn văn công văn gốc, dòng đầu trang ghi cán bộ/MST/tên công ty/ngày phân công; tổng số trang mỗi phiếu phải là số chẵn. Dòng chưa xác định được cán bộ thì loại ra, báo lại, không tự gán bừa. Script: `scripts/in_phan_cong_kt1.py`, output `exports/in-phan-cong-kt1/`.
+**Quyết định (08/12/2026, chốt overlay 17:26):** Lệnh in phân công KT1 lấy công văn Tổ KT = KT1, trạng thái `Mới` trên sheet `NHAP_HO_SO`.
 
-**Chốt trạng thái (18/11/2026):** Sau khi xem trước và người dùng **chốt in** thành công, cột O cập nhật sang **`Đang xử lý`** (không dùng "Đang thực hiện").
+**Bản in cho nhóm cung cấp** = bản sao scan công văn gốc, đóng lên mép trên trang 1: tên nhóm kèm tên ngắn (`NHÓM 1 (Quân, Hương, Miên, Tuấn)`), MST + tên công ty KT1, ngày giao cần cung cấp. Không đóng họ tên đầy đủ. Không ghi đè file gốc trong thư mục CV.
 
-**Vì sao:** Cần phiếu phân công rõ cho từng cán bộ KT1; thống nhất nhãn trạng thái với KT2/KT3 Zalo và skill `in-phan-cong-kt1`.
+**Phiếu bàn giao nội bộ** là tờ riêng: theo nhóm (`Nhóm 1` … `Nhóm 4`) và từng công văn (số CV, ngày giao, MST, tên công ty). Không in phiếu theo từng cán bộ, không dùng phiếu làm bản in đưa nhóm.
 
-**Áp dụng:** Mọi lệnh "in phân công KT1": gửi PDF xem trước qua **Telegram** → chốt in → ghi cột O = `Đang xử lý`. Macro Excel (.xlsm) vẫn chưa triển khai, chờ chủ đồng ý riêng.
+Thiếu nhóm trên cột N thì loại ra, báo lại, không tự gán bừa. Output `exports/in-phan-cong-kt1/` và Drive `IN PHAN CONG`. Script lượt mới: `scripts/in_phieu_nhom_kt1.py`. Script cũ `in_phan_cong_kt1.py` (dòng `CB: ...`) không dùng.
+
+**Chốt trạng thái (18/11/2026, vẫn giữ):** Sau xem trước và người dùng **chốt in**, cột O = **`Đang xử lý`**.
+
+**Vì sao:** Anh chốt cách A 08/12/2026: mỗi CV một nhóm, ghi chung. 17:26: ghi đè tên nhóm, công ty, ngày giao lên CV gốc khi in. 20:16: thêm tên ngắn thành viên trong ngoặc đơn sau tên nhóm.
+
+**Áp dụng:** Skill `in-phan-cong-kt1`. Telegram bot CA `@Kiem_soat_dieu_phoi_bot` → chốt in → cột O.

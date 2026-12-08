@@ -1,0 +1,23 @@
+{
+ "agent": {
+  "slug": "theo-doi-phan-cong"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1796736504.536948,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "In KT1 lượt mới: scripts/in_phieu_nhom_kt1.py. Bản in = bản sao CV gốc, đóng NHÓM n (tên ngắn) + MST/tên cty KT1 + ngày giao. Không ghi đè file gốc, không đóng họ tên đầy đủ, không chạy in_phan_cong_kt1.py. Cột N ghi Nhóm 1-4 cách A, không tra KTR1."
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-08T13:36:00Z",
+ "version": 1
+}

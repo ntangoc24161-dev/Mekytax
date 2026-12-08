@@ -1,7 +1,8 @@
-﻿"""In phan cong KT1: doc NHAP_HO_SO, chon dong To KT=KT1 + tinh trang 'Mới',
-gom theo (can bo, cong van), dong dau trang 1 cong van ghi can bo/MST/ten cty/ngay phan cong,
-moi can bo mot PDF, tong so trang chan, sau do ghep PDF tong hop.
-Dung: python in_phan_cong_kt1.py [--apply]   (--apply: doi 'Mới' -> 'Đang xử lý' bang Excel COM)
+﻿"""KHÔNG DÙNG cho lượt in mới (chốt 08/12/2026 17:24).
+
+Script này đóng dòng CB/MST lên mép scan công văn Công an. Anh cấm gán tên nhóm
+và thông tin phân công lên công văn. Lượt mới: scripts/in_phieu_nhom_kt1.py
+(--apply cột O vẫn chỉ dùng khi chốt in, ưu tiên ghi-so-bao-cao-an-toan.py).
 """
 import sys, re, datetime, collections, unicodedata
 from pathlib import Path

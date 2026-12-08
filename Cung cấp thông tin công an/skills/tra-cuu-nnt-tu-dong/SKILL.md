@@ -1,9 +1,9 @@
 ---
 name: Tra cứu NNT và phân Tổ Kiểm tra tự động
-description: Tra cứu MST qua DB NNT và cổng thông tin, đọc cơ quan quản lý, phân Tổ KT1-KT3; MST ngoài TCS3 thì không gán CBQL.
+description: Tra MST qua DB NNT và cổng thông tin, đọc CQT, phân Tổ KT1-KT3; ngoài TCS3 không gán tổ/nhóm.
 group: Tài chính
-updated: '2026-10-15'
-learned_updated: '2026-10-15'
+updated: '2026-12-08'
+learned_updated: '2026-12-08'
 ---
 ## Khi nào dùng
 - Khi tiếp nhận công văn điều tra của cơ quan Công an có danh sách MST hoặc Doanh nghiệp cần tra cứu thông tin pháp lý, tình trạng hoạt động và phân Tổ Kiểm tra phụ trách.
@@ -14,7 +14,7 @@ learned_updated: '2026-10-15'
 - **Nguồn CSDL nội bộ chính:**
   + File cơ sở dữ liệu NNT, thử lần lượt: `/mnt/i/DB NNT.xls` (VPS sau rclone), `I:\My Drive\DB NNT.xls` (Windows), hoặc `DB NNT.xlsx` / `DB NNT 03.06.2026.xls` cùng gốc đó. Nếu không có cả `/mnt/i` lẫn `I:`, dùng bản sao vault `sources/DB NNT 03.06.2026.xlsx`.
   + Sheet `NNT`: CSDL tổng thể về NNT (MST, Tên NNT, Địa chỉ trụ sở, Phường/Xã, Tình trạng hoạt động, Trạng thái đóng MST, Số và Ngày Thông báo đóng MST/bỏ địa chỉ, Người đại diện PL, CCCD, Kế toán trưởng, Cán bộ quản lý...). Có MST trên sheet này = thuộc phạm vi Thuế cơ sở 3.
-  + Sheet `KTR1`: Bảng phân công chi tiết Cán bộ quản lý (CBQL) cho các doanh nghiệp thuộc Tổ Kiểm tra 1 (Tổ QLDN 1). Chỉ lấy tên CBQL khi MST khớp đúng dòng trên sheet này.
+  + Sheet `KTR1`: không dùng để gán cán bộ KT1 từ 08/12/2026 (cách A: mỗi công văn một nhóm). Sheet `NNT` vẫn dùng cho CQT và pháp lý.
 - **Nguồn Cổng thông tin trực tuyến (Fallback / Bù đắp dữ liệu):**
   + Cổng tra cứu thông tin doanh nghiệp và MST: `https://masothue.com/`.
   + Cổng thông tin Đăng ký doanh nghiệp quốc gia: `https://dangkykinhdoanh.gov.vn/`.
@@ -46,10 +46,10 @@ learned_updated: '2026-10-15'
      + Khớp địa bàn KT2 -> Gán `KT2` (Cột L).
      + Khớp địa bàn KT3 -> Gán `KT3` (Cột L).
      + Địa bàn ngoài tỉnh/thành phố hoặc hộ kinh doanh -> Ghi rõ ngoài địa bàn / chuyển Tổ HKD.
-5. **Bước 5: Xác định Cán bộ quản lý và Ngày phân công (chỉ Tổ KT1 đã xác nhận thuộc TCS3):**
-   - Tra cứu `MST` trên sheet `KTR1`. Khớp đúng dòng thì lấy tên CBQL (Cột M trên sheet `NHAP_HO_SO`) và gán Ngày phân công / Ngày giao CBXL (Cột O, P) là **ngày thực hiện lệnh**.
-   - MST không có trên `KTR1`: để trống cột cán bộ xử lý, ghi chú chưa có CBQL trên KTR1. **Không suy tên, không lấy tên cán bộ của MST khác.**
-   - Tổ KT2, KT3: cột cán bộ xử lý để trống theo phân cấp quản lý nội bộ.
+5. **Bước 5: Nhóm xử lý KT1 (không tra `KTR1`):**
+   - Skill này **không** lấy tên cán bộ từ danh bạ NNT. Sau khi Tổ = `KT1`, việc ghi cột N thuộc skill `theo-doi-cung-cap-ca`: một công văn → một nhóm (`Nhóm 1`…`Nhóm 4`), ghi chung, không luân phiên thành viên.
+   - Tổ KT2, KT3: cột cán bộ xử lý để trống.
+   - MST ngoài TCS3: không gán tổ, không gán nhóm.
 
 ## Bẫy
 - Nhầm lẫn giữa mã số thuế doanh nghiệp (10 số) và mã số thuế chi nhánh (13 số): cần tra cứu đúng mã số để lấy địa chỉ thực tế của đơn vị trực thuộc.
@@ -57,14 +57,14 @@ learned_updated: '2026-10-15'
 - Sai lệch địa bàn do thay đổi địa giới hành chính: Luôn đối chiếu danh sách đối ứng giữa tên phường mới và tên phường cũ trước khi phân Tổ KT.
 - Bịa đặt thông tin khi thiếu dữ liệu: Nghiêm cấm tự điền địa chỉ hoặc phân tổ khi không có căn cứ từ CSDL hoặc cổng thông tin.
 - Phân tổ chỉ theo Phường/Xã khi NNT do Thuế thành phố hoặc CQT khác quản lý (điển hình FDI / KCN Amata tại Phường Long Bình vẫn là địa bàn KT1 về mặt phường). Phường khớp không đủ để gán Tổ KT.
-- MST không có trong DB NNT mà vẫn gán KT theo phường rồi lấy CBQL: sai. Không có trên `KTR1` thì để trống, không điền tên cán bộ.
+- MST không có trong DB NNT mà vẫn gán KT theo phường rồi lấy tên cán bộ/`KTR1`: sai. KT1 mới ghi nhóm theo cách A ở skill `theo-doi-cung-cap-ca`, không điền tên người.
 - Trên VPS, đừng dừng ở hết ổ `I:` khi chưa thử `/mnt/i/DB NNT.xls` (rclone). Lần 15/10/2026 skill chỉ đường `I:\` nên không đọc được CSDL live.
 
 ## Kiểm chứng
 - 100% MST đã ghi cơ quan quản lý hoặc ghi chú ngoài phạm vi TCS3.
-- MST ngoài TCS3: Tổ KT trống, CBQL trống, có tên CQT quản lý, không nằm trong danh sách dự thảo.
+- MST ngoài TCS3: Tổ KT trống, cột N trống, có tên CQT quản lý, không nằm trong danh sách dự thảo.
 - MST thuộc TCS3 có địa chỉ rút gọn Phường/Xã và Tổ KT.
-- CBQL Tổ KT1 chỉ xuất hiện khi MST khớp sheet `KTR1`; ngày phân công là ngày thực hiện lệnh.
+- Dòng KT1 mới: cột N là `Nhóm 1`…`Nhóm 4` (do bước ghi sổ), không phải tên từ `KTR1`.
 - Dữ liệu chuẩn hóa sẵn sàng nhập vào sheet `NHAP_HO_SO` của `Bao_cao_cong_van.xlsx`.
 
 ## Lịch sử (tự học)
@@ -72,3 +72,4 @@ learned_updated: '2026-10-15'
 - [2026-10-14] Làm theo skill cũ: MST 3601051082 (SAITEX, Phường Long Bình, Thuế thành phố quản lý, không có trong DB NNT/KTR1) vẫn bị gán KT1 và bịa CBQL. Thêm bước đọc cơ quan quản lý trước khi phân tổ; cấm gán CBQL khi không khớp KTR1.
 - [2026-10-14] Hội thoại 14/10/2026: user hỏi MST 3601051082 tại CV 1625 do Thuế thành phố quản lý sao lại gán KT1 và Nguyễn Văn Thông. Làm theo skill cũ chỉ nhìn Phường Long Bình nên gán KT1; MST không có trên KTR1 mà vẫn điền tên CBQL. Thiếu bước đọc cơ quan quản lý và cấm bịa CBQL.
 - [2026-10-15] 15/10/2026 skill chỉ trỏ I:\My Drive\DB NNT.xls nên trên VPS Docker không thấy CSDL dù Drive là nguồn thật. Thêm /mnt/i/DB NNT.xls vào thứ tự đọc, giữ cổng CQT và cấm gán CBQL ngoài KTR1.
+- [2026-12-08] Bỏ bước lấy CBQL từ `KTR1`. KT1 ghi nhóm tuần tự theo công văn (cách A) tại skill `theo-doi-cung-cap-ca`.

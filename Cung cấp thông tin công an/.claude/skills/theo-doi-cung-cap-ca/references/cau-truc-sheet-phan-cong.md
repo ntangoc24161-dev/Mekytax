@@ -1,5 +1,7 @@
 # Cấu trúc và Quy tắc dữ liệu Sheet Phan cong
 
+> Sheet này là file theo dõi **cũ**. Sổ sống từ 2026 dùng `Bao_cao_cong_van.xlsx` / `NHAP_HO_SO`. Cột cán bộ xử lý (N) với dòng KT1 mới ghi `Nhóm 1`…`Nhóm 4`, không tra `KTR1`.
+
 Tài liệu tham chiếu chi tiết cấu trúc các cột và quy tắc nhập liệu cho sheet `Phan cong` tại file Excel:
 `I:\My Drive\HS CONG AN-2025-2026\HS CUNG CAP CA 2026\File theo doi hs CUNG CAP CA-01.04.2025.xls`
 
@@ -18,7 +20,7 @@ Tài liệu tham chiếu chi tiết cấu trúc các cột và quy tắc nhập 
 | **I** | 9 | 8 | Tên NNT | Chuỗi văn bản | Tên đầy đủ của doanh nghiệp / người nộp thuế theo đăng ký kinh doanh. |
 | **J** | 10 | 9 | Địa chỉ | Chuỗi văn bản | Địa chỉ trụ sở doanh nghiệp rút gọn về cấp Phường/Xã để phân Tổ KT. Nếu thiếu địa chỉ: tra cứu MST trên `masothue.com`; không có thì để trống, tuyệt đối không bịa đặt. |
 | **K** | 11 | 10 | Tổ KT | Chuỗi văn bản | Tổ kiểm tra phụ trách thụ lý (ví dụ: `KT1`, `KT2`, `KT3`). Phân bổ theo địa bàn Phường/Xã. |
-| **L** | 12 | 11 | CÁN BỘ XỬ LÝ | Chuỗi văn bản | Tên cán bộ thuế được phân công xử lý hồ sơ. Đối với Tổ KT1: tra cứu MST trong sheet `KTR1` của file `DB NNT 03.06.2026.xlsx` để lấy tên CBQL. |
+| **L** | 12 | 11 | CÁN BỘ XỬ LÝ | Chuỗi văn bản | Sheet cũ. Trên sổ sống `NHAP_HO_SO` cột N: dòng KT1 mới ghi `Nhóm 1`…`Nhóm 4` (cách A), không tra `KTR1`. |
 | **M** | 13 | 12 | NGÀY GIAO CBXL | Ngày / Serial Date | Ngày bàn giao hồ sơ cho cán bộ xử lý: Ghi nhận ngày phân công là **ngày thực hiện lệnh**. |
 | **N** | 14 | 13 | Tình trạng xử lý | Chuỗi văn bản | Ký hiệu trạng thái theo dõi hồ sơ (ví dụ: `R` - đã phân công / đang rà soát). |
 | **O** | 15 | 14 | Ghi chú | Chuỗi văn bản | Các lưu ý phối hợp nghiệp vụ hoặc ghi chú phát sinh. |

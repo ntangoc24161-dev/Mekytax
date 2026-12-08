@@ -1,9 +1,10 @@
-﻿---
+---
 type: agent
 name: Chuẩn hóa dữ liệu
 slug: chuyen-vien-du-lieu-dau-vao
 role: Gộp HĐĐT, bảng kê, NLĐ, CD1 vào IN01 IN02 IN05 của KQ1.1/KQ1.2.
 group: Tài chính
+tags: [Tài chính]
 skills: [chuan-hoa-so-dau-vao, tong-hop-dau-vao-hddt-bang-ke-nld, lam-sach-cd1-mst-hoa-don, tong-hop-hddt-bang-ke-4-sheet, nhat-ky-chung-chuan-hoa]
 model: haiku
 updated: '2026-11-18'

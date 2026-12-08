@@ -1,0 +1,15 @@
+﻿ToolOCR - các chỗ đã tự động sửa (13 chỗ). Trong Word: nền xanh nhạt = đã sửa, tô vàng = nghi ngờ cần soát.
+
+Trang 1	Từ điển	HO  ->  HỒ
+Trang 1	Từ điển	HOÀ  ->  HÒA
+Trang 1	Từ điển	Hanh  ->  Hạnh
+Trang 1	Từ điển	tai  ->  tài
+Trang 1	Từ điển	điêu  ->  điều
+Trang 1	Từ điển	về  ->  vệ
+Trang 1	Từ điển	từ  ->  tự
+Trang 1	Từ điển	từ  ->  tự
+Trang 1	Từ điển	khi  ->  khí
+Trang 1	Từ điển	chi  ->  chỉ
+Trang 1	Từ điển	sự  ->  sử
+Trang 1	Từ điển	TRUONG  ->  TRUÔNG
+Trang 1	Từ điển	NẠI  ->  NAI

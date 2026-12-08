@@ -21,15 +21,15 @@ Chuẩn hóa từ vụ Phát Hoàng Long (MST 3600974507, QĐKT 7592/QĐ-TCS3 ng
 
 ## Quy trình
 1. **Lọc NCC.** Làm đúng 3 bước đánh giá ở mục "3 bước đánh giá NCC" (nguồn: file tổng hợp HĐĐT-Bảng kê).
-   - Loại: "NNT đang hoạt động" và "NNT ngừng hoạt động đã hoàn thành thủ tục".
-   - Giữ: ngừng nhưng chưa hoàn thành thủ tục, tạm ngừng có thời hạn, không hoạt động tại địa chỉ.
+   - Loại: "NNT đang hoạt động", "NNT ngừng hoạt động đã hoàn thành thủ tục" và các NCC có **giá trị mua vào chưa thuế = 0** trên bảng kê công ty cung cấp.
+   - Giữ: ngừng nhưng chưa hoàn thành thủ tục, tạm ngừng có thời hạn, không hoạt động tại địa chỉ, chờ xác minh tình trạng hoạt động tại địa chỉ (chỉ giữ khi giá trị mua vào chưa thuế trên bảng kê > 0).
    - Chi nhánh lấy theo trạng thái công ty mẹ (MST 10 số).
    - Điện lực tách MST gốc và chi nhánh.
    - NCC chưa xác định trạng thái, không MST, đối tác nước ngoài: báo lại user; vụ mẫu user chốt bỏ đối tác nước ngoài.
-   - NCC do TCS3 quản lý (mã CQT 7502): ghi trong tờ trình và khai thác qua TMS, KHÔNG gửi công văn.
-2. **Biên bản làm việc.** Bảng NCC kèm số tiền và dòng Tổng cộng. Không có nhóm "hóa đơn Công ty đã thống nhất loại khỏi chi phí" (user đã bỏ). Giữ dòng Trịnh Dinh 0 đồng và nhóm Điện lực/VNPT/Long Châu/Khử trùng theo quy tắc vụ mẫu. Cuối biên bản chỉ chữ ký 2 bên, không thêm ô ký thành viên.
-3. **Công văn hỗ trợ cung cấp thông tin NCC.** Kính gửi cơ quan thuế quản lý MST của NCC (một công văn có thể nhiều nơi nhận). Bảng 5 cột: STT, MST, Tên công ty, CQT quản lý, Tình trạng hoạt động của MST. KHÔNG có cột số tiền.
-4. **Tờ trình NCC.** Liệt kê toàn bộ NCC thuộc diện xác minh (vụ mẫu 19 NCC), nêu nhóm do TCS3 quản lý.
+   - **Thống nhất số lượng 3 văn bản (chốt 08/12/2026):** Danh sách và số lượng công ty trên **Biên bản làm việc = Công văn xác minh NCC = Tờ trình xác minh NCC** (khớp 1-1). Các NCC do chính Thuế cơ sở 3 quản lý (`TP.Biên Hòa-TCS3 Đồng Nai`, mã CQT 7502) **VẪN đưa vào bảng yêu cầu xác minh trong Công văn** (phối hợp nội bộ qua `Nơi nhận: - Tổ QLDN 1,2;`, phần `Kính gửi:` chỉ ghi các cơ quan thuế ngoài địa bàn).
+2. **Biên bản làm việc.** Bảng NCC kèm số tiền (> 0) và dòng Tổng cộng. Không có nhóm "hóa đơn Công ty đã thống nhất loại khỏi chi phí" (user đã bỏ). Bỏ các đơn vị có giá trị mua vào chưa thuế = 0 khỏi danh sách xác minh. Cuối biên bản chỉ chữ ký 2 bên, không thêm ô ký thành viên.
+3. **Công văn hỗ trợ cung cấp thông tin NCC.** Danh sách công ty trong bảng **bằng đúng danh sách trên Tờ trình và Biên bản làm việc** (bao gồm cả các đơn vị do Thuế cơ sở 3 quản lý). `Kính gửi:` ghi các cơ quan thuế ngoài địa bàn quản lý MST của NCC; `Nơi nhận:` có `- Tổ QLDN 1,2;`. Trong câu dẫn trước bảng không ghi cụm "do Quý cơ quan quản lý" khi bảng có cả đơn vị thuộc TCS3. Bảng 5 cột: STT, MST, Tên công ty, CQT quản lý, Tình trạng hoạt động của MST. KHÔNG có cột số tiền.
+4. **Tờ trình NCC.** Bảng liệt kê toàn bộ NCC thuộc diện xác minh, **bằng đúng số đơn vị trên Công văn và Biên bản làm việc**; không ghi câu tách riêng số đơn vị gửi công văn ngoài địa bàn và số đơn vị TCS3 tự tra cứu TMS.
 5. **Công văn xác minh TNCN nhiều nơi.** Lấy dòng TMS có MST cơ quan chi trả khác công ty đang xét. Kính gửi cơ quan thuế quản lý công ty chi trả nơi khác. Chuẩn hóa chữ hoa/thường tên NLĐ (vd Thổ Quý, Đoàn Hoàng Út). Dòng cơ quan chi trả do TCS3 quản lý (vd Phan Thanh Sơn, H.Vĩnh Cửu-TCS3): giữ trong bảng, không thêm vào nơi nhận.
 6. **Tờ trình TNCN.** Căn cứ phải có Luật QLT 108/2025/QH15 ngày 10/12/2025 (thay Luật 38/2019/QH14, không dùng nữa) và QĐKT của vụ; viện dẫn CV 3650/TCT-KTNB (15/8/2017) và CV 1229/TCT-KTNB (09/04/2018).
 7. **Công văn cam kết doanh thu, chi phí, người lao động (tiền lương).** BẮT BUỘC có trong mọi bộ xác minh, lập luôn không hỏi lại.
@@ -49,12 +49,12 @@ Nguồn duy nhất: `Tong_hop_HDDT_BangKe_<MST>_<KY>.xlsx` (skill `tong-hop-hddt
 
 **Bước 1 - Danh sách và trạng thái.** Đọc sheet `Tong_hop_trang_thai_rui_ro` (Phần I theo trạng thái ĐKKD, Phần III NCC bất thường) và cột `Tình trạng hoạt động` của `Bang_ke_Mua_vao` / `HDDT_Mua_vao`. Áp quy tắc lọc ở Quy trình bước 1. Chi nhánh (MST có hậu tố `-xxx`) lấy trạng thái công ty mẹ 10 số.
 
-**Bước 2 - Số tiền.** Cộng theo `MST_chuan` trên sheet `Bang_ke_Mua_vao` (bảng kê công ty cung cấp). HĐĐT chỉ để đối chiếu. Không lấy số KQ2.1/KQ3. NCC chỉ có trên HĐĐT mà bảng kê không có thì số tiền = 0 và báo user (vụ Thành Sen: Tân Việt Nhật chi nhánh -003 có HĐĐT 718.000, bảng kê 0). Lệch bảng kê và HĐĐT thì ghi chú, không tự chọn số khác bảng kê.
+**Bước 2 - Số tiền.** Cộng theo `MST_chuan` trên sheet `Bang_ke_Mua_vao` (bảng kê công ty cung cấp). HĐĐT chỉ để đối chiếu. Không lấy số KQ2.1/KQ3. NCC có giá trị mua vào chưa thuế trên bảng kê = 0 (kể cả chỉ có trên HĐĐT mà bảng kê không kê khai, như Tân Việt Nhật chi nhánh -003 vụ Thành Sen) thì **bỏ khỏi danh sách xác minh** ở cả BBLV, Công văn và Tờ trình, đồng thời ghi chú báo user. Lệch bảng kê và HĐĐT thì ghi chú, không tự chọn số khác bảng kê.
 
 **Bước 3 - Đối chiếu nhóm bị loại và tổng.**
 - Mọi NCC bị loại phải ghi lý do đúng trạng thái: "đang hoạt động" hoặc "ngừng đã hoàn thành thủ tục". KHÔNG ghi "không có trong danh bạ" (đã sai ở vụ Thành Sen: 8 NCC thực ra đang hoạt động).
 - NCC không MST, hoặc MST (cả MST gốc) không có trong `Danh ba NNT.xls`: báo user quyết, không tự đưa vào hay loại.
-- Kiểm: số dòng bảng NCC trong biên bản = số NCC giữ ở bước 1; tổng tiền biên bản = tổng bảng kê của các NCC đó. Cột trạng thái của file tổng hợp tin cậy hơn danh bạ cục bộ (danh bạ trong thư mục vụ chỉ có vài trăm MST).
+- Kiểm: số dòng bảng NCC trên Biên bản làm việc = Công văn xác minh = Tờ trình xác minh = số NCC giữ (có tiền bảng kê > 0); tổng tiền biên bản = tổng bảng kê của các NCC đó. Cột trạng thái của file tổng hợp tin cậy hơn danh bạ cục bộ (danh bạ trong thư mục vụ chỉ có vài trăm MST).
 - Đã ghi cờ F0/Công an ở cột `Cảnh báo rủi ro` thì nêu trong tờ trình NCC.
 
 ## Khi nào chạy

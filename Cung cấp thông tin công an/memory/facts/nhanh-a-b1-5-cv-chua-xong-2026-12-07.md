@@ -1,4 +1,5 @@
 ---
+superseded_by: nhanh-a-5-cv-07-12-do-dang-folder-314-317-2026-12-08
 type: business
 provenance: source
 origin: javis-learned
@@ -13,3 +14,7 @@ Nhánh A cron 12h 07/12/2026 (việc `t_f23d2262bf38`, route `wf:quản-lý-côn
 - Ghi chú kiểm chứng: báo cáo có chỗ thiếu (file B1-boc-tach ghi đã gửi xem trước/ảnh số CV C46028 qua bot CA); câu "40 dòng / 5 CV" dễ hiểu nhầm - 40 là dòng DN.
 
 **Áp dụng:** Khôi phục Drive `ralph-urbane` rồi chạy lại đủ checklist B1 trước khi B2; đối chiếu 40 dòng với PDF (đặc biệt MST trùng 3603983394) làm được song song không cần Drive.
+
+
+## Lịch sử
+- [2026-12-08] Bị thay thế bởi [[nhanh-a-5-cv-07-12-do-dang-folder-314-317-2026-12-08]] (user đổi thông tin).

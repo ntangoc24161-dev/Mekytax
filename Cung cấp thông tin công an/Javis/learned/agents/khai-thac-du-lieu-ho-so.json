@@ -1,0 +1,23 @@
+{
+ "agent": {
+  "slug": "khai-thac-du-lieu-ho-so"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1796736504.604138,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Dòng KT1: ghi chung cột N Nhóm 1-4 theo cách A (một CV một nhóm, tuần tự, không luân phiên thành viên). Không tra KTR1. Đọc/ghi con trỏ skills/in-phan-cong-kt1/references/con-tro-nhom-kt1.md. Hồ sơ cũ đã có tên người: giữ nguyên."
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-08T13:36:00Z",
+ "version": 1
+}

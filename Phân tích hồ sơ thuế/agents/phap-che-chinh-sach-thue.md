@@ -4,6 +4,7 @@ name: Pháp chế & chính sách thuế
 slug: phap-che-chinh-sach-thue
 role: trợ lý hỗ trợ - trả lời câu hỏi luật/chính sách có trích dẫn điều khoản khi Điều phối hoặc Soạn thảo vướng căn cứ
 group: Tài chính
+tags: [Tài chính]
 skills:
 - thue-gtgt
 - thue-tncn

@@ -544,7 +544,89 @@
           "msg": "Worker tự nói chưa đóng; Drive còn 23187, IMG_3321 và JPEG 22399 trong CV MOI, chưa MOVE/set-status/UPLOAD_UPDATE, vault không có .md 23187"
         }
       ]
+    },
+    {
+      "id": "t_5cb127d91f0d",
+      "brain_root": "D:\\SECOND BRAIN\\javis-os\\brains\\Cung cấp thông tin công an",
+      "title": "Nhánh A: 5 CV Công an 07/12 (13047, 2552, C46028, 677, 1124) - chạy tiếp B1",
+      "intent": "Chạy tiếp B1 nhánh A cho 5 công văn Công an ngày 07/12/2026 (13047, 2552, C46028, 677, 1124), không bóc tách lại từ đầu. Đầu vào là ho-so-cv-moi-2026-12/md/B1-boc-tach-2026-12-07.md và B1-so-rows-2026-12-07.json (40 dòng; theo lần kiểm 12:00 08/12 thì chưa ghi sổ, chưa tạo folder, chưa MOVE). Trình tự: (1) đọc lại sổ sống Bao_cao_cong_van.xlsx và danh sách folder trên Drive để loại phần VPS đã làm; STT folder lớn nhất thấy lúc kiểm là 313, phải xác nhận lại trước khi cấp STT mới. (2) Đối chiếu lại MST 3603983394 đang gắn cho 2 tên doanh nghiệp khác nhau và ngày của công văn C46028 với bản gốc hoặc nguồn tra cứu; mục không xác minh được thì ghi rõ là chưa xác định, không đoán. (3) Chạy cua-kiem-dong-bao-cao.py trước khi ghi; kiểm file khoá ~$Bao_cao_cong_van.xlsx (có từ 07/12), nếu cửa kiểm không đạt hoặc sổ đang bị khoá thì không ghi đè, không tự xoá file khoá, dừng phần ghi sổ và báo lý do. (4) Ghi sổ, tạo folder và MOVE file, Drive ghi qua composio của Javis bằng account googledrive_ralph-urbane; ưu tiên 13047 và 2552 (hạn 10/12). (5) B2 chỉ gửi bản xem trước phân công: không in, không gửi Zalo khi chưa được chốt. Loại document (69) và (70) (6017) vì thiếu bản gốc Công an. Không soạn thảo công văn hay tờ trình.",
+      "route": "wf:quản-lý-công-văn-công-an",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "blocked",
+      "needs_approval": false,
+      "block_kind": "transient",
+      "block_reason": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Câu trả lời chỉ có 2 dòng JAVIS_LESSON, không có báo cáo, lý do dừng hay NEEDS_INPUT. Kiểm thực tế lúc khoảng 12:37 ngày 08/12: đã có folder 314-317 chứa 8 PDF, nhưng file khoá ~$Bao_cao_cong_van.xlsx còn và tìm 13047, 2552, C46028, 1124 trên NHAP_HO_SO không thấy (40 dòng chưa ghi, nên cột B chưa c. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_by": "chat",
+      "chat_id": "",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "last_heartbeat_at": 1796708294.6048694,
+      "current_run_id": "",
+      "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Câu trả lời chỉ có 2 dòng JAVIS_LESSON, không có báo cáo, lý do dừng hay NEEDS_INPUT. Kiểm thực tế lúc khoảng 12:37 ngày 08/12: đã có folder 314-317 chứa 8 PDF, nhưng file khoá ~$Bao_cao_cong_van.xlsx còn và tìm 13047, 2552, C46028, 1124 trên NHAP_HO_SO không thấy (40 dòng chưa ghi, nên cột B chưa c. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_at": 1796706069.0047343,
+      "updated_at": 1796708294.6048694,
+      "not_before": 0.0,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance": [
+          "Có báo cáo kết quả .md trong ho-so-cv-moi-2026-12/md/ nêu trạng thái từng công văn 13047, 2552, C46028, 677, 1124: ghi sổ, folder (STT, tên), MOVE, hoặc lý do chưa làm",
+          "Báo cáo cho thấy sổ sống và danh sách folder Drive đã được đọc lại trước khi ghi, nêu STT folder lớn nhất tại thời điểm đó và các mục VPS đã làm (nếu có)",
+          "Báo cáo ghi kết quả chạy cua-kiem-dong-bao-cao.py và tình trạng file khoá ~$Bao_cao_cong_van.xlsx; nếu không đạt hoặc bị khoá thì sổ không bị ghi",
+          "Các dòng hợp lệ trong 40 dòng của B1-so-rows-2026-12-07.json đã có trong sổ, không trùng; dòng không ghi được liệt kê kèm lý do",
+          "Folder công văn được tạo đúng quy tắc đặt tên, không trùng STT hay trùng công văn, file nguồn đã MOVE vào đúng folder và đã đọc lại Drive để xác nhận",
+          "13047 và 2552 được xử lý trước và được đánh dấu hạn 10/12 trong báo cáo",
+          "Báo cáo có kết luận riêng cho MST 3603983394 (2 tên DN) và ngày công văn C46028, kèm nguồn đối chiếu hoặc ghi rõ chưa xác định",
+          "document (69)/(70) (6017) không xuất hiện trong dòng mới ghi sổ, folder mới hay file đã MOVE",
+          "Có bản xem trước phân công B2; không có lệnh in, không có tin Zalo nào được gửi, không có trạng thái nào bị chuyển sang đã bàn giao",
+          "Không tạo dự thảo công văn hoặc tờ trình"
+        ],
+        "specifier": "ai",
+        "agent": {
+          "slug": "khai-thac-du-lieu-ho-so",
+          "name": "Khai thác dữ liệu hồ sơ",
+          "key": ""
+        }
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-08 12:01",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-08 12:01",
+          "msg": "claimed by worker:26404:2aaa5374"
+        },
+        {
+          "ts": "2026-12-08 12:01",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-08 12:01",
+          "msg": "claimed by worker:26404:07a7826d"
+        },
+        {
+          "ts": "2026-12-08 12:38",
+          "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Câu trả lời chỉ có 2 dòng JAVIS_LESSON, không có báo cáo, lý do dừng hay NEEDS_INPUT. Kiểm thực tế lúc khoảng 12:37 ngày 08/12: đã có folder 314-317 chứa 8 PDF, nhưng file khoá ~$Bao_cao_cong_van.xlsx còn và tìm 13047, 2552, C46028, 1124 trên NHAP_HO_SO không thấy (40 dòng chưa ghi, nên cột B chưa c. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        }
+      ]
     }
   ],
-  "updated": 1796547586.3493202
+  "updated": 1796708294.7532594
 }

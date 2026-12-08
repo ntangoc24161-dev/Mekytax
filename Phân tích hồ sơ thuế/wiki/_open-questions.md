@@ -37,3 +37,5 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 
 - [ ] (2026-11-20) [[Đối chiếu F0 F1 cho người nộp thuế và thứ tự ưu tiên cảnh báo rủi ro nhà cung cấp]]: đề xuất bổ sung từ chat 2026-11-20 (dedup) - status: open
 - [2026-11-30] Tỷ suất ngành Đồng Nai: hai ngưỡng ở mục 3 trang wiki không có trong tệp nguồn; bảng Chi cục và Văn phòng Cục khác nhau; chưa rõ văn bản ban hành và chuẩn 2024-2025.
+
+- [ ] (2026-12-08) [[Nguyên tắc và chuẩn hóa phôi Bảng tính biên bản kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-08 (dedup) - status: open

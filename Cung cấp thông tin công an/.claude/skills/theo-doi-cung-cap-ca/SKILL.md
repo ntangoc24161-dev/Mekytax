@@ -1,9 +1,9 @@
 ---
 name: Theo dõi cung cấp hồ sơ Công an
-description: Bóc tách CV điều tra, tra cứu CQT quản lý, phân tổ KT (Vĩnh Cửu vào KT2; CQT khác ghi tên vào Tổ KT), gán CBQL KT1 và cập nhật Bao_cao_cong_van.xlsx.
+description: Bóc tách CV điều tra, tra CQT, phân tổ KT; KT1 ghi nhóm xử lý tuần tự theo công văn, cập nhật Bao_cao_cong_van.xlsx.
 group: Tài chính
-updated: '2026-12-01'
-learned_updated: '2026-12-01'
+updated: '2026-12-08'
+learned_updated: '2026-12-08'
 ---
 ## Khi nào dùng
 - Khi tiếp nhận file PDF công văn yêu cầu cung cấp hồ sơ từ cơ quan Công an trong thư mục `CV MOI`.
@@ -13,7 +13,8 @@ learned_updated: '2026-12-01'
 
 ## Chuẩn bị
 - File theo dõi đích: `I:\My Drive\HS CONG AN-2025-2026\HS CUNG CAP CA 2026\Bao_cao_cong_van.xlsx` (sheet `NHAP_HO_SO`).
-- File danh bạ NNT: `I:\My Drive\DB NNT.xls` (hoặc `.xlsx`, `DB NNT 03.06.2026.xls` - sheet `NNT` tra cứu CQT quản lý, pháp lý NNT; sheet `KTR1` tra cứu CBQL cho Tổ KT1).
+- File danh bạ NNT: `I:\My Drive\DB NNT.xls` (hoặc `.xlsx`, `DB NNT 03.06.2026.xls` - sheet `NNT` tra cứu CQT quản lý và pháp lý NNT). Không dùng sheet `KTR1` để gán cán bộ KT1.
+- Bảng 4 nhóm KT1 và con trỏ tuần tự: `skills/in-phan-cong-kt1/references/nhom-kt1.md`, `skills/in-phan-cong-kt1/references/con-tro-nhom-kt1.md`.
 - Thư mục công văn mới: `I:\My Drive\HS CONG AN-2025-2026\HS CUNG CAP CA 2026\1. CUNG CAP CONG AN NAM 2026\CV MOI`.
 - Thư mục lưu trữ công văn theo năm: `I:\My Drive\HS CONG AN-2025-2026\HS CUNG CAP CA 2026\1. CUNG CAP CONG AN NAM 2026`.
 - Thư mục lưu trữ file Markdown: `D:\HSO CONG AN FILE MD`.
@@ -39,10 +40,15 @@ learned_updated: '2026-12-01'
          - **Tổ KT1**: Long Bình, Hố Nai, Long Hưng, Phước Tân, Tam Phước (gồm các địa bàn cũ: Tân Biên, Tân Hòa, Hố Nai 3, An Hòa, Long Bình Tân...).
          - **Tổ KT2**: Tam Hiệp, Trảng Dài, Trị An, Tân An, Tân Triều, Phú Lý (gồm các địa bàn cũ: Bình Đa, Tam Hòa, Tân Hiệp, Tân Mai, Tân Tiến, Thiện Tân, Vĩnh An, Hiếu Liêm, Mã Đà, Vĩnh Tân, Tân Phong, Bình Hòa, Bình Lợi, Tân Bình, Thạnh Phú...).
          - **Tổ KT3**: Biên Hòa, Trấn Biên (gồm các địa bàn cũ: Bửu Hòa, Hóa An, Tân Hạnh, Tân Vạn, An Bình, Bửu Long, Hiệp Hòa, Hòa Bình, Quang Vinh, Quyết Thắng, Thanh Bình, Thống Nhất, Trung Dũng...).
-3. **Xác định cán bộ xử lý Tổ KT1:**
-   - Đối với công ty thuộc Thuế cơ sở 3 và phân về Tổ KT1, tra cứu MST trong sheet `KTR1` của file `DB NNT.xls` để lấy tên Cán bộ quản lý trực tiếp.
-   - Ngày phân công/ngày giao CBXL là ngày thực hiện lệnh.
-   - Doanh nghiệp thuộc KT2, KT3 hoặc cơ quan thuế khác quản lý thì cột CBQL để trống.
+3. **Xác định nhóm xử lý Tổ KT1 (chốt 08/12/2026):**
+   - Phân Tổ KT1/KT2/KT3 giữ nguyên bước 2. Không tra sheet `KTR1` / danh bạ NNT để lấy tên cán bộ.
+   - Công văn có ít nhất 1 dòng Tổ = `KT1`: giao **cả công văn** cho **một nhóm**, ghi chung cột N (`Cán bộ xử lý`) đúng một trong: `Nhóm 1`, `Nhóm 2`, `Nhóm 3`, `Nhóm 4`.
+   - Không luân phiên thành viên trong nhóm, không ghi tên từng người vào cột N.
+   - Thứ tự công văn KT1 mới: 1 → 2 → 3 → 4 → 1. Đọc nhóm kế tiếp rồi tăng con trỏ trong `skills/in-phan-cong-kt1/references/con-tro-nhom-kt1.md`.
+   - Mọi dòng KT1 cùng số công văn nhận cùng nhóm. Dòng KT2, KT3 hoặc CQT khác trên cùng công văn: cột N để trống.
+   - Ngày phân công / ngày giao (cột Q) là ngày thực hiện lệnh.
+   - Hồ sơ cũ đã có tên cán bộ: giữ nguyên, không gán lại nhóm.
+   - In bàn giao KT1 không làm trong skill này: chuyển skill `in-phan-cong-kt1` / `scripts/in_phieu_nhom_kt1.py` (đóng `NHÓM n (tên ngắn)` lên bản sao CV gốc).
 4. **Lưu trữ hồ sơ:**
    - Tìm STT lớn nhất hiện có trong thư mục lưu trữ năm 2026.
    - Tạo thư mục theo cấu trúc: `STT. CV SO CV-CQBAN HANH-TO KT XU LY`.
@@ -74,7 +80,7 @@ learned_updated: '2026-12-01'
 
 ## Kiểm chứng
 - Kiểm tra cột Tổ KT: NNT ngoài địa bàn quản lý hiển thị rõ tên CQT quản lý; NNT thuộc Thuế cơ sở 3 hiển thị đúng KT1, KT2, KT3 (Vĩnh Cửu là KT2).
-- Cán bộ quản lý chỉ gán cho doanh nghiệp thuộc KT1; các trường hợp khác để trống.
+- Cột N chỉ ghi `Nhóm 1`…`Nhóm 4` cho dòng KT1 mới; KT2/KT3/CQT khác để trống; không lấy tên từ `KTR1`.
 - File `.md` xuất hiện đầy đủ trong `D:\HSO CONG AN FILE MD`.
 - Cột MST hiển thị đúng số 0 đầu/dấu gạch ngang như công văn gốc, không bị rút gọn thành số; cột STT không trùng giữa 2 dòng.
 - Khi đọc DASHBOARD: A9 = 218 công văn (chốt số cũ); G9 = 482 dòng công ty TCS3. Không kéo công ty về 701 mọi CQT và không cắt mốc bằng `DATE()`/`AI`.
@@ -93,3 +99,4 @@ learned_updated: '2026-12-01'
 - [2026-11-20] VPS sau nhắc bot CA: tự đóng (best-effort) + tự chạy tiếp, không chờ chat; script `cua-kiem-dong-bao-cao.py`.
 - [2026-11-20] VPS bắt buộc `scripts/ghi-so-bao-cao-an-toan.py` (validate/set-status/set-cells) trước khi upload Drive.
 - [2026-12-01] DASHBOARD: công văn chốt 218 (trước 01/12 mọi CQT, từ 01/12 CV có ít nhất 1 DN TCS3). Công ty đổi theo mốc mới = 482 dòng TCS3. Ô Tổ chức/HKD = 374+10 MST. Chi tiết `references/dashboard-kpi-tcs3.md`.
+- [2026-12-08] KT1: bỏ tra `KTR1`; mỗi công văn một nhóm (cách A), cột N ghi chung `Nhóm 1`…`Nhóm 4`, không luân phiên thành viên. In: skill `in-phan-cong-kt1` đóng `NHÓM n (tên ngắn)` lên bản sao CV.
