@@ -1,0 +1,49 @@
+# OCR tạm Bản quét 15:29 04/12/2026 (phân loại cron 12h 06/12/2026)
+
+Nguồn: Drive CV MOI id 1_CQkDd5bcMcNhm_iewEZ1va6qON-7J0K
+
+Phân loại: **Không chắc nhánh A/B** - Thuế CS3 `/TCS3-KTr2` báo cáo nội bộ Thuế TP về CV 5681 (đã XL KẾT LUẬN), kính gửi Thuế TP chứ không phải trả lời CA đóng sổ NHAP_HO_SO.
+
+THUETHANHPHODONGNAI
+CONG HOA XA HQI CHUNGHIA VIETNAM
+THUECOSO3THANHPHODONGNAI
+Doc lap-Ty do-Hanh phuc
+Sx3/TCS3-KTr2
+Tran Bien,ngay4thang12nam06
+V/v: Bao cao thuc hien cong van so
+5681/CSKT-D5 cua Cong an tinh Dong Nai
+Kinh gui: Thue thanh pho Dong Nai
+10/9/2025 cua Cong an tinhDong Naive viec de nghi xir ly di voi doanh nghiep tron thue,
+thanh pho Dong Nai bao cao ket qua xur ly nhu sau:
+1. CONG TY TNHH MOT THANH VIEN TAI QUOC TUAN:
+- Dja chi: S 232/47B, khu ph6 Nam Ha, phuong Tran Bien, TP. Dong Nai. Ma s thue:
+3602407334.
+- Nguoi dai dien theo phap luat: Truong Quoc Tuan, CCCD so 075077008348 cap ngay
+10/08/2021.
+- Ngay 23/11/2026 da ban hanh Quyét dinh xir phat vi pham hanh chinh ve thué so
+22498/QD-XPHC voi so tien: 98.843.926 dong, cu the nhu sau:
++ Truy thu thué GTGT: 49.421.963 dong (ngay 21/10/2025 da nop: 35.000.000 dong;
+ngay 23/11/2026 da nop: 14.421.963 dong).
++ Phat hanh vi tron thue so tien: 49.421.963 dong. Chua nop vao NSNN.
+2. CONG TY TNHH XAY DUNG TIEN HONG PHUC:
+-Dia chi: S6 32/B khu ph6 1, phuong Tam Hiep, TP Dong Nai. MST: 3603162302.
+- Nguoi dai dien theo phap luat: Le Tien Quan, CCCD so 042085010188 cap ngay
+08.07.2021.
+-Ngay 11/11/2026 da ban hanh Quyet dinh xir phat vi pham hanh chinh ve thué so
+7463/QD-XPHC voi so tien: 30.020.000 dong, cu the nhu sau:
++ Truy thu thue GTGT: 15.010.000 dong. Da nop ngay 07/8/2024.
++ Phat hanh vi tron thue so tien 15.010.000 dong. Da nop ngay 22/11/2024.
+Thue co so 3 thanh pho Dong Nai bao cao Thue thanh pho Dong Nai duoc biet./.
+KT.TRUONG THUE COSO
+Noi nhan:
+-Nhu tren;
+PHOTRUONGTHUE COSO
+-Cong an TP. Dong Nai (bao cao);
+THUE
+-BLD (bao cao);
+cOs03
+-T6KTR3(dond6c);
+THANHPHO
+au
+-Luu:VT;KTr2(3b).
+DONGNAIE

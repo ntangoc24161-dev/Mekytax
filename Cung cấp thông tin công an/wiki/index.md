@@ -19,3 +19,4 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Phân loại hồ sơ xử lý kết luận điều tra và tạm ngưng kê khai]] - Hồ sơ công văn Công an được phân loại tách biệt giữa yêu cầu cung cấp thông tin
 - [[Tra cứu CV trả lời đã ký trên mọi sheet sổ Bao_cao]] - Khi theo dõi công văn trả lời đã ký, phải tìm hồ sơ trên mọi sheet của sổ `Bao_c
 - [[Đối chiếu và xử lý công văn trùng trên sổ Bao_cao_cong_van]] - Khi đối chiếu lô công văn mới với sổ `NHAP_HO_SO`, tách hai mức: trùng công văn
+- [[Form báo cáo giải trình hóa đơn rủi ro trong công văn trả lời]] - Khi dự thảo trả lời công văn yêu cầu giải trình hóa đơn rủi ro theo danh sách ng
