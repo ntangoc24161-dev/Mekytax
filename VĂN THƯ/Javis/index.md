@@ -2,7 +2,7 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 31 agents · 62 skills · 10 workflows (6 bật) · 2 loops (0 bật) · 30 plugins (29 chạy)
+**Tổng quan:** 31 agents · 64 skills · 10 workflows (6 bật) · 2 loops (0 bật) · 30 plugins (29 chạy)
 
 ## Agents
 - **Chuyên viên công nợ và tiền mặt** (`chuyen-vien-cong-no-tien-mat`) - Quét chi tiền mặt 111, cụm HĐ cùng ngày, công nợ 131/331, sao kê 112. Ngưỡng K5 dùng >=. · skills: phan-tich-cong-no-tien-mat · tags: Tài chính
@@ -88,7 +88,7 @@
 - **Quy chế và phối hợp kiểm tra thuế** (`quy-che-phoi-hop-kiem-tra-thue`) - Quy chế kiểm tra kiến thức công chức QĐ 58, phối hợp liên ngành tố giác tội phạm QCPH 01 và cấp HĐĐT từng lần sau giải thể.
 - **Quy trình và quản lý rủi ro hoàn thuế GTGT** (`quy-trinh-hoan-thue`) - Quy trình hoàn thuế QĐ 679/QĐ-TCT và QLRR hoàn thuế GTGT: phân loại kiểm trước/hoàn trước, bộ CSTC nhóm I-II-III, chuỗi cung ứng và kiểm tra sau hoàn.
 - **Quy trình kiểm tra thuế QĐ 1161** (`quy-trinh-kiem-tra-thue`) - Quy trình kiểm tra thuế theo QĐ 1161/QĐ-CT và Luật 108/2025: thời hạn kiểm tra, phân nhóm đối tượng, digital audit và xử lý kết quả.
-- **Theo dõi cung cấp hồ sơ Công an** (`theo-doi-cung-cap-ca`) - Bóc tách công văn điều tra, tách file gộp, tra cứu địa chỉ/masothue, phân tổ KT, cán bộ KT1 và cập nhật Bao_cao_cong_van.xlsx sheet NHAP_HO_SO.
+- **Theo dõi cung cấp hồ sơ Công an** (`theo-doi-cung-cap-ca`) - Bóc tách công văn điều tra tại 0. CV MOI, tách file gộp, tra cứu địa chỉ/MST, phân tổ KT, cán bộ KT1 và cập nhật Bao_cao_cong_van.xlsx.
 - **Theo dõi công văn cảnh báo rủi ro** (`theo-doi-cv-canh-bao-rui-ro`) - Bóc tách công văn cảnh báo thuế/HĐĐT, cập nhật độc lập sheet F0 bên bán và F1 bên mua sổ SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx.
 - **Chính sách và kiểm tra thuế GTGT** (`thue-gtgt`) - Chính sách và kiểm tra thuế GTGT: Luật 48, Luật 149, NĐ 181, NĐ 359, NĐ 144, TT 69: thuế suất, ngưỡng 500tr, không dùng tiền mặt từ 5tr, khấu trừ…
 - **Chính sách và kiểm tra thuế TNCN** (`thue-tncn`) - Chính sách và kiểm tra thuế TNCN: Luật 109/2025, NĐ 253/2026, TT 87/2026: biểu 5 bậc, giảm trừ 15.5tr/6.2tr, khấu trừ 5tr 10%, tài sản số, vàng.
@@ -106,6 +106,8 @@
 ### Vận hành
 - **Bàn giao liên phòng** (`ban-giao-lien-phong`) - Checklist bàn giao việc giữa các brain/phòng: đường dẫn, MST, brain đích, agent/workflow, đầu ra.
 - **Quy trình đóng hóa đơn và theo dõi trạng thái** (`dong-hoa-don`) - Quản lý quy trình kiểm tra, đóng, giải trình và mở lại hóa đơn doanh nghiệp theo Luật Quản lý thuế 108/2025 và NĐ 254/2026.
+- **Lưu trữ và vào sổ văn bản quy định** (`luu-so-van-ban-quy-dinh`) - Đọc OCR số hiệu, ngày ký văn bản quy định/chỉ đạo thuế, lưu theo cây 5- QUY DINH/Năm/Thang MM và ghi sổ Excel kèm link mở file.
+- **Phân loại và dọn hộp thư VAN THU** (`phan-loai-hop-thu-van-thu`) - Quét hộp thư VAN THU, lọc bản trùng MD5, đọc OCR xác định nội dung và chuyển file về đúng 7 nhánh đích đã chốt an toàn.
 
 ## Workflows
 ### Tài chính

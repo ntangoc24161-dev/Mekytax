@@ -17,3 +17,5 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-11-06) [[Backlog-van-hanh-lien-phong]]: **tính năng sản phẩm** - sau khi chủ xác nhận bàn giao, Javis tự đổi brain + mở agent/workflow đích (hiện chỉ hướng dẫn tay `/brain` hoặc chọn trên dashboard) - status: open
 
 - [ ] (2026-11-13) [[Quy Trình Xử Lý Thông Báo Mời Giải Trình NNT]]: đề xuất bổ sung từ chat 2026-11-13 (dedup) - status: open
+
+- [ ] (2026-12-06) [[Map loại việc công tác kiểm tra]]: đề xuất bổ sung từ chat 2026-12-06 (dedup) - status: open

@@ -2,10 +2,11 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 2 agents · 40 skills · 0 workflows (0 bật) · 0 loops (0 bật) · 30 plugins (29 chạy)
+**Tổng quan:** 3 agents · 41 skills · 1 workflows (1 bật) · 0 loops (0 bật) · 30 plugins (29 chạy)
 
 ## Agents
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
+- **Thư ký Meky Office** (`thu-ky-meky-office`) -  · skills: meky-office · tags: van-phong
 - **Van thu bot** (`van-thu-bot`) -  · tags: Chung
 
 ## Skills
@@ -26,6 +27,7 @@
 - **HTML sang Webcake** (`html-to-webcake`) · [TẮT] - Chuyển trang HTML thành file .pke mở được trong trình dựng Webcake, giữ đúng màu, cỡ chữ, ảnh và bố cục của bản gốc.
 ### Năng suất
 - **Đọc PDF và OCR** (`doc-ocr`) - Đọc nội dung PDF hoặc ảnh scan, kể cả file chưa OCR: dùng kết quả có sẵn, hoặc OCR file mới rồi đọc.
+- **Meky Office** (`meky-office`) - Lấy, tạo, sửa file Word, Excel trên Meky Office (office.meky.tech) rồi lưu về cho người dùng.
 - **PaddleOCR** (`paddleocr`) - OCR ảnh và PDF bằng PaddleOCR qua MCP (tool ocr). Bảng/layout: đổi model PP-StructureV3.
 - **PDF sang Markdown** (`pdf-sang-md`) - Chuyển PDF/ảnh scan thành file Markdown (.md) cho Second Brain, giữ heading/bảng, lọc header/footer.
 - **Tổng hợp chứng nhận thi app Thanh niên Việt Nam** (`tong-hop-chung-nhan-thi-app-thanh-nien`) - Tổng hợp ảnh chứng nhận app Thanh niên Việt Nam thành báo cáo đoàn viên đã thi: gộp ảnh trùng người, đếm phần thi, đối chiếu danh sách.
@@ -57,7 +59,7 @@
 - **Xử phạt vi phạm hành chính về thuế và hóa đơn** (`xu-phat-vphc-thue-hoa-don`) · [TẮT] - Xử phạt VPHC thuế và hóa đơn: NĐ 125, NĐ 310, NĐ 291, NĐ 68: sai thời điểm, không lập HĐ, trốn thuế, trao đổi thông tin QT, xử lý DN 03-06.
 
 ## Workflows
-_(chưa có)_
+- **Soạn và lưu lên Meky Office** (`soan-va-luu-meky-office`) - active · 2 bước [thu-ky-meky-office -> thu-ky-meky-office] · Soạn hoặc sửa file Word, Excel theo yêu cầu, lưu lên Meky Office và kiểm lại.
 
 ## Loops
 _(chưa có)_

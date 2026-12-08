@@ -199,3 +199,5 @@
 - [Cách tính chỉ tiêu giảm lỗ trên danh sách kiểm tra quyết toán](facts/decision-cach-tinh-giam-lo-khi-kiem-tra-quyet-toan.md) - Giảm lỗ = tổng lỗ năm gốc trừ phần lỗ công ty đã tự chuyển sang các năm sau
 - [Nguyên tắc chọn người loại chi phí lương nhiều năm](facts/pref-nguyen-tac-chon-loai-luong-nhieu-nam.md) - Ưu tiên trùng thông tin năm gốc; đã loại năm gốc mà còn ở năm sau thì loại luôn; tổng chi phí gần mức mục tiêu
 - [Phát Hoàng Long: chốt phương án và cách lập biên bản, hồ sơ về](facts/decision-phat-hoang-long-lap-bien-ban-ho-so-ve.md) - 04/12/2026: giữ phương án loại, truy thu GTGT 1.278.223, giảm khấu trừ = 0, cập nhật thẳng TONG HOP.docx
+- [Đã điền loại chi phí QLDN-BH vào Bang tinh Thành Sen 2024-2025](facts/user-thanh-sen-loai-chi-phi-bang-tinh-2024-2025.md) - Thành Sen MST 3603403068 đã loại CPBH 46,3tr (2024) và QLDN 391,8tr (2025) vào Bang tinh; TNDN 2025 phát sinh 7,76tr; tổng truy thu-phạt-chậm nộp 36,57tr.
+- [Tách bảng kê hóa đơn loại theo CPBH và QLDN, lương ở sheet riêng](facts/pref-tach-bang-ke-hoa-don-loai-cpbh-qldn.md) - Hóa đơn loại chia 2 sheet CPBH/QLDN; lương ghi sheet LOẠI LƯƠNG; cột STT-số HĐ-ngày-tên-MST-mặt hàng-tiền-thuế.

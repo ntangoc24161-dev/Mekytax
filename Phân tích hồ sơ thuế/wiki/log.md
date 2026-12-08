@@ -336,3 +336,8 @@ Bổ sung DNTN vào cùng điều luật với chủ TNHH MTV; skill `loai-luong
 
 Đã tạo:
 - [[Cách tính chỉ tiêu giảm lỗ khi kiểm tra quyết toán thuế TNDN]]
+
+## [2026-12-06] ingest | tự học từ chat
+
+Đã tạo:
+- [[Tách bảng kê hóa đơn loại theo chi phí bán hàng và chi phí QLDN]]

@@ -66,3 +66,15 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-11-25) [[Kỹ thuật định dạng trường Mail Merge ngày tháng và số tiền từ Excel sang Word]]: provenance=assistant (Javis tự nói, cần xác minh) - status: open
 
 - [ ] (2026-12-04) [[Quy chuẩn trình bày Biên bản kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-04 (dedup) - status: open
+
+- [ ] (2026-12-06) Thành Sen 3603403068: DTCHEP!E331 = -8.537.793 (gõ cứng) lệch truy thu GTGT 2025 trên TINH PHAT/bảng kê = 5.330.477 (chênh 3.207.316). Hồ sơ và sổ đang lấy 5.330.477. QHNS 970 chưa có dòng GTGT 2024/2025; Mục III Word chỉ TNDN theo chốt user. - status: open
+
+- [ ] (2026-12-06) [[Quy trình chuyển trạng thái và đồng bộ số liệu trên sổ theo dõi kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-06 (dedup) - status: open
+
+- [ ] (2026-12-06) [[Switch định dạng ngày MERGEFIELD khi Mail Merge từ Excel]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-07) [[Cấu trúc bộ hồ sơ xác minh NCC rủi ro và TNCN nhiều nguồn thu nhập]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-07) [[Mô hình Mail Merge phân luồng theo loại hình kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-07 (dedup) - status: open
+
+- [ ] (2026-12-07) [[Quy chuẩn ngày tháng các văn bản trong bộ hồ sơ kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-07 (dedup) - status: open

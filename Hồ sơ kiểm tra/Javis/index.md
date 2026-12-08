@@ -2,14 +2,15 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 7 agents · 31 skills · 3 workflows (1 bật) · 0 loops (0 bật) · 30 plugins (29 chạy)
+**Tổng quan:** 8 agents · 32 skills · 3 workflows (1 bật) · 0 loops (0 bật) · 30 plugins (29 chạy)
 
 ## Agents
+- **Hồ sơ xác minh** (`ho-so-xac-minh`) - Lập Hồ sơ xác minh quyết toán theo phân công của trưởng phòng và tự kiểm soát độ chính xác trước khi giao. · model sonnet · skills: xac-minh-ho-so-quyet-toan, doi-chieu-ncc-mua-vao-rui-ro, soan-thao-van-ban, doc-ocr · tags: Tài chính, Vận hành
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
 - **Khởi tạo hồ sơ** (`khoi-tao-ho-so`) - 
 - **Lập hồ sơ kiểm tra** (`lap-ho-so-kiem-tra`) - 
 - **Giám sát hồ sơ** (`quan-ly-ho-so-kiem-tra`) - Giám sát tiến độ, kiểm soát chất lượng và điều phối dây chuyền hồ sơ kiểm tra thuế. · model sonnet · skills: phan-tich-ho-so-thue, soan-thao-van-ban, lap-ho-so-kiem-tra · tags: Tài chính, Vận hành
-- **Hồ sơ về** (`soan-bien-ban-ho-so-ve`) - Soạn biên bản, hồ sơ về và quyết định xử phạt trình ký. · model sonnet · skills: soan-thao-van-ban, dien-bien-ban-tu-bang-tinh, xu-phat-vphc-thue-hoa-don, ho-so-kiem-tra-giai-the, cap-nhat-so-tu-tinh-phat-cham-nop · tags: Tài chính
+- **Hồ sơ về** (`soan-bien-ban-ho-so-ve`) - Soạn biên bản, hồ sơ về và quyết định xử phạt trình ký. · model sonnet · skills: soan-thao-van-ban, dien-bien-ban-tu-bang-tinh, xu-phat-vphc-thue-hoa-don, ho-so-kiem-tra-giai-the, cap-nhat-so-tu-tinh-phat-cham-nop, xac-minh-ho-so-quyet-toan · tags: Tài chính
 - **Hồ sơ đi** (`soan-ho-so-di`) - 
 - **Wiki quản lý** (`tri-thuc-second-brain`) - 
 
@@ -20,6 +21,8 @@
 - **Lint Wiki** (`lint-wiki`) - Rà soát sức khoẻ wiki của Second Brain, trả về danh sách vấn đề. Không tự sửa hàng loạt.
 - **Notes** (`notes`) - Lưu tin nhắn hiện tại nguyên văn vào sources/ (kèm ảnh), tự chưng cất lên wiki nếu note đáng.
 - **Query Wiki** (`query-wiki`) - Khai thác tri thức trong Second Brain: tổng hợp, so sánh, giả thuyết. Trả lời có trích dẫn.
+### Chung
+- **xac-minh-ho-so-quyet-toan** (`xac-minh-ho-so-quyet-toan`) - # Xác minh hồ sơ quyết toán
 ### Marketing
 - **HTML sang Webcake** (`html-to-webcake`) · [TẮT] - Chuyển trang HTML thành file .pke mở được trong trình dựng Webcake, giữ đúng màu, cỡ chữ, ảnh và bố cục của bản gốc.
 ### Năng suất
@@ -38,7 +41,7 @@
 - **Cập nhật sổ JAVIS PRO từ sheet TINH PHAT + CHAM NOP** (`cap-nhat-so-tu-tinh-phat-cham-nop`) - Đối chiếu dòng tổng sheet TINH PHAT + CHAM NOP của Bảng tính với sổ Danh sach kiem tra quyet toan pro.xlsm, sửa ô lệch, giữ công thức và VBA.
 - **Điền biên bản từ Bảng tính** (`dien-bien-ban-tu-bang-tinh`) - Điền BBXN/BBKT từ DTCHEP (Tầng 2 mô hình Hybrid), kiểm tra số gõ cứng, đối chiếu sổ khi lệch TINH PHAT, đồng bộ QĐ/thu hồi hoàn, dọn bak.
 - **Hồ sơ kiểm tra giải thể** (`ho-so-kiem-tra-giai-the`) - Lập và chuẩn hóa bộ hồ sơ kiểm tra quyết toán giải thể: bộ 22 văn bản, Mục III NSNN, văn bản từ chối nộp thừa, bù trừ hoàn thuế.
-- **Hồ sơ kiểm tra theo kế hoạch** (`ho-so-kiem-tra-ke-hoach`) - Lập hồ sơ kiểm tra kế hoạch từ MAUTONG HOP: mô hình Hybrid 2 tầng, merge trực tiếp từ 01_DA_BAN_HANH, chuẩn NĐ 30, chuẩn checkbox ☐/☑ và xuất QĐ riêng.
+- **Hồ sơ kiểm tra theo kế hoạch** (`ho-so-kiem-tra-ke-hoach`) - Lập hồ sơ kiểm tra kế hoạch từ MAUTONG HOP: mô hình Hybrid 2 tầng, trộn trực tiếp từ 01_DA_BAN_HANH, chuẩn NĐ 30, checkbox ☐/☑ và xuất QĐ riêng.
 - **Lập hồ sơ kiểm tra thuế** (`lap-ho-so-kiem-tra`) - Vận hành sổ Excel JAVIS PRO và app hồ sơ kiểm tra: thêm vụ từ DB NNT, xuất Word DI trình ký, kết nối Mail Merge trực tiếp từ 01_DA_BAN_HANH.
 - **Nhập số liệu Bảng tính từ báo cáo HĐKD ngành thuế** (`nhap-bang-tinh-tu-bao-cao-hdkd`) - Điền KQKDSXKD từ tờ khai TNDN năm đó, kỳ cuối/lần nộp sau cùng (PL 03-1A); có KQ2.1 thì đổ GTGT và EBITDA.
 - **Tạo Bang tinh từ PTDN** (`tao-bang-tinh-tu-ptdn`) - Tạo Bang tinh.xlsx trong 0. BIEN BAN từ mẫu: đổi header F5/F6/F7, xóa số mẫu; CDKT từ BCTC nộp sau cùng.
@@ -55,7 +58,7 @@
 ### Chung
 - **Khởi tạo hồ sơ** (`khoi-tao-ho-so`) - active · 1 bước [khoi-tao-ho-so]
 ### Tài chính
-- **Dây chuyền hồ sơ kiểm tra** (`day-chuyen-ho-so-kiem-tra`) - off · 3 bước [khoi-tao-ho-so -> soan-ho-so-di -> soan-bien-ban-ho-so-ve] · Nối 3 trợ lý văn bản qua Quản lý kiểm soát: khởi tạo dữ liệu, soạn hồ sơ đi, và soạn biên bản hồ sơ về, tự động thẩm tra chống nhầm lẫn số liệu.
+- **Dây chuyền hồ sơ kiểm tra** (`day-chuyen-ho-so-kiem-tra`) - off · 4 bước [khoi-tao-ho-so -> soan-ho-so-di -> soan-bien-ban-ho-so-ve -> ho-so-xac-minh] · Nối 3 trợ lý văn bản qua Quản lý kiểm soát: khởi tạo dữ liệu, soạn hồ sơ đi, và soạn biên bản hồ sơ về, tự động thẩm tra chống nhầm lẫn số liệu.
 - **Lập hồ sơ kiểm tra** (`lap-ho-so-kiem-tra`) - off · 5 bước [lap-ho-so-kiem-tra -> lap-ho-so-kiem-tra -> lap-ho-so-kiem-tra -> lap-ho-so-kiem-tra -> lap-ho-so-kiem-tra] · Nhập hoặc import một vụ kiểm tra thuế rồi xuất bộ Word hồ sơ đi, biên bản, phát sinh và hồ sơ về.
 
 ## Loops

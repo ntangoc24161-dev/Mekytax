@@ -73,6 +73,8 @@ output_mode: simple
 - `PaddleOCR-VL` không nên chạy CPU. Giữ `PP-OCRv6` cho máy không GPU.
 - Lần đầu tải model; timeout MCP có thể 10 phút. Đừng gọi song song nhiều file nặng.
 - Không đọc được thì nói thất bại, không bịa số trên hóa đơn.
+- **Công văn ký điện tử / đóng dấu số hiệu:** Phần nội dung chính thường có lớp text (đọc nhanh bằng PyMuPDF), nhưng `Số: ...` và `ngày ... tháng ... năm ...` lại nằm trong ảnh con dấu hoặc Signature Widget nên trích text bị khuyết. Khi đó cắt ảnh vùng đầu trang 1 (header) để chạy `ocr`, không cần nạp `PP-StructureV3` cho cả tập PDF dài.
+- **Tránh nạp `PP-StructureV3` khi chỉ phân loại công văn:** Chạy `PP-StructureV3` trên CPU tải nhiều model rất chậm; để đọc phân loại và lấy số hiệu/ngày ký từ hộp thư `VAN THU`, ưu tiên trích lớp text có sẵn kết hợp `ocr` (`PP-OCRv6`) đúng trang scan hoặc vùng con dấu.
 
 ## Kiểm chứng
 

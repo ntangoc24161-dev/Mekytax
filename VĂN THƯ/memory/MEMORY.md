@@ -45,3 +45,5 @@
 - [Map loại việc công tác kiểm tra](facts/map-loai-viec-cong-tac-kiem-tra.md) - Map loại việc → thư mục đích; đã chốt CBRR=`HO SO MOI`, Công an=`0. CV MOI`, QĐ điện tử=`1. TD`
 - [Sắp xếp, di chuyển file: chưa chắc thì hỏi lại](facts/preference-sap-xep-file-chua-chac-thi-hoi.md) - Khi sắp xếp file, chuyển các file đã rõ đích, file chưa chắc thì giữ nguyên và hỏi người dùng
 - [Sổ theo dõi văn bản quy định](facts/so-theo-doi-van-ban-quy-dinh.md) - Sổ So_theo_doi_van_ban_quy_dinh.xlsx đặt ở thư mục gốc 1. CONG TAC KIEM TRA, còn văn bản thì lưu theo năm/tháng trong 5- QUY DINH
+- [Tách 2 skill dọn hộp thư Văn thư và vào sổ quy định](facts/tach-hai-skill-phan-loai-van-thu-va-luu-so-quy-dinh.md) - Người dùng chốt tạo 2 skill riêng: phân loại hộp thư VAN THU và lưu sổ văn bản quy định.
+- [Cấm đoán loại việc theo tên file khi dọn hộp thư VAN THU](facts/preference-cam-doan-loai-viec-theo-ten-file-van-thu.md) - Phải đọc nội dung PDF/ảnh rồi mới chuyển; không xếp theo tên file.

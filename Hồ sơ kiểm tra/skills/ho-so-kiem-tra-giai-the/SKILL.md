@@ -2,8 +2,8 @@
 name: Hồ sơ kiểm tra giải thể
 description: "Lập và chuẩn hóa bộ hồ sơ kiểm tra quyết toán giải thể: bộ 22 văn bản, Mục III NSNN, văn bản từ chối nộp thừa, bù trừ hoàn thuế."
 group: Tài chính
-updated: '2026-11-13'
-learned_updated: '2026-11-13'
+updated: '2026-12-06'
+learned_updated: '2026-12-06'
 ---
 
 # Hồ sơ kiểm tra giải thể
@@ -34,7 +34,7 @@ Vận hành theo **mô hình Hybrid 2 tầng** dùng chung nguồn dữ liệu `
 ### Tầng 1: Mail Merge trực tiếp từ sheet 01_DA_BAN_HANH
 1. Mở phôi `templates/MAUTONG HOP GIAI THE.docx` trong Microsoft Word (tab **Mailings** tự động kích hoạt kết nối tới `01_DA_BAN_HANH$`).
 2. Lọc theo điều kiện: `Loai_hinh` = `GT` để chọn đúng các doanh nghiệp giải thể (Sơn Tiền Hải, Châm Pic, Đường Hải Thủy, Công Nghệ Hoàng Huy, Thúy Hồng...).
-3. Toàn bộ 198 trường `{ MERGEFIELD }` chuẩn hóa tự động khớp dữ liệu công ty, MST, số quyết định, trưởng đoàn, thành viên và các cột tiền bằng chữ.
+3. Toàn bộ các trường `{ MERGEFIELD }` chuẩn hóa tự động khớp dữ liệu công ty, MST, số quyết định, trưởng đoàn, thành viên, các cột tiền bằng chữ và 6 cột phụ tách ngày (`Ngay_bao_cao_dd/_MM/_yyyy`, `Ngay_QDKT_dd/_MM/_yyyy`, tổng 64 cột trên `01_DA_BAN_HANH$`). Tuyệt đối không gắn switch `\#` hoặc `\@` trên trường trộn; **Biên bản công khai và bàn giao dự thảo biên bản kiểm tra (Mẫu 15/KTT)** lấy ngày theo `Ngay_ket_thuc` (cùng ngày kết thúc kiểm tra).
 
 ### Tầng 2: Điền biên bản từ Bảng tính và hoàn thiện đặc thù giải thể
 1. Bóc tách số liệu từ sheet `DTCHEP` của `Bang tinh.xlsx`:
@@ -87,3 +87,16 @@ Vận hành theo **mô hình Hybrid 2 tầng** dùng chung nguồn dữ liệu `
 - [2026-10-31] Đóng gói bộ hồ sơ đề xuất hoàn thuế kiêm bù trừ thu NSNN giải thể (mẫu MS-03-DCS và Tờ trình đề xuất hoàn giải thể) áp dụng Điều 32 NĐ 181/2025/NĐ-CP.
 - [2026-11-11] Quy tắc kiểm tra số gõ cứng trên DTCHEP hoạt động dạng cảnh báo mềm (non-blocking warning), ghi nhận vào open-questions mà không làm gián đoạn luồng tự động đổ số vào biên bản.
 - [2026-11-22] Thiết lập nguyên tắc rẽ nhánh ban hành QĐ xử phạt VPHC (1-5 năm: phạt tiền 20% + truy thu + chậm nộp/giảm lỗ) vs QĐ buộc thực hiện biện pháp khắc phục hậu quả (6-10 năm: không phạt tiền, chỉ truy thu + chậm nộp/giảm lỗ; quá 10 năm không phạt, không truy thu) theo Điều 8 NĐ 125/2020/NĐ-CP; chuẩn hóa phôi gốc `templates/MAU QD KHAC PHUC HAU QUA GIAI THE.docx` (chuẩn Mẫu 15/NĐ 118).
+- [2026-12-06] Đồng bộ phôi `templates/MAUTONG HOP GIAI THE.docx`: Biên bản công khai và bàn giao dự thảo biên bản kiểm tra (Mẫu 15/KTT) gắn trường `Ngay_QDKT` và `Ngay_ket_thuc` (cùng ngày kết thúc kiểm tra, thay ngày gõ cứng cũ); tiêu đề ngày tách chuyển sang `Ngay_bao_cao_dd/_MM/_yyyy` (không dùng switch `\@`); xóa đường kẻ VML chồng lặp ở tiêu đề Báo cáo kết quả.
+
+## Quy ước nhật ký và văn bản đề nghị ý kiến pháp lý
+- Mẫu Nhật ký thanh tra kiểm tra, mục 4 (Tiến hành kiểm tra): cột ngày là trường trộn `Ngay_cong_bo`, không gõ ngày cứng.
+- Văn bản đề nghị tham gia ý kiến pháp lý, mục 08 (Quyết định kiểm tra): cột số văn bản là `So_QDKT`, không dùng `Ke_toan_truong`.
+
+## Trường trộn ngày trên phôi giải thể (chốt 07/12/2026)
+
+Phôi giải thể dùng cùng quy ước với phôi kế hoạch, không gõ cứng ngày vụ việc:
+- Ngày QĐKT và QĐGS dùng `Ngay_QDKT`; ngày công bố dùng `Ngay_cong_bo`; bắt đầu dùng `Ngay_bat_dau`; kết thúc dùng `Ngay_ket_thuc`; ký BBKT dùng `Ngay_ky_BBKT`; báo cáo và BBLV giám sát dùng `Ngay_bao_cao`.
+- Tiêu đề "Trấn Biên, ngày tháng năm": báo cáo dùng `Ngay_bao_cao_dd/_MM/_yyyy`, kế hoạch giám sát dùng `Ngay_QDKT_dd/_MM/_yyyy`.
+- Thời kỳ dùng `Thoi_ky_KT`; GCN ĐKKD dùng `So_DKKD` và `Ngay_cap_DKKD`.
+- Không gắn switch `\#` hoặc `\@`. Ngày ban hành văn bản pháp luật và các dòng ký "ngày ..... tháng ....." để trống như phôi kế hoạch.

@@ -10,3 +10,7 @@
 - File `NNNNNYC-CSHS.pdf` trong folder có thể là gói nhiều CV liên tiếp lấy số đầu làm tên; đối chiếu số CV từng trang với các dòng sổ liền kề trước khi kết luận tên file sai.
 - Hub không upload được file local lên Drive. Muốn ghi sổ từ VPS, tải sổ sống vào sandbox Composio, vá XML bằng cách sao ô W/X của một dòng mẫu, upload bằng s3key, rồi tải lại kiểm md5 và đếm chart. Đừng gõ tay base64 dài vào code, sẽ lỗi CRC.
 - Ảnh JPG bản trả lời bị cắt mất chữ ký người ký, hoặc không có chữ ký số, thì chỉ bóc tách .md và ghi "chưa xác minh ký số", giữ `Đang xử lý` và xin chủ bản đủ chữ ký.
+- Ổ `I:` map Drive thì sổ `Bao_cao_cong_van.xlsx` nằm sẵn ở thư mục `HS CUNG CAP CA 2026`. Có thể chạy `set-status --in/--out` trên bản copy ở TEMP, `validate`, sao lưu vào `Sao luu`, rồi copy đè lại sau khi so md5. Không cần Composio.
+- Trong sổ, DN thứ 2 trở đi của một CV nằm ở dòng nối tiếp với cột B trống (vd 441 là CV 6647, 442 là FI). Khi tìm theo số CV phải tìm thêm theo MST trong bản ký.
+- Số "26" Đang xử lý là số folder khác nhau (25 folder + 1 dòng mồ côi không có số folder), còn "101" là số dòng; khi đếm theo folder phải mang số folder xuống mọi dòng nối tiếp (kể cả dòng đã hoàn thành), nếu không sẽ gán nhầm dòng.
+- Khi OCR chậm, đọc ảnh/PDF scan trực tiếp bằng Read (PDF lấy ảnh nhúng bằng pypdf `page.images`) rồi viết `.md` tay vào `D:\HSO CONG AN FILE MD\`.

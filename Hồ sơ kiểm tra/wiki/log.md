@@ -243,3 +243,18 @@ Liên quan: [[Chuẩn định dạng TONG HOP hồ sơ kiểm tra thuế]], [[K�
 
 Đã tạo:
 - [[Nguồn bóc tách số liệu CDKT và KQKDSXKD trên Bảng tính kiểm tra thuế]]
+
+## [2026-12-06] ingest | tự học từ chat
+
+Đã tạo:
+- [[Trường trộn Biên bản giao nhận hồ sơ và mẫu cam kết]]
+
+## [2026-12-06] ingest | tự học từ chat
+
+Đã tạo:
+- [[Quy cách lấy ngày hóa đơn từ bảng kê và tách phụ lục theo chuyên đề]]
+
+## [2026-12-07] ingest | tự học từ chat
+
+Đã tạo:
+- [[Ba bước đánh giá NCC từ file tổng hợp HĐĐT-Bảng kê]]
