@@ -134,9 +134,18 @@
 - [Dự thảo trả lời CV 14291/PC03 (folder 258) còn mục chưa xác định](facts/du-thao-cv-14291-cho-bo-sung-2026-12-03.md) - Đã tạo dự thảo CV + tờ trình 14291 ngày 03/12/2026; 2/11 DN thuộc TCS3; còn mục tô đỏ chờ kết xuất TMS/HĐĐT
 - [Nhánh A 06/12 B1 CV 46712/YC-CSHS chưa qua kiểm chứng](facts/nhanh-a-b1-cv-46712-chua-xong-2026-12-06.md) - B1 CV 46712 dừng sau 3 lượt: chưa ghi sổ, folder STT, MOVE PDF, cột B; thiếu Composio chỉ là trở ngại.
 - [Quét CV MOI 12h 07/12: 5 CV nhánh A đã kích](facts/quet-cv-moi-12h-2026-12-07.md)
+- [Quét CV MOI 12h 08/12: 0 file mới, đã answer lại t_f23d2262bf38](facts/quet-cv-moi-12h-2026-12-08.md) - 17 file sống; Drive cungcapthongtin-mac-dinh ACTIVE; cửa kiểm READY; không kích nhánh mới.
 - [Nhánh A 07/12 B1 năm CV mới chưa qua kiểm chứng](facts/nhanh-a-b1-5-cv-chua-xong-2026-12-07.md) - Việc t_f23d2262bf38 dừng ở B1 sau 3 lượt vì Drive 403; Cổng 1 chưa đạt.
 - [Sự cố tạm Drive ralph-urbane / baggy 403 (đã khôi phục 07/12)](facts/composio-drive-mat-ralph-urbane-baggy-403-2026-12.md) - Đầu 12/2026 từng mất ralph-urbane và 403 trên baggy; 07/12 đã ACTIVE lại, vẫn bắt buộc dùng ralph-urbane.
 
 - [Form báo cáo HĐ rủi ro: bảng + chỉ tiêu theo danh sách](facts/form-bao-cao-hd-rui-ro-bang-va-chi-tieu.md) - Bảng HĐ theo người mua; số HĐ/tiền lấy tổng danh sách; khai bổ sung Chờ đối chiếu.
 - [Folder Drive 259 CV 1625 và file danh sách hóa đơn](facts/folder-drive-259-cv-1625-va-file-danh-sach-hd.md) - Folder 259 trên Drive cungcapthongtin có file Danh sach HoaDon_12-2021_den_10-2023.xlsx; bản Word dự thảo sống trên Drive.
 - [Trạng thái dự thảo trả lời CV 1625 ngày 07/12/2026](facts/trang-thai-du-thao-cv-1625-2026-12-07.md) - CV 1625: dự thảo 24 DN TCS3; 18 DN có 52 HĐ; 6 DN không HĐ vẫn thuộc TCS3/HKD; form báo cáo đã ghi đè Drive.
+- [Form HĐ rủi ro: tách MST/tên bên bán và kỳ kê khai ghi thẳng](facts/form-bao-cao-hd-rui-ro-7-cot-va-ky-ke-khai.md) - Anh chốt bảng HĐ 7 cột (tách MST + tên bên bán) và kỳ kê khai ghi thẳng quý/năm.
+- [Dự thảo CV 1625 đã nạp nội dung trả lời từ folder 259](facts/trang-thai-du-thao-cv-1625-cap-nhat-van-ban-tra-loi-2026-12-.md) - Đã cập nhật TRA LOI CV 1625 theo phiếu/văn bản trong folder 259; còn 16 đơn vị Chờ đối chiếu.
+- [Nhánh A 08/12 B1 năm CV mới vẫn chưa qua kiểm chứng](facts/nhanh-a-b1-5-cv-chua-xong-2026-12-08.md) - B1 5 CV 1124/677/2552/C46028/13047 vẫn chưa ghi sổ, chưa folder; Drive initializing.
+- [Drive cungcapthongtin-mac-dinh và ralph-urbane đang initializing (08/12)](facts/composio-drive-initializing-2026-12-08.md) - Lượt B1 08/12 ~12:25: hai account Drive hồ sơ CA đang initializing, No account found.
+- [Drive cungcapthongtin ACTIVE lúc 17:22 08/12, worker B1 sau đó lại không thấy account](facts/composio-drive-active-17h-2026-12-08.md) - Chat ~17:22 đọc được metadata sổ sống; lượt worker B1 sau 17:22 báo list Composio không còn alias cungcapthongtin.
+- [Nhánh A 08/12 chiều: chủ chốt chạy lại B1, việc t_f23d2262bf38 chưa xong MOVE 5 CV](facts/nhanh-a-b1-chay-lai-17h-2026-12-08.md) - Chủ chốt chạy lại B1 lúc 17:27; đến ~17:29 việc vẫn running, cặp 1124 còn trong CV MOI, checklist B1 chưa đạt.
+- [CV MOI chiều 08/12 có file danh sách 408 công ty CV 6983](facts/cv-moi-6983-danh-sach-408-cty-2026-12-08.md) - Khoảng 17:18-17:21 08/12, CV MOI có `Danh sach 408 cong ty - CV 6983.xlsx` và 1 ảnh jpg, ngoài phạm vi 5 CV đang chạy B1.
+- [Nhánh A 08/12 tối: chạy lại B1 vẫn chặn Cổng 1](facts/nhanh-a-b1-chan-18h-2026-12-08.md) - Việc t_f23d2262bf38 chạy lại B1 sau 17:27 vẫn blocked: worker không thấy Drive cungcapthongtin, chưa MOVE 5 CV.

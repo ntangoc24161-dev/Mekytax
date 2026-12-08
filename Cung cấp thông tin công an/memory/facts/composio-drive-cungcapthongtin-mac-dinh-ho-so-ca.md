@@ -16,4 +16,4 @@ source: chat 2026-12-07 (web dashboard)
 
 **Vì sao:** Chủ yêu cầu brain này mặc định làm việc trên Drive cungcapthongtin; folder/sổ hồ sơ CA chỉ ghi được đúng account này.
 
-**Áp dụng:** Mỗi lần gọi tool Drive (FIND/LIST/DOWNLOAD/UPLOAD/MOVE/CREATE) trong brain này phải kèm `account=googledrive_ralph-urbane`. Không dùng `attach-speos`, `baggy-mesail` hay account khác cho hồ sơ CA trừ khi chủ chỉ định rõ.
+**Áp dụng:** Mỗi lần gọi tool Drive (FIND/LIST/DOWNLOAD/UPLOAD/MOVE/CREATE) trong brain này phải kèm `account` đúng mail cungcapthongtin. Kiểm chứng 08/12/2026: danh sách Composio hiện hiện `cungcapthongtin-mac-dinh` (không còn slug `googledrive_ralph-urbane`); truyền `account` **trong từng phần tử tools[]** của `COMPOSIO_MULTI_EXECUTE_TOOL`. Không dùng `attach-speos`, `baggy-mesail` hay account khác cho hồ sơ CA trừ khi chủ chỉ định rõ.

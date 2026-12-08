@@ -24,3 +24,5 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-12-01) [[Xem trước phân công qua Telegram trước khi Zalo hoặc in]]: đề xuất bổ sung từ chat 2026-12-01 (dedup) - status: open
 
 - [ ] (2026-12-06) [[Quy-trinh-xu-ly-CV-Cong-an]]: đề xuất bổ sung từ chat 2026-12-06 (dedup) - status: open
+
+- [ ] (2026-12-07) [[Form báo cáo giải trình hóa đơn rủi ro trong công văn trả lời]]: mâu thuẫn với quan điểm mới - status: open

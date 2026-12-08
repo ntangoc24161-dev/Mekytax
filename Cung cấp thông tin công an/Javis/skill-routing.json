@@ -3,7 +3,7 @@
  "skills": {
   "tra-loi-cong-van": {
    "learned": [],
-   "shown": 2,
+   "shown": 6,
    "used": 0
   },
   "xuat-danh-sach-ho-so-ca": {
@@ -13,27 +13,27 @@
   },
   "dong-bo-thu-muc-ca": {
    "learned": [],
-   "shown": 4,
+   "shown": 8,
    "used": 0
   },
   "theo-doi-cung-cap-ca": {
    "learned": [],
-   "shown": 3,
+   "shown": 4,
    "used": 0
   },
   "doc-ocr": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "tra-cuu-nnt-tu-dong": {
    "learned": [],
-   "shown": 2,
+   "shown": 4,
    "used": 0
   },
   "query-wiki": {
    "learned": [],
-   "shown": 1,
+   "shown": 3,
    "used": 0
   },
   "xu-ly-rui-ro-thue-hoa-don": {
@@ -58,7 +58,7 @@
   },
   "tra-cuu-ioffice-dong-nai": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "xu-phat-vphc-thue-hoa-don": {
@@ -72,6 +72,26 @@
    "used": 0
   },
   "hoa-don-dien-tu": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "security-audit": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "phan-tich-ho-so-thue": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "lint-wiki": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "in-phan-cong-kt1": {
    "learned": [],
    "shown": 1,
    "used": 0

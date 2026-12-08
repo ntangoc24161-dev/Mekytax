@@ -1,4 +1,5 @@
 ---
+superseded_by: form-bao-cao-hd-rui-ro-7-cot-va-ky-ke-khai
 type: decision
 created: 2026-12-07
 updated: 2026-12-07
@@ -16,3 +17,7 @@ Khi dự thảo trả lời công văn yêu cầu giải trình hóa đơn rủi
 
 **Vì sao:** Anh chốt 07/12/2026 khi sửa dự thảo CV 1625 (chưa có TMS thì lấy theo danh sách HĐ rủi ro).
 **Áp dụng:** Skill `tra-loi-cong-van` khi soạn khối kê khai/giải trình HĐ rủi ro cùng kiểu.
+
+
+## Lịch sử
+- [2026-12-07] Bị thay thế bởi [[form-bao-cao-hd-rui-ro-7-cot-va-ky-ke-khai]] (user đổi thông tin).

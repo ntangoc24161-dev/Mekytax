@@ -1342,10 +1342,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "needs_input",
-      "block_reason": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "block_kind": "cancelled",
+      "block_reason": "worker cancelled (chat): Chủ bảo làm B1 thẳng trong chat, khỏi vòng CHỜ TRẢ LỜI / worker workflow",
       "created_by": "chat",
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "idempotency_key": "",
@@ -1354,11 +1354,11 @@
       "claimed_by": "",
       "claim_expires_at": 0.0,
       "not_before": 0.0,
-      "last_heartbeat_at": 1796620619.2482498,
+      "last_heartbeat_at": 1796737118.0978174,
       "current_run_id": "",
-      "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: theo báo cáo và file B1-trang-thai-2026-12-08.md, chưa ghi NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B, nên Cổng 1 không qua và không được sang B2. Phần báo chặn khớp thực tế: tôi list lại Composio googledrive chỉ thấy googledrive_baggy. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1796619975.5068483,
-      "updated_at": 1796620619.2482498,
+      "updated_at": 1796737121.9039834,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1397,7 +1397,42 @@
           {
             "q": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
             "asked_at": 1796620619.2482038,
-            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "a": "Cron 12h 08/12/2026 xác nhận Drive đã khôi phục: account Composio `cungcapthongtin-mac-dinh` (mail cungcapthongtin.tcs3tdn@gmail.com, alias của ralph-urbane) ACTIVE; GOOGLEDRIVE_FIND_FILE thư mục CV MOI (1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6) thành công, còn đúng 17 file sống, trong đó vẫn còn đủ 5 cặp PDF CA + thư TP của lượt 07/12. Cửa kiểm sổ đã chạy READY lúc 12:00 hôm nay. Hãy LÀM LẠI đủ checklist B1 với account=`cungcapthongtin-mac-dinh` (truyền trong từng tool Drive): bóc tách, ghi sổ sống fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph bằng scripts/ghi-so-bao-cao-an-toan.py rồi UPLOAD_UPDATE, tạo folder STT, MOVE/COPY PDF khỏi CV MOI, cập nhật cột B; rồi sang B2 xem trước bot CA và dừng chờ chốt. Không soạn thảo. Không dùng baggy-mesail.",
+            "answered_at": 1796706258.6594167,
+            "by": "chat"
+          },
+          {
+            "q": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: chưa ghi dòng NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE PDF, chưa cập nhật cột B, nên B2 cũng chưa làm. Báo cáo trung thực về điểm này: tôi kiểm lại thấy `cungcapthongtin-mac-dinh` và `ralph-urbane` đều đang `initializing`, đọc metadata sổ sống qua `cungcapthongti. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1796706613.101183,
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: chưa ghi dòng NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE PDF, chưa cập nhật cột B, nên B2 cũng chưa làm. Báo cáo trung thực về điểm này: tôi kiểm lại thấy `cungcapthongtin-mac-dinh` và `ralph-urbane` đều đang `initializing`, đọc metadata sổ sống qua `cungcapthongti. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "a": "Chạy lại B1 ngay. Drive cungcapthongtin-mac-dinh (=ralph-urbane, mail cungcapthongtin.tcs3tdn@gmail.com) đã ACTIVE lúc 17:22 08/12 và đọc được sổ sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph (Bao_cao_cong_van.xlsx).\n\nBắt buộc đủ checklist B1 rồi mới báo xong:\n1) Ghi dòng NHAP_HO_SO (ô chưa chắc ghi [CHƯA XÁC ĐỊNH]); dùng local md/B1-boc-tach-2026-12-07.md và md/B1-so-rows-2026-12-07.json (40 dòng) nếu còn khớp.\n2) Tạo 5 folder STT dưới parent năm 2026 1qgWx1x7fh3v-21jFFlxsGCiWax4zsZSE theo quy tắc STT. CV SO CV-CQBAN HANH-TO KT XU LY.\n3) MOVE/COPY PDF CA + thư TP khỏi CV MOI 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6 vào đúng folder; cập nhật cột B.\n4) UPLOAD_UPDATE sổ sống fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph; tải lại kiểm md5 + chart DASHBOARD.\n\n5 CV: 1124/CQĐT-CSKT-Đ2, 677/PC03-Đ3, 2552/CAP-PCTP, C46028/CSKT-Đ7, 13047/CSKT-Đ3.\nGọi Composio: field account = cungcapthongtin-mac-dinh ở cấp tools[] (không nhét trong arguments). Không soạn thảo. Sau B1: xem trước bot CA @Kiem_soat_dieu_phoi_bot rồi",
+            "answered_at": 1796725639.081356,
+            "by": "chat"
+          },
+          {
+            "q": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt nên Cổng 1 không qua và chưa được sang B2: theo báo cáo và file trạng thái, chưa ghi dòng NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B. Phần báo chặn là đúng: tôi vừa list lại Composio, chỉ có baggy-mesail ACTIVE (chủ cấm dùng), unsane-en. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1796725953.3547175,
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt nên Cổng 1 không qua và chưa được sang B2: theo báo cáo và file trạng thái, chưa ghi dòng NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B. Phần báo chặn là đúng: tôi vừa list lại Composio, chỉ có baggy-mesail ACTIVE (chủ cấm dùng), unsane-en. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "a": "B1",
+            "answered_at": 1796726809.6825488,
+            "by": "owner"
+          },
+          {
+            "q": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: chưa ghi 40 dòng NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B, nên Cổng 1 không qua và chưa được sang B2. Báo cáo chặn là trung thực: tôi vừa list Composio googledrive, chỉ có googledrive_baggy-mesail ACTIVE (chủ cấm dùng), không có cung. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1796727122.0099697,
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: chưa ghi 40 dòng NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B, nên Cổng 1 không qua và chưa được sang B2. Báo cáo chặn là trung thực: tôi vừa list Composio googledrive, chỉ có googledrive_baggy-mesail ACTIVE (chủ cấm dùng), không có cung. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "a": "Chủ chốt: chạy lại B1 với đúng tài khoản Drive.\n\nBẮT BUỘC mọi gọi Google Drive / Composio MULTI_EXECUTE dùng account alias `cungcapthongtin-mac-dinh` (id `googledrive_ralph-urbane`, mail cungcapthongtin.tcs3tdn@gmail.com). Đặt field `account` cùng cấp với `tool_slug` trong từng item của tools[] (không đặt trong arguments).\n\nCẤM dùng baggy-mesail và CẤM dùng account mặc định attach-speos / ntangoc2416.\n\nChecklist B1 phải xong đủ trước khi báo xong / sang B2:\n1) Ghi sổ NHAP_HO_SO cho 5 CV 1124, 677, 2552, C46028, 13047 (đủ dòng doanh nghiệp).\n2) UPLOAD_UPDATE nếu quy trình yêu cầu.\n3) Tạo 5 folder STT dưới parent 2026.\n4) MOVE/COPY PDF từ CV MOI vào đúng folder.\n5) Cập nhật cột B trên sổ.\n\nKhông dùng Drive account khác. Không bỏ qua Cổng 1.",
+            "answered_at": 1796736366.13464,
+            "by": "chat"
+          },
+          {
+            "q": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: theo báo cáo và file B1-trang-thai-2026-12-08.md, chưa ghi NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B, nên Cổng 1 không qua và không được sang B2. Phần báo chặn khớp thực tế: tôi list lại Composio googledrive chỉ thấy googledrive_baggy. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1796736593.3440053,
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: theo báo cáo và file B1-trang-thai-2026-12-08.md, chưa ghi NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B, nên Cổng 1 không qua và không được sang B2. Phần báo chặn khớp thực tế: tôi list lại Composio googledrive chỉ thấy googledrive_baggy. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "a": "Chủ xác nhận Drive đã kết nối đúng cungcapthongtin.tcs3tdn@gmail.com. Javis Core vừa kiểm sống lúc 20:35:\n\n- Alias cungcapthongtin-mac-dinh / id googledrive_ralph-urbane ACTIVE.\n- Đọc được sổ Bao_cao_cong_van.xlsx (fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, md5 25c8544f63b4ba9ee85480e5003166f4).\n- List được CV MOI 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6; 5 PDF đợt 07/12 vẫn còn.\n- List ACTIVE hiện tại KHÔNG có googledrive_baggy-mesail. Lần trước báo chỉ thấy baggy là SAI. Không được dừng vì lý do đó.\n\nFile md/B1-trang-thai-2026-12-08.md đã cập nhật cho khớp. Bỏ qua bản trưa (initializing).\n\nBẮT BUỘC: mọi MULTI_EXECUTE Drive đặt account=cungcapthongtin-mac-dinh cùng cấp tool_slug. Cấm baggy-mesail và attach-speos.\n\nLàm đủ checklist B1 ngay: ghi NHAP_HO_SO từ B1-so-rows-2026-12-07.json bằng scripts/ghi-so-bao-cao-an-toan.py, UPLOAD_UPDATE, tạo 5 folder STT dưới parent 1qgWx1x7fh3v-21jFFlxsGCiWax4zsZSE, MOVE PDF khỏi CV MOI, cập nhật cột B. Không sang B2 khi Cổng 1 chưa đóng.",
+            "answered_at": 1796736977.9912667,
+            "by": "chat"
           }
         ]
       },
@@ -1423,9 +1458,69 @@
         {
           "ts": "2026-12-07 05:16",
           "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: đã tái hiện 403 insufficient scopes của googledrive_baggy-mesail trên sổ sống và CV MOI, hai kết nối còn lại đang initializing. Chưa có bằng chứng ghi 40 dòng, UPLOAD_UPDATE, tạo 5 folder STT, MOVE PDF hay cập nhật cột B, nên Cổng 1 không đạt và chưa được sang B2. Báo cáo nói đúng là ch. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-08 05:04",
+          "msg": "Cron 12h 08/12/2026 xác nhận Drive đã khôi phục: account Composio `cungcapthongtin-mac-dinh` (mail cungcapthongtin.tcs3tdn@gmail.com, alias của ralph-urbane) ACTIVE; GOOGLEDRIVE_FIND_FILE thư mục CV MOI (1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6) thành công, còn đúng 17 file sống, trong đó vẫn còn đủ 5 cặp PDF CA + thư TP của lượt 07/12. Cửa kiểm sổ đã chạy READY lúc 12:00 hôm nay. Hãy LÀM LẠI đủ checklist B1 với account=`cungcapthongtin-mac-dinh` (truyền trong từng tool Drive): bóc tách, ghi sổ sống fi"
+        },
+        {
+          "ts": "2026-12-08 05:04",
+          "msg": "claimed by worker:37:ab8ef845"
+        },
+        {
+          "ts": "2026-12-08 05:10",
+          "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: chưa ghi dòng NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE PDF, chưa cập nhật cột B, nên B2 cũng chưa làm. Báo cáo trung thực về điểm này: tôi kiểm lại thấy `cungcapthongtin-mac-dinh` và `ralph-urbane` đều đang `initializing`, đọc metadata sổ sống qua `cungcapthongti. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-08 10:27",
+          "msg": "Chạy lại B1 ngay. Drive cungcapthongtin-mac-dinh (=ralph-urbane, mail cungcapthongtin.tcs3tdn@gmail.com) đã ACTIVE lúc 17:22 08/12 và đọc được sổ sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph (Bao_cao_cong_van.xlsx).\n\nBắt buộc đủ checklist B1 rồi mới báo xong:\n1) Ghi dòng NHAP_HO_SO (ô chưa chắc ghi [CHƯA XÁC ĐỊNH]); dùng local md/B1-boc-tach-2026-12-07.md và md/B1-so-rows-2026-12-07.json (40 dòng) nếu còn khớp.\n2) Tạo 5 folder STT dưới parent năm 2026 1qgWx1x7fh3v-21jFFlxsGCiWax4zsZSE theo quy tắc STT"
+        },
+        {
+          "ts": "2026-12-08 10:27",
+          "msg": "claimed by worker:37:7787153a"
+        },
+        {
+          "ts": "2026-12-08 10:32",
+          "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt nên Cổng 1 không qua và chưa được sang B2: theo báo cáo và file trạng thái, chưa ghi dòng NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B. Phần báo chặn là đúng: tôi vừa list lại Composio, chỉ có baggy-mesail ACTIVE (chủ cấm dùng), unsane-en. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-08 10:46",
+          "msg": "B1"
+        },
+        {
+          "ts": "2026-12-08 10:46",
+          "msg": "claimed by worker:37:30189075"
+        },
+        {
+          "ts": "2026-12-08 10:52",
+          "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: chưa ghi 40 dòng NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B, nên Cổng 1 không qua và chưa được sang B2. Báo cáo chặn là trung thực: tôi vừa list Composio googledrive, chỉ có googledrive_baggy-mesail ACTIVE (chủ cấm dùng), không có cung. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-08 13:26",
+          "msg": "Chủ chốt: chạy lại B1 với đúng tài khoản Drive.\n\nBẮT BUỘC mọi gọi Google Drive / Composio MULTI_EXECUTE dùng account alias `cungcapthongtin-mac-dinh` (id `googledrive_ralph-urbane`, mail cungcapthongtin.tcs3tdn@gmail.com). Đặt field `account` cùng cấp với `tool_slug` trong từng item của tools[] (không đặt trong arguments).\n\nCẤM dùng baggy-mesail và CẤM dùng account mặc định attach-speos / ntangoc2416.\n\nChecklist B1 phải xong đủ trước khi báo xong / sang B2:\n1) Ghi sổ NHAP_HO_SO cho 5 CV 1124, 67"
+        },
+        {
+          "ts": "2026-12-08 13:26",
+          "msg": "claimed by worker:37:877cb4e6"
+        },
+        {
+          "ts": "2026-12-08 13:29",
+          "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: theo báo cáo và file B1-trang-thai-2026-12-08.md, chưa ghi NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B, nên Cổng 1 không qua và không được sang B2. Phần báo chặn khớp thực tế: tôi list lại Composio googledrive chỉ thấy googledrive_baggy. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-08 13:36",
+          "msg": "Chủ xác nhận Drive đã kết nối đúng cungcapthongtin.tcs3tdn@gmail.com. Javis Core vừa kiểm sống lúc 20:35:\n\n- Alias cungcapthongtin-mac-dinh / id googledrive_ralph-urbane ACTIVE.\n- Đọc được sổ Bao_cao_cong_van.xlsx (fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, md5 25c8544f63b4ba9ee85480e5003166f4).\n- List được CV MOI 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6; 5 PDF đợt 07/12 vẫn còn.\n- List ACTIVE hiện tại KHÔNG có googledrive_baggy-mesail. Lần trước báo chỉ thấy baggy là SAI. Không được dừng vì lý do đó.\n\n"
+        },
+        {
+          "ts": "2026-12-08 13:36",
+          "msg": "claimed by worker:37:885e85b9"
+        },
+        {
+          "ts": "2026-12-08 13:38",
+          "msg": "worker cancelled (chat): Chủ bảo làm B1 thẳng trong chat, khỏi vòng CHỜ TRẢ LỜI / worker workflow"
         }
       ]
     }
   ],
-  "updated": 1796620619.2843628
+  "updated": 1796737121.922339
 }

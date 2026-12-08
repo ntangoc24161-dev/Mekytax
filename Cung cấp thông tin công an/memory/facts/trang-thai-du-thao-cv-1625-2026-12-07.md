@@ -1,4 +1,5 @@
 ---
+superseded_by: trang-thai-du-thao-cv-1625-cap-nhat-van-ban-tra-loi-2026-12-
 type: business
 provenance: assistant
 origin: javis-learned
@@ -12,3 +13,7 @@ updated: 2026-12-07
 **HĐ từ danh sách rủi ro:** 18 đơn vị khớp **52** HĐ; 6 MST không có HĐ trong file nhưng vẫn do TCS3/HKD quản lý (`3603289884` Bảo Thành, `3603494989` Phạm Trần, `3601035228` Toàn Trẻ, `3603382481` Đại Tín Minh, `3603595507` TJC, `47F8014816` Hồ Danh Sơn) → dự thảo Không phát sinh / số 0.
 
 **Chữ đỏ còn lại:** tạm dừng KKBS trên hệ thống; VPHC; ĐDPL/địa chỉ trống trên DB NNT.
+
+
+## Lịch sử
+- [2026-12-07] Bị thay thế bởi [[trang-thai-du-thao-cv-1625-cap-nhat-van-ban-tra-loi-2026-12-]] (user đổi thông tin).
