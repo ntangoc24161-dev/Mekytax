@@ -1,7 +1,7 @@
 ---
 type: wiki
 title: Playbook 3 giai đoạn phân tích hồ sơ thuế (v1.2 - 80 quy tắc & Quyết định K1-K13)
-updated: 2026-10-15
+updated: 2026-12-08
 ---
 
 # Playbook 3 giai đoạn phân tích hồ sơ thuế (Chuẩn v1.2)
@@ -43,7 +43,7 @@ KHỐI QUY TẮC CHUNG (Q) - PHIÊN BẢN 1.2
 QUYẾT ĐỊNH CỦA CÁN BỘ (K1–K13 - NGÀY 15/10/2026):
 K1. Nguồn gốc dữ liệu theo thư mục cấp 1: "1. DU LIEU THO NGANH THUE" = CQT; "2. HO SO NNT CUNG CAP" = DN. Thư mục con: 1.1 = tờ khai XML; 1.3 = Nghĩa vụ nộp thuế & Thông báo TMS; 2.5 = bảng kê; 3.3 = tra cứu đa nguồn; 4 = kết quả.
 K2. N03 (30/11/2026): NCC mua vào CHỈ so sheet F0 của sổ CVCBRR; không lấy danh sách Công an, không xét sheet F1 cho NCC. Công ty đang xét (NNT) vẫn tra F0, F1 và danh sách Công an. HD01 = NNT nằm F1 hoặc danh sách Công an, hoặc mua từ NCC thuộc sheet F0.
-K3. Master 8 sheet: Nếu không tìm thấy mẫu thì bỏ qua, CHỈ DỰNG SHEET 28 TIÊU CHÍ (sheet 08). Không tự dựng 7 sheet còn lại, không báo như lỗi.
+K3. Master 8 sheet tách ngoài: không dùng (chốt 08/12/2026). Sheet `Danh_gia_28_tieu_chi_rui_ro` nằm trong KQ3 là chuẩn vòng 2. Đủ 28/28 tiêu chí, 7 cột, không rút gọn.
 K4. Đối chiếu 511–632: Do skill doi-chieu-511-632 thực hiện. Khóa ghép và cột xuất lấy từ skill, thay khóa giả định.
 K5. Ngưỡng thanh toán không dùng tiền mặt: Chốt dùng dấu ≥ ở cả hai giai đoạn: ≥ 20.000.000 đ đến 30/06/2025 và ≥ 5.000.000 đ từ 01/07/2025. Sửa mọi chỗ ghi ">20 triệu" thành ">= 20 triệu".
 K6. Hàng tồn kho theo mẫu BCTC: B01-DN (TT200, TT99) dùng [141] = 152+155+156. B01-DNN (TT133) dùng ct140. ct141 = 0 trên mẫu DNN không có nghĩa HTK = 0.
@@ -102,7 +102,7 @@ Giai đoạn 2 – Phân tích bằng dữ liệu CQT cho <FOLDER>, MST <MST>, k
 3. 100% NCC mua vào kèm cờ sheet F0 (mức Cao) và ĐKKD (cột S, T).
 4. Ánh xạ năm BCTC sheet 07 kèm độ tin cậy; cờ MƠ HỒ chờ cán bộ duyệt.
 5. 23 quy tắc GĐ3 ghi KHÔNG_ĐỦ_DỮ_LIỆU và nêu nguồn cần xin.
-Đầu ra: KQ2_<MST>_<KY>_v1.xlsx gồm 7 sheet theo hợp đồng đầu ra.
+Đầu ra v1.4 vòng 2: KQ2.1_Phan_tich_CQT_<MST>_<KY>_v<n>.xlsx và KQ2.2_Phan_tich_ho_so_cty_<MST>_<KY>_v<n>.xlsx. Không xuất 1 file KQ2 gộp kiểu v1.2.
 ```
 
 ### Lệnh P3: Hoàn chỉnh hồ sơ khi có sổ sách doanh nghiệp
@@ -113,9 +113,9 @@ Giai đoạn 3 – Hoàn chỉnh hồ sơ <FOLDER>, MST <MST>, kỳ <KY>. Áp d�
 3. Chạy 23 quy tắc GĐ3. Ghép 511-632 theo skill doi-chieu-511-632 (K4). B01-DN dùng [141], B01-DNN dùng ct140 (K6). Lọc theo loại hình: <LOẠI HÌNH>. DNTN/TNHH MTV cá nhân: hoàn thiện skill `loai-luong-chu-dntn-tnhh-mtv` với bảng lương/HĐLĐ/BHXH.
 4. Nâng quy tắc "sơ bộ" GĐ2 thành "chắc" hoặc giải tỏa rủi ro; ghi rõ khác biệt so với KQ2.
 5. Dựng chuỗi bằng chứng 5 mắt xích cho NCC/HĐ trọng điểm; mắt xích thiếu ghi "Không đủ dữ liệu" (K11).
-6. Lập Master 28 tiêu chí 7 cột (nếu không có mẫu 8 sheet thì chỉ dựng 28 TC - K3). Đề cương kiểm tra xếp theo điểm có cột Nhánh xử lý (để cán bộ chọn).
+6. Điền sheet `Danh_gia_28_tieu_chi_rui_ro` (7 cột, 28 dòng) trong KQ3, nhất quán với bảng 80 quy tắc. Không lập Master 8 sheet tách ngoài (K3). Đề cương kiểm tra xếp theo điểm có cột Nhánh xử lý (để cán bộ chọn).
 7. Kiểm tra độc lập 10 phát hiện điểm cao nhất từ dữ liệu gốc.
-Đầu ra: KQ3_<MST>_<KY>_v1.xlsx gồm 9 sheet theo hợp đồng đầu ra.
+Đầu ra: KQ3_Ket_luan_danh_gia_<MST>_<KY>_v<n>.xlsx (2 sheet: KQ3 + Danh_gia_28_tieu_chi_rui_ro), file dấu hiệu bất thường, file giải trình NNT 10 sheet.
 ```
 
 ### Lệnh P4: Nhận hồ sơ bổ sung sau khi đã phân tích

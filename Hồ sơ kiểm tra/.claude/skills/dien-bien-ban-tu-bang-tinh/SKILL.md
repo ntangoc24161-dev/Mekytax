@@ -2,8 +2,8 @@
 name: Điền biên bản từ Bảng tính
 description: Điền BBXN/BBKT từ DTCHEP (Tầng 2 mô hình Hybrid), kiểm tra số gõ cứng, đối chiếu sổ khi lệch TINH PHAT, đồng bộ QĐ/thu hồi hoàn, dọn bak.
 group: Tài chính
-updated: '2026-11-13'
-learned_updated: '2026-11-13'
+updated: '2026-12-06'
+learned_updated: '2026-12-06'
 ---
 # Điền biên bản từ Bảng tính
 
@@ -41,7 +41,8 @@ Chi tiết cấu trúc từng năm BBXN/BBKT: `references/cau-truc-bbxn-bbkt.md`
 2. Đọc sheet **`DTCHEP`** (còn gọi `DCHEP`) bằng `openpyxl` `data_only=True`: số báo cáo / số kiểm tra / chênh lệch theo năm và theo chỉ tiêu chi phí.
 3. **Quét số gõ cứng (cảnh báo mềm, KHÔNG chặn):** mở thêm workbook `data_only=False`, với mỗi ô chênh lệch lớn của từng năm kiểm tra xem ô có công thức (bắt đầu `=`) hay có sheet bảng kê chi tiết đi kèm không. Ô là số nhập tay và không có sheet chi tiết thì ghi lại (ô, năm, chỉ tiêu, số tiền) để báo cuối lượt. **Vẫn đổ số bình thường** vào BBXN/BBKT/QĐ XPHC/TONG HOP; không sửa số, không bỏ năm đó.
 4. Khớp chỉ tiêu với phân công đoàn. **Ưu tiên đọc cột AA (Trưởng đoàn) và AB (Thành viên) trên sổ; ai được phân công 2 nội dung thì tách 2 dòng (TT 1, 2) trong bảng năm; các mặc định bên dưới chỉ dùng khi sổ trống:**
-   - Thành viên (BBXN TV): mặc định Chi phí tài chính (1 chỉ tiêu/năm). Vụ đã bổ sung khối GTGT (đầu vào được khấu trừ, đầu ra) thì **giữ nguyên số chỉ tiêu đó**, không thêm "Thuế GTGT đã được hoàn".
+   - Thành viên (BBXN TV): mặc định Chi phí tài chính (1 chỉ tiêu/năm).
+   - **BBXN chỉ đưa chỉ tiêu chi phí được phân công vào bảng (chốt 2026-12-04 & cập nhật 2026-12-06):** không đưa dòng chỉ tiêu thuế GTGT vào bảng số liệu, không ghi "Thuế GTGT đầu vào được khấu trừ" ở Mục I. **Riêng phần lời giải trình**: khi khoản điều chỉnh giảm chi phí do loại hóa đơn có thuế GTGT đầu vào khấu trừ tương ứng, bổ sung câu giải trình thuế GTGT đầu vào ngay dưới câu loại chi phí hóa đơn theo mốc `01/07/2025` (xem mục "Bổ sung 2026-12-06" bên dưới).
    - Trưởng đoàn (BBXN TD): mặc định Chi phí QLDN và Chi phí bán hàng - **2 chỉ tiêu/năm trong cùng một bảng**, đánh **TT = 1** cho QLDN và **TT = 2** cho bán hàng (không tách hai bảng riêng theo chỉ tiêu). Vụ có thêm giá vốn hàng bán thì giữ đúng số chỉ tiêu đã có trên phôi/TONG HOP.
    - Tên chỉ tiêu trong cột CHỈ TIÊU (và trong mục I/II nói chung) **không gạch đầu dòng `-`**, chỉ ghi thẳng tên nội dung và thống nhất là **`Chi phí quản lý doanh nghiệp`** (không dùng tên cũ `Chi phí quản lý kinh doanh`).
 5. Với **mỗi năm** trong thời kỳ kiểm tra, trên BBXN giữ đúng khối phôi:
@@ -50,7 +51,7 @@ Chi tiết cấu trúc từng năm BBXN/BBKT: `references/cau-truc-bbxn-bbkt.md`
    - Có chênh: thêm dòng tiêu đề **`Giải trình số liệu chênh lệch qua kiểm tra:`**, xuống hàng mới bắt đầu bằng `*/` rồi nội dung giải trình + căn cứ pháp lý theo năm (xem dưới).
    - Không chênh: chỉ một dòng `*/ Không chênh lệch.` viết thường - không có dòng tiêu đề "Giải trình..." phía trên, không giữ khung giải trình của năm có chênh.
 6. **BBXN không ghi** TNTT tăng / thuế TNDN truy thu (phần đó thuộc BBKT).
-7. Trên **BBKT**, năm có chênh: khối Giải trình → diễn giải TNTT → `*/` nguyên nhân → `=>Thuế TNDN truy thu...` (+ giảm lỗ nếu có). Năm không chênh: chỉ `*/ Không chênh lệch.` Năm có miễn giảm TNDN (ND398): chèn **2 dòng** vào bảng năm đó (miễn giảm; thuế TNDN còn phải nộp); dòng truy thu lấy số **sau miễn giảm**; tổng nhiều năm lấy ô sổ khi cộng tay lệch 1 đồng. Phần GTGT user đã bổ sung trên BBKT giữ nguyên.
+7. Trên **BBKT**, làm theo mục "Bố cục BBKT (chốt 2026-12-04)" bên dưới. Năm không chênh: chỉ `*/ Không chênh lệch.` Năm có miễn giảm TNDN (ND398): chèn **2 dòng** vào bảng năm đó (miễn giảm; thuế TNDN còn phải nộp); dòng truy thu lấy số **sau miễn giảm**; tổng nhiều năm lấy ô sổ khi cộng tay lệch 1 đồng.
 8. Câu loại **chi phí tài chính** thống nhất: `Công ty hạch toán chi phí lãi vay không tương ứng doanh thu` (không dùng cụm cũ "không đúng quy định", không EBITDA).
 9. Căn cứ pháp lý theo năm:
    - Trước 2025 (vd 2021-2022): `Điều 4 Thông tư 96/2015/TT-BTC ngày 22/06/2015`.
@@ -77,9 +78,10 @@ Lấy mốc từ sổ JAVIS PRO hoặc từ user, rồi điền đúng chỗ tro
 
 | Mốc | Điền vào |
 | :--- | :--- |
-| Ngày công bố / bắt đầu kiểm tra | BBCB, đoạn mở BBKT, chỗ "công bố QĐKT" |
-| Ngày kết thúc / ký BBKT | BBKT, chỗ kết thúc kiểm tra |
-| Ngày báo cáo | Báo cáo kết quả, Báo cáo giám sát, Biên bản làm việc 04-TTKT |
+| Ngày công bố (`Ngay_cong_bo`) | BBCB (Mẫu 08/KTT), Giấy giao QĐ, Biên bản phân công, đoạn mở BBKT |
+| Ngày kết thúc (`Ngay_ket_thuc`) | BBXN Thành viên (15h00), BBXN Trưởng đoàn (16h00), **Biên bản công khai và bàn giao dự thảo BBKT (Mẫu 15/KTT, 16h30)**, chỗ kết thúc kiểm tra |
+| Ngày ký BBKT (`Ngay_ky_BBKT`) | BBKT chính thức (Mẫu 14/KTT), mốc tính chậm nộp, dòng kèm theo của Phụ lục hóa đơn |
+| Ngày báo cáo (`Ngay_bao_cao`) | Báo cáo kết quả kiểm tra, Báo cáo nội dung giám sát, Biên bản làm việc giám sát (Mẫu 04-TTKT; tiêu đề tách dùng `Ngay_bao_cao_dd/_MM/_yyyy`, thân bài dùng `Ngay_bao_cao` không gắn switch `\@`) |
 
 Không tự bịa ngày. Thiếu mốc thì hỏi hoặc ghi chỗ trống theo phôi. Sau khi chèn, rà lại checkbox BCGS:
 - **Chuẩn ô hiện tại (từ 2026-10-27, phôi `MAUTONG HOP.docx` đã cập nhật sẵn): ☐ (trống) / ☑ (đã chọn)**, ký tự Unicode đặt **ngay sau nhãn chữ** đúng vị trí phôi gốc. Không dùng lại Wingdings (`¨`/`þ`), không đặt ô ở đầu chữ.
@@ -117,9 +119,52 @@ Chỉ chạy khi user bảo dọn hoặc sau khi đã chốt file live và có b
 - Khi thay chữ: giữ `rPr` và `xml:space="preserve"` của run gốc; không ghi lại cả đoạn.
 - Lệch 1 đồng giữa Bảng tính và sổ: nguyên nhân là làm tròn. Sửa ở Bảng tính (xem `cap-nhat-so-tu-tinh-phat-cham-nop`), không sửa số trong biên bản.
 
+## Bổ sung 2026-12-04 (vụ Phát Hoàng Long) - áp dụng mặc định, không chờ user nhắc
+
+### BBXN trưởng đoàn: khoản điều chỉnh lương
+- Năm có loại chi phí lương: chèn ngay sau câu nguyên nhân một bảng 4 cột `STT | MST/CCCD | Họ và tên | Số tiền` + dòng `Cộng` (khớp số loại trên sheet `LOẠI LƯƠNG`). Câu dẫn ghi số người dạng `(09 cá nhân)`, không ghi "chi tiết tại Phụ lục 02".
+- **Không lập Phụ lục 02** danh sách lương riêng (trùng bảng). Phụ lục 01 (hóa đơn) giữ.
+- MST/CCCD lấy **theo dữ liệu của chính năm đó**; một người có 2 số CCCD ở 2 năm thì giữ đúng số từng năm, không hợp nhất.
+- Năm có nhiều khoản: câu dẫn `Chi phí quản lý doanh nghiệp giảm X đồng, gồm:` rồi từng khoản (hóa đơn kèm Phụ lục 01; lương kèm bảng), mỗi khoản có căn cứ riêng theo năm.
+- Bảng làm BBXN dài thêm: đếm lại trang bằng Word, sửa đoạn kết "bao gồm 0N trang".
+
+### Bố cục BBKT (thay khối giải trình cũ của phôi)
+1. **Bảng số liệu mỗi năm** chỉ giữ: Chi phí bán hàng, Chi phí quản lý doanh nghiệp (đúng các chỉ tiêu phân công), Thu nhập chịu thuế, Chuyển lỗ, Thuế suất, Thuế TNDN (năm có LN kế toán trước thuế điều chỉnh thì thêm dòng đó). **Bỏ** khối GTGT, dòng Doanh thu, Giá vốn, Thu nhập tính thuế, dòng tiêu đề `THUẾ TNDN`; đánh lại TT.
+2. **Giải trình mỗi năm chênh:** `Công ty báo cáo thu nhập chịu thuế A đồng, Đoàn kiểm tra xác định thu nhập chịu thuế B đồng, tăng/giảm C đồng, nguyên nhân:` -> xuống hàng -> **chép nguyên văn** giải trình của BBXN trưởng đoàn (và thành viên nếu có, bao gồm câu giải trình thuế GTGT đầu vào tương ứng của hóa đơn bị loại theo mốc `01/07/2025` nếu có), dẫn chiếu đúng số Phụ lục (`chi tiết tại Phụ lục 01` / `Phụ lục 02`). Dùng cụm **"thu nhập chịu thuế"**, không dùng "thu nhập tính thuế".
+3. **Không đưa bảng danh sách lương** vào BBKT (chỉ nằm ở BBXN), bỏ cả chữ "Cụ thể:".
+4. **Truy thu:** mỗi sắc thuế một dòng riêng, **TNDN trước, GTGT sau**; năm giảm lỗ thêm dòng `Giảm lỗ: ... đồng.`
+5. **Cỡ chữ 13** cho toàn bộ nội dung BBKT từ sau tiêu đề đến bảng chữ ký, kể cả bảng số liệu.
+6. **Kết luận:** giữ nguyên câu chữ của phôi, chỉ cập nhật số tiền (bằng trường Mail Merge, không gắn switch `\#`). Không thêm câu đánh giá của Javis, không thêm dòng "Tổng cộng" hay phần chậm nộp nếu phôi không có.
+7. Đoạn kết: điền số trang thật (`gồm 05 trang`), không để `......`; Phụ lục nằm trang riêng không tính vào số trang biên bản.
+8. **Mục III NSNN (vụ kế hoạch - chốt 2026-12-06):** chỉ lấy đúng các sắc thuế/dòng có trên sheet `QHNS` (vd `QHNS 970` chỉ có TNDN thì bảng Mục III trên Word chỉ để TNDN, **tuyệt đối không tự chèn thêm dòng GTGT vào Mục III trên Word** khi sheet `QHNS` không có và user không yêu cầu). QĐ XPHC và dòng truy thu / kết luận BBKT vẫn giữ trường trộn GTGT theo sổ.
+
+### Căn cứ pháp lý năm 2025 trở đi (ghi đủ ngày)
+`Căn cứ Điều 10 Nghị định số 320/2025/NĐ-CP ngày 15/12/2025 và Thông tư số 20/2026/TT-BTC ngày 12/03/2026` - dùng cho **mọi khoản** năm 2025 (hóa đơn lẫn lương), trên cả BBXN và BBKT. Bản nháp của trưởng đoàn còn dẫn Điều 4 TT 96/2015 cho năm 2025 thì sửa và báo user.
+
+### Khi user cập nhật số trên sổ (Mail Merge)
+- Các số tổng và số bằng chữ (`Tong_*`, `Phat_*`, `*_chu`) là trường trộn: user sửa sổ thì **Javis không sửa lại TONG HOP**. Chỉ đối chiếu trường trộn với dòng sổ, quét số cũ ngoài trường trộn, và báo các chỗ gõ cứng nếu có.
+- Nhắc user: đóng sổ, mở Word, bấm Yes ở hộp SQL, Preview Results; trước đó file vẫn hiện số cũ.
+- Đối chiếu thêm với sheet `TINH PHAT + CHAM NOP`: phạt 20% chỉ tính trên một phần truy thu (vd chỉ năm 2025) thì câu "theo tỷ lệ 20% trên số thuế truy thu" trong QĐ XPHC dễ không khớp; báo user.
+
 ### Cảnh báo phân công và Bảng tính (bắt buộc)
 
 Trước khi đổ BBXN trưởng đoàn, so sổ (cột AA) với KQKDSXKD/DTCHEP. Bảng tính có 2 dòng chi phí quản lý doanh nghiệp và chi phí bán hàng (bán hàng khác 0) nhưng phân công ghi `Chi phí quản lý kinh doanh` thì báo user: `[CẢNH BÁO PHÂN CÔNG]: QLDN = X, bán hàng = Y, phân công ghi chi phí quản lý kinh doanh. Gộp một dòng (X+Y) hay tách hai dòng?` Chưa có trả lời thì tạm gộp X+Y một dòng và ghi rõ trong báo cáo. Công thức DTCHEP phải cộng cả bán hàng khi gộp.
+
+## Bổ sung 2026-12-06 (vụ Thành Sen) - áp dụng mặc định
+
+1. **Giải trình thuế GTGT đầu vào tương ứng khi loại hóa đơn chi phí** (áp dụng trên cả BBXN và BBKT ngay dưới câu loại chi phí hóa đơn):
+   - Hóa đơn phát sinh **trước 01/07/2025**: `"Thuế GTGT đầu vào được khấu trừ giảm tương ứng là <số tiền> đồng, do Công ty hạch toán các khoản chi không có đủ hóa đơn, chứng từ theo quy định. Căn cứ theo khoản 10 Điều 1 Thông tư 26/2015/TT-BTC ngày 27/02/2015 của Bộ Tài chính."`
+   - Hóa đơn phát sinh **từ/sau 01/07/2025**: `"Thuế GTGT đầu vào được khấu trừ giảm tương ứng là <số tiền> đồng, do Công ty hạch toán các khoản chi không có đủ hóa đơn, chứng từ theo quy định. Căn cứ theo Điều 26 Nghị định 181/2025/NĐ-CP"` (ghi theo đúng căn cứ hiện hành).
+2. **Câu lý do loại chi phí tiền lương**: mặc định dùng `"do Công ty hạch toán chi phí lương không đúng quy định"` (kèm căn cứ theo năm) thống nhất ở cả BBXN trưởng đoàn và BBKT, trừ khi user chỉ định lý do khác.
+3. **Phụ lục hóa đơn kèm Biên bản kiểm tra**:
+   - **Đủ 8 cột (bắt buộc có cột Mặt hàng)**: `STT | Số HĐ | Ngày HĐ | Tên người bán | MST | Mặt hàng | Giá trị chưa thuế | Thuế GTGT`.
+   - **Ngày hóa đơn**: lấy nguyên văn ngày trên bảng kê công ty gửi, tuyệt đối **không cộng thêm 7 giờ (UTC)** làm lệch ngày.
+   - **Tách phụ lục theo chuyên đề**: khi cả 2 chuyên đề cùng có hóa đơn loại, tách **Phụ lục 01** (chi phí bán hàng) và **Phụ lục 02** (chi phí quản lý doanh nghiệp); câu giải trình phải trỏ đúng số phụ lục và dòng `(Kèm theo Biên bản kiểm tra ngày ... tại ...)` khớp `Ngay_ky_BBKT` và `Ten_NNT`. (Danh sách cá nhân bị loại lương vẫn để ở bảng 4 cột trong BBXN, không lập phụ lục lương riêng).
+4. **Định dạng số tiền và ngày tháng trong Tầng 2 & Mail Merge**:
+   - Mọi số tiền ghi vào bảng và cache hiển thị của trường trộn phải định dạng `#.##0` (dấu chấm hàng nghìn, vd `3.711.345`), quét gỡ sạch mọi switch `\# "#,##0"` còn sót.
+   - Mọi trường ngày đầy đủ không gắn switch `\@ "dd/MM/yyyy"` (tránh đảo ngày `11/12/2026` thành `12/11/2026` trên Biên bản làm việc giám sát trang 32); 4 tiêu đề ngày tách (Báo cáo kết quả, Kế hoạch giám sát, Báo cáo nội dung giám sát, Biên bản làm việc giám sát) dùng trường cột phụ `Ngay_bao_cao_dd/_MM/_yyyy` và `Ngay_QDKT_dd/_MM/_yyyy`.
+   - **Biên bản công khai và bàn giao dự thảo biên bản kiểm tra (Mẫu 15/KTT)**: bắt buộc lấy ngày kết thúc kiểm tra (`Ngay_ket_thuc`, hồi 16 giờ 30), không dùng `Ngay_ky_BBKT`.
+   - Rà soát 2 bảng cuối hồ sơ (Bảng tiến trình kiểm tra dòng 1 và Bảng danh mục pháp lý dòng 08) bảo đảm cột số quyết định là `So_QDKT` (không để lọt `Ke_toan_truong`), và trang "Quyết định đã giao trực tiếp..." nằm trước trang Tờ trình ban hành QĐ XPHC.
 
 ## Bẫy
 
@@ -157,7 +202,9 @@ Trước khi đổ BBXN trưởng đoàn, so sổ (cột AA) với KQKDSXKD/DTCH
 - Báo cáo cuối lượt có dòng `[LƯU Ý NGHIỆP VỤ]` cho từng ô chênh lệch gõ cứng (nếu có), đã ghi nhận vào `wiki/_open-questions.md`, và các ô đó vẫn đã được đổ số đầy đủ vào biên bản.
 - Mục III Nghĩa vụ NSNN vụ giải thể có đầy đủ số phát sinh các năm.
 - Tên chỉ tiêu chi phí QLDN trên toàn bộ hồ sơ thống nhất là "Chi phí quản lý doanh nghiệp".
-- BBXN giữ đúng số chỉ tiêu bản user đã bổ sung; phần GTGT trên BBKT giữ nguyên.
+- BBXN bảng số liệu chỉ có chỉ tiêu phân công (không đưa dòng GTGT vào bảng); khi loại hóa đơn có thuế GTGT tương ứng thì có câu giải trình GTGT theo mốc `01/07/2025` (TT 26/2015 trước 01/07/2025; NĐ 181/2025 từ 01/07/2025). BBKT bảng năm không còn Doanh thu/Giá vốn/TNTT/khối GTGT; truy thu TNDN đứng trước GTGT; không có bảng lương trong BBKT; Phụ lục hóa đơn có cột Mặt hàng, ngày khớp bảng kê gốc, tách PL01/PL02 theo chuyên đề nếu có.
+- Không còn switch `\# "#,##0"` hoặc `\@ "dd/MM/yyyy"` trong toàn bộ `TONG HOP.docx`; số tiền hiển thị chuẩn `#.##0`; ngày Biên bản làm việc giám sát hiển thị chuẩn `dd/MM/yyyy`; Mẫu 15/KTT (công khai và bàn giao dự thảo BBKT) hiển thị đúng `Ngay_ket_thuc`.
+- Năm có loại lương: BBXN trưởng đoàn có bảng NLĐ, cộng khớp `LOẠI LƯƠNG`, CCCD đúng năm.
 - QĐ thu hồi hoàn có STK nếu hồ sơ/sổ đã có số TK.
 - Checkbox BCGS toàn bộ là ☐/☑ Unicode sau chữ, không còn Wingdings/`□`; mục 9 đủ 3 ô.
 - Hai file QĐ riêng khớp khối trong TONG HOP và mỗi file 1 trang.
@@ -181,3 +228,5 @@ Trước khi đổ BBXN trưởng đoàn, so sổ (cột AA) với KQKDSXKD/DTCH
 - [2026-11-13] Định vị rõ vai trò Tầng 2 trong Mô hình Hybrid 2 tầng: Word Mail Merge (Tầng 1) chỉ điền thông tin chung và số tổng 1-1. Bắt buộc phải chạy skill này (Tầng 2) để bóc tách DTCHEP đổ chi tiết vào khung 2 dòng Trưởng đoàn (1. Chi phí quản lý doanh nghiệp, 2. Chi phí bán hàng), Thành viên (Chi phí tài chính), Mục III NSNN và quét sạch 100% số liệu mẫu cũ của phôi.
 
 - [2026-11-25] Chốt: dự thảo QĐ bỏ trống cả dòng địa danh; trường hợp còn lại điền đủ. Thêm cảnh báo phân công khi Bảng tính có QLDN và bán hàng riêng mà sổ phân công QLKD.
+- [2026-12-06] Vụ Phát Hoàng Long: user phải nhắc 6 lượt sửa BBXN/BBKT. Chốt thành mặc định: BBXN bỏ hẳn GTGT; bảng NLĐ lương trong BBXN trưởng đoàn, bỏ Phụ lục 02, CCCD theo năm; BBKT bỏ DT/GV/TNTT/GTGT, câu "thu nhập chịu thuế... nguyên nhân:" chép từ BBXN, TNDN trước GTGT, cỡ 13, kết luận theo phôi; căn cứ 2025 đủ ngày; sổ đổi số thì không sửa TONG HOP.
+- [2026-12-06] Vụ Thành Sen: bổ sung giải trình thuế GTGT đầu vào tương ứng khi loại hóa đơn theo mốc 01/07/2025 (TT 26/2015 vs NĐ 181/2025); câu loại lương chuẩn "không đúng quy định"; không tự điền GTGT vào bảng Mục III trên Word khi QHNS không có; Phụ lục hóa đơn thêm cột Mặt hàng, giữ nguyên ngày bảng kê công ty gửi (không cộng 7 giờ), tách Phụ lục 01 (bán hàng) và Phụ lục 02 (QLDN); gỡ toàn bộ switch `\#` và `\@` gây lỗi định dạng tiền và đảo ngày BBLV giám sát trang 32; chốt Mẫu 15/KTT (công khai và bàn giao dự thảo BBKT) cùng ngày `Ngay_ket_thuc`.

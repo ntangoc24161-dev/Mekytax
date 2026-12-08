@@ -1,0 +1,75 @@
+﻿ToolOCR - các chỗ đã tự động sửa (73 chỗ). Trong Word: nền xanh nhạt = đã sửa, tô vàng = nghi ngờ cần soát.
+
+Trang 1	Từ điển	Méu  ->  Mếu
+Trang 1	Từ điển	CONG  ->  CÔNG
+Trang 1	Từ điển	CONG  ->  CỘNG
+Trang 1	Từ điển	CO  ->  CƠ
+Trang 1	Từ điển	Hanh  ->  Hạnh
+Trang 1	Từ điển	phic;  ->  phúc;
+Trang 1	Từ điển	Đông  ->  Đồng
+Trang 1	Từ điển	YEU  ->  YÊU
+Trang 1	Từ điển	‘CHUNG  ->  ‘CHỨNG
+Trang 1	Từ điển	CU,  ->  CỨ,
+Trang 1	Từ điển	TAI  ->  TÀI
+Trang 1	Từ điển	LIEU,  ->  LIỆU,
+Trang 1	Từ điển	LIEU  ->  LIÊU
+Trang 1	Từ điển	BIEN  ->  BIÊN
+Trang 1	Từ điển	do  ->  đỗ
+Trang 1	Từ điển	bồ  ->  bổ
+Trang 1	Từ điển	Chỉ  ->  Chi
+Trang 1	Từ điển	PHÕ  ->  PHỐ
+Trang 2	Từ điển	Đông  ->  Đồng
+Trang 2	Từ điển	Ket  ->  Kết
+Trang 2	Từ điển	ho  ->  hồ
+Trang 2	Từ điển	Đội  ->  Đỗi
+Trang 2	Từ điển	tính  ->  tỉnh
+Trang 2	Từ điển	Đông  ->  Đồng
+Trang 2	Từ điển	Ai  ->  Ái
+Trang 2	Từ điển	Quôc,  ->  Quốc,
+Trang 2	Từ điển	phô  ->  phố
+Trang 3	Từ điển	CUA  ->  CỦA
+Trang 3	Từ điển	CONG  ->  CÔNG
+Trang 3	Từ điển	MA  ->  MÃ
+Trang 3	Từ điển	SO  ->  SỐ
+Trang 3	Từ điển	bắn  ->  bán
+Trang 3	Số thứ tự	u  ->  0
+Trang 3	Số thứ tự	L  ->  8
+Trang 3	Kiểm tra số	7.495.000  ->  17.495.000
+Trang 4	Kiểm tra số	101.500.0600  ->  1.015.000.600
+Trang 4	Kiểm tra số	1.015.000.600  ->  101.500.000
+Trang 5	Số thứ tự	  ->  39
+Trang 6	Từ điển	THUE  ->  THUẾ
+Trang 6	Từ điển	PONG  ->  PÔNG
+Trang 6	Từ điển	CONG  ->  CỘNG
+Trang 6	Từ điển	HOA  ->  HÒA
+Trang 6	Từ điển	XA  ->  XÃ
+Trang 6	Từ điển	VUC  ->  VỰC
+Trang 6	Từ điển	Bạnh  ->  Hạnh
+Trang 6	Từ điển	BIEN  ->  BIÊN
+Trang 6	Từ điển	ví  ->  vi
+Trang 6	Từ điển	THUÊ  ->  THUẾ
+Trang 6	Từ điển	BIEN  ->  BIÊN
+Trang 6	Từ điển	phat  ->  phạt
+Trang 6	Từ điển	vì  ->  vi
+Trang 6	Từ điển	Chỉ  ->  Chi
+Trang 6	Từ điển	Thuê  ->  Thuế
+Trang 7	Từ điển	TĨNH  ->  TỈNH
+Trang 7	Từ điển	ĐÔNG  ->  ĐỒNG
+Trang 7	Từ điển	VIET  ->  VIỆT
+Trang 7	Từ điển	Ra  ->  Nam
+Trang 7	Từ điển	THUÊ  ->  THUẾ
+Trang 7	Từ điển	VỤC  ->  VỰC
+Trang 7	Từ điển	BIEN  ->  BIÊN
+Trang 7	Từ điển	QUYET  ->  QUYẾT
+Trang 7	Từ điển	BIEN  ->  BIÊN
+Trang 7	Từ điển	Chỉ  ->  Chi
+Trang 7	Từ điển	Can  ->  Căn
+Trang 7	Từ điển	Déng  ->  Dềng
+Trang 7	Từ điển	Chỉ  ->  Chi
+Trang 7	Từ điển	Chỉ  ->  Chi
+Trang 7	Từ điển	Kiém  ->  Kiểm
+Trang 7	Từ điển	tra  ->  trà
+Trang 7	Từ điển	có  ->  cổ
+Trang 7	Từ điển	Noi  ->  Nơi
+Trang 7	Từ điển	CUC  ->  CỤC
+Trang 7	Từ điển	CUC  ->  CỤC

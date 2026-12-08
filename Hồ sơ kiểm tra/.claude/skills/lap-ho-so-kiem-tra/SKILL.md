@@ -2,8 +2,8 @@
 name: Lập hồ sơ kiểm tra thuế
 description: "Vận hành sổ Excel JAVIS PRO và app hồ sơ kiểm tra: thêm vụ từ DB NNT, xuất Word DI trình ký, kết nối Mail Merge trực tiếp từ 01_DA_BAN_HANH."
 group: Tài chính
-updated: '2026-11-13'
-learned_updated: '2026-11-13'
+updated: '2026-12-06'
+learned_updated: '2026-12-06'
 ---
 
 # Lập hồ sơ kiểm tra thuế
@@ -73,8 +73,8 @@ Chi tiết cột sheet: `references/so-excel-javis-pro.md`. Danh mục mẫu Wor
 ```
 
 5. Điền Trưởng đoàn, Thành viên, các cột thông tin công ty còn thiếu theo mẫu (xem reference).
-6. Điền / sao chép công thức 6 cột tiền bằng chữ `=DocSo(...)` (cột 53 đến 58 / BA đến BF: `Tong_truy_thu_chu`, `Tong_cham_nop_chu`, `Tong_tien_phat_chu`, `Tong_phat_sinh_chu`, `Giam_lo_chu`, `Giam_khau_tru_chu`) cho dòng vụ việc tại sheet `01_DA_BAN_HANH`.
-   - Lưu ý cấu trúc kết nối Mail Merge: Sheet `01_DA_BAN_HANH` có **Dòng 1 ẩn** chứa đúng 58 mã trường chuẩn không dấu (`Ten_NNT`, `MST`, `So_QDKT`...). Phôi Word `templates/MAUTONG HOP.docx` kết nối trực tiếp vào bảng `01_DA_BAN_HANH$`. Sheet đệm `DuLieuMerge` đã bị bãi bỏ và xóa hoàn toàn.
+6. Điền / sao chép công thức 6 cột tiền bằng chữ `=DocSo(...)` (cột 53 đến 58 / BA đến BF: `Tong_truy_thu_chu`, `Tong_cham_nop_chu`, `Tong_tien_phat_chu`, `Tong_phat_sinh_chu`, `Giam_lo_chu`, `Giam_khau_tru_chu`) và 6 cột phụ tách ngày (cột 59 đến 64 / BG đến BL: `Ngay_bao_cao_dd/_MM/_yyyy`, `Ngay_QDKT_dd/_MM/_yyyy`) cho dòng vụ việc tại sheet `01_DA_BAN_HANH`.
+   - Lưu ý cấu trúc kết nối Mail Merge: Sheet `01_DA_BAN_HANH` có **Dòng 1 ẩn** chứa đúng **64 mã trường** chuẩn không dấu (`Ten_NNT`, `MST`, `So_QDKT`...). Phôi Word `templates/MAUTONG HOP.docx` kết nối trực tiếp vào bảng `01_DA_BAN_HANH$`. Sheet đệm `DuLieuMerge` đã bị bãi bỏ và xóa hoàn toàn.
 7. Chỉ lưu `Danh sach kiem tra quyet toan pro.xlsm`. File đang mở bị khóa thì lưu bản tạm **ngoài** `00. Theo doi chung\` rồi thay thế khi Excel nhả file; không để bak trong thư mục sổ.
 8. Báo dòng sheet đã ghi và các trường còn trống (Số QĐKT, ngày ban hành...).
 

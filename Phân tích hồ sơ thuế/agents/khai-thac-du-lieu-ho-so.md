@@ -4,6 +4,7 @@ name: Khai thác dữ liệu hồ sơ
 slug: khai-thac-du-lieu-ho-so
 role: trợ lý hỗ trợ - xuất bảng kê tiêu chí cung cấp và đối chiếu số liệu thuế khi công văn hoặc soạn thảo cần bằng chứng
 group: Tài chính
+tags: [Tài chính]
 skills:
 - xuat-danh-sach-ho-so-ca
 - doi-chieu-ncc-mua-vao-rui-ro

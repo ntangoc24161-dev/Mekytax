@@ -172,6 +172,8 @@ K12. Kỳ kiểm tra: cán bộ chỉ định cùng tên công ty lúc ra lệnh
 
 K13. Chưa có số liệu ngành: thứ tự lấy ngưỡng là (1) tham số có sẵn ở skill, (2) tra cứu trên mạng (WebSearch) số liệu ngành công khai gần nhất, (3) mặc định **2%** so năm trước, nhãn "tạm - ngưỡng mặc định 2%". Cả ba đều không có thì HD07 ghi TREO ("thiếu số liệu tham chiếu ngành"); TN03, TN04, TN19, TN22 chạy theo ngưỡng đã chọn, nhãn "sơ bộ - chưa so ngành" cho tới khi có số liệu ngành thật.
 
+K15. Đánh giá mặt hàng mua vào - bán ra (mục 9): nguồn duy nhất là sổ kho TK 156. Không suy mặt hàng từ HĐĐT hoặc bảng kê (không có tên hàng). Năm thiếu tháng không tính biên gộp, ghi cờ thiếu tháng. Đối chiếu nhập, xuất, tồn cuối với KQ2_Kho_Gia_thanh trước khi nhận xét.
+
 K14. Ngưỡng TN17 = 10%: dư Có TK 331 cuối kỳ / doanh thu thuần BCTC [01] > 10% (tham số P23, đã chốt).
 
 NGUỒN CHỈ ĐỊNH (đã chốt 19/10/2026):
@@ -191,6 +193,44 @@ Kết quả ghi tên sổ, sheet, số công văn.
 
 8.3 Không tự nhận kết luận là chắc khi nguồn thiếu hoặc mẫu BCTC chưa xác định.
 
+### 9. ĐÁNH GIÁ MẶT HÀNG MUA VÀO - BÁN RA (module 5c, cập nhật 2026-12-08)
+
+Mục đích: cho biết công ty mua và bán mặt hàng gì, mặt hàng nào chiếm tỷ trọng, mặt hàng nào tồn đọng hoặc tồn âm, và biên gộp chung là bao nhiêu. Đây là chỉ số và cờ máy, không phải kết luận (như mọi mục KQ2).
+
+9.1 Nguồn duy nhất để có mặt hàng: sổ kho TK 156 (`AT-NXT 156 ... YYYY.xls`, thư mục `2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh`), sheet theo tháng, mỗi dòng có Mã hàng `156.xxx`, tên, ĐVT, nhập/xuất/tồn SL và TT.
+- HĐĐT (`HDDT.xlsx`) và bảng kê (`01_GTGT_*.xls`) KHÔNG có tên hàng. Không suy mặt hàng từ hai nguồn này. Tổng hợp HĐĐT trong `cau-thanh/` có cột "Mặt hàng" trống là đúng, không phải lỗi.
+- Sổ NKC (TK 511) ghi tên khách hàng trong diễn giải, không ghi tên hàng. Doanh thu theo mặt hàng chỉ có khi công ty cung cấp sổ chi tiết TK 511 theo mặt hàng hoặc HĐĐT đầu ra có tên hàng, số lượng. Khi chưa có: chỉ tính biên gộp toàn công ty, ghi "chưa đủ nguồn" cho biên từng mặt hàng.
+
+9.2 Chạy: `scripts/danh_gia_mat_hang_nxt.py <thư mục NXT> <tệp xlsx đầu ra> --rev 2021=...,2022=... --partial "2021=<lý do thiếu tháng>"`. Doanh thu BCTC lấy từ KQ2.2 (`KQ2_511_632`). Script tự:
+- lấy năm từ tên tệp; trong tệp 2023 chỉ dùng sheet có hậu tố "-23" (loại 12 sheet "-22" là bản sao tháng 2022, cùng tổng);
+- dùng nhóm hậu tố của năm khi có từ 2 sheet trở lên, nếu không thì lấy toàn bộ sheet tháng (tệp 2021 đặt "01-21", "02", "03"...);
+- tồn đầu lấy tháng đầu, tồn cuối lấy tháng cuối, nhập/xuất cộng các tháng.
+
+9.3 Đối chiếu bắt buộc trước khi nhận xét: nhập, xuất, tồn cuối từng năm phải khớp `KQ2_Kho_Gia_thanh` (PHẦN 1, cột TT). Lệch trên 1 đồng hoặc làm tròn: ghi lệch, tô đỏ, tìm nguyên nhân trước khi nhận xét. Không khớp thì không nhận xét mặt hàng năm đó.
+
+9.4 Năm thiếu tháng (ví dụ tệp 2021 thiếu sheet 08, 09): tồn đầu và tồn cuối vẫn dùng được, nhưng nhập và xuất cả năm chưa đủ. Ghi cờ "thiếu tháng", không tính biên gộp năm đó, không so sánh tỷ trọng của năm đó với năm khác.
+
+9.5 Các chỉ số cần xem, mỗi chỉ số ghi số liệu và mã mặt hàng:
+- Tỷ trọng giá vốn từng mặt hàng; top 5 mặt hàng chiếm bao nhiêu % giá vốn; so năm trước (tập trung hay phân tán).
+- Nhập nhưng không xuất trong năm (hàng tồn đọng); giá trị nhập không xuất.
+- Tồn âm (SL hoặc TT tồn cuối < 0): xuất trước nhập hoặc thiếu nhập. Đây là cờ cần giải trình, không tự kết luận sai.
+- Xuất không có nhập nhưng còn tồn: tiêu thụ từ tồn đầu kỳ, cần xem tồn đầu có khớp năm trước.
+- Tồn cuối TT / doanh thu BCTC. Dùng ngưỡng P05 (0,3) của KQ2.2 làm mốc, ghi nhãn "tạm" theo K8.
+- Biên gộp toàn công ty = (doanh thu BCTC - xuất kho TK 156) / doanh thu BCTC. Chưa trừ chi phí khác của 632. Chưa có số liệu ngành thì ghi "chưa so ngành" (K13), không tự kết luận cao hay thấp.
+- Biên gộp từng mặt hàng: chỉ khi có doanh thu theo mặt hàng (9.1). Không có thì ghi "chưa đủ nguồn".
+
+9.6 Nơi ghi (theo mục 2, chỉ được tạo đúng các tệp đã quy định):
+- Nhận xét ngắn (tổng năm, biên gộp, số mặt hàng có cờ) ghi vào khối nhận xét của `KQ2_Kho_Gia_thanh` (KQ2.2), theo ngoại lệ 3.4.
+- Bảng chi tiết từng mặt hàng (mục 9.5) là tệp phụ `DanhGia_Mat_hang_<MST>_<kỳ>.xlsx` trong thư mục kết quả của hồ sơ, cùng loại với tệp chi tiết GĐ3 (dùng nội bộ, không nằm trong sáu tệp giao). Đây là điểm cần cán bộ xác nhận: Q10 không cho tệp chuyên đề; nếu cán bộ không chấp nhận, đưa bảng chi tiết vào KQ3 `KQ3_NNT_Giai_trinh_Chi_tiet` thay vì tạo tệp riêng.
+- Mức rủi ro, kết luận và số tiền chỉ ở KQ3 (3.2). Tồn âm, nhập không xuất đưa vào KQ3 như dấu hiệu cần kiểm tra, không kết luận sai phạm.
+
+9.7 Đề nghị bổ sung gửi cán bộ khi thiếu: sổ chi tiết TK 511 theo mặt hàng (hoặc HĐĐT đầu ra có tên hàng và SL) cho các năm có sổ kho; sổ kho đủ 12 tháng cho năm thiếu tháng; giải trình tồn âm và hàng nhập không xuất.
+
+9.8 Chú ý khi đọc sổ kho:
+- Tên sheet tháng không đồng nhất: "01-21", "02", "03-23 dung". Đọc theo thứ tự sheet và theo hậu tố năm, không đọc theo tên cố định.
+- Tệp .xls có thể mã hóa VNI (ví dụ "Traàn Thò Tuyeát") ở dòng chữ ký. Dòng chữ ký không phải dữ liệu; mã "156." và tên hàng đọc được bình thường. Tên hàng có VNI cần chuyển Unicode theo Q16.
+- Đơn vị tính khác nhau trong cùng mặt hàng: không cộng SL chung giữa các ĐVT; tổng SL công ty không dùng để kết luận (như KQ2.2 đã ghi).
+
 ## Module ghi vào đâu (mục 4.6)
 
 | Bước | Ghi vào tệp đích |
@@ -204,6 +244,7 @@ Kết quả ghi tên sổ, sheet, số công văn.
 | 4b loại lương chủ DNTN/TNHH MTV | KQ2.1 `KQ2_TNCN_LD2` (bảng case + số loại; skill `loai-luong-chu-dntn-tnhh-mtv`). Bang tinh sheet `LOẠI LƯƠNG` chỉ listing, chưa trừ 642 |
 | 5 511-632 | KQ2.2 `KQ2_511_632` (tổng hợp năm) |
 | 5b 511-632 chi tiết | KQ2.2 `KQ2_511_632_Chi_tiet` (dòng bán dưới giá) |
+| 5c đánh giá mặt hàng mua vào - bán ra (mục 9) | Nhận xét tổng năm vào KQ2.2 `KQ2_Kho_Gia_thanh`; chi tiết từng mặt hàng vào tệp phụ `DanhGia_Mat_hang_<MST>_<kỳ>.xlsx` (script `scripts/danh_gia_mat_hang_nxt.py`) |
 | 6, 7 kho, giá thành | KQ2.2 `KQ2_Kho_Gia_thanh`, `KQ2_Gia_thanh_va_Dinh_muc` |
 | 8 tiền mặt, ngân hàng | KQ2.2 `KQ2_Cong_no_Tien_mat` |
 | 9-10 KQ3 + 28 tiêu chí + đề cương | KQ3 sheet `KQ3` + `Danh_gia_28_tieu_chi_rui_ro`; cột AB-AD, AH |
@@ -231,6 +272,7 @@ Hỏi "xuất bản KQ2 có sheet PL" hoặc "xuất workbook trọn gói": từ
 - [2026-10-19 vòng 2b] Cán bộ chốt: giữ HD04 (Top-5 NCC / P14, gộp theo người bán); mở rộng nhận xét module sang TNCN, kho, giá thành, công nợ tiền mặt. Chạy lại 6 tệp TT_BIEN_HOA theo form mới.
 - [2026-10-23] Chuẩn hóa bộ file giải trình NNT và dấu hiệu bất thường: bổ sung sheet EBITDA vào KQ2.1; sheet KQ2_511_632_Chi_tiet vào KQ2.2; bổ sung 2 file chi tiết GĐ3 (`KQ3_Danh_gia_Dau_hieu_Bat_thuong` và `KQ3_NNT_Giai_trinh_Chi_tiet` 10 sheet gồm sheet 00 tổng hợp chung); thêm Q20 quy chuẩn định dạng màu sắc nhận diện (#1F4E78) và cảnh báo rủi ro chuyên nghiệp.
 - [2026-10-23] Đồng bộ phòng 6 thư ký + playbook 3 giai đoạn / lệnh theo bước / tất cả skill; bỏ mô tả KQ3 một sheet và "28 TC chỉ khi yêu cầu".
+- [2026-12-08] Thêm mục 9 (đánh giá mặt hàng mua vào - bán ra từ sổ kho TK 156) và script `scripts/danh_gia_mat_hang_nxt.py`. Áp dụng thử cho Thanh Thanh Phương 3600840461, 2021-2025: nhập, xuất, tồn khớp KQ2.2 các năm; 2021 thiếu tháng 08-09; tệp 2023 có 12 sheet nhân bản "-22" (loại). Chờ cán bộ xác nhận tệp phụ chi tiết mặt hàng (mục 9.6).
 - [2026-11-27] Thêm module Bước 4b skill `loai-luong-chu-dntn-tnhh-mtv`: loại lương chủ DNTN và chủ TNHH MTV kiêm GĐ (3 trường hợp + DNTN); ghi `KQ2_TNCN_LD2`; chưa trừ 642 khi chưa chốt.
 
 ## Quy tắc xử lý dữ liệu và sổ nguyên tắc

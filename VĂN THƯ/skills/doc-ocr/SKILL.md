@@ -45,6 +45,7 @@ Không hứa sẽ tự báo lại khi xong. Nói rõ đã đưa vào OCR và k�
 ## Bước 4: đọc và trả lời
 
 - Đọc đúng đoạn cần, không dán cả file vào chat. Tìm theo từ khóa, rồi mới đọc quanh chỗ tìm thấy.
+- **Nguyên tắc phân loại công văn đến (như hộp thư `VAN THU`):** Luôn trích lớp text hoặc OCR trang đầu và vùng con dấu ký số (lấy đủ Số CV, Ngày ban hành, Cơ quan ban hành, Trích yếu, MST) để xác định bản chất văn bản rồi mới xếp thư mục; tuyệt đối không đoán loại việc theo tên file. Nếu chỉ cần đọc nhanh để phân loại, ưu tiên trích text kết hợp MCP `ocr` (`paddleocr`) cho trang scan hoặc ảnh chụp vùng số hiệu/ngày ký thay vì chạy batch chuyển đổi nặng.
 - Số tiền, MST, ngày tháng: đối chiếu với `_OCR_sua.txt` hoặc bản gốc trước khi kết luận. Nếu còn nghi ngờ, nói rõ đây là kết quả OCR và chỉ ra chỗ không chắc.
 - Trích dẫn: ghi tên file kết quả và trang nếu có.
 

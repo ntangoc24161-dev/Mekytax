@@ -18,11 +18,15 @@ steps:
     task: "Từ {{input}} và {{prev}}, chỉ chạy khi Bảng tính đã chốt số (DTCHEP) hoặc {{input}} yêu cầu rõ lập biên bản/hồ sơ về. Thiếu số chốt thì dừng, nêu thiếu gì, không tự chốt thay đoàn. Điền BBXN/BBKT từ Bảng tính, xác định hành vi và mức phạt theo NĐ 125/310/291/68, soạn quyết định xử phạt hoặc kết luận theo NĐ 30/2020. Đầu ra: danh sách file biên bản và quyết định kèm đường dẫn tương đối, tổng truy thu + phạt nếu đã chốt, và chỗ cần điền tay. Không bịa số tiền phạt hay căn cứ pháp lý."
     verify_agent: quan-ly-ho-so-kiem-tra
     max_retries: 1
-updated: '2026-11-06'
+  - agent: ho-so-xac-minh
+    task: "Từ {{input}} và {{prev}}, lập Hồ sơ xác minh quyết toán theo skill xac-minh-ho-so-quyet-toan: biên bản làm việc, công văn và tờ trình NCC, công văn và tờ trình TNCN nhiều nơi, công văn cam kết nối cuối file Ho so xac minh.docx. Chạy ngay sau hồ sơ về, thiếu nguồn (IN02, Bảng 2.2, TMS TNCN) thì nêu rõ thiếu gì, không bịa. Tự kiểm soát số NCC, số dòng TNCN, tổng tiền, số trang rồi báo kết quả. Đầu ra: đường dẫn file, kết quả kiểm soát và các điểm cần trưởng phòng quyết."
+    verify_agent: quan-ly-ho-so-kiem-tra
+    max_retries: 1
+updated: '2026-12-07'
 ---
 
 Quy trình tắt. Mở trang Quy trình của brain Hồ sơ kiểm tra, xem chuỗi 3 bước và vai trò kiểm duyệt của Quản lý, rồi bật khi muốn Javis tự chạy.
 
-Thứ tự bắt buộc: khởi tạo hồ sơ -> Quản lý thẩm định -> soạn hồ sơ đi -> Quản lý thẩm định -> soạn biên bản và hồ sơ về -> Quản lý thẩm định chốt. Mỗi bước đều có Quản lý (`quan-ly-ho-so-kiem-tra`) soi lỗi và chặn dữ liệu sai. Bước 3 dừng nếu Bảng tính chưa chốt số.
+Thứ tự bắt buộc: khởi tạo hồ sơ -> Quản lý thẩm định -> soạn hồ sơ đi -> Quản lý thẩm định -> soạn biên bản và hồ sơ về -> Quản lý thẩm định -> lập hồ sơ xác minh -> Quản lý thẩm định chốt. Mỗi bước đều có Quản lý (`quan-ly-ho-so-kiem-tra`) soi lỗi và chặn dữ liệu sai. Bước 3 dừng nếu Bảng tính chưa chốt số.
 
 Không đụng workflow cũ `lap-ho-so-kiem-tra` (chạy app xuất Word). Trợ lý tri thức gọi riêng, không nằm trong dây chuyền này.

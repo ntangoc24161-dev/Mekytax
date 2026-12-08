@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, quy-trinh, cong-van-cong-an]
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-08
 source: [[quy-trinh-phoi-hop-va-dieu-phoi-cac-tro-ly-cung-cap-ca]]
 ---
 
@@ -50,7 +50,7 @@ source: [[quy-trinh-phoi-hop-va-dieu-phoi-cac-tro-ly-cung-cap-ca]]
    - Vĩnh Cửu → **KT2** (bắt buộc)
    - CQ khác (ngoài TCS3) → ghi **tên CQ**, không phân tổ nội bộ
    - CQ khác (trong TCS3) → **KT1 / KT3** theo địa bàn
-6. **Ghi CBQL Tổ KT1:** Tra sheet `KTR1` để lấy tên CBQL (chỉ khi CV có DN thuộc TCS3)
+6. **Ghi nhóm xử lý KT1 (cách A, chốt 08/12/2026):** Không tra sheet `KTR1`. Công văn có dòng KT1 nhận **một nhóm**, ghi chung cột N: `Nhóm 1` … `Nhóm 4`, tuần tự 1→2→3→4, không luân phiên thành viên. Hồ sơ cũ đã có tên người: giữ nguyên.
 7. **Cập nhật Excel:** Ghi tất cả vào sheet `NHAP_HO_SO` của `Bao_cao_cong_van.xlsx`
 8. **Output:** Gói dữ liệu chuẩn → chuyển bước Phân công
 
@@ -58,7 +58,7 @@ source: [[quy-trinh-phoi-hop-va-dieu-phoi-cac-tro-ly-cung-cap-ca]]
 - Số CV + ngày: khớp từng ký tự, không lỗi OCR
 - Danh sách MST: đủ, không bỏ sót doanh nghiệp nào
 - Phân Tổ KT: đúng địa bàn quản lý (Vĩnh Cửu=KT2 bắt buộc)
-- CBQL KT1: tra sheet `KTR1`, không đoán
+- Cột N dòng KT1 mới: `Nhóm 1`…`Nhóm 4`, không lấy tên từ `KTR1`
 - Thư mục STT: đúng định dạng `STT. CV SO CV-CQ-TO KT`
 - Excel: dòng chính/dòng phụ chuẩn
 
@@ -72,22 +72,22 @@ source: [[quy-trinh-phoi-hop-va-dieu-phoi-cac-tro-ly-cung-cap-ca]]
 
 **Công việc:**
 1. Rà soát công văn trạng thái "Mới" trên sổ
-2. Tra cứu CBQL Tổ KT1 từ sheet `KTR1`
-3. In toàn văn công văn **kèm dòng phân công** ở mép trên trang 1:
-   - Nội dung dòng: Cán bộ, MST, Tên công ty, Ngày phân công
-   - Font chữ co giãn vừa khít 1 dòng, không cụt chữ
-4. **Tiêu chuẩn in:**
-   - Tổng số trang của mỗi cán bộ = **số chẵn** (để in hai mặt)
-   - Không lẫn cán bộ khác
-5. Lưu file PDF tổng hợp lên Google Drive (thư mục quy định)
-6. **Chốt trạng thái:** Đổi Excel từ "Mới" → "Đang xử lý"
-7. **Output:** File in phân công + xác nhận trạng thái
+2. Dòng KT1: cột N phải là `Nhóm 1`…`Nhóm 4`. Trống thì gán cách A. Không tra `KTR1`.
+3. In **bản sao** công văn gốc, đóng chữ lên mép trên trang 1:
+   - `NHÓM n (tên ngắn)` + MST/tên công ty KT1 + ngày giao
+   - Tên ngắn: 1 Quân-Hương-Miên-Tuấn; 2 Tùng-Ngoan-Hiền-Nguyệt; 3 Hà-Thu Hà-Trâm-Thông; 4 Lân-Như-Trinh-Sơn
+   - Không ghi đè file gốc. Không đóng họ tên đầy đủ.
+4. Script: `scripts/in_phieu_nhom_kt1.py`. Phiếu `Nhom_n.pdf` tờ nội bộ.
+5. **Tiêu chuẩn in:** tổng trang chẵn (in hai mặt). Chỉ DN Tổ = KT1.
+6. Lưu file PDF tổng hợp lên Google Drive `IN PHAN CONG` và `exports/in-phan-cong-kt1/`
+7. Xem trước bot CA, **chốt in** rồi mới đổi Excel "Mới" → "Đang xử lý"
+8. **Output:** File in phân công + xác nhận trạng thái
 
 **Kiểm soát chéo:** `Kiểm soát & Điều phối quy trình`
-- Toàn văn 100% nội dung gốc
-- Dòng phân công không bị cụt chữ hoặc đè
-- Tổng trang mỗi cán bộ = số chẵn
-- Tên file đúng chuẩn: `Phan cong xu ly KT1 tu <dong dau> den <dong cuoi> ngay in <dd-mm-yyyy>.pdf`
+- File gốc trong thư mục CV không bị ghi đè
+- Dòng mép trên: `NHÓM n (tên ngắn)`, MST/tên cty, ngày giao; không cụt chữ, không đè thân CV
+- Tổng trang chẵn
+- Tên file: `Phan cong xu ly KT1 theo nhom tu dong <đầu> den dong <cuối> ngay in <dd-mm-yyyy>.pdf`
 - Lưu trữ đúng Google Drive
 
 ---
@@ -172,16 +172,16 @@ source: [[quy-trinh-phoi-hop-va-dieu-phoi-cac-tro-ly-cung-cap-ca]]
 | Cơ quan ban hành | Xác định đúng Công an yêu cầu |
 | Danh sách MST | Đủ số lượng DN, không bỏ sót |
 | Phân Tổ KT | Đúng địa bàn (Vĩnh Cửu=KT2 bắt buộc) |
-| CBQL KT1 | Tra sheet `KTR1`, không đoán |
+| Nhóm KT1 | Cột N = `Nhóm 1`…`Nhóm 4`, không tra `KTR1` |
 | Thư mục STT | Đúng format `STT. CV SỐ-CQ-TO KT` |
 
 ### Cổng 2: Nghiệm thu In phân công (Bước 2)
 | Tiêu chí | Yêu cầu |
 |---|---|
-| Toàn văn | 100% nội dung gốc |
-| Dòng phân công | Font vừa 1 dòng, không cụt, không đè |
-| Tổng trang | Mỗi cán bộ = số chẵn |
-| Tên file | `Phan cong xu ly KT1 tu... den... ngay in dd-mm-yyyy.pdf` |
+| Bản sao CV | File gốc không bị ghi đè |
+| Dòng phân công | `NHÓM n (tên ngắn)` + MST/tên cty KT1 + ngày giao |
+| Tổng trang | Số chẵn |
+| Tên file | `Phan cong xu ly KT1 theo nhom tu dong ... ngay in dd-mm-yyyy.pdf` |
 | Lưu trữ | Đúng Google Drive |
 
 ### Cổng 3: Nghiệm thu Dự thảo (Bước 3)

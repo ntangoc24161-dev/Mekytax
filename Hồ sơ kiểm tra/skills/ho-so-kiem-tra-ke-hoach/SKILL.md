@@ -1,9 +1,9 @@
 ---
 name: Hồ sơ kiểm tra theo kế hoạch
-description: 'Lập hồ sơ kiểm tra kế hoạch từ MAUTONG HOP: mô hình Hybrid 2 tầng, merge trực tiếp từ 01_DA_BAN_HANH, chuẩn NĐ 30, chuẩn checkbox ☐/☑ và xuất QĐ riêng.'
+description: 'Lập hồ sơ kiểm tra kế hoạch từ MAUTONG HOP: mô hình Hybrid 2 tầng, trộn trực tiếp từ 01_DA_BAN_HANH, chuẩn NĐ 30, checkbox ☐/☑ và xuất QĐ riêng.'
 group: Tài chính
-updated: '2026-11-25'
-learned_updated: '2026-11-25'
+updated: '2026-12-06'
+learned_updated: '2026-12-06'
 ---
 ## Khi nào dùng
 
@@ -21,12 +21,12 @@ learned_updated: '2026-11-25'
 
 1. **Mô hình Hybrid 2 tầng lập hồ sơ kiểm tra**:
    - **Tầng 1 (Mail Merge tự động từ sổ theo dõi)**:
-     + Nguồn trộn: Trộn trực tiếp từ sheet `01_DA_BAN_HANH$` của sổ `Danh sach kiem tra quyet toan pro.xlsm` qua Dòng 1 ẩn (58 mã trường chuẩn không dấu) và 6 cột tiền bằng chữ tự động `=DocSo(...)` (cột 53 đến 58 / BA đến BF: `Tong_truy_thu_chu`, `Tong_cham_nop_chu`, `Tong_tien_phat_chu`, `Tong_phat_sinh_chu`, `Giam_lo_chu`, `Giam_khau_tru_chu`). Bãi bỏ hoàn toàn sheet đệm `DuLieuMerge`.
-     + Phôi chuẩn `templates/MAUTONG HOP.docx`: Liên kết trực tiếp với bảng `01_DA_BAN_HANH$`, bảo toàn 329 thẻ `MERGEFIELD` chuẩn hóa không dấu.
-     + Số QĐKT: Đồng bộ 100% bằng `{ MERGEFIELD So_QDKT }` (chấm dứt gán nhầm trường `Ke_toan_truong`, định dạng màu chữ đen tự động).
-     + Ngày tháng và tiền (QUY TẮC MỚI 2026-11-25, thay quy tắc switch cũ): xem mục "Quy tắc kỹ thuật Mail Merge" bên dưới. KHÔNG dùng switch `\@ "dd/MM/yyyy"` và `\# "#,##0"` nữa.
-     + Phân công Trưởng đoàn trong BBXN/BBKT: Dựng sẵn khung 2 dòng riêng biệt (`1. Chi phí quản lý doanh nghiệp`, `2. Chi phí bán hàng`), dòng Thành viên chuyển thành `3. Chi phí tài chính`.
-     + Bảng tiêu đề chuẩn NĐ 30/2020/NĐ-CP: Mỗi tiêu đề gồm 2 đường kẻ ngang `v:line` chuẩn (cột trái: cơ quan ban hành / tổ kiểm tra; cột phải: Độc lập - Tự do - Hạnh phúc); xóa sạch các hàng số 2 trống đệm để tránh hiện tượng gạch chân 2 lần.
+     + Nguồn trộn: Trộn trực tiếp từ sheet `01_DA_BAN_HANH$` của sổ `Danh sach kiem tra quyet toan pro.xlsm` qua Dòng 1 ẩn (**64 mã trường** chuẩn không dấu: 52 cột thông tin/tiền + 6 cột tiền bằng chữ tự động `=DocSo(...)` cột BA-BF + 6 cột phụ tách ngày `Ngay_bao_cao_dd/_MM/_yyyy`, `Ngay_QDKT_dd/_MM/_yyyy` cột BG-BL). Bãi bỏ hoàn toàn sheet đệm `DuLieuMerge`.
+     + Phôi chuẩn `templates/MAUTONG HOP.docx`: Liên kết trực tiếp với bảng `01_DA_BAN_HANH$`, bảo toàn hệ thống thẻ `MERGEFIELD` chuẩn hóa không dấu (đã gỡ toàn bộ switch `\#` và `\@`).
+     + Số QĐKT: Đồng bộ 100% bằng `{ MERGEFIELD So_QDKT }` trên cả nội dung văn bản lẫn 2 bảng danh mục cuối hồ sơ (mục 1 Bảng tiến trình kiểm tra và mục 08 Bảng danh mục hồ sơ tham gia ý kiến pháp lý; chấm dứt gán nhầm trường `Ke_toan_truong`).
+     + Ngày tháng và tiền (QUY TẮC MỚI 2026-11-25 & 2026-12-06): xem mục "Quy tắc kỹ thuật Mail Merge" bên dưới. TUYỆT ĐỐI KHÔNG dùng switch `\@ "dd/MM/yyyy"`, `\@ "dd"/"MM"/"yyyy"` và `\# "#,##0"`.
+     + Phân công Trưởng đoàn trong BBXN/BBKT: Dựng sẵn khung theo đúng phân công trên sổ (cột AA/AB).
+     + Bảng tiêu đề chuẩn NĐ 30/2020/NĐ-CP: Mỗi tiêu đề chỉ có đúng 1 đường kẻ ngang dưới tên cơ quan ban hành (cột trái), 1 đường kẻ ngang dưới Tiêu ngữ `Độc lập - Tự do - Hạnh phúc` (cột phải), và 1 đường kẻ căn giữa dưới trích yếu văn bản. Xóa sạch các hàng trống đệm và các nét vẽ `v:line` / `v:shape #_x0000_t32` thừa lặp đường kẻ thứ 2 dưới Quốc ngữ hoặc cơ quan ban hành (lưu ý chỉ xóa nét lặp, không xóa nhầm đường kẻ căn giữa dưới trích yếu).
    - **Tầng 2 (Điền biên bản từ Bảng tính - `dien-bien-ban-tu-bang-tinh`)**:
      + Word Mail Merge chỉ giải quyết các trường thông tin chung và tổng tiền 1-1.
      + Bắt buộc chạy Tầng 2 để bóc tách số liệu ma trận nhiều năm từ `Bang tinh.xlsx` (sheet `DTCHEP`, `LOẠI LƯƠNG`, `TINH PHAT + CHAM NOP`) vào các bảng phân công của Trưởng đoàn, Thành viên trong BBXN, BBKT và Mục III Nghĩa vụ NSNN.
@@ -66,21 +66,21 @@ learned_updated: '2026-11-25'
 **Phía TONG HOP.docx:**
 1. Tên MERGEFIELD phải đúng tên không dấu của Dòng 1 ẩn (`Ten_NNT`, `Giam_doc`, `So_QDKT`...). Tên có dấu cũ (`Tên_công_ty`, `TĐ`, `GĐ`) làm Word chỉ hiện `«...»`. Sau khi sửa, quét: không còn trường nào ngoài danh sách cột.
 2. Bật `viewMergedData`; `activeRecord` = số thứ tự bản ghi (dòng Excel trừ 1 dòng tiêu đề ẩn: dòng 18 thì bản ghi 17); `table val` khớp tên bảng `01_DA_BAN_HANH$` trong câu SQL; đường dẫn nguồn phụ phải là ổ `G:` (không để `D:\`).
-3. **Trường ngày đầy đủ**: chỉ `{ MERGEFIELD Ngay_xxx }`, KHÔNG gắn `\@ "dd/MM/yyyy"` (Word đọc nhầm tháng/ngày). **Trường tiền**: chỉ `{ MERGEFIELD ... }`, KHÔNG gắn `\# "#,##0"` (sinh `2804719,  0`).
-4. **Ngày tách `dd` / `MM` / `yyyy`** không tách được từ chuỗi: nếu phôi cần dạng tách thì thêm cột phụ trong sổ (vd `Ngay_bao_cao_dd`, `_MM`, `_yyyy`) rồi trộn; chưa có cột phụ thì điền giá trị tĩnh và báo user cập nhật lại khi đổi ngày trong sổ.
+3. **Trường ngày đầy đủ**: chỉ `{ MERGEFIELD Ngay_xxx }`, KHÔNG gắn `\@ "dd/MM/yyyy"` (Word đọc nhầm tháng/ngày từ chuỗi IMEX, ví dụ đảo `11/12/2026` thành `12/11/2026` trên Biên bản làm việc giám sát trang 32). **Trường tiền**: chỉ `{ MERGEFIELD ... }`, KHÔNG gắn `\# "#,##0"` (sinh lỗi `3711345,  0`). Khi Python cập nhật giá trị hiển thị sẵn (cached text) trong trường trộn, bắt buộc format tiền `#.##0` (dấu chấm hàng nghìn, vd `3.711.345`) và ngày `dd/MM/yyyy`.
+4. **Ngày tách `dd` / `MM` / `yyyy`**: dùng trực tiếp 6 cột phụ trên sổ (`Ngay_bao_cao_dd`, `Ngay_bao_cao_MM`, `Ngay_bao_cao_yyyy` từ cột BG-BI cho Báo cáo kết quả kiểm tra, Báo cáo nội dung giám sát, Biên bản làm việc giám sát; `Ngay_QDKT_dd`, `Ngay_QDKT_MM`, `Ngay_QDKT_yyyy` từ cột BJ-BL cho Kế hoạch giám sát). Tuyệt đối không dùng switch `\@ "dd"` / `\@ "MM"` / `\@ "yyyy"` trên trường ngày gốc.
 5. Mở Word bằng COM để thử Mail Merge trên file ở ổ `G:` hay treo: chỉ kiểm chứng bằng đọc XML + đọc dữ liệu qua OLEDB; luôn dặn user tự mở Word, bấm Yes ở hộp SQL, đóng Excel trước. Không hiểu nguyên nhân thì lùi về ngày tĩnh, đừng để user bị bắt chọn lại bảng.
 
 **Bảng ánh xạ ngày (user chốt):**
 
 | Văn bản | Trường |
 | :--- | :--- |
-| Công bố QĐKT, giấy giao quyết định | `Ngay_cong_bo` |
-| BBXN số liệu, công khai BBKT (Mẫu 15/KTT) | `Ngay_ket_thuc` |
-| Báo cáo kết quả kiểm tra, báo cáo giám sát, biên bản làm việc | `Ngay_bao_cao` |
-| Kế hoạch giám sát | `Ngay_QDKT` |
-| BBKT (ký) | `Ngay_ky_BBKT` |
+| Công bố QĐKT, giấy giao quyết định, biên bản phân công | `Ngay_cong_bo` |
+| BBXN số liệu (TV 15h00, TĐ 16h00), **Biên bản công khai và bàn giao dự thảo BBKT (Mẫu 15/KTT, 16h30)** | `Ngay_ket_thuc` |
+| Báo cáo kết quả kiểm tra, báo cáo nội dung giám sát, biên bản làm việc giám sát (Mẫu 04-TTKT) | `Ngay_bao_cao` (tiêu đề dùng `Ngay_bao_cao_dd/_MM/_yyyy`) |
+| Kế hoạch giám sát | `Ngay_QDKT` (tiêu đề dùng `Ngay_QDKT_dd/_MM/_yyyy`) |
+| BBKT chính thức (Mẫu 14/KTT, ký) | `Ngay_ky_BBKT` |
 
-Không dùng nhầm `Ngay_ky_BBKT` cho các mục trên.
+Không dùng nhầm `Ngay_ky_BBKT` cho Mẫu 15/KTT (Biên bản công khai và bàn giao dự thảo biên bản kiểm tra phải cùng ngày với ngày kết thúc `Ngay_ket_thuc`).
 
 **Phân công đoàn theo sổ (chốt 2026-11-25):** nguồn duy nhất là cột `Phân công trưởng đoàn` (AA) và `Phân công thành viên` (AB) của sổ `Danh sach kiem tra quyet toan pro.xlsm`, không dùng mặc định cứng.
 - Mỗi người được phân công N nội dung thì BBXN của người đó có N dòng chỉ tiêu mỗi năm (TT 1..N), tách riêng từng nội dung. Ví dụ Trưởng đoàn phụ trách `Chi phí quản lý doanh nghiệp` và `Chi phí bán hàng` thì tách 2 dòng; phụ trách 1 nội dung thì 1 dòng.
@@ -92,10 +92,28 @@ Không dùng nhầm `Ngay_ky_BBKT` cho các mục trên.
 - Công thức DTCHEP chỉ lấy dòng QLDN (KQKDSXKD dòng 21) chưa cộng bán hàng: nếu bán hàng > 0 phải sửa công thức hoặc cộng tay, báo user.
 - Năm chênh lệch: đọc **DTCHEP cột chênh lệch** (E) chứ không chỉ KQKDSXKD; vd CPTC bị loại 100% thì số kiểm tra = 0, chênh lệch = -số báo cáo, giải trình đúng mẫu `*/ ... Căn cứ ...` (BBXN không ghi thuế truy thu).
 - Mục III NSNN: lấy từ sheet **QHNS** của Bảng tính (vd `QHNS 970`) đủ cột (3) kỳ trước, (4) phát sinh báo cáo, (5) qua kiểm tra, (6) đã nộp, (7) còn phải nộp; số đã nộp gộp cả nợ năm trước là đúng. Không tự điền số không có trong sheet.
-- Cỡ chữ: nội dung 13, bảng số liệu các năm 12, tiêu đề 14, phần còn lại giữ như phôi; Times New Roman toàn file; bỏ dòng trắng thừa giữa các bảng năm.
+- Cỡ chữ: nội dung 13, bảng số liệu các năm 12, tiêu đề 14, phần còn lại giữ như phôi; Times New Roman toàn file; bỏ dòng trắng thừa giữa các bảng năm. **Riêng BBKT (chốt 2026-12-04) và bảng BBXN (chốt 2026-12-06): cỡ 13, kể cả bảng số liệu và bảng người lao động.** Bố cục BBXN/BBKT chi tiết: skill `dien-bien-ban-tu-bang-tinh`, mục "Bổ sung 2026-12-04".
 - Số QĐKT/QĐGS/ngày QĐ đã có trên sổ: điền ngay, không để trống (chỉ dự thảo chưa có số mới để trống).
 - Khi thay chữ trong dòng Word, giữ nguyên `rPr` (nghiêng, cỡ) và `xml:space="preserve"`; không ghi lại cả đoạn bằng một run mới (làm mất nghiêng và dính `số7516`).
-- **Công văn cam kết doanh thu, chi phí và tiền lương** (khi user yêu cầu): thêm cuối TONG HOP, trang riêng, từ `templates/MAU CAM KET DOANH THU VA CHI PHI.docx`; đổi tên công ty, MST, địa chỉ, người ký, ngành nghề (câu mô tả hàng hóa) sang trường Mail Merge; số văn bản và ngày để trống cho DN điền. Phôi đã gắn trường sẵn: chép khối cam kết cuối TONG HOP vụ T&T Biên Hòa (`1. TD\12. TT_BIEN_HOA_3603883505`), đổi địa danh dòng ngày và "Kính gửi: Phường ..." theo phường trụ sở. Địa chỉ dài làm rớt chữ ký sang trang mới: giãn dòng thân 1.0, sau đoạn 1pt, ô chữ ký giãn đơn; đoạn trống cuối file cỡ 1pt để khỏi sinh trang trắng; kiểm bằng Word trên bản sao tạm.
+- **Công văn cam kết doanh thu, chi phí và tiền lương** (khi user yêu cầu): thêm cuối TONG HOP, trang riêng, từ `templates/MAU CAM KET DOANH THU VA CHI PHI.docx`; đổi tên công ty, MST, địa chỉ, người ký sang trường Mail Merge; số văn bản và ngày để trống cho DN điền. Phôi đã gắn trường sẵn: chép khối cam kết cuối TONG HOP vụ T&T Biên Hòa (`1. TD\12. TT_BIEN_HOA_3603883505`), đổi địa danh dòng ngày theo phường trụ sở. **Chốt 2026-12-04 (vụ Phát Hoàng Long):**
+  + `Kính gửi: Thuế cơ sở 3 Thành phố Đồng Nai` (không ghi "Phường ..."), có 1 dòng trống trên và dưới.
+  + **Ngành nghề kinh doanh chính** viết tĩnh theo nhóm mặt hàng chính trên HĐĐT/bảng kê bán ra cả thời kỳ (loại HĐ hủy/thay thế, gom nhóm, bỏ nhóm lẻ tẻ < ~1%), vd `Kinh doanh ván dăm gỗ và viên nén gỗ.` KHÔNG dùng trường `Nganh_nghe` của sổ (ngành đăng ký, hay sai thực tế).
+  + **Bỏ hẳn câu mô tả hàng hóa** "Trong thời gian kinh doanh, ngành nghề kinh doanh chính của Công ty là... Do đó, hàng hóa, dịch vụ mua vào, bán ra chủ yếu là...". Địa chỉ dài làm rớt chữ ký sang trang mới: giãn dòng thân 1.0, sau đoạn 1pt, ô chữ ký giãn đơn; đoạn trống cuối file cỡ 1pt để khỏi sinh trang trắng; kiểm bằng Word trên bản sao tạm.
+
+## Hồ sơ về (chốt 2026-12-04, vụ Phát Hoàng Long)
+
+- **Phôi:** dựng hồ sơ từ `templates/MAUTONG HOP.docx`, kể cả khi user chỉ định "lấy mẫu vụ X" thì chỉ lấy bố cục/câu chữ nghiệp vụ của vụ X, còn người ký, căn cứ giao quyền, ô ý kiến lãnh đạo lấy theo MAUTONG HOP. Vụ PHL chép nguyên phôi Vạn Phát Thành nên mang theo người ký cũ và QĐ giao quyền cũ, user phải sửa tay.
+- **Người ký hồ sơ về** (tờ trình XPHC, QĐ XPHC...): Phó Trưởng Thuế cơ sở **Nguyễn Thị Lệ An** (như MAUTONG HOP). Không giữ tên người ký của vụ mẫu.
+- **Căn cứ giao quyền xử phạt** trên QĐ XPHC: `Quyết định số 7935/QĐ-TCS3 ngày 01/12/2026` (thay 2956/QĐ-GQXP ngày 01/6/2026) cho QĐ XPHC ban hành từ 01/12/2026.
+- **Tờ trình ban hành QĐ XPHC**, mục ý kiến phê duyệt của Lãnh đạo Thuế cơ sở: thay dòng chấm bằng 2 dòng `- Nhất trí với ý kiến đề xuất của bộ phận giải quyết ☐` và `- Ý kiến khác: ....` (giống tờ trình hồ sơ đi), tờ trình vẫn gọn 1 trang.
+- Kết luận BBKT, báo cáo kết quả, QĐ XPHC: số tiền là trường trộn từ sổ; không gõ cứng số.
+- **Chốt 2026-12-06:** phôi `MAUTONG HOP.docx` đã đổi căn cứ giao quyền sang 7935/QĐ-TCS3 ngày 01/12/2026 và có sẵn 2 dòng ý kiến lãnh đạo ở tờ trình XPHC. Người ký mới trong phôi là Nguyễn Thị Lệ An; riêng QĐKT/QĐGS **đã ký** bằng tên khác (vd PHL 7592, 7593 do Phạm Đồng Xuân ký) thì giữ đúng người đã ký ở hồ sơ đi.
+- **Xưng hô trong BBXN** (cả trưởng đoàn và thành viên): thống nhất `Ông/Bà`. QĐKT và QĐ XPHC giữ `Ông (Bà)` / `ông (bà)` như phôi.
+- **Email Phó Trưởng Thuế cơ sở Nguyễn Thị Lệ An** (tài liệu Những điều NNT cần biết): `ntlan13@gdt.gov.vn` (không phải `ntlan@`).
+- **Mẫu cam kết:** địa chỉ là trường trộn `Dia_chi` (giá trị sổ đã kèm "Thành phố Đồng Nai", không gõ thêm). Dưới "GIÁM ĐỐC CÔNG TY" có 4 dòng trống (sau đoạn 0) rồi trường trộn `Giam_doc` (in đậm). Phôi để giãn đoạn mặc định 5pt để gọn 1 trang; địa chỉ dài làm rớt chữ ký thì xử lý như dòng cam kết ở trên.
+- **Biên bản giao nhận hồ sơ (chốt 2026-12-06):** **Bên bàn giao (Đoàn kiểm tra)** = trường trộn `Truong_doan` / `Chuc_vu_TD`. **Bên nhận bàn giao** giữ chữ cố định `Nguyễn Thị Ánh Ngọc - Chức vụ: Kiểm tra viên` (người nhận lưu hồ sơ, không phải trưởng đoàn), khớp tên cố định dưới ô "ĐẠI DIỆN BÊN NHẬN".
+- **Thứ tự trang tại khối Quyết định xử phạt VPHC (chốt 2026-12-06):** Trang xác nhận **"Quyết định đã giao trực tiếp cho «Ten_NNT» bị xử phạt..."** (kèm bảng ký Người nhận quyết định) phải đặt ngay sau bảng ký QĐ XPHC và **trước** trang **Tờ trình Lãnh đạo Thuế cơ sở 3** (ban hành QĐ XPHC). Phôi `templates/MAUTONG HOP.docx` và `templates/MAUTONG HOP GIAI THE.docx` đã chuẩn hóa thứ tự này.
+- **Chức vụ đoàn** luôn là trường trộn `Chuc_vu_TD` / `Chuc_vu_TV` (cột W/Y của sổ), không gõ chữ cố định. Sổ ghi sai chức vụ thì báo user sửa sổ, không sửa tay trong Word.
 
 ## Cảnh báo bắt buộc báo user (không chặn đổ số)
 
@@ -136,4 +154,11 @@ Không dùng nhầm `Ngay_ky_BBKT` cho các mục trên.
 - [2026-11-25] Vụ T&T Biên Hòa: chốt quy tắc kỹ thuật Mail Merge (cột ngày sổ là ngày thật dd/mm/yyyy, cột tiền #.##0, bỏ switch \@ và \#, tên trường không dấu, ánh xạ ngày theo văn bản, Mục III từ sheet QHNS, thêm công văn cam kết doanh thu chi phí tiền lương). Cần áp dụng ngay từ đầu để khỏi sửa lại.
 
 - [2026-11-25] Chốt quy tắc ngày/năm: dự thảo quyết định chưa có số thì bỏ trống cả số và dòng địa danh; mọi trường hợp khác điền đầy đủ theo sổ. Thay thế các câu cũ 'để trống năm' ở giấy giao quyết định và 'năm ban hành luôn để trống'.
+- [2026-12-06] Vụ Phát Hoàng Long dựng từ phôi VPT nên hồ sơ về sai người ký (Phạm Đồng Xuân), sai QĐ giao quyền, thiếu ô ý kiến lãnh đạo; cam kết dùng ngành nghề đăng ký và "Kính gửi: Phường...". Chốt: phần hành chính luôn theo MAUTONG HOP; mục "Hồ sơ về"; cam kết ngành nghề theo mặt hàng bán ra, Kính gửi Thuế cơ sở 3; BBKT cỡ 13 toàn bộ.
 - [2026-11-25] Cảnh báo bắt buộc: nếu Bảng tính (KQKDSXKD/DTCHEP) có cả dòng chi phí quản lý doanh nghiệp và chi phí bán hàng với số liệu khác 0 nhưng sổ phân công ghi `Chi phí quản lý kinh doanh` (một nội dung gộp), phải báo user trước khi đổ số: nêu số hai dòng, tổng và hỏi gộp một dòng hay tách hai dòng. Xem mục Cảnh báo.
+- [2026-12-06] User chốt: phôi MAUTONG HOP đổi 7935 + 2 dòng ý kiến tờ trình XPHC; mẫu cam kết bỏ câu mô tả hàng hóa, ngành nghề để chấm điền theo vụ; bảng BBXN cỡ 13; BBXN dùng Ông/Bà; chức vụ đoàn là trường trộn; QĐ XPHC giữ câu "20% trên số thuế truy thu".
+- [2026-12-06] Vụ Thành Sen & chuẩn hóa phôi gốc `MAUTONG HOP.docx` / `MAUTONG HOP GIAI THE.docx`: (1) Biên bản công khai và bàn giao dự thảo biên bản kiểm tra (Mẫu 15/KTT) chốt dùng `Ngay_ket_thuc` (16 giờ 30, cùng ngày kết thúc kiểm tra, bỏ `Ngay_ky_BBKT` cũ trên phôi); (2) Xóa 5 nét vẽ VML lặp đường kẻ thứ 2 dưới Quốc ngữ / cơ quan ban hành trên phôi (chỉ xóa nét lặp, giữ nguyên đường kẻ căn giữa dưới trích yếu); (3) Gỡ sạch toàn bộ switch `\# "#,##0"` và `\@ "dd/MM/yyyy"` trên phôi, đổi 4 tiêu đề ngày tách sang trường cột phụ `Ngay_bao_cao_dd/_MM/_yyyy`, `Ngay_QDKT_dd/_MM/_yyyy` (64 cột trên `01_DA_BAN_HANH$`); (4) Sửa dứt điểm 2 ô `Ke_toan_truong` sót trong Bảng tiến trình kiểm tra (dòng 1) và Bảng danh mục pháp lý (dòng 08) thành `So_QDKT`; (5) Chuyển trang "Quyết định đã giao trực tiếp..." lên trước trang Tờ trình ban hành QĐ XPHC.
+
+## Quy ước nhật ký và văn bản đề nghị ý kiến pháp lý
+- Mẫu Nhật ký thanh tra kiểm tra, mục 4 (Tiến hành kiểm tra): cột ngày là trường trộn `Ngay_cong_bo`, không gõ ngày cứng.
+- Văn bản đề nghị tham gia ý kiến pháp lý, mục 08 (Quyết định kiểm tra): cột số văn bản là `So_QDKT`, không dùng `Ke_toan_truong`.

@@ -25,9 +25,12 @@ Mục `I. Nội dung kiểm tra` / `II. Kết quả kiểm tra`: đậm, canh đ
 ## BBKT - mỗi năm
 
 - Dòng năm: `+Năm 20xx` + tab + `Đơn vị tính: Đồng` (cùng dòng).
-- Có chênh: Giải trình (đậm) → Công ty báo TNTT... → `*/` nguyên nhân → `=>Thuế TNDN truy thu...` → Giảm lỗ nếu có.
+- Bảng năm (chốt 2026-12-04): chỉ Chi phí bán hàng, Chi phí QLDN (chỉ tiêu phân công), Thu nhập chịu thuế, Chuyển lỗ, Thuế suất, Thuế TNDN; bỏ khối GTGT, Doanh thu, Giá vốn, Thu nhập tính thuế, dòng tiêu đề THUẾ TNDN.
+- Có chênh: Giải trình (đậm) -> `Công ty báo cáo thu nhập chịu thuế A đồng, Đoàn kiểm tra xác định thu nhập chịu thuế B đồng, tăng C đồng, nguyên nhân:` -> xuống hàng, chép nguyên văn giải trình BBXN trưởng đoàn/thành viên (không kèm bảng lương; nếu loại hóa đơn có thuế GTGT đầu vào tương ứng thì kèm câu giải trình GTGT theo mốc `01/07/2025`: TT 26/2015 trước 01/07/2025, NĐ 181/2025 từ 01/07/2025) -> truy thu mỗi sắc thuế một dòng, TNDN trước GTGT -> Giảm lỗ nếu có.
+- Toàn bộ nội dung cỡ 13; kết luận giữ câu chữ phôi, chỉ đổi số (trường trộn không gắn switch `\#`); đoạn kết điền số trang thật.
+- BBXN: bảng số liệu không đưa dòng GTGT; năm có loại lương thì câu lý do mặc định `do Công ty hạch toán chi phí lương không đúng quy định` + bảng `STT | MST/CCCD | Họ và tên | Số tiền` + Cộng ngay sau câu nguyên nhân, không lập Phụ lục lương riêng. Phụ lục hóa đơn có đủ 8 cột (có cột `Mặt hàng`), ngày lấy nguyên bảng kê công ty gửi (không cộng 7 giờ), tách Phụ lục 01 (bán hàng) và Phụ lục 02 (QLDN) khi cả hai chuyên đề có hóa đơn loại.
 - Không chênh: `*/ Không chênh lệch.`
-- Đủ mục III (nghĩa vụ) và IV (kết luận/kiến nghị) theo phôi. Với vụ kiểm tra giải thể: Mục III Nghĩa vụ NSNN bắt buộc điền đủ số phát sinh phải nộp các năm theo công thức `(3)=0`, `(6)=(4)`, `(7)=(3)+(4)+(5)-(6)`, không để trống hay gạch ngang.
+- Đủ mục III (nghĩa vụ) và IV (kết luận/kiến nghị) theo phôi. Vụ kế hoạch: Mục III chỉ lấy đúng các dòng sắc thuế có trên sheet `QHNS`, không tự chèn thêm dòng GTGT vào Word. Với vụ kiểm tra giải thể: Mục III Nghĩa vụ NSNN bắt buộc điền đủ số phát sinh phải nộp các năm theo công thức `(3)=0`, `(6)=(4)`, `(7)=(3)+(4)+(5)-(6)`, không để trống hay gạch ngang.
 - Đoạn mở "Hôm nay, vào lúc..." canh trái, tránh giãn chữ.
 
 ## CPTC

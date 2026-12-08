@@ -59,3 +59,4 @@ Tỷ suất lợi nhuận ngành là bộ chỉ số định mức tham
 - [[Nguyên tắc loại trừ chi phí tiền lương Giám đốc công ty TNHH MTV]] - Loại lương chủ DNTN và chủ TNHH MTV cá nhân kiêm GĐ; GĐ thuê được trừ nếu đủ hồ sơ
 - [[Kỹ thuật tổng hợp Nhật ký chung từ sổ kế toán doanh nghiệp theo mẫu S03a-DN]] - Quy trình chuẩn hóa và tái lập Sổ Nhật ký chung từ dữ liệu kế toán thô do doanh
 - [[Cách tính chỉ tiêu giảm lỗ khi kiểm tra quyết toán thuế TNDN]] - Chỉ tiêu giảm lỗ trên danh sách theo dõi kiểm tra quyết toán bằng tổng lỗ của nă
+- [[Tách bảng kê hóa đơn loại theo chi phí bán hàng và chi phí QLDN]] - Khi lập Bang tinh, danh sách hóa đơn loại được tách thành hai sheet theo loại ch

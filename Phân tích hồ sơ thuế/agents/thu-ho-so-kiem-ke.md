@@ -1,9 +1,10 @@
-﻿---
+---
 type: agent
 name: Kiểm kê hồ sơ
 slug: thu-ho-so-kiem-ke
 role: Tổ chức cây 4 bước, Lệnh 1, xuất KQ1.1 KQ1.2 KQ1.3. Cấm phân tích rủi ro.
 group: Tài chính
+tags: [Tài chính]
 skills: [to-chuc-ho-so-kiem-tra-thue, giai-doan-1-kiem-ke-danh-gia]
 model: haiku
 updated: '2026-11-06'

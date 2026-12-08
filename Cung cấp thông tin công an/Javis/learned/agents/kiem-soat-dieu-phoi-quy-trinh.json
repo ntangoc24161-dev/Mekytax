@@ -1,0 +1,23 @@
+{
+ "agent": {
+  "slug": "kiem-soat-dieu-phoi-quy-trinh"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1796736504.5681758,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Cổng 1: dòng KT1 mới cột N phải là Nhóm 1-4, không lấy tên từ KTR1. Cổng 2: bản sao CV gốc đóng NHÓM n (tên ngắn) + MST/tên cty + ngày giao; file gốc không đổi; script in_phieu_nhom_kt1.py; phiếu Nhom_n.pdf tờ nội bộ."
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-08T13:36:00Z",
+ "version": 1
+}

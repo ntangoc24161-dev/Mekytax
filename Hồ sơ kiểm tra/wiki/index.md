@@ -46,3 +46,6 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Quy cách trình bày số liệu Nghĩa vụ với Ngân sách nhà nước trong biên bản kiểm tra thuế]] - 1. **Nguồn số liệu**: Số liệu Mục III Nghĩa vụ với Ngân sách nhà nước (thuế TNDN
 - [[Hạn chế kỹ thuật và giải pháp tối ưu quy trình Mail Merge hồ sơ kiểm tra thuế]] - Quy trình lập hồ sơ kiểm tra thuế bằng mô hình Hybrid Mail Merge qua thực tế tri
 - [[Nguồn bóc tách số liệu CDKT và KQKDSXKD trên Bảng tính kiểm tra thuế]] - Sheet `CDKT` của [[Quy trình khởi tạo Bảng tính và thư mục Biên bản vụ kiểm tra
+- [[Trường trộn Biên bản giao nhận hồ sơ và mẫu cam kết]] - Mẫu cam kết doanh thu, chi phí dùng trường trộn `Dia_chi` cho địa chỉ NNT; dưới
+- [[Quy cách lấy ngày hóa đơn từ bảng kê và tách phụ lục theo chuyên đề]] - Khi lập phụ lục hóa đơn kèm biên bản xác nhận hoặc biên bản kiểm tra, ngày hóa đ
+- [[Ba bước đánh giá NCC từ file tổng hợp HĐĐT-Bảng kê]] - Hồ sơ xác minh lấy danh sách và trạng thái NCC từ kết quả skill tổng hợp HĐĐT-Bả

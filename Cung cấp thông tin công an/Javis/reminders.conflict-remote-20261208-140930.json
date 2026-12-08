@@ -1,0 +1,49 @@
+{
+  "reminders": [
+    {
+      "id": "r_7c63a0c056",
+      "text": "Quét thư mục CV MOI. Phân loại TỪNG file theo checklist cứng rồi mới trigger.\n\nCỬA KIỂM SỔ (BẮT BUỘC trước mọi bóc tách/ghi sổ, chốt 20/11/2026): nếu nghi Bao_cao_cong_van.xlsx đang mở thì chạy `python scripts/cua-kiem-dong-bao-cao.py` - nhắc bot CA @Kiem_soat_dieu_phoi_bot, best-effort đóng Excel trên máy đang chạy Javis, chờ Drive sync ~60s, rồi TỰ chạy tiếp (KHÔNG chờ chủ trả lời chat). VPS Docker thường không tắt được Excel trên máy Windows của chủ. Chỉ ghi đè đúng 1 file sống Drive fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, không tạo bản dated mới.\n\nNHÁNH B (CV trả lời đã ký) nếu có ≥1 dấu hiệu: (a) số hiệu ban hành dạng …/TCS3-KTr1|KTr2|KTr3; (b) tên file có TRA LOI / TRA_LOI / .signed / ky so / đã ký; (c) OCR: cơ quan ban hành là Thuế cơ sở/Thuế TP, kính gửi Công an, có chữ ký+mộc đỏ, trích yếu kiểu báo cáo kết quả xử lý theo CV… → trigger workflow theo-doi-cv-tra-loi-da-ky (Đang xử lý → Đã hoàn thành). Ưu tiên xử lý đúng file vừa thấy trong CV MOI.\n\nNHÁNH A (CV Công an mới) nếu: cơ quan ban hành là Công an/CQCSĐT/CQANĐT/CSKT/ANĐT (hoặc số hiệu …/CSKT-…, …/ANĐT-…, …/YC-… từ CA) VÀ nội dung yêu cầu cung cấp hồ sơ/tài liệu/thông tin NNT → trigger workflow quản-lý-công-văn-công-an chỉ 2 bước bóc tách → phân công (KT1 in / KT2-KT3 Zalo, bắt buộc xem trước rồi chốt; sau bàn giao cập nhật cột O Đang xử lý). DỪNG sau phân công - không tự soạn thảo.\n\nKHÔNG CHẮC nhánh nào → báo chat kèm tên file + lý do, không tự chọn, không ghi Đã hoàn thành.\nCV MOI trống → báo \"không có CV mới\".",
+      "mode": "task",
+      "due_at": 1796792400.0,
+      "chat_id": "web:mwlp8ddhcfj9yn08",
+      "repeat_min": 0,
+      "cron": "0 12 * * *",
+      "script": "",
+      "label": "Quét hồ sơ công an lúc 12h00 hàng ngày",
+      "status": "pending",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "javis_schedule",
+      "created_at": 1794156270.8227534,
+      "fired_at": 1796706082.1969764,
+      "result": "**Quét CV MOI 12:00 ngày 08/12: không có file mới.** Có 17 file, vẫn là các file của lượt 07/12.\n\n**Nhánh A: 5 công văn Công an hôm qua chưa vào sổ**\nLượt 07/12 đã bóc được 40 dòng nhưng dừng vì chưa kết nối được Drive. Hôm nay Drive đọc được, nên mình đã cho chạy tiếp quy trình (việc `t_5cb127d91f0d`, đang chạy). Quy trình dừng ở bước xem trước phân công, chưa in, chưa gửi Zalo, không soạn thảo.\n\n**Hạn cần chú ý**\n- 13047 và 2552: hạn **10/12**, còn 2 ngày.\n- C46028 (hạn 06/12), 677 (hạn 16/09) và 1124 (hạn 25/02): **đã quá hạn**.\n\n**Anh cần xem**\n- File sổ `Bao_cao_cong_van.xlsx` có dấu hiệu đang mở từ 07/12. Anh đóng giúp trước khi quy trình ghi sổ.\n- 23 trong 40 dòng chưa xác định được Tổ kiểm tra.\n- MST `3603983394` đang gắn cho 2 tên công ty khác nhau, cần đối chiếu bản gốc.\n- Công văn 6017 (`document (69)`, `(70)`): thiếu bản gốc của Công an nên mình chưa xử lý. Anh bổ sung vào CV MOI.\n\n**Còn kẹt từ trước**\n- Bản trả lời đã ký 23187, 22857, 22399: việc `t_168bf2d89494` chưa đóng sổ, đang chờ anh chọn. Anh nhắn \"làm lại cho đạt\" hoặc \"chấp nhận như vậy\". Mình đề xuất làm lại.\n- CV 46712: việc `t_1154d36321ed` vẫn báo kẹt, dù đã thấy thư mục số 313 trên Drive. Cần kiểm lại phần còn thiếu.\n\nHai file Excel theo dõi trong CV MOI không phải công văn nên mình bỏ qua.\n\nKết quả việc đang chạy có thể không tự về khung chat này vì mình chưa gắn người nhận, anh xem ở trang Nhiệm vụ. Nhật ký lượt quét: [00-xu-ly-cv-moi-2026-12-08.md](ho-so-cv-moi-2026-12/00-xu-ly-cv-moi-2026-12-08.md)",
+      "error": "",
+      "last_slot": 1796706000.0
+    },
+    {
+      "id": "r_9d1482cbe4",
+      "text": "Thực hiện gửi Zalo phân công KT2 và KT3 cho các công văn tiếp nhận ngày 19/11/2026 (CV 5681: CÔNG TY TNHH XÂY DỰNG TIẾN HỒNG PHÚC gửi KT2 CCT- Nga- TT; CÔNG TY TNHH MỘT THÀNH VIÊN TÀI QUỐC TUẤN gửi KT3 CCT- Tieu Diem) kèm tệp hồ sơ tương ứng theo đúng kỹ năng gui-phan-cong-zalo-kt23 và cập nhật sổ theo dõi sang Đang xử lý.",
+      "mode": "notify",
+      "due_at": 1795136400.0,
+      "chat_id": "",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "",
+      "status": "done",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "user",
+      "created_at": 1795111051.2953062,
+      "fired_at": 1795136413.7073946,
+      "result": "",
+      "error": "",
+      "last_slot": 1795136400.0
+    }
+  ],
+  "updated": 1796706082.1969764
+}
