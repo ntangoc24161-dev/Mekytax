@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "skills": {
+  "giai-doan-1-kiem-ke-danh-gia": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "mo-ho-so-ttkt": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "giai-doan-3-hoan-chinh-ho-so": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "tong-hop-tncn-da-nguon": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "tong-hop-dau-vao-hddt-bang-ke-nld": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "tong-hop-hddt-bang-ke-4-sheet": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "query-wiki": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "doi-chieu-gtgt-tndn-cbrr": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "giam-thue-tndn": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  }
+ }
+}

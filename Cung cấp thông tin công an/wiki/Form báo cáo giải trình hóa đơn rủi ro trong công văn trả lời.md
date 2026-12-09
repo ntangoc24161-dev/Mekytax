@@ -17,3 +17,12 @@ Khi dự thảo trả lời công văn yêu cầu giải trình hóa đơn rủi
 6. **Số tiền đưa vào chi phí giảm TNDN** = tổng cột tiền chưa thuế trên bảng (chữ đen) [[conversations/2026-12-07]].
 7. Đơn vị không có HĐ trong danh sách: dự thảo số 0 / Không phát sinh, không dựng bảng [[conversations/2026-12-07]].
 8. Hồ sơ cung cấp kèm theo: tờ khai thuế GTGT và tờ khai thuế TNDN đúng các kỳ nêu trên [[conversations/2026-12-07]].
+
+
+## Mâu thuẫn
+- Quan điểm mới ([[conversations/2026-12-07]]): Khi dự thảo trả lời công văn yêu cầu giải trình hóa đơn rủi ro theo danh sách người mua, bảng HĐ dùng **7 cột**: Số | Ký hiệu | Ngày | MST bên bán | Tên bên bán | Tiền chưa thuế | Tiền thuế (thực tế tính đến 07/12/2026) [[conversations/2026-12-07]].
+
+Cột bên bán tách thành hai cột MST và tên công ty bên bán (thực tế tính đến 07/12/2026) [[conversations/2026-12-07]].
+
+**Kỳ kê khai** ghi thẳng quý/năm tương ứng (ví dụ `quý 01/2022; năm 2022`), không ghi cụm "theo quý/năm phát hành" (thực tế tính đ
+- Cần xác minh (append _open-questions).
