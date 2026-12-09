@@ -2,7 +2,7 @@
 name: Tổng hợp TNCN và tra cứu đa nguồn
 description: "Tổng hợp QTT TNCN, tờ khai quý, danh sách NLĐ và tra cứu đa nguồn; đối chiếu TC22/TC23."
 group: Tài chính
-updated: '2026-10-15'
+updated: '2026-12-08'
 ---
 > **Hợp đồng đầu ra v1.4:** module nội bộ. Kết quả ghi vào sheet đích của sáu tệp KQ (xem skills/phan-tich-ho-so-thue/playbook-lenh-theo-buoc.md). Không giao tệp chuyên đề Tong_hop_*/Doi_chieu_* / Master 8 sheet như sản phẩm.
 
@@ -39,6 +39,25 @@ Skill trục: `phan-tich-ho-so-thue` playbook Bước 4. Chính sách Luật 109
 
 File: `Tong_hop_TNCN_va_Da_nguon_<MST>_<KY>.xlsx` tại `cau-thanh/`.
 
+## Phần III, IV và định danh NLĐ (`KQ2_TNCN_LD2`)
+
+Phần III: mỗi người một dòng (số năm, các năm, TNCT tích lũy, bảo hiểm, thuế đã khấu trừ). Phần IV: tổng 4 quý so với QTT năm; không có tờ khai quý thì để trống, không điền 0.
+
+Sheet nguồn `2. Danh sach NLĐ (05-1BK)`: tiêu đề dòng 4, dữ liệu từ dòng 5; đọc theo tên cột (bản đã gặp: MST cá nhân cột D, Tổng TNCT cột H, Giảm trừ BHBB cột L, Thuế đã khấu trừ cột P).
+
+**Kiểm bắt buộc trước khi ghi KQ2.1 (Phần I và III):**
+- Tổng TNCT từng năm của danh sách NLĐ phải bằng TNCT theo QTT ở Phần I, và số dòng từng năm bằng số lao động. Lệch thì dừng, tìm dòng thiếu MST hoặc dòng trùng trước khi ghi.
+- Đếm người theo định danh đã ghép, không theo số dòng hay số MST khác nhau.
+
+**Quy tắc định danh NLĐ (mọi phép gộp đều ghi cờ để cán bộ xác nhận):**
+- Số 12 chữ số ở cột MST là số định danh cá nhân, được dùng làm MST từ 01/7/2025 (Thông tư 86/2024/TT-BTC); tờ khai bổ sung nộp sau mốc này cho năm cũ cũng có thể ghi như vậy. **Giữ nguyên ở cột MST**, đồng thời ghi vào cột CCCD. Không xóa MST, không coi là lỗi.
+- Cùng một người có thể mang MST 10 số ở năm cũ và số định danh 12 số ở năm mới. Phải ghép hai mã thành một dòng, nếu không sẽ đếm trùng người: ghép theo CCCD (Phần II hoặc tra cứu đa nguồn); không có CCCD thì ghép theo họ tên khi chỉ có đúng một MST 10 số trùng tên.
+- Dòng trống MST, cùng họ tên với một MST duy nhất ở năm khác: gộp theo tên.
+- Trùng tên mà có từ hai mã trở lên, hoặc không ghép được: để riêng, ghi "cần xác định".
+- Nguồn thường không có CCCD. Cột "đa nguồn" và "trùng CCCD" chỉ kiểm được khi có CCCD; dòng thiếu ghi rõ "chưa kiểm được", không ghi "Không".
+
+**Sửa sheet có công thức:** khối Phần III của mẫu chỉ có 25 dòng, số người thật thường nhiều hơn. Không dùng chèn dòng tự động của thư viện (openpyxl không cập nhật tham chiếu). Khi mở rộng, dịch toàn bộ tham chiếu tới các dòng nằm sau khối (cùng sheet và sheet khác trỏ vào, ví dụ `KQ2_Tong_hop_co`), cập nhật merge, chiều cao dòng, định dạng có điều kiện. Sao lưu tệp gốc trước; mỗi lần chạy lại dựng từ bản sao lưu.
+
 ## Định dạng số tiền
 
 Hiển thị chuẩn VN: `.` hàng nghìn, `,` phần lẻ. Excel `#,##0` / `#,##0.00`. Cấm ô text bắt đầu bằng `=`.
@@ -49,10 +68,14 @@ Hiển thị chuẩn VN: `.` hàng nghìn, `,` phần lẻ. Excel `#,##0` / `#,#
 - Kết luận 100% 1 nguồn khi chưa có file `3.3`.
 - Bỏ qua trùng CCCD khác họ tên.
 - Điền 0 giả cho quý thiếu XML.
+- Coi số định danh 12 số là CCCD ghi nhầm rồi xóa MST.
+- Đếm một người thành hai vì đổi từ MST 10 số sang số định danh.
+- Bỏ dòng thiếu MST khi gộp, làm tổng thấp hơn QTT.
 
 ## Kiểm chứng
 
 - Đủ năm có XML QTT; quý thiếu được liệt kê.
+- Tổng TNCT và số dòng từng năm ở Phần III khớp Phần I; mọi phép gộp có cờ.
 - Sheet Master có nhận xét, không chỉ bảng số.
 - Trùng CCCD (nếu có file đa nguồn) được nêu tên/năm.
 - Bước tiếp: Master 28 TC trong `phan-tich-ho-so-thue`.

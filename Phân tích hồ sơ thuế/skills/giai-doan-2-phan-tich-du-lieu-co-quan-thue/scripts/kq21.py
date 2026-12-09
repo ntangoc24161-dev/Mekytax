@@ -353,31 +353,24 @@ def sheet_da_nguon(wb, d, nguoi, thieu):
 
 
 def tncn(ws, d):
+    import lap_kq1 as K1
     kq = {}
     for i, y in enumerate(d.ky):
         r = 8 + i
         put(ws, f"A{r}", y, "0")
-        tk = d.to_khai_nam.get(("953", y))
+        tk = d.qtt_tncn(y)
         if not tk:
             put(ws, f"B{r}", NA)
             d.ghi_chu.append(f"Không có tờ khai quyết toán TNCN {y}")
             continue
-        goc = tk[1]
-        chinh = next(e for e in goc.iter() if tag(e) == "CTieuTKhaiChinh")
-        m = {tag(x): so(x.text) for x in chinh.iter() if len(x) == 0 and tag(x).startswith("ct")}
-        ds = {}
-        for pl in ("PLuc_05_1_BK_QTT", "PLuc_05_2_BK_QTT"):
-            ds[pl] = []
-            for p in (e for e in goc.iter() if tag(e) == pl):
-                for e in p.iter():
-                    if tag(e) == "BKeCTietCNhan":
-                        v = {tag(x): (x.text or "").strip() for x in e.iter() if len(x) == 0}
-                        if v.get("ct07"):
-                            ds[pl].append(v)
-        a = [dict(ten=v["ct07"], mst=v.get("ct08", ""), cccd=v.get("ct09", ""), tnct=so(v.get("ct12")), bh=so(v.get("ct19")), thue=so(v.get("ct22")), bk="05-1")
-             for v in ds["PLuc_05_1_BK_QTT"]]
-        c = [dict(ten=v["ct07"], mst=v.get("ct08", ""), cccd=v.get("ct09", ""), tnct=so(v.get("ct11")), bh=0.0, thue=so(v.get("ct15")), bk="05-2")
-             for v in ds["PLuc_05_2_BK_QTT"]]
+        m_raw, ds_nld = K1.nld_tncn(tk[1])
+        m = {k: so(v) for k, v in m_raw.items() if k.startswith("ct")}
+        a = [dict(ten=v["Ho_ten"], mst=v.get("MST_CN") or "", cccd=v.get("CCCD") or "", tnct=v.get("Tong_TNCT") or 0.0,
+                  bh=v.get("BH_duoc_tru") or 0.0, thue=v.get("Thue_da_KT") or 0.0, bk="05-1")
+             for v in ds_nld if v["Nguon_BK"] == "05-1"]
+        c = [dict(ten=v["Ho_ten"], mst=v.get("MST_CN") or "", cccd=v.get("CCCD") or "", tnct=v.get("Tong_TNCT") or 0.0,
+                  bh=0.0, thue=v.get("Thue_da_KT") or 0.0, bk="05-2")
+             for v in ds_nld if v["Nguon_BK"] == "05-2"]
         ids = [x["cccd"] for x in a + c if x["cccd"]]
         trung = len(ids) - len(set(ids))
         kq[y] = dict(a=a, c=c, ct16=m.get("ct16"), ct23=m.get("ct23"), trung=trung)

@@ -274,6 +274,8 @@ Hỏi "xuất bản KQ2 có sheet PL" hoặc "xuất workbook trọn gói": từ
 - [2026-10-23] Đồng bộ phòng 6 thư ký + playbook 3 giai đoạn / lệnh theo bước / tất cả skill; bỏ mô tả KQ3 một sheet và "28 TC chỉ khi yêu cầu".
 - [2026-12-08] Thêm mục 9 (đánh giá mặt hàng mua vào - bán ra từ sổ kho TK 156) và script `scripts/danh_gia_mat_hang_nxt.py`. Áp dụng thử cho Thanh Thanh Phương 3600840461, 2021-2025: nhập, xuất, tồn khớp KQ2.2 các năm; 2021 thiếu tháng 08-09; tệp 2023 có 12 sheet nhân bản "-22" (loại). Cán bộ chốt đưa chi tiết mặt hàng vào KQ3 (sheet 10), không tạo tệp phụ.
 - [2026-11-27] Thêm module Bước 4b skill `loai-luong-chu-dntn-tnhh-mtv`: loại lương chủ DNTN và chủ TNHH MTV kiêm GĐ (3 trường hợp + DNTN); ghi `KQ2_TNCN_LD2`; chưa trừ 642 khi chưa chốt.
+- [2026-12-08] Thêm quy tắc định danh NLĐ (số định danh 12 số là MST hợp lệ, ghép với MST 10 số cũ) và kiểm đối chiếu theo năm trước khi ghi Phần III (Bước 4); đối chiếu HĐĐT-bảng kê theo quý (BT5, D08); gộp bản giải trình và đồng bộ KQ3 (mục "Sau KQ3").
+- [2026-12-08] Đính chính: D08/BT5 trước đó ghi ngược cột đối chiếu (đúng là 0 khi có trên bảng kê); quy tắc bản gửi khớp lại với N10; bộ rà `kiem_ban_gui.py` bắt thêm HD08, HD09, LD05, LK, LS.
 
 ## Quy tắc xử lý dữ liệu và sổ nguyên tắc
 
@@ -286,6 +288,7 @@ Trước mọi hồ sơ: đọc `so-nguyen-tac.md` (cùng thư mục). Ngoại l
 - **D05** Bỏ dòng cộng của phần mềm; mỗi bảng nạp vào phải khớp dòng tổng của chính nó.
 - **D06** Công nợ xét số dư gộp theo từng đối tượng, không chỉ số thuần.
 - **D07** Mã đối tượng nội bộ ghép theo bí danh, MST, tên, đuôi MST; "không ghép được" phải dò lại trước khi gọi là không có hóa đơn.
+- **D08** Đối chiếu HĐĐT bán ra với bảng kê bán ra theo quý (BT5): cột "Giá trị không có trên bảng kê" ghi **0 nếu hóa đơn có trên bảng kê**, ghi tiền chưa thuế nếu không có. Hóa đơn bị loại theo D01 ghi tình trạng, không cộng vào số cần giải trình. Tổng theo quý so với tờ khai 01/GTGT [34] (giá trị), [35] (thuế); mua vào thì so [23], [24].
 
 **N06, N07** (sổ nguyên tắc): TN18 gồm cả lương ghi thẳng chi phí, dịch vụ ghi TK 811, lệ phí chi tiền mặt đạt ngưỡng, ghi "cần xem"; K8 giữ P03 10 triệu, P04 100 triệu.
 
@@ -293,3 +296,9 @@ Trước mọi hồ sơ: đọc `so-nguyen-tac.md` (cùng thư mục). Ngoại l
 
 ## Sau KQ3: bóc tách chi phí và bản gửi công ty
 Theo N09, N10: đọc `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Thứ tự: KQ3 chốt, bóc tách TNDN và cấu thành, bản gửi công ty, kiểm bằng `scripts/kiem_ban_gui.py`. Tệp giải trình 10 sheet chỉ dùng nội bộ.
+
+**Gộp bản giải trình và đồng bộ KQ3:**
+- Chỉ một bản gửi công ty. Nếu có hai bản giải trình (danh mục câu hỏi và bản chi tiết), gộp nội dung trùng vào một câu, giữ số liệu của bản đã đối chiếu với nguồn; câu nào lệch số thì sửa theo nguồn.
+- Bản gộp và KQ3 phải cùng số: đối chiếu từng câu với dòng KQ3 tương ứng trước khi giao.
+- Bản gửi theo N10 và `references/boc-tach-tndn-va-ban-gui-nnt.md`: không đưa danh sách cảnh báo F0, F1, Công an; mức rủi ro; số ước tính, tỷ lệ giả định; mã quy tắc; ghi chú nội bộ; thông tin bên thứ ba lấy từ dữ liệu ngành thuế (tên người khác đứng căn cước, thu nhập ở nơi khác). Thông tin lao động của chính công ty chỉ ghi ở mức câu hỏi cần, không kèm sheet danh sách định danh cá nhân. Tệp giải trình nội bộ không gửi nguyên trạng.
+- Mỗi câu có "Xem tại" trỏ đến sheet chứng minh nằm trong chính bản gửi.

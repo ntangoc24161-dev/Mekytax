@@ -54,6 +54,19 @@ class TestChuanHoa(unittest.TestCase):
         self.assertEqual([(x["So_HD"], x["GT_chua_thue"], x["chieu"]) for x in dong], [("1", 1000, C.BAN), ("3", 500, C.BAN)])
         self.assertEqual(nk[0][5], 1)  # một dòng hủy bỏ qua
 
+    def test_nhom_hhdv_khong_len_cot_thue(self):
+        rows = [
+            ["BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ HÀNG HÓA, DỊCH VỤ MUA VÀO"],
+            ["Quý 1 năm 2024"],
+            ["", "Số hóa đơn", "Ngày hóa đơn", "Tên người bán", "Mã số thuế người bán", "Mặt hàng",
+             "Giá trị HHDV mua vào chưa có thuế", "Thuế suất", "Thuế GTGT", "TK thuế"],
+            ["Nhóm HHDV mua vào : 1. Hàng hoá, dịch vụ dùng riêng cho SXKD chịu thuế GTGT", "", "", "", "", "", 3889815037, "", 376508590],
+            ["", "168", dt.datetime(2024, 1, 3), "NGÂN HÀNG A", "0100150619-043", "Thuế giá trị gia tăng", 10000, "10 %", 1000],
+        ]
+        h, c = C.tim_tieu_de(rows)
+        self.assertEqual(h, 2)
+        self.assertEqual((c["so"], c["ngay"], c["mst"], c["gt"], c["thue"]), (1, 2, 4, 6, 8))
+
     def test_bo_trung(self):
         x = dict(chieu=C.MUA, Ky_hieu="C22T", So_HD="5", MST_goc="1", Ngay_HD=dt.date(2022, 1, 1), GT_chua_thue=10, Thue_GTGT=1)
         ra, n = C.bo_trung([x, dict(x), dict(x, So_HD="6")])

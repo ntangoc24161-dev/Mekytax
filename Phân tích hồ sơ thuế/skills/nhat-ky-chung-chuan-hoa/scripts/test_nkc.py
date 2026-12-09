@@ -64,5 +64,27 @@ class MauS03a(unittest.TestCase):
         self.assertEqual(d[0]["dg"], "Bán hàng lẻ")
         self.assertEqual(d[0]["ct"], "PT01")
 
+    def test_s03a_dnn_tieu_de_xuong_dong(self):
+        """S03A-DNN: 'Ngày Ghi Sổ', 'Số hiệu TK ĐƯ', 'Phát sinh trong kỳ' (tiêu đề xuống dòng)."""
+        import tempfile
+        from pathlib import Path
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "NKC 2021.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.append(["SỔ NHẬT KÝ CHUNG"])
+            ws.append(["Ngày\nGhi\nSổ", "Chứng từ", "", "Diễn giải", "Đã\nGhi\nSổ\nCái", "STT", "Số hiệu\nTK\nĐƯ", "Phát sinh trong kỳ (Vnd)", ""])
+            ws.append(["", "Số hiệu", "Ngày", "", "", "Dòng", "", "Nợ", "Có"])
+            ws.append(["02/01/2021", "HDBR.1", "02/01/2021", "Bán hàng", "", "1", "", 110, 110])
+            ws.append(["", "", "", "Phải thu", "", "2", "131", 110, 0])
+            ws.append(["", "", "", "Doanh thu", "", "3", "5111", 0, 100])
+            ws.append(["", "", "", "Thuế GTGT", "", "4", "33311", 0, 10])
+            wb.save(p)
+            dong = nkc.doc_nkc(p)
+        self.assertEqual([(x["tk"], x["du"], x["no"], x["co"]) for x in dong],
+                         [("131", "5111", 110, 0), ("5111", "131", 0, 100), ("33311", "131", 0, 10)])
+        self.assertEqual(dong[0]["ct"], "HDBR.1")
+
 if __name__ == "__main__":
     unittest.main()

@@ -103,7 +103,7 @@ def sheet_511(ws, d):
             ws[f"{col}{r}"].value = None
     put(ws, "B5", "Tổng cộng (kỳ kiểm tra)")
     rng = lambda c: f"${c}${dau}:${c}${cuoi}"
-    cot_nam = "CDEFGH"[:len(d.ky)]
+    cot_nam = "CDEFGHIJKL"[:len(d.ky)]
     if len(d.ky) > 2:
         for col in cot_nam[2:]:
             for r in range(5, 17):
@@ -228,7 +228,8 @@ def kho_gia_thanh(wb, d):
         hang(w, r, [y, "Hàng nhập trong năm", nhap, cs[0] if cs else None], dang={"A": "0"})
         if nhap is not None and cs:
             put(w, f"E{r}", f"=C{r}-D{r}", MONEY)
-    for r, t in ((9, "B. Mua vật tư ghi thẳng chi phí, giá vốn"), (11, "C. Hóa đơn trên sổ mua hàng cần xem"), (13, "D. Đơn giá cùng mặt hàng chênh lớn")):
+    r0_b = 6 + len(d.ky) + 1
+    for r, t in ((r0_b, "B. Mua vật tư ghi thẳng chi phí, giá vốn"), (r0_b + 2, "C. Hóa đơn trên sổ mua hàng cần xem"), (r0_b + 4, "D. Đơn giá cùng mặt hàng chênh lớn")):
         tieu_de(w, r, t)
         put(w, f"A{r + 1}", "Chưa đủ nguồn: công ty chưa cung cấp sổ chi tiết mua hàng (có hóa đơn, người bán, mã hàng).")
     return kq

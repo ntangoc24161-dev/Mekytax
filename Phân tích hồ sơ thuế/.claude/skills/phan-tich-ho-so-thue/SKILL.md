@@ -24,7 +24,7 @@ P7 thay thế P0-P6, khối Q cũ, hợp đồng KQ1/KQ2/KQ3 một-hai file, và
 - GĐ1: `giai-doan-1-kiem-ke-danh-gia` (Lệnh 1: KQ1.1, KQ1.2, KQ1.3).
 - GĐ2: `giai-doan-2-phan-tich-du-lieu-co-quan-thue` (Lệnh 2: KQ2.1, KQ2.2).
 - GĐ3: `giai-doan-3-hoan-chinh-ho-so` (Lệnh 3: KQ3 2 sheet + dấu hiệu + giải trình NNT 10 sheet). Công ty gửi thêm: Lệnh 4.
-- Phòng điều phối: 6 thư ký (`thu-ho-so-kiem-ke`, `chuyen-vien-du-lieu-dau-vao`, `phan-tich-vien-cqt`, `phan-tich-vien-so-cty`, `phan-tich-vien-so-sach-dn`, `truong-phong-phan-tich-ho-so`), thêm `kiem-tra-doc-lap`; workflow `phan-tich-ho-so-thue-3-giai-doan` 10 bước, mỗi bước gọi script có sẵn.
+- Phòng điều phối: 6 thư ký (`thu-ho-so-kiem-ke`, `chuyen-vien-du-lieu-dau-vao`, `phan-tich-vien-cqt`, `phan-tich-vien-so-cty`, `phan-tich-vien-so-sach-dn`, `truong-phong-phan-tich-ho-so`); workflow 7 bước.
 
 Skill A0-B3 là module nội bộ: một lệnh tạo đúng một phiên bản mới của tệp đích, ghi đúng sheet mục 4.6 quy trình, không xuất tệp chuyên đề.
 
@@ -198,7 +198,7 @@ Kết quả ghi tên sổ, sheet, số công văn.
 Mục đích: cho biết công ty mua và bán mặt hàng gì, mặt hàng nào chiếm tỷ trọng, mặt hàng nào tồn đọng hoặc tồn âm, và biên gộp chung là bao nhiêu. Đây là chỉ số và cờ máy, không phải kết luận (như mọi mục KQ2).
 
 9.1 Nguồn duy nhất để có mặt hàng: sổ kho TK 156 (`AT-NXT 156 ... YYYY.xls`, thư mục `2. HO SO NNT CUNG CAP/2.2. Kho - Chi phi - Gia thanh`), sheet theo tháng, mỗi dòng có Mã hàng `156.xxx`, tên, ĐVT, nhập/xuất/tồn SL và TT.
-- HĐĐT (`HDDT.xlsx`) và bảng kê (`01_GTGT_*.xls`) KHÔNG có tên hàng. Không suy mặt hàng từ hai nguồn này. Tổng hợp HĐĐT trong `cau-thanh/` có cột "Mặt hàng" trống là đúng, không phải lỗi.
+- HĐĐT (`HDDT.xlsx`) và bảng kê (`01_GTGT_*.xls`) KHÔNG có tên hàng. Không suy mặt hàng từ hai nguồn này. Nếu một hồ sơ có HĐĐT ghi tên hàng, số lượng, đơn giá thì đối chiếu mua - bán theo skill `doi-chieu-mat-hang-mua-ban`, không làm lại ở đây. Tổng hợp HĐĐT trong `cau-thanh/` có cột "Mặt hàng" trống là đúng, không phải lỗi.
 - Sổ NKC (TK 511) ghi tên khách hàng trong diễn giải, không ghi tên hàng. Doanh thu theo mặt hàng chỉ có khi công ty cung cấp sổ chi tiết TK 511 theo mặt hàng hoặc HĐĐT đầu ra có tên hàng, số lượng. Khi chưa có: chỉ tính biên gộp toàn công ty, ghi "chưa đủ nguồn" cho biên từng mặt hàng.
 
 9.2 Chạy: `scripts/danh_gia_mat_hang_nxt.py <thư mục NXT> <tệp xlsx đầu ra> --rev 2021=...,2022=... --partial "2021=<lý do thiếu tháng>"`. Doanh thu BCTC lấy từ KQ2.2 (`KQ2_511_632`). Script tự:
@@ -219,11 +219,11 @@ Mục đích: cho biết công ty mua và bán mặt hàng gì, mặt hàng nào
 - Biên gộp toàn công ty = (doanh thu BCTC - xuất kho TK 156) / doanh thu BCTC. Chưa trừ chi phí khác của 632. Chưa có số liệu ngành thì ghi "chưa so ngành" (K13), không tự kết luận cao hay thấp.
 - Biên gộp từng mặt hàng: chỉ khi có doanh thu theo mặt hàng (9.1). Không có thì ghi "chưa đủ nguồn".
 
-9.6 Nơi ghi (theo mục 2, chỉ được tạo đúng các tệp đã quy định):
+9.6 Nơi ghi (theo quyết định cán bộ 08/12/2026: chi tiết mặt hàng đưa vào KQ3, không tạo tệp riêng):
 - Nhận xét ngắn (tổng năm, biên gộp, số mặt hàng có cờ) ghi vào khối nhận xét của `KQ2_Kho_Gia_thanh` (KQ2.2), theo ngoại lệ 3.4.
-- Bảng chi tiết từng mặt hàng (mục 9.5) là tệp phụ `DanhGia_Mat_hang_<MST>_<kỳ>.xlsx` trong thư mục kết quả của hồ sơ, cùng loại với tệp chi tiết GĐ3 (dùng nội bộ, không nằm trong sáu tệp giao). Đây là điểm cần cán bộ xác nhận: Q10 không cho tệp chuyên đề; nếu cán bộ không chấp nhận, đưa bảng chi tiết vào KQ3 `KQ3_NNT_Giai_trinh_Chi_tiet` thay vì tạo tệp riêng.
-- Mức rủi ro, kết luận và số tiền chỉ ở KQ3 (3.2). Tồn âm, nhập không xuất đưa vào KQ3 như dấu hiệu cần kiểm tra, không kết luận sai phạm.
-
+- Bảng chi tiết từng mặt hàng (mục 9.5) ghi vào sheet `10_Mat_hang_mua_ban` của `KQ3_NNT_Giai_trinh_Chi_tiet` (sheet thứ 11, sau sheet 9_TNCN_NLD): phần A tổng hợp theo năm, phần B từng mặt hàng sắp theo giá vốn. Không tạo tệp phụ riêng.
+- Mức rủi ro, kết luận và số tiền chỉ ở KQ3 (3.2). Tồn âm, nhập không xuất ghi là dấu hiệu cần giải trình, không kết luận sai phạm.
+- Khi chạy lại, tăng phiên bản KQ3 chi tiết (Q9), không ghi đè bản cũ.
 9.7 Đề nghị bổ sung gửi cán bộ khi thiếu: sổ chi tiết TK 511 theo mặt hàng (hoặc HĐĐT đầu ra có tên hàng và SL) cho các năm có sổ kho; sổ kho đủ 12 tháng cho năm thiếu tháng; giải trình tồn âm và hàng nhập không xuất.
 
 9.8 Chú ý khi đọc sổ kho:
@@ -244,7 +244,7 @@ Mục đích: cho biết công ty mua và bán mặt hàng gì, mặt hàng nào
 | 4b loại lương chủ DNTN/TNHH MTV | KQ2.1 `KQ2_TNCN_LD2` (bảng case + số loại; skill `loai-luong-chu-dntn-tnhh-mtv`). Bang tinh sheet `LOẠI LƯƠNG` chỉ listing, chưa trừ 642 |
 | 5 511-632 | KQ2.2 `KQ2_511_632` (tổng hợp năm) |
 | 5b 511-632 chi tiết | KQ2.2 `KQ2_511_632_Chi_tiet` (dòng bán dưới giá) |
-| 5c đánh giá mặt hàng mua vào - bán ra (mục 9) | Nhận xét tổng năm vào KQ2.2 `KQ2_Kho_Gia_thanh`; chi tiết từng mặt hàng vào tệp phụ `DanhGia_Mat_hang_<MST>_<kỳ>.xlsx` (script `scripts/danh_gia_mat_hang_nxt.py`) |
+| 5c đánh giá mặt hàng mua vào - bán ra (mục 9) | Nhận xét tổng năm vào KQ2.2 `KQ2_Kho_Gia_thanh`; chi tiết từng mặt hàng vào KQ3 `KQ3_NNT_Giai_trinh_Chi_tiet` sheet `10_Mat_hang_mua_ban` (script `scripts/danh_gia_mat_hang_nxt.py`) |
 | 6, 7 kho, giá thành | KQ2.2 `KQ2_Kho_Gia_thanh`, `KQ2_Gia_thanh_va_Dinh_muc` |
 | 8 tiền mặt, ngân hàng | KQ2.2 `KQ2_Cong_no_Tien_mat` |
 | 9-10 KQ3 + 28 tiêu chí + đề cương | KQ3 sheet `KQ3` + `Danh_gia_28_tieu_chi_rui_ro`; cột AB-AD, AH |
@@ -272,8 +272,10 @@ Hỏi "xuất bản KQ2 có sheet PL" hoặc "xuất workbook trọn gói": từ
 - [2026-10-19 vòng 2b] Cán bộ chốt: giữ HD04 (Top-5 NCC / P14, gộp theo người bán); mở rộng nhận xét module sang TNCN, kho, giá thành, công nợ tiền mặt. Chạy lại 6 tệp TT_BIEN_HOA theo form mới.
 - [2026-10-23] Chuẩn hóa bộ file giải trình NNT và dấu hiệu bất thường: bổ sung sheet EBITDA vào KQ2.1; sheet KQ2_511_632_Chi_tiet vào KQ2.2; bổ sung 2 file chi tiết GĐ3 (`KQ3_Danh_gia_Dau_hieu_Bat_thuong` và `KQ3_NNT_Giai_trinh_Chi_tiet` 10 sheet gồm sheet 00 tổng hợp chung); thêm Q20 quy chuẩn định dạng màu sắc nhận diện (#1F4E78) và cảnh báo rủi ro chuyên nghiệp.
 - [2026-10-23] Đồng bộ phòng 6 thư ký + playbook 3 giai đoạn / lệnh theo bước / tất cả skill; bỏ mô tả KQ3 một sheet và "28 TC chỉ khi yêu cầu".
-- [2026-12-08] Thêm mục 9 (đánh giá mặt hàng mua vào - bán ra từ sổ kho TK 156) và script `scripts/danh_gia_mat_hang_nxt.py`. Áp dụng thử cho Thanh Thanh Phương 3600840461, 2021-2025: nhập, xuất, tồn khớp KQ2.2 các năm; 2021 thiếu tháng 08-09; tệp 2023 có 12 sheet nhân bản "-22" (loại). Chờ cán bộ xác nhận tệp phụ chi tiết mặt hàng (mục 9.6).
+- [2026-12-08] Thêm mục 9 (đánh giá mặt hàng mua vào - bán ra từ sổ kho TK 156) và script `scripts/danh_gia_mat_hang_nxt.py`. Áp dụng thử cho Thanh Thanh Phương 3600840461, 2021-2025: nhập, xuất, tồn khớp KQ2.2 các năm; 2021 thiếu tháng 08-09; tệp 2023 có 12 sheet nhân bản "-22" (loại). Cán bộ chốt đưa chi tiết mặt hàng vào KQ3 (sheet 10), không tạo tệp phụ.
 - [2026-11-27] Thêm module Bước 4b skill `loai-luong-chu-dntn-tnhh-mtv`: loại lương chủ DNTN và chủ TNHH MTV kiêm GĐ (3 trường hợp + DNTN); ghi `KQ2_TNCN_LD2`; chưa trừ 642 khi chưa chốt.
+- [2026-12-08] Thêm quy tắc định danh NLĐ (số định danh 12 số là MST hợp lệ, ghép với MST 10 số cũ) và kiểm đối chiếu theo năm trước khi ghi Phần III (Bước 4); đối chiếu HĐĐT-bảng kê theo quý (BT5, D08); gộp bản giải trình và đồng bộ KQ3 (mục "Sau KQ3").
+- [2026-12-08] Đính chính: D08/BT5 trước đó ghi ngược cột đối chiếu (đúng là 0 khi có trên bảng kê); quy tắc bản gửi khớp lại với N10; bộ rà `kiem_ban_gui.py` bắt thêm HD08, HD09, LD05, LK, LS.
 
 ## Quy tắc xử lý dữ liệu và sổ nguyên tắc
 
@@ -286,6 +288,7 @@ Trước mọi hồ sơ: đọc `so-nguyen-tac.md` (cùng thư mục). Ngoại l
 - **D05** Bỏ dòng cộng của phần mềm; mỗi bảng nạp vào phải khớp dòng tổng của chính nó.
 - **D06** Công nợ xét số dư gộp theo từng đối tượng, không chỉ số thuần.
 - **D07** Mã đối tượng nội bộ ghép theo bí danh, MST, tên, đuôi MST; "không ghép được" phải dò lại trước khi gọi là không có hóa đơn.
+- **D08** Đối chiếu HĐĐT bán ra với bảng kê bán ra theo quý (BT5): cột "Giá trị không có trên bảng kê" ghi **0 nếu hóa đơn có trên bảng kê**, ghi tiền chưa thuế nếu không có. Hóa đơn bị loại theo D01 ghi tình trạng, không cộng vào số cần giải trình. Tổng theo quý so với tờ khai 01/GTGT [34] (giá trị), [35] (thuế); mua vào thì so [23], [24].
 
 **N06, N07** (sổ nguyên tắc): TN18 gồm cả lương ghi thẳng chi phí, dịch vụ ghi TK 811, lệ phí chi tiền mặt đạt ngưỡng, ghi "cần xem"; K8 giữ P03 10 triệu, P04 100 triệu.
 
@@ -294,9 +297,8 @@ Trước mọi hồ sơ: đọc `so-nguyen-tac.md` (cùng thư mục). Ngoại l
 ## Sau KQ3: bóc tách chi phí và bản gửi công ty
 Theo N09, N10: đọc `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Thứ tự: KQ3 chốt, bóc tách TNDN và cấu thành, bản gửi công ty, kiểm bằng `scripts/kiem_ban_gui.py`. Tệp giải trình 10 sheet chỉ dùng nội bộ.
 
-## Kiểm tra độc lập và giao kết quả
-1. `python skills/kiem-tra-cong-ho-so/scripts/kiem_doc_lap.py <cau_hinh_ho_so.json>`: cổng kiểm, tính lại từ tệp gốc, dò 10 phát hiện điểm cao, đối tổng bóc tách, rà bản gửi. KHÔNG GIAO thì sửa rồi chạy lại.
-2. `python skills/phan-tich-ho-so-thue/scripts/chep_ket_qua.py <cau_hinh_ho_so.json>` xem trước, rồi thêm `--ghi`: chép bản hiện hành sang `4. KET QUA PHAN TICH` của hồ sơ, bản cũ ở đó vào `sao-luu/ket-qua-cu_<ngày>` kèm nhật ký mã băm; `--don-brain` dọn bản cũ trong thư mục kết quả. Tệp đang mở hoặc ở hồ sơ mới hơn trong brain (cán bộ có thể đã sửa) thì bỏ qua và báo. Không xóa, không ghi đè.
-
-## Trước Lệnh 1, 2: kiểm đọc nguồn
-Skill `chuan-hoa-so-dau-vao`: sắp xếp, lập tệp cấu hình, `python skills/chuan-hoa-so-dau-vao/scripts/kiem_doc.py <cau_hinh_ho_so.json>`, đối khớp. Không phân tích khi còn LỖI.
+**Gộp bản giải trình và đồng bộ KQ3:**
+- Chỉ một bản gửi công ty. Nếu có hai bản giải trình (danh mục câu hỏi và bản chi tiết), gộp nội dung trùng vào một câu, giữ số liệu của bản đã đối chiếu với nguồn; câu nào lệch số thì sửa theo nguồn.
+- Bản gộp và KQ3 phải cùng số: đối chiếu từng câu với dòng KQ3 tương ứng trước khi giao.
+- Bản gửi theo N10 và `references/boc-tach-tndn-va-ban-gui-nnt.md`: không đưa danh sách cảnh báo F0, F1, Công an; mức rủi ro; số ước tính, tỷ lệ giả định; mã quy tắc; ghi chú nội bộ; thông tin bên thứ ba lấy từ dữ liệu ngành thuế (tên người khác đứng căn cước, thu nhập ở nơi khác). Thông tin lao động của chính công ty chỉ ghi ở mức câu hỏi cần, không kèm sheet danh sách định danh cá nhân. Tệp giải trình nội bộ không gửi nguyên trạng.
+- Mỗi câu có "Xem tại" trỏ đến sheet chứng minh nằm trong chính bản gửi.

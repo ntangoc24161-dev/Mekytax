@@ -1,0 +1,62 @@
+{
+  "KQ2.1": {
+    "KQ2_Tong_hop_co": [
+      "Điểm cần xác minh chính của KQ2.1: HĐĐT chưa phủ năm 2021 (bán 0, mua 0) trong khi bảng kê và tờ khai [34] cả năm 33.621.569.480; quý 2/2023 bảng kê bán ra = 0 trong khi HĐĐT và tờ khai [34] = 2.672.011.152; quý 2/2025 HĐĐT bán ra 3.339.732.824 cao hơn bảng kê và tờ khai [34] 2.510.283.506 là 829.449.318.",
+      "1 người bán trùng sheet F0 (CTY TNHH gỗ Minh Khôi 3603408235, CV 24915/CCTKV-KKKTT ngày 27/11/2023); 5 người bán lớn nhất chiếm 90,4% giá trị mua 59.275.304.715; 871 hóa đơn chỉ có ở một nguồn."
+    ],
+    "KQ2_Doi_chieu_GTGT": [
+      "Doanh thu tờ khai TNDN khớp BCTC [01] đủ 5 năm: 31.927.693.192 (2021), 22.466.356.365 (2022), 6.822.445.000 (2023), 6.746.181.865 (2024), 5.991.744.000 (2025).",
+      "Năm 2021 không có HĐĐT; bảng kê bán ra khớp tờ khai [34] cả bốn quý. Từ quý 3/2022 đến quý 1/2025 (trừ quý 2/2023) bảng kê bán ra khớp tờ khai [34] và HĐĐT.",
+      "Quý 2/2023 bảng kê bán ra 0, HĐĐT và tờ khai [34] 2.672.011.152: cần tệp bảng kê quý 2/2023. Quý 2/2025 HĐĐT bán ra cao hơn bảng kê/tờ khai 829.449.318: cần danh sách hóa đơn quý đó.",
+      "Mua vào: nhiều quý bảng kê lệch tờ khai [23] (quý 1/2021 bảng kê 6.681.974.027, tờ khai 6.136.478.662; quý 3/2021 bảng kê 2.486.071.575, tờ khai 3.152.504.343). Từ quý 1/2024 trở đi [23]/[24] và TK 133 khớp hoặc lệch nhỏ."
+    ],
+    "KQ2_NCC_mua_vao": [
+      "49 người bán, giá trị mua 59.275.304.715; 5 người bán lớn nhất chiếm 90,4% (vượt ngưỡng P14 50%).",
+      "1 người bán trùng sheet F0: CTY TNHH gỗ Minh Khôi MST 3603408235, CV 24915/CCTKV-KKKTT ngày 27/11/2023 (Chi cục thuế khu vực Biên Hòa - Vĩnh Cửu). Cần hóa đơn, hợp đồng, thanh toán, nhập kho của NCC này.",
+      "6 người bán đổi trạng thái (ngừng HĐ chưa hoàn thành thủ tục hoặc tạm ngừng) nhưng không có hóa đơn từ ngày đổi trạng thái; lớn nhất CTY TNHH MTV Điện lực Đồng Nai 15.712.470.634 (ngừng HĐ 17/09/2025)."
+    ],
+    "KQ2_NCC_chi_tiet_HD": [
+      "Chi tiết hóa đơn mua vào để tra cứu; 871 hóa đơn chỉ có ở một nguồn (bảng kê hoặc hóa đơn điện tử). Năm 2021 không có HĐĐT nên phần lớn hóa đơn năm này chỉ có trên bảng kê."
+    ],
+    "IN07_NCC_CanhBao": [
+      "Người nộp thuế 3602179712 không có trong F0, F1, sổ Công an. 1 người bán trùng sheet F0: CTY TNHH gỗ Minh Khôi 3603408235, CV 24915/CCTKV-KKKTT ngày 27/11/2023. Sổ cảnh báo sửa ngày 30/11/2026."
+    ],
+    "KQ2_TNCN_LD2": [
+      "Quyết toán TNCN: 2021 có 27 lao động, thu nhập chịu thuế 2.081.376.000; 2022 có 26 người, 1.869.821.238; 2023-2025 mỗi năm 10 người, thu nhập 1.081.462.692 / 1.006.609.771 / 942.677.308.",
+      "Phụ lục 05-1 không có bảo hiểm được trừ: 27/27 người năm 2021, 16/26 năm 2022, 10/10 năm 2024. Cần danh sách đóng BHXH và hợp đồng lao động.",
+      "Chưa có tệp tra cứu thu nhập nhiều nguồn và tờ khai TNCN quý. Công ty TNHH (không phải DNTN/TNHH MTV) nên không xét loại lương chủ."
+    ]
+  },
+  "KQ2.2": {
+    "KQ2_Tong_hop_co": [
+      "Sổ nhật ký chung đủ 5 năm 2021-2025, Nợ = Có từng năm. Chưa có sổ NXT TK 156 và sổ công nợ tổng hợp 2025.",
+      "Điểm cần xác minh chính: chi tiền mặt đạt ngưỡng 66 phiếu 36.612.052.428; 64 cụm hóa đơn cùng ngày cùng người bán 12.046.658.148; giá vốn TK 632 năm 2023 chỉ 15.304.227 so với doanh thu 6.822.445.000; năm 2025 không có tệp sổ 632 (giá vốn sổ = trống)."
+    ],
+    "KQ2_511_632": [
+      "Doanh thu TK 511 khớp BCTC [01] đủ 5 năm. Giá vốn TK 632 khớp BCTC [11] năm 2021 (27.780.480.587), 2022 (18.031.770.825), 2023 (15.304.227), 2024 (1.411.492.822). Năm 2025 thiếu sổ 632, BCTC [11] = 0.",
+      "Ghép theo chứng từ nhật ký chung: phiếu bán (HDBR) và phiếu xuất kho (PXK) khác số nên nhiều dòng báo KHÔNG_CÓ_632 / KHÔNG_CÓ_511 dù cùng số hóa đơn trong diễn giải (ví dụ HDBR.423 và PXK.423 ngày 02/01/2021). Không có dòng lãi gộp ≤ 0 sau khi ghép. Cần xác nhận cách ghi giá vốn theo lô xuất kho.",
+      "Năm 2023-2025 giá vốn trên sổ giảm mạnh so với doanh thu (2023: 15.304.227 / 6.822.445.000). Công ty sản xuất gỗ, có sổ 152/154/155, không có sổ TK 156: chưa đủ nguồn đánh giá mặt hàng."
+    ],
+    "KQ2_511_632_MatHang": [
+      "Không lập được biên gộp từng mặt hàng: sổ 511 không tách mặt hàng đủ để ghép từng dòng; không có sổ kho TK 156."
+    ],
+    "KQ2_Kho_Gia_thanh": [
+      "Chưa khai ton_kho trong cấu hình (thư mục 2.2 có NXT 152/154/155, không có TK 156). Tồn cuối sổ chi tiết 2021 = 1.422.987.031, BCTC ct140 = 1.479.014.138. Năm 2023 sổ chi tiết tồn 0, BCTC ct140 = 1.117.065.181.",
+      "Giá vốn 632 khớp BCTC [11] các năm có sổ. Mục 9 skill 08/12: chi tiết mặt hàng mua-bán chỉ lấy từ sổ kho TK 156 nên sheet 10 ghi chưa đủ nguồn."
+    ],
+    "KQ2_NhapKho_HoaDon": [
+      "Đối chiếu nhập kho với hóa đơn chưa đủ vì thiếu báo cáo NXT theo tháng. Có sổ chi tiết 152/154/155 theo năm."
+    ],
+    "KQ2_Gia_thanh_va_Dinh_muc": [
+      "Doanh nghiệp sản xuất gỗ (TK 152/154/155), không phải thương mại TK 156. Năm 2023-2025 giá vốn trên sổ rất thấp so với doanh thu: cần bảng tính giá thành 154 và định mức."
+    ],
+    "KQ2_Cong_no_Tien_mat": [
+      "66 phiếu chi tiền mặt đạt ngưỡng, tổng 36.612.052.428; 64 cụm hóa đơn mua cùng ngày, cùng người bán đạt ngưỡng, tổng 12.046.658.148: cần chứng từ thanh toán qua ngân hàng (IN11 chưa nhận).",
+      "Chi trả lại khách hàng 8 lần 2.312.558.262; người bán trả lại tiền 2 lần 41.679.570."
+    ],
+    "KQ2_CongNo_DoiTuong": [
+      "Công nợ 131 sổ chi tiết lệch BCTC các năm 2021-2024 (2021: sổ 5.253.568.794, BCTC 4.929.382.912; 2022: 1.096.547.990 vs 558.822.340). Năm 2025 không có tệp tổng hợp công nợ.",
+      "Đối chiếu với hóa đơn: 20 trường hợp lệch TK 131 (lớn nhất mã PHAT năm 2023: 1.518.669.821) và 39 trường hợp lệch TK 331 (mã 101 và 126 năm 2021 đối ứng ±2.877.109.567). Sổ dùng mã nội bộ, chưa gắn mã số thuế."
+    ]
+  }
+}

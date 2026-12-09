@@ -19,6 +19,7 @@ Tổng hợp QTT TNCN và danh sách NLĐ MST <MST> kỳ <KY>
 từ XML tại <FOLDER>\1. DU LIEU THO NGANH THUE\1.1. To khai XML
 xuất vào 1.4 và cau-thanh.
 Nếu có file tra cứu đa nguồn ở 3.3 thì đối chiếu TC22/TC23, trùng CCCD.
+Trước khi ghi: tổng TNCT từng năm khớp Phần I; ghép MST 10 số với số định danh 12 số của cùng người, ghi cờ.
 Xuất Tong_hop_TNCN_va_Da_nguon_<MST>_<KY>.xlsx.
 ```
 

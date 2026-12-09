@@ -109,7 +109,7 @@ Sao lưu thêm vào 4. KET QUA PHAN TICH\cau-thanh\
 
 **Chốt 2026-10-11:** không xuất riêng file `03_Lam_sach_CD1_BT5_BT9` làm kết quả DN. Gắn kỹ thuật vào bảng biểu nghiệp vụ:
 - **BT6** → cột `MST_chuan` trên bảng kê mua vào/bán ra (và mọi hồ sơ có MST công ty gửi).
-- **BT5** → đối chiếu HĐĐT CQ thuế ↔ bảng kê NNT: cột `KHOP` / `CHI_CO_BANG_KE` / `CHI_CO_HDDT` + thống kê không khớp.
+- **BT5** → đối chiếu HĐĐT CQ thuế ↔ bảng kê NNT theo D08: cột trạng thái `KHOP` / `CHI_CO_BANG_KE` / `CHI_CO_HDDT`, cột "Giá trị không có trên bảng kê", cột tình trạng HĐĐT, thống kê không khớp.
 - **BT7** → cụm cùng ngày cùng MST vượt ngưỡng, gắn sheet `Cong_no_va_Ngan_hang` (sao kê NH nếu có).
 - **BT8/BT9** → thuế GTGT mua vào theo tháng/năm: bảng kê ↔ HĐĐT (loại HĐ hủy/thay thế) ↔ PS Nợ TK `133*`; gắn `Tong_hop_GTGT_TNDN` Phần III.
 
@@ -117,7 +117,7 @@ Sao lưu thêm vào 4. KET QUA PHAN TICH\cau-thanh\
 ```
 Chạy CD1 BT5-BT9 tại <FOLDER> kỳ <KY> và gắn vào bảng biểu (không tạo mẫu 03 tách):
 1) BT6 chuẩn hóa MST trên bảng kê + HĐĐT.
-2) BT5 đối chiếu HĐĐT ↔ bảng kê: cột trùng khớp / không khớp + thống kê.
+2) BT5 đối chiếu HĐĐT ↔ bảng kê theo quý (D08): cột trạng thái KHOP / CHI_CO_BANG_KE / CHI_CO_HDDT; cột "Giá trị không có trên bảng kê" ghi 0 nếu KHOP, ghi tiền chưa thuế nếu CHI_CO_HDDT; giữ cột tình trạng HĐĐT, không ẩn dòng; hóa đơn đã thay thế (mã 4), đã hủy (mã 6) không cộng vào số cần giải trình, ghi riêng số lượng và tiền; bán ra so tờ khai [34]/[35], mua vào so [23]/[24] cùng quý và ghi chênh lệch.
 3) BT7 cụm cùng ngày cùng NCC (ngưỡng 20tr đến 06/2025; 5tr từ 07/2025).
 4) BT8/BT9 thuế theo tháng BKMV vs HĐĐT vs Nợ 133 NKC; khóa SoHD|MST / SoHD.
 Lưu Doi_chieu_BT5_BT9_<MST>_<KY>.xlsx vào cau-thanh; nhúng tóm tắt vào Master.
@@ -187,10 +187,25 @@ từ XML tại <FOLDER>\1. DU LIEU THO NGANH THUE\1.1. To khai XML
 ghi vào KQ2.1 sheet `KQ2_TNCN_LD2`. Tách 05-1 / 05-2.
 05-2 không trích 10%: đánh dấu đề xuất kiểm tra cam kết.
 Nếu có file tra cứu đa nguồn ở 3.3 thì đối chiếu TC22/TC23, trùng CCCD.
+Đối chiếu tổng TNCT theo năm với QTT (Phần I) trước khi ghi. Sheet nguồn `2. Danh sach NLĐ (05-1BK)`: tiêu đề dòng 4, dữ liệu từ dòng 5; đọc theo tên cột (bản đã gặp: MST cá nhân cột D, Tổng TNCT cột H, Giảm trừ BHBB cột L, Thuế đã khấu trừ cột P).
 Không xuất Tong_hop_TNCN_va_Da_nguon_* làm sản phẩm giao.
 ```
 
 **Ra:** số liệu trên sheet `KQ2_TNCN_LD2` của KQ2.1.
+
+**Kiểm bắt buộc trước khi ghi KQ2.1 (Phần I và III):**
+- Tổng TNCT từng năm của danh sách NLĐ phải bằng TNCT theo QTT ở Phần I, và số dòng từng năm bằng số lao động. Lệch thì dừng, tìm dòng thiếu MST hoặc dòng trùng trước khi ghi.
+- Đếm người theo định danh đã ghép, không theo số dòng hay số MST khác nhau.
+
+**Quy tắc định danh NLĐ (mọi phép gộp đều ghi cờ để cán bộ xác nhận):**
+- Số 12 chữ số ở cột MST là số định danh cá nhân, được dùng làm MST từ 01/7/2025 (Thông tư 86/2024/TT-BTC); tờ khai bổ sung nộp sau mốc này cho năm cũ cũng có thể ghi như vậy. **Giữ nguyên ở cột MST**, đồng thời ghi vào cột CCCD. Không xóa MST, không coi là lỗi.
+- Cùng một người có thể mang MST 10 số ở năm cũ và số định danh 12 số ở năm mới. Phải ghép hai mã thành một dòng, nếu không sẽ đếm trùng người: ghép theo CCCD (Phần II hoặc tra cứu đa nguồn); không có CCCD thì ghép theo họ tên khi chỉ có đúng một MST 10 số trùng tên.
+- Dòng trống MST, cùng họ tên với một MST duy nhất ở năm khác: gộp theo tên.
+- Trùng tên mà có từ hai mã trở lên, hoặc không ghép được: để riêng, ghi "cần xác định".
+- Nguồn thường không có CCCD. Cột "đa nguồn" và "trùng CCCD" chỉ kiểm được khi có CCCD; dòng thiếu ghi rõ "chưa kiểm được", không ghi "Không".
+
+**Sửa sheet có công thức:** khối Phần III của mẫu chỉ có 25 dòng, số người thật thường nhiều hơn. Không dùng chèn dòng tự động của thư viện (openpyxl không cập nhật tham chiếu). Khi mở rộng, dịch toàn bộ tham chiếu tới các dòng nằm sau khối (cùng sheet và sheet khác trỏ vào, ví dụ `KQ2_Tong_hop_co`), cập nhật merge, chiều cao dòng, định dạng có điều kiện. Sao lưu tệp gốc trước; mỗi lần chạy lại dựng từ bản sao lưu.
+
 **Thiếu đa nguồn:** vẫn lập QTT; đánh dấu TC22/TC23 chờ bổ sung.
 
 ---

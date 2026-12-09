@@ -57,8 +57,8 @@ def _nkc_s03a(p, rows, h):
     """Mẫu S03a-DN: dòng đầu chứng từ có ngày ghi sổ, số hiệu và tổng tiền; các dòng dưới chỉ có tài khoản và Nợ hoặc Có,
     không có cột đối ứng (cột 'Số hiệu TK đối ứng' thật ra là tài khoản của dòng)."""
     H, phu = rows[h], rows[h + 1]
-    c_gs, c_dg = tv.cot(H, "Ngày tháng ghi sổ", "Ngày, tháng ghi sổ"), tv.cot(H, "Diễn giải")
-    c_tk = tv.cot(H, "Số hiệu tk đối ứng", "Số hiệu tk")
+    c_gs, c_dg = tv.cot(H, "Ngày tháng ghi sổ", "Ngày, tháng ghi sổ", "Ngày ghi sổ"), tv.cot(H, "Diễn giải")
+    c_tk = tv.cot(H, "Số hiệu tk đối ứng", "Số hiệu tk đư", "Số hiệu tk")
     c_so = next((i for i, c in enumerate(phu) if tv.chuan(c) == "số hiệu"), None)
     c_no, c_co = (next((i for i, c in enumerate(phu) if tv.chuan(c) == t), None) for t in ("nợ", "có"))
     thieu = [k for k, v in dict(gs=c_gs, dg=c_dg, tk=c_tk, ct=c_so, no=c_no, co=c_co).items() if v is None]
@@ -81,12 +81,77 @@ def _nkc_s03a(p, rows, h):
     return out
 
 
+def _la_s03a(H, phu):
+    """Mẫu S03a-DN / S03A-DNN: không cột 'Tài khoản', có 'Số hiệu TK ĐƯ' (hoặc đối ứng) và dòng phụ Nợ/Có."""
+    if tv.cot(H, "Tài khoản") is not None:
+        return False
+    if tv.cot(H, "Số hiệu tk đối ứng", "Số hiệu tk đư", "Số hiệu tk") is None:
+        return False
+    if not any(tv.chuan(c) == "nợ" for c in phu):
+        return False
+    return any("phát sinh" in tv.chuan(c) for c in H)
+
+
+def _tk_ma(v):
+    if isinstance(v, float):
+        return str(int(v)) if v.is_integer() else str(v).replace(".", "")
+    return re.sub(r"\.0$", "", tv.chu(v)).replace(".", "")
+
+
+def _nkc_tu_so_cai_sheets(p, sheets):
+    """Workbook nhiều sheet sổ cái theo tài khoản ('111', '131', '154', '511', '632'...): tái lập dòng bút toán có đối ứng."""
+    tk_sheets = [(t.strip(), rs) for t, rs in sheets if re.fullmatch(r"[1-9]\d{2,3}", t.strip())]
+    if len(tk_sheets) < 5:
+        return None
+    out = []
+    for tk, rows in tk_sheets:
+        h = next((i for i, r in enumerate(rows[:15]) if any(tv.chuan(c) == "diễn giải" for c in r)), None)
+        if h is None or h + 1 >= len(rows):
+            continue
+        H, phu = rows[h], rows[h + 1]
+        c_dg = tv.cot(H, "Diễn giải")
+        c_du = tv.cot(H, "TKĐƯ", "TKĐU", "TK đối ứng", "Tài khoản đối ứng")
+        c_so = next((i for i, c in enumerate(phu) if tv.chuan(c) in ("số", "số hiệu")), None)
+        c_ngay = next((i for i, c in enumerate(phu) if tv.chuan(c) == "ngày"), None)
+        c_no = next((i for i, c in enumerate(phu) if tv.chuan(c) == "nợ"), None)
+        c_co = next((i for i, c in enumerate(phu) if tv.chuan(c) == "có"), None)
+        if None in (c_dg, c_du, c_ngay, c_no, c_co):
+            continue
+        sheet_rows = []
+        for i, r in enumerate(rows[h + 2:], h + 3):
+            d = tv.ngay_so(r[c_ngay]) if c_ngay < len(r) else None
+            if not d:
+                continue
+            no = round(tv.so_tien(r[c_no])) if c_no < len(r) else 0
+            co = round(tv.so_tien(r[c_co])) if c_co < len(r) else 0
+            if not (no or co):
+                continue
+            ct = tv.chu(r[c_so]) if c_so is not None and c_so < len(r) and tv.chu(r[c_so]) else f"{tk}-{d:%m%d}"
+            du = _tk_ma(r[c_du]) if c_du < len(r) else ""
+            if du == tk and c_du + 1 < c_no and c_du + 1 < len(r) and _tk_ma(r[c_du + 1]):
+                du = _tk_ma(r[c_du + 1])
+            sheet_rows.append(dict(dong=i, gs=d, ct=ct, dg=tv.chu(r[c_dg]) if c_dg < len(r) else "", tk=tk, du=du, no=no, co=co))
+        if tk.startswith("632") and sheet_rows and all(x["no"] >= x["co"] for x in sheet_rows if x["du"].startswith("911")) and any(x["du"].startswith("911") and x["no"] for x in sheet_rows):
+            for x in sheet_rows:
+                x["no"], x["co"] = x["co"], x["no"]
+        out.extend(sheet_rows)
+    co_154 = {(x["gs"], x["co"]) for x in out if x["tk"].startswith("154") and x["co"] and x["du"].startswith("632")}
+    for x in out:
+        if x["tk"] == "632" and x["du"] == "632" and x["no"] and (x["gs"], x["no"]) in co_154:
+            x["du"] = "154"
+    return out or None
+
+
 def doc_nkc(p):
-    rows = tv.cac_sheet(p)[0][1]
+    sheets = tv.cac_sheet(p)
+    nhieu = _nkc_tu_so_cai_sheets(p, sheets)
+    if nhieu is not None:
+        return nhieu
+    rows = sheets[0][1]
     h = next(i for i, r in enumerate(rows[:20]) if any(tv.chuan(c) == "diễn giải" for c in r))
     H = rows[h]
-    if (any(tv.chuan(c) == "số phát sinh" for c in H) and tv.cot(H, "Tài khoản") is None
-            and tv.cot(H, "Số hiệu tk đối ứng") is not None and any(tv.chuan(c) == "nợ" for c in rows[h + 1])):
+    phu = rows[h + 1] if h + 1 < len(rows) else []
+    if _la_s03a(H, phu):
         return _nkc_s03a(p, rows, h)
     if any(tv.chuan(c) == "phát sinh" for c in H) and any(tv.chuan(c) == "nợ" for c in rows[h + 1]):
         return _nkc_hai_tang(p, rows, h)

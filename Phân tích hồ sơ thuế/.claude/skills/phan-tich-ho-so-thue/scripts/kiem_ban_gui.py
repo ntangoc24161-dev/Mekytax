@@ -12,7 +12,7 @@ MAU = {
     "đánh giá nội bộ": r"rủi ro|khả năng cao|cần giải trình trước|chờ dữ liệu|truy thu|ấn định",
     "ghi chú làm việc": r"cán bộ|đã chốt|nội bộ|danh bạ|skill|\bKQ\d|ước tính|giả định",
     # chỉ dải số có thật của từng họ quy tắc; bỏ qua mã tài sản ghi sau chữ "mã" và mã hợp đồng
-    "mã quy tắc": r"(?<!mã )\b(DQ0[1-8]|GT(0[1-9]|1[0-6])|TN(0[1-9]|1\d|2[0-2])|TT0[1-6]|HD0[1-7]|LD0[1-4]|KH0[1-7]|DT0[1-3]|TC(0[1-9]|1\d|2[0-8]))\b(?![/\-])",
+    "mã quy tắc": r"(?<!mã )\b(DQ0[1-8]|GT(0[1-9]|1[0-6])|TN(0[1-9]|1\d|2[0-2])|TT0[1-6]|HD0[1-9]|LD0[1-5]|LK0[1-2]|LS0[1-2]|KH0[1-7]|DT0[1-3]|TC(0[1-9]|1\d|2[0-8]))\b(?![/\-])",
 }
 
 

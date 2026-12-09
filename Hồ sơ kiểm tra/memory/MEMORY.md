@@ -92,6 +92,7 @@
 - [Hồ sơ kiểm tra MST 3603820015 - Huy Thành Phát](facts/ho-so-kiem-tra-mst-3603820015-huy-thanh-phat.md) - Phôi Bang tinh kỳ 2022-2025; KQKDSXKD 2022-2024 PTDN02, 2025 từ QTT 03-1A; CDKT 2022-2024 từ PTDN01, năm 2025 để trống vì thiếu BCTC.
 - [Hùng Anh Phát đã đổ CDKT 2021-2025 và tô đỏ mã 70-71](facts/ho-so-kiem-tra-mst-3602451559-cdkt-to-do-2021-2025.md) - MST 3602451559: CDKT 2021-2025 đã cân, KQKDSXKD mã 70 và 71 tô đỏ vì không có nguồn.
 - [Cột 2025 Thanh Thanh Phương ghi từ BCTC và khớp PTDN](facts/ho-so-kiem-tra-mst-3600840461-cot-2025-khop-bctc.md) - MST 3600840461: cột 2025 đã ghi đè từ BCTC XML, số khớp PTDN, không lệch.
+- [Thanh Thanh Phương chuyển sheet đã ban hành và thư mục 1. TD](facts/ho-so-kiem-tra-mst-3600840461-chuyen-da-ban-hanh.md) - MST 3600840461 ở `01_DA_BAN_HANH` dòng 24; thư mục `2026\1. TD\18. THANH THANH PHUONG_3600840461`.
 - [Ô Bảng tính chưa có nguồn thì tô đỏ](facts/preference-to-do-o-chua-co-nguon-bang-tinh.md) - Ô Bang tinh không có nguồn để trống và tô đỏ; số 0 có trên nguồn giữ chữ đen.
 - [Hồ sơ kiểm tra MST 3603403068 - Thành Sen](facts/ho-so-kiem-tra-mst-3603403068-thanh-sen.md) - TONG HOP 06/12 tối: gỡ switch tiền/ngày Mail Merge; BB làm việc GS hiện 11/12/2026; tiền cache dạng 3.711.345.
 - [Hồ sơ kiểm tra MST 3603057410 - Nông sản Lưu Hoài Anh](facts/ho-so-kiem-tra-mst-3603057410-nong-san-luu-hoai-anh.md) - Bang tinh kỳ 2022-2025 đã đổ KQKDSXKD và CDKT; sổ chưa có MST; chưa có KQ2.1.
@@ -158,3 +159,6 @@
 - [Chốt thêm hồ sơ xác minh Phát Hoàng Long 06-07/12/2026](facts/ho-so-xac-minh-mst-3600974507-phat-hoang-long-chot-20261207.md) - BBLV bỏ 2 hóa đơn loại chi phí; CV cột tình trạng MST; cam kết cuối file; căn cứ QĐ 1161.
 - [Ngày phân công không tách khỏi ngày công bố](facts/decision-ngay-phan-cong-trung-ngay-cong-bo.md) - Mục 6 và mục 7 Văn bản đề nghị cùng dùng Ngay_cong_bo; không thêm cột Ngay_phan_cong.
 - [Phôi giải thể dùng cùng tên trường trộn ngày với phôi kế hoạch](facts/decision-phoi-giai-the-truong-tron-giong-ke-hoach.md) - User chốt đổi ngày gõ cứng trên MAUTONG HOP GIAI THE sang MERGEFIELD giống phôi kế hoạch.
+- [masothue.com chặn tra cứu tự động, cần người dùng tra tay](facts/reference-masothue-chan-truy-cap-tu-dong.md) - Tra trạng thái MST trên masothue.com không tự động được (08/12/2026): đưa danh sách mã để người dùng tra bằng trình duyệt
+- [Vina Minh Phát (MST 3602373999) đã ban hành, thư mục 16 trong 1. TD](facts/vina-minh-phat-3602373999-da-ban-hanh-va-thu-muc-1-td.md) - Chuyển 09/12/2026: dòng 22 sheet 01_DA_BAN_HANH, thư mục 16. VINA MINH PHAT
+- [Phúc Nguyên Tiến (MST 3603698904) đã ban hành, thư mục 17 trong 1. TD](facts/phuc-nguyen-tien-3603698904-da-ban-hanh-va-thu-muc-1-td.md) - Chuyển 09/12/2026: dòng 23 sheet 01_DA_BAN_HANH, thư mục 17. PHUC NGUYEN TIEN

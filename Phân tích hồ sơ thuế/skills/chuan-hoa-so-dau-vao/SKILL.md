@@ -65,6 +65,7 @@ Báo cho cán bộ: nguồn đọc được, nguồn lệch và vì sao, nguồn
 - Sổ chỉ có một tháng mà tên tệp ghi cả năm: xem ngày đầu, ngày cuối và dòng cộng trước khi dùng. Sổ không đủ năm thì bỏ năm đó khỏi `nguon.nkc` (khai dạng {năm: mẫu}), ghi lý do ở `ghi_chu_nguon`, đề nghị bổ sung.
 - Tệp NXT mỗi tháng một sheet có thể lẫn sheet năm trước: bộ đọc chỉ lấy sheet đúng năm trong tên tệp và báo tháng thiếu.
 - Tệp XML toàn byte 0 (Drive chưa tải về): bộ tìm tệp bỏ qua, tên ghi ở `thu_vien.TEP_HONG`.
+- Huy Khang 08/12/2026: `chuan_hoa_bang_ke.py` bỏ qua HTKK 2020-2021 (tiêu đề "Ngày, tháng, năm phát hành", hai dòng gộp lệch), TT80 2022 (tên sheet Excel cắt 31 ký tự, chiều nằm ở ô A2), và tệp `BANGKEMUAVAO`/`BANGKEBANRA` (không có khoảng). Khi gặp bố cục đó: chuyển bảng kê đã gộp sang sheet `Bang_ke_mua_vao`/`Bang_ke_ban_ra` rồi khai `nguon.bang_ke`; không ghi 0.
 
 ## Giới hạn
 Không tự đọc được mọi phần mềm. Tờ khai GTGT theo tháng đã gộp quý ở `thu_vien.doc_to_khai_gtgt`. Chưa đọc: tệp xuất FoxPro chữ mã VNI (cột sh_ctu, tk_no, tk_co), sổ PDF hoặc ảnh quét (dùng skill OCR trước).

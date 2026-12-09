@@ -78,3 +78,5 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-12-07) [[Mô hình Mail Merge phân luồng theo loại hình kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-07 (dedup) - status: open
 
 - [ ] (2026-12-07) [[Quy chuẩn ngày tháng các văn bản trong bộ hồ sơ kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-07 (dedup) - status: open
+
+- [ ] (2026-12-08) [[Cấu trúc bộ hồ sơ xác minh NCC rủi ro và TNCN nhiều nguồn thu nhập]]: đề xuất bổ sung từ chat 2026-12-08 (dedup) - status: open
