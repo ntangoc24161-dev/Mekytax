@@ -149,3 +149,12 @@
 - [Nhánh A 08/12 chiều: chủ chốt chạy lại B1, việc t_f23d2262bf38 chưa xong MOVE 5 CV](facts/nhanh-a-b1-chay-lai-17h-2026-12-08.md) - Chủ chốt chạy lại B1 lúc 17:27; đến ~17:29 việc vẫn running, cặp 1124 còn trong CV MOI, checklist B1 chưa đạt.
 - [CV MOI chiều 08/12 có file danh sách 408 công ty CV 6983](facts/cv-moi-6983-danh-sach-408-cty-2026-12-08.md) - Khoảng 17:18-17:21 08/12, CV MOI có `Danh sach 408 cong ty - CV 6983.xlsx` và 1 ảnh jpg, ngoài phạm vi 5 CV đang chạy B1.
 - [Nhánh A 08/12 tối: chạy lại B1 vẫn chặn Cổng 1](facts/nhanh-a-b1-chan-18h-2026-12-08.md) - Việc t_f23d2262bf38 chạy lại B1 sau 17:27 vẫn blocked: worker không thấy Drive cungcapthongtin, chưa MOVE 5 CV.
+- [Nhánh A 08/12: B1 xong trong chat (5 CV 07/12)](facts/nhanh-a-b1-xong-trong-chat-2026-12-08.md) - B1 năm CV 1124/677/2552/C46028/13047 đã ghi sổ 903-942, tạo folder 314-318 và UPLOAD_UPDATE trên Drive cungcapthongtin.
+- [Nhánh A 08/12 B2 đã gửi xem trước KT1 17 DN, chưa chốt in](facts/nhanh-a-b2-xem-truoc-kt1-17-dn-2026-12-08.md) - B2 đã gửi PDF xem trước 17 DN / 94 trang lên bot CA; cột O còn Mới, chưa in chưa Zalo.
+- [Chốt làm B1 thẳng trong chat khỏi vòng chờ trả lời](facts/quyet-dinh-lam-b1-trong-chat-khoi-cho-tra-loi-2026-12-08.md) - Chủ chọn làm checklist B1 trong chat, không chạy lại worker t_f23d2262bf38 khi nhãn CHỜ TRẢ LỜI lặp.
+- [Chốt làm lại phân công KT1 đợt 08/12 theo nhóm](facts/chot-lam-lai-phan-cong-kt1-theo-nhom-2026-12-08.md) - Anh chốt gán lại cột N theo công văn (2552 Nhóm 2, C46028 Nhóm 3, 13047 Nhóm 4), in theo skill nhóm, chưa chốt in.
+- [Nhánh A 08/12 B2 đã gửi xem trước KT1 theo nhóm, chưa chốt in](facts/nhanh-a-b2-xem-truoc-kt1-theo-nhom-2026-12-08.md) - 17 dòng KT1 ghi Nhóm 2/3/4; PDF 12 trang gửi bot CA; cột O vẫn Mới; con trỏ kế tiếp = 1.
+- [Nhánh A 08/12 B2 đã đóng chữ lên bản sao CV gốc, chưa chốt in](facts/nhanh-a-b2-dong-chu-cv-goc-chua-chot-in-2026-12-08.md) - Anh chốt hướng in: đóng phân công lên công văn gốc; Drive 315-317 chưa ghi đè; chưa chốt in.
+- [Nhánh A 09/12 B2 vẫn chờ chốt in 17 dòng KT1](facts/nhanh-a-b2-chua-chot-in-2026-12-09.md) - Sáng 09/12 anh hỏi đã xong chưa: B1 xong, B2 xem trước theo nhóm đã gửi bot CA, chưa chốt in.
+
+- [Quét CV MOI 12h 09/12: 0 file mới, còn 28311 hỏng](facts/quet-cv-moi-12h-2026-12-09.md)

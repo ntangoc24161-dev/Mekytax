@@ -8,17 +8,17 @@
   },
   "xuat-danh-sach-ho-so-ca": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "dong-bo-thu-muc-ca": {
    "learned": [],
-   "shown": 8,
+   "shown": 10,
    "used": 0
   },
   "theo-doi-cung-cap-ca": {
    "learned": [],
-   "shown": 4,
+   "shown": 8,
    "used": 0
   },
   "doc-ocr": {
@@ -28,7 +28,7 @@
   },
   "tra-cuu-nnt-tu-dong": {
    "learned": [],
-   "shown": 4,
+   "shown": 6,
    "used": 0
   },
   "query-wiki": {
@@ -58,7 +58,7 @@
   },
   "tra-cuu-ioffice-dong-nai": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "xu-phat-vphc-thue-hoa-don": {
@@ -92,6 +92,11 @@
    "used": 0
   },
   "in-phan-cong-kt1": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "giai-doan-2-phan-tich-du-lieu-co-quan-thue": {
    "learned": [],
    "shown": 1,
    "used": 0

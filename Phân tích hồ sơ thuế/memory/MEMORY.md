@@ -208,3 +208,7 @@
 - [Phiếu chuyển cho nhiều công ty: gom chung một phiếu](facts/pref-phieu-chuyen-nhieu-cong-ty-gom-1-phieu.md) - Lập phiếu chuyển nội bộ cho nhiều công ty thì liệt kê chung 1 phiếu, không tách file riêng.
 - [Đã dự thảo phiếu chuyển trạng thái 09 cho 4 công ty (08/12/2026)](facts/user-phieu-chuyen-tt09-4-cong-ty-2026-12-08.md) - Một phiếu chung cho Trí Quyên, Vĩnh Trường Phát, Hoàng Huy Đạt, Lưu Hoài Anh; số phiếu để trống, còn điểm cần kiểm trước khi trình.
 - [Tạo trợ lý theo dõi phiếu chuyển QLHSDN](facts/decision-tro-ly-theo-doi-phieu-chuyen-qlhsdn.md) - Vai mới `theo-doi-phieu-chuyen-qlhsdn` theo dõi và lập phiếu `/PC-TCS3` sang Tổ QLHSDN, TMS 09; nhiều công ty gom 1 phiếu.
+- [Đánh giá thiếu hồ sơ 4 DN Huy Khang, Nhất Vinh, Huy Thành Phát, Đại Huy Hoàng](facts/user-danh-gia-thieu-ho-so-4-dn-2026-12-09.md) - Ngày 09/12/2026 cả 4 DN còn thiếu để lên mức E; ưu tiên chung IN11 sao kê/UNC và IN12 GDLK.
+- [Huy Thành Phát MST 3603820015 mức E mỏng kỳ 2021-2025](facts/user-gd1-huy-thanh-phat-3603820015.md) - GĐ1 09/11: mức E mỏng; đã có sao kê Eximbank 2023.Q4-2025.Q4; thiếu XNT 2022, sao kê đầu kỳ và GDLK.
+- [Đã tổng hợp NLĐ từ QTT TNCN Nhất Vinh MST 3601946069 kỳ 2016-2025](facts/user-tong-hop-tncn-nld-nhat-vinh.md) - File 4 sheet tại sao-luu/; 495 dòng NLĐ, 274 unique; 2016-2025 đủ QTT năm; chưa copy được ổ G ngày 09/12/2026.
+- [TNCN Đại Huy Hoàng mới có NLĐ năm 2025, chưa bóc 2018-2024](facts/user-tong-hop-tncn-nld-dai-huy-hoang.md) - MST 3602179712: vault chỉ 10 NLĐ 2025; XML QTT 2018-2024 chưa vào vì ổ G không gắn.

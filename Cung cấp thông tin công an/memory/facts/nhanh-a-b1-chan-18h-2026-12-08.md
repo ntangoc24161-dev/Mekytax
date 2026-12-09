@@ -1,4 +1,5 @@
 ---
+superseded_by: nhanh-a-b1-xong-trong-chat-2026-12-08
 type: business
 provenance: source
 origin: javis-learned
@@ -14,3 +15,7 @@ Nhánh A việc `t_f23d2262bf38` (`wf:quản-lý-công-văn-công-an`) xử lý 
 - Hạn (tính đến 08/12): 1124, 677, C46028 đã quá hạn; 2552 và 13047 hạn 10/12/2026.
 
 **Áp dụng:** Không sang B2 khi Cổng 1 chưa đạt. Không lặp vòng khi worker chưa list thấy Drive cungcapthongtin ACTIVE. Sau B1, xem trước bot CA vẫn chờ chủ chốt trước khi in/Zalo.
+
+
+## Lịch sử
+- [2026-12-08] Bị thay thế bởi [[nhanh-a-b1-xong-trong-chat-2026-12-08]] (user đổi thông tin).
