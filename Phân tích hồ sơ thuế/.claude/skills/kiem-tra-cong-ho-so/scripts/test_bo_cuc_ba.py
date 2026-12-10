@@ -60,6 +60,64 @@ class BoCucBa(unittest.TestCase):
                 ds.append(p)
             self.assertEqual(tv.doc_to_khai_gtgt(ds)[(2021, 2)]["ct23"], "500")
 
+    def test_so_chi_tiet_s03b_ma_hieu_bo_sheet_cuoi(self):
+        """Sổ S03b-DNN: sheet đầu là trang ký, dữ liệu ở sheet có 'Mã hiệu : {tk}'."""
+        with tempfile.TemporaryDirectory() as d:
+            p = tep(d, "511.xlsx", {
+                "SHN": [["CỘNG PHÁT SINH"], ["Người lập"]],
+                "SHVND": [
+                    ["Mẫu số S03b-DNN"],
+                    ["Mã hiệu :511 - Doanh thu"],
+                    ["Ngày", "Chứng từ", "", "Diễn giải", "Nhật ký chung", "", "TK", "Số tiền VND", ""],
+                    ["Ghi sổ", "Số", "Ngày", "", "Trang", "STT", "DU", "Nợ", "Có"],
+                    ["", "", "", "SỐ DƯ ĐẦU KỲ", "", "0", "0", 0, 0],
+                    ["02/01/2024", "HD.1", "02/01/2024", "Bán hàng", "", "", "131", 0, 100],
+                    ["31/12/2024", "KC.1", "31/12/2024", "Kết chuyển", "", "", "911", 100, 0],
+                    ["", "", "", "CỘNG PHÁT SINH", "", "", "", 100, 100],
+                    ["", "", "", "SỐ DƯ CUỐI KỲ", "", "", "", 0, 0],
+                ],
+            })
+            s = tv.doc_so_chi_tiet(p, "511")["511"]
+            self.assertEqual((s["dk"], s["cs"], s["ck"]), ((0.0, 0.0), (100.0, 100.0), (0.0, 0.0)))
+            with self.assertRaises(ValueError):
+                tv.doc_so_chi_tiet(p, "632")
+
+    def test_so_chi_tiet_nhan_tk_con(self):
+        """Tệp tên 642 nhưng mã hiệu 6422 vẫn đọc khi hỏi TK 642."""
+        with tempfile.TemporaryDirectory() as d:
+            p = tep(d, "25.642.xlsx", {"IN": [
+                ["SỔ CHI TIẾT TÀI KHOẢN"],
+                ["Mã hiệu : 6422-Chi phí quản lý"],
+                ["Ngày", "Chứng từ", "", "Diễn giải", "TK", "Số tiền VND", ""],
+                ["ghi sổ", "Số", "Ngày", "", "ĐU", "Nợ", "Có"],
+                ["", "", "", "Số dư đầu kỳ", "", 0, 0],
+                ["02/01/2024", "PC.1", "02/01/2024", "Chi phí", "331", 50, 0],
+                ["31/12/2024", "KC.1", "31/12/2024", "Kết chuyển", "911", 0, 50],
+                ["", "", "", "Cộng phát sinh", "", 50, 50],
+                ["", "", "", "Số dư cuối kỳ", "", 0, 0],
+            ]})
+            s = tv.doc_so_chi_tiet(p, "642")["642"]
+            self.assertEqual(s["cs"], (50.0, 50.0))
+
+    def test_cong_no_tong_hop_theo_doi_tuong(self):
+        """Sổ tổng hợp công nợ theo đối tượng: TT | Mã | Tên | Đầu kỳ | Phát sinh | Cuối kỳ."""
+        with tempfile.TemporaryDirectory() as d:
+            p = tep(d, "131 TONG.xlsx", {"IN": [
+                ["SỔ TỔNG HỢP CÔNG NỢ THEO ĐỐI TƯỢNG"],
+                ["Tài khoản : 131 - Phải thu"],
+                ["TT", "Mã", "Tên đối tượng", "Số dư đầu kỳ (Vnd)", "", "Phát sinh trong kỳ (Vnd)", "", "Số dư cuối kỳ (Vnd)", ""],
+                ["", "", "", "Nợ", "Có", "Nợ", "Có", "Nợ", "Có"],
+                ["1", "A01", "Khách A", 10, 0, 20, 5, 25, 0],
+                ["2", "B02", "Khách B", 0, 0, 8, 8, 0, 0],
+            ]})
+            o, tc = tv.doc_cong_no(p, "131")
+            self.assertEqual(len(o), 2)
+            self.assertEqual(o[0]["ma"], "A01")
+            self.assertEqual(o[0]["so"], [10, 0, 20, 5, 25, 0])
+            self.assertEqual(tc[2], 28)
+            with self.assertRaises(ValueError):
+                tv.doc_cong_no(p, "331")
+
     def test_bang_ke_chuan_hoa_bo_sheet_hoa_don(self):
         with tempfile.TemporaryDirectory() as d:
             p = tep(d, "b.xlsx", {"HDDT_Mua_vao": [["x"]], "Bang_ke_Mua_vao": [["t"], ["So_HD", "Ngay_HD", "MST_goc", "GT_chua_thue", "Thue_GTGT", "Ten_DoiTac", "Mat_hang"],

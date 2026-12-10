@@ -3,6 +3,8 @@
 > Chỉ mục bộ nhớ dài hạn của Javis. Mỗi dòng = 1 ký ức, trỏ tới file trong `facts/`.
 > Nội dung file này được nạp vào đầu mỗi câu hỏi để Javis nhớ ngữ cảnh.
 
+- [Đã cập nhật v2 Đại Huy Hoàng MST 3602179712 theo skill 08/12](facts/user-cap-nhat-dhh-v2-skill-0812.md) - 08/12/2026: mức C; 80 QT ĐÃ_CHẠY 48 / KĐD 20; 28 TC Cao 3; 1 F0 Minh Khôi 15,56 tỷ; bản gửi 15 câu; GIAO KÈM LƯU Ý; không TK 156.
+- [Đã chạy lại v2 Huy Thành Phát MST 3603820015 kỳ 2021-2025](facts/user-da-chay-lai-htp-v2-20261208.md) - 08/12/2026: mức C; 80 QT ĐÃ_CHẠY 51 / KĐD 17; 28 TC Cao 5; bản gửi 18 câu; GIAO KÈM LƯU Ý; không AT-NXT 156; không BCTC 2025.
 - [Chốt KQ3 2 sheet và gộp 6 chuyên viên lệnh lẻ vào 3 vai KQ](facts/decision-chot-kq3-2-sheet-va-gop-6-chuyen-vien.md) - 08/12/2026: chuẩn vận hành KQ3 2 sheet; Master 8 sheet tách ngoài không dùng cho hồ sơ mới; 6 chuyên viên module gộp vào phan-tich-vien-cqt / so-cty / so-sach-dn.
 - [Đã chạy GĐ2 và GĐ3 Kiến Thành Tân MST 3603216935 kỳ 2015-2025](facts/user-gd23-kien-thanh-tan-3603216935.md) - Mức D; KQ2.1/KQ3 v2 theo 11/11 (HD01 Không, 20 NCC ĐKKD, 6 NCC mới); KQ2.2 v1; Cao 6 Trung bình 12; 3 NCC F1 tầng hai không kích HD01.
 - [Đã kiểm kê GĐ1 Kiến Thành Tân MST 3603216935 kỳ 2015-2025](facts/user-gd1-kien-thanh-tan-3603216935.md) - Mức D; NNT không F0/F1/CA; IN05 v2 có 24 NLĐ 05-1; thiếu GTGT Q4/2022 và Q1-Q3/2023, sao kê NH, GDLK, QTT 2023 không phụ lục, 3.3.
@@ -208,7 +210,12 @@
 - [Phiếu chuyển cho nhiều công ty: gom chung một phiếu](facts/pref-phieu-chuyen-nhieu-cong-ty-gom-1-phieu.md) - Lập phiếu chuyển nội bộ cho nhiều công ty thì liệt kê chung 1 phiếu, không tách file riêng.
 - [Đã dự thảo phiếu chuyển trạng thái 09 cho 4 công ty (08/12/2026)](facts/user-phieu-chuyen-tt09-4-cong-ty-2026-12-08.md) - Một phiếu chung cho Trí Quyên, Vĩnh Trường Phát, Hoàng Huy Đạt, Lưu Hoài Anh; số phiếu để trống, còn điểm cần kiểm trước khi trình.
 - [Tạo trợ lý theo dõi phiếu chuyển QLHSDN](facts/decision-tro-ly-theo-doi-phieu-chuyen-qlhsdn.md) - Vai mới `theo-doi-phieu-chuyen-qlhsdn` theo dõi và lập phiếu `/PC-TCS3` sang Tổ QLHSDN, TMS 09; nhiều công ty gom 1 phiếu.
-- [Đánh giá thiếu hồ sơ 4 DN Huy Khang, Nhất Vinh, Huy Thành Phát, Đại Huy Hoàng](facts/user-danh-gia-thieu-ho-so-4-dn-2026-12-09.md) - Ngày 09/12/2026 cả 4 DN còn thiếu để lên mức E; ưu tiên chung IN11 sao kê/UNC và IN12 GDLK.
-- [Huy Thành Phát MST 3603820015 mức E mỏng kỳ 2021-2025](facts/user-gd1-huy-thanh-phat-3603820015.md) - GĐ1 09/11: mức E mỏng; đã có sao kê Eximbank 2023.Q4-2025.Q4; thiếu XNT 2022, sao kê đầu kỳ và GDLK.
-- [Đã tổng hợp NLĐ từ QTT TNCN Nhất Vinh MST 3601946069 kỳ 2016-2025](facts/user-tong-hop-tncn-nld-nhat-vinh.md) - File 4 sheet tại sao-luu/; 495 dòng NLĐ, 274 unique; 2016-2025 đủ QTT năm; chưa copy được ổ G ngày 09/12/2026.
-- [TNCN Đại Huy Hoàng mới có NLĐ năm 2025, chưa bóc 2018-2024](facts/user-tong-hop-tncn-nld-dai-huy-hoang.md) - MST 3602179712: vault chỉ 10 NLĐ 2025; XML QTT 2018-2024 chưa vào vì ổ G không gắn.
+- [Bộ file đầu ra Lệnh 3 và chỗ skill GĐ3 còn hợp đồng cũ](facts/reference-bo-file-dau-ra-lenh-3-va-skill-gd3-con-hop-dong-cu.md) - Hỏi 08/12/2026: Lệnh 3 ra 3 file Excel lõi; skill giai-doan-3-hoan-chinh-ho-so vẫn còn mô tả KQ3 9 sheet cũ.
+- [Đã chạy lại v3 Huy Khang MST 3603755214 kỳ 2020-2025](facts/user-huy-khang-v3-3603755214-20261208.md) - 08/12/2026: mức D; cổng kiểm GIAO KÈM LƯU Ý; 6 NCC F0; 4 HĐ bán dưới giá vốn; cty gửi thiếu bảng kê Q2/2024.
+- [Tổng hợp NLĐ Đại Huy Hoàng 2021-2025 có ở IN05, chưa có file xuyên năm](facts/user-nld-dai-huy-hoang-2021-2025-in05.md) - 09/12/2026: IN05 có 5 năm NLĐ; file 1.4 chỉ 2025; Phần III KQ2_TNCN_LD2 trống
+- [Đã chạy v2 gói A+B+C Nhất Vinh MST 3601946069 kỳ 2016-2025](facts/user-nhat-vinh-3601946069-v2-da-chay.md) - 09/12/2026: mức C; HD03 F0 2,23%; Top-5 69,42%; 4 NCC F0; bản v1 chuyển sao-luu
+- [Kết quả chạy mới lưu thư mục Drive, bản cũ chuyển vào sao-luu](facts/pref-ket-qua-moi-luu-drive-ban-cu-vao-sao-luu.md) - User chỉ định: bản mới ở thư mục hồ sơ trên Drive, bản chạy cũ vào sao-luu
+- [Mặt hàng Huy Thành Phát đọc từ bảng kê công ty (mẫu quản trị)](facts/user-bang-ke-cty-htp-mat-hang-mua-ban.md) - 09/12/2026: lấy mặt hàng từ bảng kê công ty, không dùng HĐĐT portal; mua 26,05 tỷ, bán 34,59 tỷ
+- [Đã gộp bảng kê và tạo Tong_hop_HDDT_BangKe Huy Khang MST 3603755214 kỳ 2020-2025](facts/user-huy-khang-3603755214-tong-hop-hddt-bang-ke-2020-2025.md) - 09/12/2026: bảng kê 2022-2025 lấy theo bản mới gộp, mua 8.951 dòng, bán 8.887 dòng; KQ2/KQ3 v3 chưa chạy lại.
+- [Bang tinh lưu trong thư mục 0. BIEN BAN, không giữ bản sao](facts/pref-lap-bang-tinh-vao-0-bien-ban.md) - Bang tinh phải nằm ở 0. BIEN BAN của folder DN; user chốt chuyển hẳn, không giữ bản sao ở 4. KET QUA PHAN TICH.
+- [Phúc Nguyên Tiến: dòng 27 KQKDSXKD lấy thuế TNDN cả năm, 2024 dùng L01, 2020 dùng tờ khai bổ sung](facts/decision-phuc-nguyen-tien-kqkdsxkd-thue-tndn-theo-ct05.md) - Dòng 27 lấy tổng thuế cả năm (cột ct05 sau điều chỉnh), không lấy phần chênh lệch ct3/ct06; dòng 29 = dòng 26 - dòng 27.

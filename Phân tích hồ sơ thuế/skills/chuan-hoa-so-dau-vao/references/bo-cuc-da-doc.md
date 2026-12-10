@@ -32,4 +32,14 @@ Nhận theo tiêu đề và tên sheet, không theo công ty. Gặp bố cục k
 | Nhập xuất tồn | Mỗi tháng một sheet ("01-24", "02"...), "Mã hàng", "TỒN ĐẦU KỲ", "NHẬP TRONG KỲ", "XUẤT TRONG KỲ", "TỒN CUỐI KỲ" (SL, TT) | `doc_ton_kho` (`_nxt_theo_thang`) | Chỉ lấy sheet đúng năm trong tên tệp; tháng thiếu ghi `NXT_THANG_THIEU`. Đã khớp BCTC [141] 5 năm |
 | Công nợ | "BẢNG TỔNG HỢP CÔNG NỢ", "Tài Khoản : [1311 - ...]", cột "Mã Khách hàng", "Dư đầu", "Phát sinh", "Dư cuối" (Nợ, Có) | `doc_cong_no` | Đã khớp BCTC [131], [311], [312] |
 | Bảng kê | Mỗi tháng một sheet, tiêu đề đổi giữa tháng; danh sách hóa đơn cổng HĐĐT (sheet VAT RA, VAT VAO); tệp HTKK tháng (PL 01-1, PL 01-2, tiêu đề hai dòng) | `chuan_hoa_bang_ke.py` ra tệp chuẩn hóa rồi `doc_bang_ke` | Bán ra khớp tờ khai [34] từng năm |
+| Bảng kê | Tệp quý, sheet `Báo cáo`, dòng 3 tiêu đề, dòng 4 nhãn nhóm HHDV có chữ "chịu thuế GTGT" | `chuan_hoa_bang_ke.py` (không gộp dòng nhóm vào tiêu đề; cột thuế lấy ô ngắn nhất) | Không lấy cột 1 làm thuế |
 | Chưa đọc | Tệp xuất FoxPro (cột sh_ctu, ngayctu, tk_no, tk_co, no, co), chữ mã VNI | không | Gặp ở một công ty: chỉ có tháng 12 nên không dùng, đề nghị bổ sung |
+
+## Bố cục thêm 08/12/2026
+
+| Nguồn | Bố cục | Hàm | Lưu ý |
+|---|---|---|---|
+| Nhật ký chung | S03A-DNN: tiêu đề "Ngày Ghi Sổ" (xuống dòng), "Số hiệu TK ĐƯ", "Phát sinh trong kỳ"; dòng đầu chứng từ có ngày và tổng, dòng dưới có tài khoản | `nkc._nkc_s03a` | Cùng nhánh S03a-DN; nhận theo tiêu đề, không theo công ty |
+| Sổ chi tiết tài khoản | S03b-DNN: "Mã hiệu : {tk}", sheet đầu có thể là trang ký (SHN); tiêu đề hai tầng Nợ/Có; dòng Số dư đầu / Cộng phát sinh / Số dư cuối | `doc_so_chi_tiet` (`_so_chi_tiet_s03b`) | Chọn sheet có mã hiệu đúng TK, không lấy sheet đầu nếu trống |
+| Công nợ | "SỔ TỔNG HỢP CÔNG NỢ THEO ĐỐI TƯỢNG", cột TT / Mã / Tên đối tượng / Số dư đầu kỳ / Phát sinh / Số dư cuối kỳ | `doc_cong_no` | Không có dòng Tổng cộng thì cộng các đối tượng |
+| BCTC XML | Bộ B01b-DNN TT133, `maTKhai` 684; BCTC HTKK cũ `maTKhai` 50 | `xml_tkhai.parse_xml` | 683 (B01a-DNN) và 402 đã có; thiếu 684 thì parse trả None và Lệnh 2 dừng |

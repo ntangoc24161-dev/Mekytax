@@ -42,8 +42,8 @@ class DuLieu:
         self.h = N.HoSo(cfg)
         self.h.kiem_dung_ho_so()
         self.ky = self.h.ky
-        if len(self.ky) > 6 or self.ky[0] < 2016 or self.ky[-1] > 2025:
-            raise SystemExit("Bộ dựng KQ2 nhận tối đa 6 năm trong khoảng 2016-2025")
+        if len(self.ky) > 10 or self.ky[0] < 2016 or self.ky[-1] > 2025:
+            raise SystemExit("Bộ dựng KQ2 nhận tối đa 10 năm trong khoảng 2016-2025")
         self.ghi_chu = []  # điều chưa làm được, in ra cuối
 
     @cached_property
@@ -78,9 +78,13 @@ class DuLieu:
         for y in self.ky:
             ra[y] = {}
             if "so_cai" in self.h.nguon:
-                ra[y] = tv.doc_so_cai(self.h.tep("so_cai", y, bat_buoc=True))
-                continue
-            mau = self.h.nguon.get("so_chi_tiet", "")
+                sc_mau = self.h.nguon["so_cai"]
+                p_sc = self.h.tep("so_cai", y, bat_buoc=not isinstance(sc_mau, dict)) if (not isinstance(sc_mau, dict) or str(y) in sc_mau) else None
+                if p_sc:
+                    ra[y] = tv.doc_so_cai(p_sc)
+                    continue
+            mau_raw = self.h.nguon.get("so_chi_tiet", "")
+            mau = mau_raw.get(str(y), "") if isinstance(mau_raw, dict) else mau_raw
             for tk in self.h.cfg.get("tk_so_chi_tiet", ["156", "152", "154", "621", "635"]):
                 p = tv.tim(self.h.goc, mau.replace("{nam}", str(y)).replace("{tk}", tk)) if mau else None
                 if p:
@@ -131,13 +135,17 @@ class DuLieu:
             info = {tag(e): (e.text or "").strip() for e in goc.iter() if tag(e) in ("maTKhai", "kyKKhai", "soLan")}
             if info.get("kyKKhai", "").isdigit():
                 k, lan = (info.get("maTKhai"), int(info["kyKKhai"])), int(info.get("soLan") or 0)
-                if k not in ra or lan > ra[k][0]:
+                if k not in ra or (lan, p.name) > (ra[k][0], ra[k][2]):
                     ra[k] = (lan, goc, p.name)
         return ra
 
+    def qtt_tncn(self, y):
+        """Quyết toán TNCN nộp sau cùng năm y (mã 953 TT80 hoặc 395 TT92)."""
+        return self.to_khai_nam.get(("953", y)) or self.to_khai_nam.get(("395", y))
+
     def nld(self, y):
         """Người lao động trên phụ lục 05-1, 05-2 của quyết toán TNCN nộp sau cùng năm y: [dict(ten, mst, cccd, tnct, uq, bk)]."""
-        k = self.to_khai_nam.get(("953", y))
+        k = self.qtt_tncn(y)
         if not k:
             return []
         _, ds = K1.nld_tncn(k[1])
@@ -159,15 +167,16 @@ class DuLieu:
         return ra
 
     def doanh_thu_tndn(self, y):
-        """Chỉ tiêu [04] phụ lục 03-1A của tờ khai TNDN nộp sau cùng."""
-        for (ma, nam), (_, goc, _) in self.to_khai_nam.items():
-            if nam != y:
+        """Chỉ tiêu doanh thu trên phụ lục 03-1A của tờ khai TNDN nộp sau cùng ([04] TT80 hoặc [01] TT156)."""
+        for (ma, nam), (_, goc, _) in sorted(self.to_khai_nam.items(), reverse=True):
+            if nam != y or ma not in ("892", "03"):
                 continue
-            pl = next((e for e in goc.iter() if tag(e) == "PLuc_03_1A_TNDN"), None)
-            if pl is not None:
-                v = next((x.text for x in pl.iter() if tag(x) == "ct04"), None)
-                if v:
-                    return so(v)
+            for pl_tag, ct_tag in (("PLuc_03_1A_TNDN", "ct04"), ("PL03_1A_TNDN", "ct01")):
+                pl = next((e for e in goc.iter() if tag(e) == pl_tag), None)
+                if pl is not None:
+                    v = next((x.text for x in pl.iter() if tag(x) == ct_tag), None)
+                    if v:
+                        return so(v)
         return None
 
     def cong_no(self, tk, y):

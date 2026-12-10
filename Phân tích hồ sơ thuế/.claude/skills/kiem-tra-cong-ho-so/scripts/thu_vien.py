@@ -61,11 +61,44 @@ def ngay(v):
 def chu(v):
     if isinstance(v, float) and v.is_integer():
         return str(int(v))
-    return str("" if v is None else v).strip()
+    return vni_unicode(str("" if v is None else v).strip())
+
+
+_VNI_PAIRS = [
+    ("aá", "ấ"), ("aà", "ầ"), ("aå", "ẩ"), ("aã", "ẫ"), ("aä", "ậ"), ("aâ", "â"),
+    ("aé", "ắ"), ("aè", "ằ"), ("aú", "ẳ"), ("aü", "ẵ"), ("aë", "ặ"), ("aê", "ă"),
+    ("aù", "á"), ("aø", "à"), ("aû", "ả"), ("aõ", "ã"), ("aï", "ạ"),
+    ("eá", "ế"), ("eà", "ề"), ("eå", "ể"), ("eã", "ễ"), ("eä", "ệ"), ("eâ", "ê"),
+    ("eù", "é"), ("eø", "è"), ("eû", "ẻ"), ("eõ", "ẽ"), ("eï", "ẹ"),
+    ("oá", "ố"), ("oà", "ồ"), ("oå", "ổ"), ("oã", "ỗ"), ("oä", "ộ"), ("oâ", "ô"),
+    ("où", "ó"), ("oø", "ò"), ("oû", "ỏ"), ("oõ", "õ"), ("oï", "ọ"),
+    ("ôù", "ớ"), ("ôø", "ờ"), ("ôû", "ở"), ("ôõ", "ỡ"), ("ôï", "ợ"),
+    ("uù", "ú"), ("uø", "ù"), ("uû", "ủ"), ("uõ", "ũ"), ("uï", "ụ"),
+    ("öù", "ứ"), ("öø", "ừ"), ("öû", "ử"), ("öõ", "ữ"), ("öï", "ự"),
+    ("yù", "ý"), ("yø", "ỳ"), ("yû", "ỷ"), ("yõ", "ỹ"), ("yï", "ỵ"),
+]
+_VNI_TBL = {}
+for _k, _v in _VNI_PAIRS:
+    _VNI_TBL[_k] = _v
+    _VNI_TBL[_k.upper()] = _v.upper()
+    _VNI_TBL[_k[0].upper() + _k[1]] = _v.upper()
+for _k, _v in [("ñ", "đ"), ("Ñ", "Đ"), ("ö", "ư"), ("Ö", "Ư"), ("ô", "ơ"), ("Ô", "Ơ"),
+               ("æ", "ỉ"), ("Æ", "Ỉ"), ("ò", "ị"), ("Ò", "Ị"), ("ó", "ĩ"), ("Ó", "Ĩ")]:
+    _VNI_TBL[_k] = _v
+_RX_VNI = re.compile("|".join(re.escape(k) for k in sorted(_VNI_TBL, key=len, reverse=True)))
+_VNI_TRIG = re.compile(
+    r"(?:[aAeEoOuUyY][ùøûõïáàåãäéèúüëâêÙØÛÕÏÁÀÅÃÄÉÈÚÜËÂÊ]|[ôöÔÖ][ùøûõïÙØÛÕÏ]|[ñÑöÖæÆ])"
+)
+
+
+def vni_unicode(text):
+    if not isinstance(text, str) or not _VNI_TRIG.search(text):
+        return text
+    return _RX_VNI.sub(lambda x: _VNI_TBL[x.group(0)], text)
 
 
 def chuan(s):
-    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", str("" if s is None else s))).strip().lower()
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", vni_unicode(str("" if s is None else s)))).strip().lower()
 
 
 def mst(v):
@@ -286,9 +319,65 @@ def doc_so_mua(p):
 
 
 # ---------------------------------------------------------------- sổ cái, kho, công nợ
+def ngay_so(v):
+    """Nhận cả ngày gõ nhầm cuối tháng 30 ngày (như 31/09/2023 -> 30/09/2023) khi đọc sổ kế toán."""
+    d = ngay(v)
+    if d is not None:
+        return d
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(20\d\d)", str(v or "").strip()[:10])
+    if m:
+        import calendar
+        dd, mm, yy = int(m[1]), int(m[2]), int(m[3])
+        if 1 <= mm <= 12 and calendar.monthrange(yy, mm)[1] < dd <= 31:
+            return dt.date(yy, mm, calendar.monthrange(yy, mm)[1])
+    return None
+
+
+def _so_cai_nhieu_sheet(sheets):
+    """Workbook gồm nhiều sheet sổ cái đặt tên theo số hiệu tài khoản ('111', '131', '154', '511', '632'...)."""
+    tk_sheets = [(t.strip(), rs) for t, rs in sheets if re.fullmatch(r"[1-9]\d{2,3}", t.strip())]
+    if len(tk_sheets) < 5:
+        return None
+    out = {}
+    for tk, rows in tk_sheets:
+        h = next((i for i, r in enumerate(rows[:15]) if any(chuan(c) == "diễn giải" for c in r)), None)
+        if h is None or h + 1 >= len(rows):
+            continue
+        sub = rows[h + 1]
+        c_no = next((i for i, c in enumerate(sub) if chuan(c) == "nợ"), None)
+        c_co = next((i for i, c in enumerate(sub) if chuan(c) == "có"), None)
+        c_ngay = next((i for i, c in enumerate(sub) if chuan(c) == "ngày"), None)
+        if c_no is None or c_co is None:
+            continue
+        dk, ck, cs, ps_no, ps_co = (0.0, 0.0), None, None, 0.0, 0.0
+        lay = lambda r, c: so_tien(r[c]) if c is not None and c < len(r) else 0.0
+        for r in rows[h + 2:]:
+            nhan = " ".join(chuan(x) for x in r[:6] if x not in (None, ""))
+            if "số dư đầu" in nhan:
+                dk = (lay(r, c_no), lay(r, c_co))
+            elif "số phát sinh" in nhan or "cộng số phát sinh" in nhan or "cộng phát sinh" in nhan:
+                if lay(r, c_no) or lay(r, c_co):
+                    cs = (lay(r, c_no), lay(r, c_co))
+            elif "số dư cuối" in nhan:
+                ck = (lay(r, c_no), lay(r, c_co))
+            elif c_ngay is not None and c_ngay < len(r) and ngay_so(r[c_ngay]):
+                ps_no += lay(r, c_no)
+                ps_co += lay(r, c_co)
+        cs = cs or (ps_no, ps_co)
+        if ck is None:
+            net = (dk[0] - dk[1]) + cs[0] - cs[1]
+            ck = (max(net, 0.0), max(-net, 0.0))
+        out[tk] = dict(dk=dk, ck=ck, cs=cs)
+    return out or None
+
+
 def doc_so_cai(p):
     """{tài khoản: {dk, ck, cs}} với mỗi giá trị là (Nợ, Có)."""
-    rows = cac_sheet(p)[0][1]
+    sheets = cac_sheet(p)
+    nhieu = _so_cai_nhieu_sheet(sheets)
+    if nhieu is not None:
+        return nhieu
+    rows = sheets[0][1]
     h = next(i for i, r in enumerate(rows[:30]) if any(chuan(c) == "diễn giải" for c in r))
     sub = rows[h + 1]
     c_no = next(i for i, c in enumerate(sub) if chuan(c) == "nợ")
@@ -348,12 +437,61 @@ def _so_chi_tiet_hai_cot(p, rows, tk):
     return {tk: dict(dk=dk, ck=cuoi, cs=(no, co), thieu_dong=thieu)}
 
 
+def _ma_hieu_tk(rows, tk):
+    """True nếu tiêu đề có 'Mã hiệu : {tk}' hoặc 'Tài khoản {tk}'. TK con (6422 khi hỏi 642) vẫn nhận."""
+    rx = re.compile(rf"(?:mã hiệu|tài khoản)\s*:?\s*{re.escape(tk)}\d*(?!\d)")
+    return any(rx.search(chuan(x)) for r in rows[:15] for x in r)
+
+
+def _so_chi_tiet_s03b(p, rows, tk):
+    """Sổ chi tiết S03b-DNN: 'Mã hiệu : {tk}', tiêu đề hai tầng Nợ/Có, dòng Số dư đầu / Cộng phát sinh / Số dư cuối."""
+    h = next((i for i, r in enumerate(rows[:20]) if cot(r, "Diễn giải") is not None), None)
+    if h is None:
+        raise ValueError(f"{p.name}: không thấy cột Diễn giải")
+    phu = rows[h + 1] if h + 1 < len(rows) else []
+    c_no = next((i for i, c in enumerate(phu) if chuan(c) == "nợ"), None)
+    c_co = next((i for i, c in enumerate(phu) if chuan(c) == "có"), None)
+    if c_no is None or c_co is None:
+        c_no, c_co = cot(rows[h], "Nợ"), cot(rows[h], "Có")
+    if c_no is None or c_co is None:
+        raise ValueError(f"{p.name}: không thấy cột Nợ, Có")
+    dk, no, co, cuoi, cong = (0.0, 0.0), 0.0, 0.0, None, None
+    lay = lambda r, c: so_tien(r[c]) if c < len(r) else 0.0
+    for r in rows[h + 1:]:
+        nhan = next((chuan(x) for x in r[:8] if chuan(x).startswith(("số dư đầu", "số dư cuối", "cộng phát sinh", "cộng"))), "")
+        if nhan.startswith("số dư đầu"):
+            dk = (lay(r, c_no), lay(r, c_co))
+        elif nhan.startswith(("cộng phát sinh", "cộng")):
+            cong = (lay(r, c_no), lay(r, c_co))
+        elif nhan.startswith("số dư cuối"):
+            cuoi = (lay(r, c_no), lay(r, c_co))
+        elif ngay(r[0] if r else None):
+            no += lay(r, c_no)
+            co += lay(r, c_co)
+    thieu = None
+    if cong and (abs(cong[0] - no) > 5 or abs(cong[1] - co) > 5):
+        thieu = (cong[0] - no, cong[1] - co)
+        no, co = cong
+    if cuoi is None:
+        net = (dk[0] - dk[1]) + no - co
+        cuoi = (max(net, 0.0), max(-net, 0.0))
+    lech = (dk[0] - dk[1]) + no - co - (cuoi[0] - cuoi[1])
+    if abs(lech) > 5:
+        raise ValueError(f"{p.name}: số dư đầu + phát sinh khác số dư cuối {lech:,.0f}")
+    return {tk: dict(dk=dk, ck=cuoi, cs=(no, co), thieu_dong=thieu)}
+
+
 def doc_so_chi_tiet(p, tk):
     """Sổ chi tiết một tài khoản (Số dư đầu, Cộng phát sinh, Số dư cuối; cột Phát sinh và Số dư tách Nợ, Có). Trả dạng như doc_so_cai."""
-    rows = cac_sheet(p)[0][1]
+    sheets = cac_sheet(p)
+    rows = next((rs for _, rs in sheets if _ma_hieu_tk(rs, tk)), sheets[0][1])
     if any(re.search(rf"tài khoản: ?{tk}(?!\d)", chuan(x)) for r in rows[:10] for x in r):
         return _so_chi_tiet_hai_cot(p, rows, tk)
-    if not any(re.search(rf"tài khoản {tk}(?!\d)", chuan(x)) for r in rows[:10] for x in r):
+    if any(re.search(rf"tài khoản {tk}(?!\d)", chuan(x)) for r in rows[:10] for x in r) and not any("mã hiệu" in chuan(x) for r in rows[:10] for x in r):
+        pass  # bố cục sổ cái một tài khoản (tiêu đề "Tài khoản NNN")
+    elif _ma_hieu_tk(rows, tk):
+        return _so_chi_tiet_s03b(p, rows, tk)
+    elif not any(re.search(rf"tài khoản {tk}(?!\d)", chuan(x)) for r in rows[:10] for x in r):
         raise ValueError(f"{p.name}: không phải sổ tài khoản {tk}")
     h = next(i for i, r in enumerate(rows[:20]) if any(chuan(c) == "diễn giải" for c in r))
     H = rows[h]
@@ -572,6 +710,26 @@ def doc_cong_no(p, tk):
             so = [so_tien(r[j]) if j < len(r) and la_so(r[j]) else 0.0 for j in cot_so]
             if r and chu(r[0]) and any(so):
                 out.append(dict(ma=chu(r[0]), ten=chu(r[1]), so=so))
+        if not out:
+            raise ValueError(f"{p.name}: không đọc được đối tượng nào")
+        return out, tong or [sum(x["so"][i] for x in out) for i in range(6)]
+    h = next((i for i, r in enumerate(rows[:20]) if r and chuan(r[0]) == "tt"
+              and cot(r, "Tên đối tượng") is not None and cot(r, "Số dư đầu kỳ", "Dư đầu") is not None), None)
+    if h is not None:  # "SỔ TỔNG HỢP CÔNG NỢ THEO ĐỐI TƯỢNG": TT | Mã | Tên | Đầu kỳ | Phát sinh | Cuối kỳ
+        if not any(re.search(rf"tài khoản\s*:?\s*{tk}(?!\d)", chuan(x)) for r in rows[:h] for x in r):
+            raise ValueError(f"{p.name}: tiêu đề không phải tài khoản {tk}")
+        H = rows[h]
+        cot_so = [cot(H, *lab) + k for lab in (("Số dư đầu kỳ", "Dư đầu"), ("Phát sinh",), ("Số dư cuối kỳ", "Dư cuối", "Cuối kỳ")) for k in (0, 1)]
+        if None in cot_so:
+            raise ValueError(f"{p.name}: thiếu cột số dư hoặc phát sinh")
+        for r in rows[h + 2:]:
+            if r and any(chuan(x).startswith(("tổng cộng", "cộng")) for x in r[:3]):
+                tong = [so_tien(r[j]) if j < len(r) else 0.0 for j in cot_so]
+                continue
+            so = [so_tien(r[j]) if j < len(r) and la_so(r[j]) else 0.0 for j in cot_so]
+            ma = chu(r[1]) if len(r) > 1 else ""
+            if ma and any(so):
+                out.append(dict(ma=ma, ten=chu(r[2]) if len(r) > 2 else ma, so=so))
         if not out:
             raise ValueError(f"{p.name}: không đọc được đối tượng nào")
         return out, tong or [sum(x["so"][i] for x in out) for i in range(6)]

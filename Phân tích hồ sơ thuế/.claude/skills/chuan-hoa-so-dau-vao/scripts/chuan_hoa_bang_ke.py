@@ -64,6 +64,12 @@ MAU_COT = [
 ]
 
 
+def la_dong_nhom(r):
+    """Dòng nhóm HHDV / dòng cộng: không gộp vào tiêu đề (chữ 'thuế GTGT' trong nhãn nhóm làm lệch cột)."""
+    s = bo_dau(r[0] if r else "")
+    return s.startswith("nhom ") or "nhom hhdv" in s or la_dong_tong(r)
+
+
 def tim_tieu_de(rows):
     """(dòng tiêu đề, {khóa: cột}) hoặc None. Gộp hai dòng tiêu đề (mẫu HTKK có tiêu đề con ở dòng dưới)."""
     for h, r in enumerate(rows[:25]):
@@ -71,16 +77,17 @@ def tim_tieu_de(rows):
             continue
         H = [bo_dau(c) for c in r]
         for k in (h - 1, h + 1):  # mẫu HTKK: tên cột ở dòng trên, tiêu đề con ở dòng dưới
-            if 0 <= k < len(rows):
+            if 0 <= k < len(rows) and not la_dong_nhom(rows[k]):
                 ke = [bo_dau(c) for c in rows[k]]
                 H += [""] * (len(ke) - len(H))
-                H = [(a + " " + (ke[j] if j < len(ke) else "")).strip() for j, a in enumerate(H)]
+                H = [(((ke[j] if j < len(ke) else "") + " " + a) if k < h else (a + " " + (ke[j] if j < len(ke) else ""))).strip()
+                     for j, a in enumerate(H)]
         c = {}
         for k, tim, tru in MAU_COT:
-            for t in tim:  # cụm trước ưu tiên hơn cụm sau
-                j = next((j for j, x in enumerate(H) if t in x and not any(z in x for z in tru) and j not in c.values()), None)
-                if j is not None:
-                    c[k] = j
+            for t in tim:  # cụm trước ưu tiên hơn cụm sau; trùng thì lấy ô ngắn nhất (tránh nhãn nhóm)
+                cung = [(j, x) for j, x in enumerate(H) if t in x and not any(z in x for z in tru) and j not in c.values()]
+                if cung:
+                    c[k] = min(cung, key=lambda p: (len(p[1]), p[0]))[0]
                     break
         if {"so", "ngay", "gt"} <= set(c):
             return h, c

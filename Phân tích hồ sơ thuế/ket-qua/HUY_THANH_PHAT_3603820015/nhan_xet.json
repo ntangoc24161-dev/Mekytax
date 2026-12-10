@@ -1,0 +1,62 @@
+{
+ "KQ2.1": {
+  "KQ2_Tong_hop_co": [
+   "Điểm cần xác minh chính của KQ2.1: 2 nhà cung cấp thuộc sheet F0 (Đăng Phú Phát Miền Đông 582.366.000, Trường An 157.407.408); 5 nhà cung cấp lớn nhất chiếm khoảng 65% giá trị mua; năm 2021 không có hóa đơn điện tử trong khi bảng kê và tờ khai có doanh thu 1.157.771.000; thiếu tờ khai GTGT quý 1/2021 và quý 4/2025; chưa có BCTC 2025.",
+   "Năm 2022 BCTC [01] = 0, khớp tờ khai TNDN 0; hóa đơn điện tử bán ra năm 2022 cũng 0. Đây là số trên hồ sơ, không phải thiếu nguồn."
+  ],
+  "KQ2_Doi_chieu_GTGT": [
+   "Doanh thu TNDN [04] khớp BCTC [01] các năm 2021-2024: 2021 1.157.771.000; 2022 0; 2023 4.098.246.332; 2024 22.695.878.685. Năm 2025 TNDN [04] 6.634.562.200, chưa có BCTC.",
+   "Năm 2021 HĐĐT bán ra 0, bảng kê và tờ khai 1.157.771.000 (quý 3 452.660.000, quý 4 705.111.000). Năm 2023 quý 4 HĐĐT, bảng kê và tờ khai cùng 4.098.246.332. Năm 2024 HĐĐT cộng quý 22.700.193.753, bảng kê 22.695.878.685, tờ khai 22.700.193.753, TNDN/BCTC 22.695.878.685.",
+   "Quý lệch: Q2/2024 HĐĐT cao hơn bảng kê và tờ khai 17.250.000; Q3/2024 bảng kê và tờ khai cao hơn HĐĐT 17.250.000; Q4/2024 HĐĐT khớp tờ khai 6.267.880.838, bảng kê thấp hơn 4.315.068. Năm 2025 HĐĐT và bảng kê 6.634.562.200; tờ khai quý 4 trống nên cộng quý 6.495.442.200.",
+   "Thiếu tờ khai GTGT quý 1/2021 và quý 4/2025. Bảng kê bán ra thiếu cả năm 2022, quý 1-3/2023, quý 3/2025."
+  ],
+  "KQ2_NCC_mua_vao": [
+   "197 người bán, giá trị mua 28.566.567.700; 5 người bán lớn nhất 18.529.898.703 chiếm 64.9% (ngưỡng P14 = 50%). Top 5: CÔNG TY TNHH THANH PHÚ BÌNH ĐỊNH 10.602.420.450; CÔNG TY TNHH ĐẦU TƯ, THƯƠNG MẠI VÀ PHÁT TRIỂN TRƯỜNG PHÁT 3.290.517.749; NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN XUẤT NHẬP KHẨU VIỆT NAM - CHI NHÁNH BẮC NINH 2.182.278.013; SHANDONG XINDA LUXIN WATERPROOF MATERIALS CO., LTD 1.417.645.454; CÔNG TY CỔ PHẦN XUẤT NHẬP KHẨU DOAN NGUYỄN 1.037.037.037.",
+   "2 người bán trùng sheet F0, tổng 739.773.408: CÔNG TY TNHH CƠ KHÍ XÂY DỰNG ĐĂNG PHÚ PHÁT MIỀN ĐÔNG MST 3603748231, 582.366.000, CV 24388/CCTKV-KT1 ngày 20/11/2023, Chi Cục thuế khu vực Biên Hòa - Vĩnh Cửu; CÔNG TY TNHH MTV MÁY CÔNG TRÌNH TRƯỜNG AN MST 2500713242, 157.407.408, CV 235/TCS9-QLDN ngày 08/04/2026, TCS9-HCM. Người nộp thuế không có trong F0, F1, sổ Công an.",
+   "Số hóa đơn chỉ ở một nguồn (bảng kê hoặc HĐĐT) cộng theo dòng: 166."
+  ],
+  "KQ2_NCC_chi_tiet_HD": [
+   "Chi tiết hóa đơn mua vào theo nhà cung cấp, dùng để truy ngược các dòng ở KQ2_NCC_mua_vao."
+  ],
+  "IN07_NCC_CanhBao": [
+   "NNT 3603820015 không có trên F0, F1, sổ Công an. Sổ cảnh báo sửa ngày 30/11/2026. Hai NCC F0: Đăng Phú Phát Miền Đông (CV 24388/CCTKV-KT1 ngày 20/11/2023) và Trường An (CV 235/TCS9-QLDN ngày 08/04/2026)."
+  ],
+  "KQ2_TNCN_LD2": [
+   "Quyết toán TNCN: 2021 có 13 lao động, TNCT 242.990.383, thuế khấu trừ 0; 2022 có 2 lao động, TNCT 27.900.000; 2023 có 14 lao động, TNCT 456.091.250, thuế 2.218.175; 2024 có 53 lao động, TNCT 3.720.760.500, thuế 15.225.817; 2025 có 28 lao động, TNCT 2.644.434.498, thuế 62.607.582, 2 người nguồn 05-2, 2 trường hợp trùng CCCD.",
+   "Có tệp tra cứu thu nhập nhiều nơi 2021-2025. Phần II ghi 25/45 lượt người có thu nhập nơi khác; phần V ghi 16/23 người trên bảng kê sai lệch với tra cứu; đủ danh sách ở sheet KQ2_TNCN_Da_nguon. Chưa có tờ khai TNCN quý.",
+   "Loại hình Công ty TNHH (không phải DNTN / TNHH MTV cá nhân): không xét loại lương chủ, KHÔNG_ÁP_DỤNG bước 4b."
+  ]
+ },
+ "KQ2.2": {
+  "KQ2_Tong_hop_co": [
+   "Điểm cần xác minh chính: chi tiền mặt đạt ngưỡng 54 phiếu, tổng 10.007.314.078; 2 hóa đơn bán dưới giá năm 2023; chứng từ 511 không ghép được 632 năm 2021 (diễn giải ghi mặt hàng thay vì số HĐ) và một số HĐ 2024-2025; chưa có sổ kho AT-NXT TK 156 và chưa có sao kê ngân hàng nạp được.",
+   "Năm 2022 doanh thu và giá vốn trên sổ = 0, khớp BCTC [01]=0. Không lập tồn kho vì cấu hình không có ton_kho."
+  ],
+  "KQ2_511_632": [
+   "Doanh thu TK 511: 2021 1.157.771.000; 2022 0; 2023 4.098.246.332; 2024 22.695.878.685; 2025 6.634.562.200. Giá vốn TK 632: 2021 1.141.534.875; 2022 0; 2023 3.992.714.785; 2024 20.078.537.359; 2025 6.385.579.926.",
+   "Trạng thái ghép: 50 chứng từ khớp, 9 không có 632, 7 không có 511. Bán dưới giá (khớp chứng từ và lãi nhỏ hơn hoặc bằng 0): 2023 HĐ 2 ngày 31/10/2023 Xí nghiệp Cơ khí Quang Minh, DT 224.510.000, GV 255.157.966, lãi -30.647.966; 2023 HĐ 4 ngày 28/11/2023 cùng khách, DT 330.796.400, GV 369.951.214, lãi -39.154.814.",
+   "Năm 2021 chứng từ 511 ghi BH21.xxx / tên hàng, chứng từ 632 ghi HĐ số, nên máy gắn KHÔNG_CÓ_632 / KHÔNG_CÓ_511 dù cùng ngày. Cần đối chiếu tay."
+  ],
+  "KQ2_511_632_MatHang": [
+   "Chưa đủ nguồn tên hàng: diễn giải nhật ký chung ghi tên khách hàng, không ghi mã hàng. Không chạy đánh giá mặt hàng mua-bán vì không có sổ kho AT-NXT TK 156."
+  ],
+  "KQ2_Kho_Gia_thanh": [
+   "Chưa lập tồn kho: hồ sơ không có AT-NXT TK 156. Có TONG_HOP_TON_KHO và SO_CHI_TIET_VAT_TU_HANG_HOA (kho 152) nhưng skill mục 9 chỉ nhận sổ 156. Ô để trống, không điền 0."
+  ],
+  "KQ2_NhapKho_HoaDon": [
+   "Đối chiếu nhập kho - hóa đơn theo nguồn đã có trên sheet. Năm không đủ sổ để trống."
+  ],
+  "KQ2_Gia_thanh_va_Dinh_muc": [
+   "Có BANG_TINH_GIA_THANH một số năm. Doanh nghiệp vừa thương mại vừa thi công: không tách 621/622/627 đầy đủ thì ghi chưa đủ nguồn cho giá thành sản xuất. Biên lãi gộp trên sổ xem KQ2_511_632."
+  ],
+  "KQ2_Cong_no_Tien_mat": [
+   "54 phiếu chi tiền mặt đạt ngưỡng, tổng 10.007.314.078: cần chứng từ thanh toán qua ngân hàng, xét điều kiện khấu trừ thuế đầu vào và điều kiện chi phí.",
+   "Chưa nạp sao kê ngân hàng vào phân tích (Phần 2 ghi Chưa nạp). Có file sao kê trong thư mục 2.3 nhưng IN11 trên KQ1.2 đang để trống do giới hạn script lap_kq1.",
+   "16 cụm hóa đơn mua cùng ngày, cùng người bán vượt ngưỡng, tổng doanh số chưa thuế 2.451.672.530."
+  ],
+  "KQ2_CongNo_DoiTuong": [
+   "Số dư 131/331 trên tổng hợp công nợ so BCTC CQT các năm 2021-2024 (cột chênh công thức). Năm 2025 chưa có BCTC nên cột BCTC trống.",
+   "Có lệch công nợ theo đối tượng so hóa đơn (máy đếm trên sheet). Mã nội bộ chưa gắn MST thì chưa kết luận thiếu hóa đơn."
+  ]
+ }
+}

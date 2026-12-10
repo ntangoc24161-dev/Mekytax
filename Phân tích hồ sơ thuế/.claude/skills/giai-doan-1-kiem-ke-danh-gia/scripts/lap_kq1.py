@@ -212,10 +212,14 @@ def _so(x):
 
 
 def nld_tncn(goc):
-    """Quyết toán 05/QTT-TNCN (gốc XML): (chỉ tiêu tờ khai chính, dòng IN05 loại NLD của phụ lục 05-1 và 05-2)."""
+    """Quyết toán 05/QTT-TNCN (gốc XML, mã 953 TT80 hoặc 395 TT92): (chỉ tiêu tờ khai chính chuẩn hóa theo mã 953, dòng IN05 loại NLD)."""
     tag = lambda e: e.tag.split("}")[-1]  # noqa: E731
+    ma_tk = next(((e.text or "").strip() for e in goc.iter() if tag(e) == "maTKhai" and e.text), "953")
+    tt92 = ma_tk == "395"
     chinh = next((e for e in goc.iter() if tag(e) == "CTieuTKhaiChinh"), None)
     m = {tag(x): x.text for x in chinh.iter() if len(x) == 0} if chinh is not None else {}
+    if tt92 and m:
+        m = dict(m, ct16=m.get("ct21"), ct23=m.get("ct28"), ct31=m.get("ct33"), ct35=m.get("ct24"), ct38=m.get("ct32"), ct40=m.get("ct45"))
     ra = []
     for pl, bk in (("PLuc_05_1_BK_QTT", "05-1"), ("PLuc_05_2_BK_QTT", "05-2")):
         for p in (e for e in goc.iter() if tag(e) == pl):
@@ -225,14 +229,22 @@ def nld_tncn(goc):
                     continue
                 r = dict(Loai_dong="NLD", Ho_ten=v["ct07"], MST_CN=v.get("ct08") or None, CCCD=v.get("ct09") or None, Nguon_BK=bk)
                 if bk == "05-1":
-                    r.update(Loai_thu_nhap="Tiền lương, tiền công (HĐLĐ từ 3 tháng)", Tong_TNCT=_so(v.get("ct12")), Thue_da_KT=_so(v.get("ct22")),
+                    if tt92:
+                        tnct, thue, bh = _so(v.get("ct11")), _so(v.get("ct21")), _so(v.get("ct17"))
+                        gt = sum(_so(v.get(k)) for k in ("ct15", "ct16", "ct17", "ct18"))
+                        tntt, pn, uq = _so(v.get("ct20")), _so(v.get("ct24")), v.get("ct10") in ("1", "true")
+                    else:
+                        tnct, thue, bh = _so(v.get("ct12")), _so(v.get("ct22")), _so(v.get("ct19"))
+                        gt = sum(_so(v.get(k)) for k in ("ct17", "ct18", "ct19", "ct20"))
+                        tntt, pn, uq = _so(v.get("ct21")), _so(v.get("ct26")), v.get("ct10") == "1"
+                    r.update(Loai_thu_nhap="Tiền lương, tiền công (HĐLĐ từ 3 tháng)", Tong_TNCT=tnct, Thue_da_KT=thue, BH_duoc_tru=bh,
                              Co_trich_10="Không áp dụng (05-1)", Co_HDLD="Có", Ca_nhan_cu_tru="Có",
-                             Tong_giam_tru=sum(_so(v.get(k)) for k in ("ct17", "ct18", "ct19", "ct20")), TN_tinh_thue=_so(v.get("ct21")),
-                             Thue_con_phai_nop=_so(v.get("ct26")), Ghi_chu="Ủy quyền quyết toán thay" if v.get("ct10") == "1" else None)
+                             Tong_giam_tru=gt, TN_tinh_thue=tntt, Thue_con_phai_nop=pn,
+                             Ghi_chu="Ủy quyền quyết toán thay" if uq else None)
                 else:
                     thue = _so(v.get("ct15"))
                     r.update(Loai_thu_nhap="Không HĐLĐ hoặc HĐLĐ dưới 3 tháng", Tong_TNCT=_so(v.get("ct11")), Thue_da_KT=thue,
-                             Co_trich_10="Có" if thue else "Không", Co_HDLD="Không")
+                             BH_duoc_tru=0.0, Co_trich_10="Có" if thue else "Không", Co_HDLD="Không")
                 ra.append(r)
     return m, ra
 
@@ -241,13 +253,16 @@ def in03_04_05(h, ds):
     r3, r4, r5 = [], [], []
     nld_nam = {}
     duong = {p.name: p for p in h.tep("to_khai_xml", nhieu=True, bat_buoc=True)}
-    moi = collections.defaultdict(int)
-    for t, _ in ds:
-        moi[(t.loai, str(t.nam), str(t.ky))] = max(moi[(t.loai, str(t.nam), str(t.ky))], int(t.so_lan or 0))
+    moi = {}
+    for t, ten in ds:
+        k = (t.loai, str(t.nam), str(t.ky))
+        cand = (int(t.so_lan or 0), ten)
+        if k not in moi or cand > moi[k]:
+            moi[k] = cand
     for t, ten in ds:
         if nam_cua(t) not in h.ky:
             continue
-        hieu_luc = "Có" if int(t.so_lan or 0) == moi[(t.loai, str(t.nam), str(t.ky))] else "Không"
+        hieu_luc = "Có" if (int(t.so_lan or 0), ten) == moi[(t.loai, str(t.nam), str(t.ky))] else "Không"
         if t.loai == "gtgt":
             r = dict(Nam=nam_cua(t), Ky=t.ky, Loai_TK="C (chính thức)" if t.loai_tkhai == "C" else "B (bổ sung)", Lan_BS=t.so_lan, La_ban_hieu_luc=hieu_luc, File_nguon=ten)
             r.update({"ct" + str(k): v for k, v in t.chi_tieu.items()})
