@@ -3,17 +3,17 @@
  "skills": {
   "tra-loi-cong-van": {
    "learned": [],
-   "shown": 6,
+   "shown": 8,
    "used": 0
   },
   "xuat-danh-sach-ho-so-ca": {
    "learned": [],
-   "shown": 5,
+   "shown": 6,
    "used": 0
   },
   "dong-bo-thu-muc-ca": {
    "learned": [],
-   "shown": 10,
+   "shown": 11,
    "used": 0
   },
   "theo-doi-cung-cap-ca": {
@@ -58,7 +58,7 @@
   },
   "tra-cuu-ioffice-dong-nai": {
    "learned": [],
-   "shown": 3,
+   "shown": 4,
    "used": 0
   },
   "xu-phat-vphc-thue-hoa-don": {
@@ -99,6 +99,11 @@
   "giai-doan-2-phan-tich-du-lieu-co-quan-thue": {
    "learned": [],
    "shown": 1,
+   "used": 0
+  },
+  "gui-phan-cong-zalo-kt23": {
+   "learned": [],
+   "shown": 2,
    "used": 0
   }
  }
