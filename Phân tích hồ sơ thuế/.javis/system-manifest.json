@@ -162,7 +162,7 @@
     },
     "skills/phan-tich-ho-so-thue/engine/mapping.yaml": {
       "hash": "a600aed67f9e764682cd8d96f6cf486a2f603c233ec5301b4230f7d9979f00e9",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/engine/models.py": {
       "hash": "37900b158926d13434b8845e60a27ea978d7d2febc028796a4ec5abf94a60c78",
@@ -4074,5 +4074,5 @@
     }
   },
   "app_version": "0.593.0",
-  "synced_at": "2026-12-06T14:55:28+07:00"
+  "synced_at": "2026-12-11T10:30:32+07:00"
 }

@@ -4,6 +4,7 @@ provenance: assistant
 origin: javis-learned
 created: 2026-12-09
 updated: 2026-12-09
+source: chat 2026-12-09 (337682f9)
 ---
 Ngày 09/12/2026 user yêu cầu tổng hợp danh sách NLĐ từ tờ khai QTT TNCN Công ty TNHH Đại Huy Hoàng (MST 3602179712), sau đó mở rộng kỳ **2018-2025**.
 

@@ -54,6 +54,8 @@ learned_updated: '2026-12-08'
    - Tạo thư mục theo cấu trúc: `STT. CV SO CV-CQBAN HANH-TO KT XU LY`.
    - Di chuyển file PDF vào thư mục tương ứng.
 5. **Cập nhật dữ liệu:**
+   - **Thứ tự vô sổ (chủ dặn 10/12/2026):** ghi công văn theo STT thư mục lưu trữ từ nhỏ đến lớn; gán STT folder trước rồi mới ghi.
+   - Cột `L` = Địa chỉ (bắt buộc điền), cột `M` = Tổ KT, cột `N` = Cán bộ xử lý.
    - Ghi thông tin công văn và danh sách doanh nghiệp vào file `Bao_cao_cong_van.xlsx` tại sheet `NHAP_HO_SO`.
    - **Quy chuẩn ghi sổ từ VPS:** chỉ ghi chữ/số thô cột `A`–`Z`. Không đụng công thức `AE`–`BG`, không đụng sheet `DASHBOARD`/chart. Kéo công thức phụ do máy Windows khi mở file.
    - **KPI DASHBOARD (chốt 01/12/2026):** công văn giữ số dư cũ (A9=218); từ 01/12 đếm CV khi **có ít nhất 1 DN TCS3**. Công ty theo mốc mới: TCS3 theo dòng (G9=482). Ô Tổ chức/HKD TCS3 vẫn MST duy nhất. Chi tiết: `references/dashboard-kpi-tcs3.md`.

@@ -8,7 +8,7 @@
 
 ## 2. DI-03: Quyết định kiểm tra tại trụ sở NNT
 - **Mã file sạch:** `DI-03.docx` (Mẫu 06.KTT)
-- **Thẩm quyền ký:** Phó Trưởng Thuế Cơ sở 3 (theo QĐ giao quyền 2618/QĐ-TCS3).
+- **Thẩm quyền ký:** Phó Trưởng Thuế Cơ sở 3 (theo QĐ giao quyền 7939/QĐ-TCS3 ngày 01/12/2026, thay thế QĐ 2618/QĐ-TCS3 ngày 20/05/2026).
 - **Nội dung:** Ghi rõ từng chuyên đề kiểm tra (Chi phí quản lý doanh nghiệp, Chi phí bán hàng, Chi phí tài chính), thời kỳ (2021-2025), thời hạn 20 ngày làm việc, thành phần đoàn.
 
 ## 3. DI-05: Quyết định giám sát hoạt động đoàn kiểm tra

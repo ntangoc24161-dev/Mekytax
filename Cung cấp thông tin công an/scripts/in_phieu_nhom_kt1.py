@@ -72,6 +72,8 @@ def find_cv_pdf(folder_no, so_cv) -> Path | None:
     )
     for d in cands:
         pdfs = sorted(d.glob("*.pdf"), key=lambda p: -p.stat().st_size)
+        # Bỏ thư chuyển của Thuế TP (QLDN...): bản in phải là công văn Công an
+        pdfs = [p for p in pdfs if not p.name.upper().startswith("QLDN")] or pdfs
         pdfs = [
             p
             for p in pdfs
@@ -93,7 +95,7 @@ def stamp_cv(src: Path, jobs: list[dict], dest: Path) -> int:
         mst = j.get("mst") or ""
         ten = j.get("ten") or ""
         if mst or ten:
-            dns.append(f"MST {mst}  {ten}".strip())
+            dns.append(f"MST {mst}  {ten}".strip() if mst else ten)
     if not dns:
         dns = ["[CHƯA XÁC ĐỊNH] công ty"]
     k = pg.rect.width / 595.0
@@ -113,7 +115,14 @@ def stamp_cv(src: Path, jobs: list[dict], dest: Path) -> int:
         if tl > avail:
             fs_b = min(fs_b, fs_b * avail / tl * 0.98)
     bar_h = (6 * k) + fs_h * 1.4 + len(dns) * (fs_b * 1.35) + (8 * k)
-    pg.draw_rect(pymupdf.Rect(0, 0, pg.rect.width, bar_h), color=None, fill=(1, 1, 1))
+    # Thu trang 1 xuống dưới dải phân công để không che chữ công văn gốc
+    out = pymupdf.open()
+    w, h = pg.rect.width, pg.rect.height
+    pg = out.new_page(width=w, height=h)
+    pg.show_pdf_page(pymupdf.Rect(0, bar_h, w, h), doc, 0)
+    if len(doc) > 1:
+        out.insert_pdf(doc, from_page=1)
+        pg = out[0]
     pg.draw_rect(
         pymupdf.Rect(0, bar_h - 0.8 * k, pg.rect.width, bar_h),
         color=(0, 0, 0),
@@ -142,6 +151,8 @@ def stamp_cv(src: Path, jobs: list[dict], dest: Path) -> int:
             color=(0, 0, 0),
         )
         y += fs_b * 1.35
+    doc.close()
+    doc = out
     if len(doc) % 2:
         doc.new_page(width=doc[0].rect.width, height=doc[0].rect.height)
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -294,7 +305,7 @@ def add_cv_block(page, job_group, y: float) -> float:
     y += 8
     page.insert_textbox(
         pymupdf.Rect(40, y, W - 40, y + 28),
-        "Giao cả công văn cho nhóm. Không chia từng thành viên. Ngày in: 08/12/2026.",
+        f"Giao cả công văn cho nhóm. Không chia từng thành viên. Ngày in: {dt.date.today():%d/%m/%Y}.",
         fontname="arial",
         fontfile=str(FONT),
         fontsize=9,
@@ -309,7 +320,7 @@ def make_nhom_pdf(nhom: int, groups: list[list[dict]], path: Path) -> int:
     y = draw_header(page, nhom, 36)
     page.insert_textbox(
         pymupdf.Rect(40, y, 555, y + 16),
-        f"Ngày in: 08/12/2026    Số công văn: {len(groups)}",
+        f"Ngày in: {dt.date.today():%d/%m/%Y}    Số công văn: {len(groups)}",
         fontname="arial",
         fontfile=str(FONT),
         fontsize=10,

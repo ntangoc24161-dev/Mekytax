@@ -1,0 +1,764 @@
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / TỔ KIỂM TRA 1 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: TỜ TRÌNH LÃNH ĐẠO THUẾ CƠ SỞ
+P: V/v: Ban hành quyết định kiểm tra thuế;
+P: Quyết định giám sát hoạt động của Đoàn kiểm tra
+P: - Nội dung công việc:
+P: Kiểm tra việc chấp hành pháp luật về thuế và giám sát hoạt động của Đoàn kiểm tra tại «Ten_NNT»– MST: «MST»; thời kỳ kiểm tra «Thoi_ky_KT».
+P: - Căn cứ pháp lý để giải quyết:
+P: Căn cứ Quyết định số 1614/QĐ-TCT ngày 13/10/2022 của Tổng cục trưởng Tổng cục Thuế về việc ban hành Quy chế giám sát hoạt động của Đoàn thanh tra, kiểm tra thuế.
+P: Căn cứ Quyết định số 1412/QĐ-DON ngày 06/05/2026 của Trưởng Thuế tỉnh Đồng Nai về việc phê duyệt kế hoạch kiểm tra tại trụ sở người nộp thuế năm 2026 của các Thuế cơ sở thuộc Thuế tỉnh Đồng Nai;
+P: Căn cứ Luật Quản lý thuế số 108/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội;
+P: - Ý kiến tham gia của các đơn vị liên quan: Không.
+P: - Đề xuất của cán bộ giải quyết:
+P: Kiến nghị BLĐ Thuế Cơ sở 3 Thành phố Đồng Nai ký duyệt quyết định kiểm tra, quyết định giám sát hoạt động đoàn kiểm tra tại «Ten_NNT»– MST: «MST» (có dự thảo quyết định kèm theo).
+P: Trấn Biên, ngày ….. tháng ….. năm     
+P: CÁN BỘ ĐỀ XUẤT
+P: «Truong_doan»
+P: Ý kiến của lãnh đạo Đội thuế: 
+P: Kính đề nghị Lãnh đạo Tổ kiểm tra ký duyệt theo đề xuất.
+P: Trấn Biên, ngày ….. tháng ….. năm     
+P: TỔ TRƯỞNG
+P: Nguyễn Trường Giang
+P: Ý kiến phê duyệt của Lãnh đạo Thuế Cơ sở 3: 
+P: - Nhất trí với ý kiến đề xuất của bộ phận giải quyết ☐
+P: - Ý kiến khác: ..............................................................
+P: Trấn Biên, ngày ….. tháng ….. năm     
+P: KT. TRƯỞNG THUẾ CƠ SỞ
+P: PHÓ TRƯỞNG THUẾ CƠ SỞ
+P: Nguyễn Thị Lệ An
+[TABLE]
+  ROW: THUẾ THÀNH PHỐ ĐỒNG NAI / THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+  ROW: Số:               /QĐ-TCS3 | Trấn Biên, ngày       tháng       năm
+P: QUYẾT ĐỊNH
+P: Về việc kiểm tra thuế tại 
+P: «Ten_NNT»
+P: TRƯỞNG THUẾ CƠ SỞ  3 THÀNH PHỐ ĐỒNG NAI
+P: Căn cứ Luật Quản lý thuế số 108/2025/QH15 ngày 10 tháng 12 năm 2025 và các văn bản hướng dẫn thi hành;
+P: Căn cứ các Luật thuế và các văn bản hướng dẫn thi hành;
+P: Căn cứ Quyết định số 1377/QĐ-CT ngày 30/06/2025 của Cục trưởng Cục Thuế quy định chức năng, nhiệm vụ, quyền hạn của Thuế cơ sổ thuộc Thuế tỉnh, thành phố;
+P: Căn cứ Quyết định số 3737/QĐ-CT ngày 31/12/2025 của Cục trưởng Cục Thuế quy định mô hình tổ chức quản lý thuế của Thuế cơ sở;
+P: Căn cứ Quyết định số 1412/QĐ-DON ngày 06/05/2026 của Trưởng Thuế Thành phố Đồng Nai về việc phê duyệt kế hoạch kiểm tra tại trụ sở người nộp thuế năm 2026 của các Thuế cơ sở thuộc Thuế tỉnh Đồng Nai;
+P: Căn cứ Quyết định số 7939/QĐ-TCS3 ngày 01/12/2026 của Trưởng Thuế Cơ sở 3 Thành phố Đồng Nai về việc giao quyền ra Quyết định Kiểm tra thuế tại trụ sở của người nộp thuế;
+P: Theo đề nghị của Tổ trưởng Tổ Kiểm tra số 1.
+P: QUYẾT ĐỊNH:
+P: Điều 1. Kiểm tra chấp hành pháp luật thuế tại «Ten_NNT», mã số thuế: «MST» về các nội dung sau:
+P: «Noi_dung_KT»
+P: Thời kỳ kiểm tra: «Thoi_ky_KT».
+P: Thời hạn kiểm tra là «Thoi_han_KT» ngày làm việc, kể từ ngày công bố Quyết định kiểm tra.  
+P: Điều 2. Thành lập Đoàn kiểm tra để thực hiện nhiệm vụ ghi tại Điều 1 gồm có:
+P: - Ông (Bà): «Truong_doan»- Chức vụ: «Chuc_vu_TD»- Trưởng đoàn;
+P: - Ông (Bà): «Thanh_vien»- Chức vụ: «Chuc_vu_TV»- Thành viên.
+P: Đoàn kiểm tra có nhiệm vụ, quyền hạn quy định tại Điều 22 của Luật Quản lý thuế.
+P: Điều 3. Quyết định này có hiệu lực kể từ ngày ký. Công ty được kiểm tra có tên tại Điều 1 và Đoàn kiểm tra chịu trách nhiệm thi hành Quyết định này./.
+[TABLE]
+  ROW: Nơi nhận:                                 / - Như Điều 3; / - Lưu: VT; Tổ KTR1 (04b). | KT. TRƯỞNG THUẾ CƠ SỞ / PHÓ TRƯỞNG THUẾ CƠ SỞ /  /  /  /  / Nguyễn Thị Lệ An
+[TABLE]
+  ROW: THUẾ THÀNH PHỐ ĐỒNG NAI / THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+  ROW: Số:                 /QĐ-TCS3 | Trấn Biên, ngày      tháng     năm
+P: QUYẾT ĐỊNH 
+P: Về việc giám sát hoạt động của Đoàn kiểm tra tại 
+P: «Ten_NNT»
+P: TRƯỞNG THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI
+P: Căn cứ Luật Quản lý thuế số 108/2025/QH15 ngày 10 tháng 12 năm 2025 và các văn bản hướng dẫn thi hành;
+P: Căn cứ Luật Thanh tra ngày 14 tháng 11 năm 2022 và các văn bản hướng dẫn thi hành;
+P: Căn cứ Quyết định số 1614/QĐ-TCT ngày 13/10/2022 của Tổng cục trưởng Tổng cục Thuế về việc ban hành Quy chế giám sát hoạt động của Đoàn thanh tra, kiểm tra thuế;
+P: Căn cứ Quyết định số 1377/QĐ-CT ngày 30/06/2025 của Cục trưởng Cục Thuế quy định chức năng, nhiệm vụ, quyền hạn của Thuế cơ sổ thuộc Thuế tỉnh, thành phố;
+P: Căn cứ Quyết định số 1412/QĐ-DON ngày 06/05/2026 của Trưởng Thuế Thành phố Đồng Nai về việc phê duyệt kế hoạch kiểm tra tại trụ sở người nộp thuế năm 2026 của các Thuế cơ sở thuộc Thuế tỉnh Đồng Nai;
+P: Căn cứ Quyết định kiểm tra số .............../QĐ-TCS3 ngày ...../...../2026 của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại «Ten_NNT»;
+P: Theo đề nghị của Tổ trưởng Tổ Kiểm tra số 1. 
+P: QUYẾT ĐỊNH:
+P: Điều 1. Thực hiện giám sát đối với hoạt động kiểm tra của Đoàn kiểm tra được thành lập theo Quyết định số ................./QĐ-TCS3 ngày ...../...../2026.
+P: Thời hạn giám sát được tính kể từ ngày công bố quyết định kiểm tra đến thời điểm kết thúc việc kiểm tra tại trụ sở người nộp thuế.
+P: Điều 2. Giao Ông Nguyễn Trường Giang – Chức vụ: Tổ trưởng Tổ Kiểm tra thuế 1 giám sát hoạt động của Đoàn kiểm tra để thực hiện nhiệm vụ tại Điều 1.
+P: Điều 3. Ông Nguyễn Trường Giang có nhiệm vụ giám sát hoạt động của Đoàn kiểm tra theo quy định tại Quy chế giám sát hoạt động của Đoàn kiểm tra thuế. 
+P: Điều 4. Ông Nguyễn Trường Giang, Đoàn Kiểm tra, «Ten_NNT» và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành quyết định này./.
+[TABLE]
+  ROW: Nơi nhận:  / - Như Điều 4;  / - Lưu: VT; Tổ KTR1 (03b). | KT. TRƯỞNG THUẾ CƠ SỞ / PHÓ TRƯỞNG THUẾ CƠ SỞ /  /  /  /  / Nguyễn Thị Lệ An
+P: Mẫu số: 08/QTKT-TC(Kèm theo Quyết định số 1161/QĐ-CT ngày 14/8/2026 của Cục Thuế) 
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / ĐOÀN KIỂM TRA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: PHÂN TÍCH THÔNG TIN, XÁC ĐỊNH NỘI DUNG CUỘC KIỂM TRA
+P: I. THÔNG TIN CHUNG:
+P: 1. Đoàn kiểm tra (Nhóm phân tích):
+P: a) Trưởng đoàn: «Truong_doan». Chức vụ: «Chuc_vu_TD». Bộ phận kiểm tra: Tổ Kiểm tra số 1, Thuế Cơ sở 3 Thành phố Đồng Nai.
+P: b) Thành viên: «Thanh_vien». Chức vụ: «Chuc_vu_TV». Bộ phận kiểm tra: Tổ Kiểm tra số 1, Thuế Cơ sở 3 Thành phố Đồng Nai.
+P: 2. Đối tượng được kiểm tra:
+P: a) Tên người nộp thuế: «Ten_NNT»;
+P: b) Mã số thuế: «MST».
+P: c) Địa chỉ: «Dia_chi», Thành phố Đồng Nai.
+P: d) Số chi nhánh, cơ sở phụ thuộc: .
+P: đ) Niên độ kế toán: Từ ngày 01 tháng 01 đến ngày 31 tháng 12.
+P: e) Ngành nghề kinh doanh: «Nganh_nghe»…
+P: II. TÌNH HÌNH CHẤP HÀNH PHÁP LUẬT THUẾ:
+P: 1. Tình hình chấp hành và các vi phạm trong các năm gần nhất:
+P: a) Tình hình nộp các tờ khai thuế:  
+P: b) Tình hình nộp báo cáo quyết toán thuế: 
+P: c) Quyết định xử lý vi phạm hành chính:
+P: d) Vi phạm về chế độ hóa đơn:
+P: e) Nộp thuế quá hạn:
+P: f) Lỗ liên tục từ 2 năm trở lên: Không
+P: g) Có hoàn thuế GTGT: Không
+P: 2. Tình hình kiểm tra, thanh tra của cơ quan thuế:
+P: 3. Thông tin thu thập được ngoài cơ quan thuế:
+P: III. PHÂN TÍCH, ĐÁNH GIÁ THÔNG TIN:
+P: 1. Đối với các trường hợp theo kế hoạch, chuyên đề (trừ hoàn thuế):
+P: a) Phân tích các chỉ tiêu rủi ro trên báo cáo tài chính.:
+P: +/ Báo cáo kết quả hoạt động kinh doanh:
+P: - Doanh nghiệp kê khai lãi từ năm 2022, 2024- 2025; kê khai lỗ năm 2023.
+P: - Tỷ lệ Chi phí quản lý kinh doanh trên doanh thu năm 2022 là 9,96%, 2023 là 14,15%, 2024 là 14,78%, năm 2025 là 8,49%.
+P: - Tỷ lệ chi phí quản lý kinh doanh trên doanh thu biến động không đều qua các năm, không tương ứng biến động doanh thu.
+P: +/ Bảng cân đối kế toán:
+P: b) Phân tích các chỉ tiêu rủi ro trên tờ khai thuế:
+P: 2. Đối với các trường hợp hoàn thuế: thực hiện phân tích thông tin theo nội dung đề nghị hoàn thuế (kiểm tra trước hoàn thuế) hoặc quyết định hoàn thuế (kiểm tra sau hoàn thuế).
+P: 3. Các trường hợp khác: 
+P: a) Phân tích mức độ tuân thủ nộp thuế (nếu có):
+P: b) Phân tích các yếu tố về sự thay đổi chính sách thuế làm ảnh hưởng đến số thuế phải nộp (nếu có).
+P: IV. ĐỀ XUẤT NỘI DUNG KIỂM TRA:
+P: - «Phan_cong_TD» «Thoi_ky_KT».
+P: - «Phan_cong_TV» «Thoi_ky_KT».
+P: Trấn Biên, ngày ….. tháng …. năm     
+P: NGƯỜI PHÂN TÍCHTRƯỞNG ĐOÀN KIỂM TRA hoặc
+P:  TRƯỞNG NHÓM PHÂN TÍCH
+P: «Truong_doan»
+[TABLE]
+  ROW: THUẾ THÀNH PHỐ ĐỒNG NAI / THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+  ROW:  | Trấn Biên, ngày      tháng     năm
+P: THƯ TRAO ĐỔI THÔNG TIN
+P: Kính gửi: «Ten_NNT»
+P: Thuế Cơ sở 3 Thành phố Đồng Nai xin gửi lời chào trân trọng và cảm ơn sự hợp tác của Quý Doanh nghiệp, Người nộp thuế trong việc thực hiện chính sách pháp luật thuế.
+P: Với mục tiêu xây dựng cơ quan thuế Văn hóa – Hiện đại, đội ngũ cán bộ công chức Thuế chuyên nghiệp – liêm chính, Thuế Cơ sở 3 Thành phố Đồng Nai đã, đang và sẽ tiếp tục phối hợp, hỗ trợ, tạo điều kiện tốt nhất để Người nộp thuế thực hiện tốt chính sách pháp luật thuế; Tiếp tục nâng cao chất lượng nguồn nhân lực và xây dựng đội ngũ có tính kỷ luật cao trong thực thi công vụ.
+P: Thuế Cơ sở 3 Thành phố Đồng Nai cam kết luôn lắng nghe, nắm bắt các khó khăn, vướng mắc trong quá trình thực hiện chính sách pháp luật của người nộp thuế để hỗ trợ, hướng dẫn hoặc đề xuất, kiến nghị với cơ quan có thẩm quyền kịp thời tháo gỡ khó khăn vướng mắc trong việc thực hiện nghĩa vụ thuế của Người nộp thuế.
+P: Chúng tôi mong muốn Người nộp thuế luôn thực hiện tốt chính sách pháp luật thuế, đặc biệt là phối hợp, trao đổi thường xuyên, kịp thời các thông tin có liên quan tới công tác quản lý thuế và ý thức, trách nhiệm của công chức thuế nhằm góp phần nâng cao hiệu lực, hiệu quả công tác quản lý thuế và chất lượng phục vụ Người nộp thuế của Cơ quan thuế.
+P: Thuế Cơ sở 3 Thành phố Đồng Nai đề nghị Người nộp thuế: Trong quá trình thực hiện các thủ tục hành chính thuế, nếu có vướng mắc đề nghị liên hệ với Cơ quan thuế để được hỗ trợ, đồng thời phản ánh kịp thời về đạo đức, tác phong, thái độ ứng xử chưa văn hóa của cán bộ thuế; không tiếp tay cho các hành vi thông đồng sách nhiễu, tiêu cực của cán bộ thuế.
+P: Mọi thông tin phản ánh của Người nộp thuế xin gửi về hòm thư điện tử và số điện thoại của Lãnh đạo bộ phận thanh tra, kiểm tra thuế; Lãnh đạo bộ phận kiểm tra nội bộ và Tổ trưởng tổ giám sát hoặc người giám sát là người được người ra quyết định thanh tra, kiểm tra thuế giao thực hiện nhiệm vụ giám sát, Cụ thể: 
+P: - Phó Trưởng Thuế cơ sở: Bà Nguyễn Thị Lệ An. Số điện thoại: 0913.327.749. Email: ntlan13@gdt.gov.vn;
+P: - Tổ trưởng Tổ Kiểm tra thuế 1 (giám sát đoàn kiểm tra): Ông Nguyễn Trường Giang. Số điện thoại: 0916.369.389. Email: giangnt1802@gmail.com.
+P: Thuế Cơ sở 3 Thành phố Đồng Nai trân trọng cảm ơn sự hợp tác của Quý Doanh nghiệp, Người nộp thuế!
+[TABLE]
+  ROW: Nơi nhận:                                 / Như trên;  / - Lưu: KTR1 (02b). | KT. TRƯỞNG THUẾ CƠ SỞ / PHÓ TRƯỞNG THUẾ CƠ SỞ /  /  /  /  /  / Nguyễn Thị Lệ An /         /
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / ĐOÀN KIỂM TRA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: Mẫu số: 08/KTT(Kèm theo Thông tư số 89/2026/TT-BTC ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)chính)
+P: BIÊN BẢN 
+P: Công bố quyết định kiểm tra
+P: Căn cứ Luật Quản lý thuế ngày 13/6/2019 và các văn bản hướng dẫn thi hành;
+P: Căn cứ Quyết định số «So_QDKT» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại «Ten_NNT»;
+P: Hôm nay, hồi 8 giờ 00 ngày «Ngay_cong_bo»;
+P: Tại: văn phòng «Ten_NNT»;
+P: Chúng tôi gồm:
+P: I. Đoàn kiểm tra thuế:
+P: - Ông/Bà: «Truong_doan»- Chức vụ : «Chuc_vu_TD»-  Trưởng đoàn;
+P: - Ông/Bà: «Thanh_vien»- Chức vụ : «Chuc_vu_TV»-  Thành viên;
+P: II. Người nộp thuế (hoặc đại diện hợp pháp của người nộp thuế):
+P: Ông/Bà: «Giam_doc»
+P: CMND/CCCD/hộ chiếu số: «CCCD_GD»
+P: Chức vụ: Giám đốc; đại diện cho «Ten_NNT».
+P: Ông/Bà: «Ke_toan_truong»
+P: CMND/CCCD/hộ chiếu số: «CCCD_KT»
+P: Chức vụ: Kế toán.
+P: Người nộp thuế đã được nghe Đoàn kiểm tra công bố nội dung Quyết định số «So_QDKT» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra quyết toán tại «Ten_NNT».
+P: Biên bản này gồm có 01 trang, được lập thành 02 bản có nội dung và giá trị pháp lý như nhau. 01 (một) bản được giao người nộp thuế.   
+P: Sau khi đọc lại biên bản, những người có mặt đồng ý về nội dung biên bản, không có ý kiến gì khác và cùng ký xác nhận vào từng trang của biên bản hoặc có ý kiến bổ sung khác (nếu có) như sau: ……………………………………………………………………………………. …………………………………………………………………………………………………………………………………………………………………………
+[TABLE]
+  ROW: NGƯỜI NỘP THUẾ hoặc / ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUẾ | ĐẠI DIỆN  / ĐOÀN KIỂM TRA
+  ROW: /  /  /  / «Giam_doc» | /  /  /  / «Truong_doan»
+P: CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+P: Độc lập - Tự do - Hạnh phúc
+P: Trấn Biên, ngày         tháng     năm     
+P: GIẤY XÁC NHẬN
+P: Giao Quyết Định số ……../QĐ-TCS3 ngày …../…../2026
+P: 1. Chúng tôi đại diện cơ quan quản lý thuế, gồm:
+P: - Họ và tên: «Truong_doan»;
+P: - Chức vụ: «Chuc_vu_TD»;
+P: - Đơn vị công tác: Tổ Kiểm tra số 1, Thuế Cơ sở 3 Thành phố Đồng Nai.
+P: 2. Chúng tôi đại diện bên nhận văn bản/quyết định gồm:
+P: - Họ và tên: «Giam_doc»;
+P: - Số CMND: «CCCD_GD» cấp ngày: «Ngay_cap_CCCD» tại «Noi_cap_CCCD»
+P: - Giấy ủy quyền số …………….. ngày ……………..
+P: - Chức vụ: Giám đốc.
+P: Đã nhận Quyết Định số: ……../QĐ-TCS3 ngày …../…../2026 do người đại diện cơ quan thuế nói trên giao trực tiếp tại: văn phòng Tổ Kiểm tra số 1, Thuế Cơ sở 3 Thành phố Đồng Nai vào  lúc: 9 giờ 00 ngày ……  tháng …… năm 2026.
+P: Ý kiến của người nhận quyết định hoặc lý do không nhận (nếu có): ………… …………………………………………………………………………………………………………………………………………………………………………
+P: Giấy xác nhận được lập thành 02 bản giống nhau, mỗi bên giao và nhận giữ 01 bản.
+[TABLE]
+  ROW: Người được phân công giao văn bản /  /  /  /  /  / «Truong_doan» | Người nhận văn bản /  /  /  /  /  / «Giam_doc»
+P: Mẫu số: 11/QTKT-TC(Kèm theo Quyết định số 1161/QĐ-CT ngày 14/8/2026 của Cục Thuế
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / ĐOÀN KIỂM TRA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: BIÊN BẢN 
+P: Xác nhận số liệu kiểm tra
+P: tại «Ten_NNT»
+P: Căn cứ Quyết định số «So_QDKT» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại «Ten_NNT»; địa chỉ: «Dia_chi», Đồng Nai; mã số thuế: «MST».
+P: Hôm nay, vào lúc 15 giờ 00 phút ngày «Ngay_ket_thuc» tại văn phòng «Ten_NNT», tại địa chỉ «Dia_chi», Đồng Nai, chúng tôi gồm:
+P: Thành viên đoàn kiểm tra:
+P: - Ông/Bà: «Thanh_vien»- Thành viên.
+P: Đại diện Người nộp thuế được kiểm tra:
+P: - Ông/Bà: «Giam_doc»- Chức vụ: Giám đốc.
+P: - Ông/Bà: «Ke_toan_truong»- Chức vụ: Kế toán.
+P: Căn cứ sổ sách kế toán, chứng từ tài liệu do «Ten_NNT» xuất trình, hai bên cùng nhau tiến hành xác nhận số liệu kiểm tra về việc kiểm tra tại «Ten_NNT» như sau:
+P: I. Nội dung kiểm tra:
+P: «Phan_cong_TV»
+P: II. Kết quả kiểm tra:
+P: + NĂM 2022:Đơn vị tính: Đồng
+[TABLE]
+  ROW: TT | CHỈ TIÊU | SỐ BÁO CÁO | SỐ KIỂM TRA | CHÊNH LỆCH
+  ROW: 1 | «Phan_cong_TV» | 144.281.478 | 144.281.478 | -
+P: */ Không chênh lệch.
+P: + NĂM 2023:Đơn vị tính: Đồng
+[TABLE]
+  ROW: TT | CHỈ TIÊU | SỐ BÁO CÁO | SỐ KIỂM TRA | CHÊNH LỆCH
+  ROW: 1 | «Phan_cong_TV» | 1.748.198.921 | 1.748.198.921 | -
+P: */ Không chênh lệch.
+P: + NĂM 2024:Đơn vị tính: Đồng
+[TABLE]
+  ROW: TT | CHỈ TIÊU | SỐ BÁO CÁO | SỐ KIỂM TRA | CHÊNH LỆCH
+  ROW: 1 | «Phan_cong_TV» | 285.191.642 | 285.191.642 | -
+P: */ Không chênh lệch.
+P: + NĂM 2025:Đơn vị tính: Đồng
+[TABLE]
+  ROW: TT | CHỈ TIÊU | SỐ BÁO CÁO | SỐ KIỂM TRA | CHÊNH LỆCH
+  ROW: 1 | «Phan_cong_TV» | 288.289.977 | 288.289.977 | -
+P: */ Không chênh lệch.
+P: Biên bản này được lập được lập thành 03 bản, bao gồm 02 trang  01 bản có nội dung và giá trị pháp lý như nhau, 01 bản được giao người nộp thuế.
+P: Sau khi đọc lại biên bản, những người có mặt đồng ý về nội dung biên bản, không có ý kiến gì khác và cùng ký xác nhận vào từng trang của biên bản hoặc có ý kiến khác như sau:
+P: Ý kiến bổ sung khác (nếu có): 
+P: ./.
+[TABLE]
+  ROW: NGƯỜI NỘP THUẾ hoặc  / ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUẾ | THÀNH VIÊN ĐOÀN KIỂM TRA /
+  ROW:  | 
+  ROW: Giám đốc                     Kế toán /  /  /  /  /         «Giam_doc»           «Ke_toan_truong» | Thành viên /  /  /  /  / «Thanh_vien»
+P: Mẫu số: 11/QTKT-TC(Kèm theo Quyết định số 1161/QĐ-CT ngày 14/8/2026 của Cục Thuế)
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / ĐOÀN KIỂM TRA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: BIÊN BẢN 
+P: Xác nhận số liệu kiểm tra
+P: tại «Ten_NNT»
+P: Căn cứ Quyết định số «So_QDKT» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại «Ten_NNT»; địa chỉ: «Dia_chi», Đồng Nai; mã số thuế: «MST».
+P: Hôm nay, vào lúc 16 giờ 00 phút ngày «Ngay_ket_thuc» tại văn phòng «Ten_NNT», tại địa chỉ «Dia_chi», Đồng Nai, chúng tôi gồm:
+P: Thành viên đoàn kiểm tra:
+P: - Ông/Bà: «Truong_doan»- Trưởng đoàn.
+P: Đại diện Người nộp thuế được kiểm tra:
+P: - Ông/Bà: «Giam_doc»- Chức vụ: Giám đốc.
+P: - Ông/Bà: «Ke_toan_truong»- Chức vụ: Kế toán.
+P: Căn cứ sổ sách kế toán, chứng từ tài liệu do «Ten_NNT» xuất trình, hai bên cùng nhau tiến hành xác nhận số liệu kiểm tra về việc kiểm tra tại «Ten_NNT» như sau:
+P: I. Nội dung kiểm tra:
+P: «Phan_cong_TD».
+P: II. Kết quả kiểm tra:
+P: Năm 2022Đơn vị tính: Đồng
+[TABLE]
+  ROW: TT | CHỈ TIÊU | SỐ BÁO CÁO | SỐ KIỂM TRA | CHÊNH LỆCH
+  ROW: 1 | Chi phí quản lý doanh nghiệp | 13.776.004.215 | 13.776.004.215 | -
+  ROW: 2 | Chi phí bán hàng | - | - | -
+P: */ Không chênh lệch.
+P: Năm 2023Đơn vị tính: Đồng
+[TABLE]
+  ROW: TT | CHỈ TIÊU | SỐ BÁO CÁO | SỐ KIỂM TRA | CHÊNH LỆCH
+  ROW: 1 | Chi phí quản lý doanh nghiệp | 10.643.637.220 | 10.565.162.020 | (78.475.200)
+  ROW: 2 | Chi phí bán hàng | - | - | -
+P: Giải trình số liệu chênh lệch qua kiểm tra:
+P: */ «Phan_cong_TD» giảm 78.475.200 đồng, do Công ty hạch toán chi phí giá vốn không tương ứng doanh thu. Căn cứ Điều 4 Thông tư 96/2015/TT-BTC ngày 22/06/2015 của Bộ Tài chính.
+P: Năm 2024Đơn vị tính: Đồng
+[TABLE]
+  ROW: TT | CHỈ TIÊU | SỐ BÁO CÁO | SỐ KIỂM TRA | CHÊNH LỆCH
+  ROW: 1 | Chi phí quản lý doanh nghiệp | 8.632.787.527 | 8.515.074.727 | (117.712.800)
+  ROW: 2 | Chi phí bán hàng | - | - | -
+P: Giải trình số liệu chênh lệch qua kiểm tra:
+P: */ «Phan_cong_TD» giảm 117.712.800 đồng, do Công ty hạch toán chi phí giá vốn không tương ứng doanh thu. Căn cứ Điều 4 Thông tư 96/2015/TT-BTC ngày 22/06/2015 của Bộ Tài chính.
+P: Năm 2025Đơn vị tính: Đồng
+[TABLE]
+  ROW: TT | CHỈ TIÊU | SỐ BÁO CÁO | SỐ KIỂM TRA | CHÊNH LỆCH
+  ROW: 1 | Chi phí quản lý doanh nghiệp | 11.260.000.000 | 11.260.000.000 | -
+  ROW: 2 | Chi phí bán hàng | - | - | -
+P: */ Không chênh lệch
+P: Biên bản này được lập được lập thành 03 bản, bao gồm 02 trang  01 bản có nội dung và giá trị pháp lý như nhau. 01 bản được giao người nộp thuế.
+P: Sau khi đọc lại biên bản, những người có mặt đồng ý về nội dung biên bản, không có ý kiến gì khác và cùng ký xác nhận vào từng trang của biên bản hoặc có ý kiến khác như sau:
+P: Ý kiến bổ sung khác (nếu có): 
+P: ../.
+[TABLE]
+  ROW: NGƯỜI NỘP THUẾ hoặc  / ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUẾ | THÀNH VIÊN ĐOÀN KIỂM TRA
+  ROW:  | 
+  ROW: Giám đốc                         Kế toán /  /  /  / «Giam_doc»                 «Ke_toan_truong» | Trưởng đoàn /  /  /  / «Truong_doan»
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / ĐOÀN KIỂM TRA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: Mẫu số: 14/KTT(Kèm theo Thông tư số 89/2026/TT-BTC ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+P: BIÊN BẢN KIỂM TRA
+P: Căn cứ Quyết định số «So_QDKT» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại «Ten_NNT»; địa chỉ: «Dia_chi», Đồng Nai; mã số thuế: «MST».
+P: Đoàn kiểm tra đã tiến hành kiểm tra thuế tại «Ten_NNT».
+P: Thời kỳ kiểm tra: «Thoi_ky_KT».
+P: Hôm nay, vào lúc 10 giờ 00 ngày «Ngay_ky_BBKT» tại «Ten_NNT»,
+P: Chúng tôi gồm:
+P: 1. Đoàn kiểm tra:
+P: - Ông/Bà: «Truong_doan»- Trưởng đoàn.
+P: - Ông/Bà: «Thanh_vien»- Thành viên.
+P: 2. Người nộp thuế:
+P: - Ông/Bà: «Giam_doc»- Chức vụ: Giám đốc.
+P: - Ông/Bà: «Ke_toan_truong»- Chức vụ: Kế toán
+P: Tiến hành lập biên bản xác nhận kết quả kiểm tra như sau:
+P: I. ĐẶC ĐIỂM, TÌNH HÌNH CHUNG CỦA DOANH NGHIỆP:
+P: - Giấy chứng nhận đăng ký kinh doanh số «So_DKKD» ngày «Ngay_cap_DKKD» do Sở Kế hoạch và Đầu tư Thành phố Đồng Nai cấp.
+P: - Ngành nghề kinh doanh chủ yếu: «Nganh_nghe»...
+P: - Hình thức hạch toán kế toán: hạch toán độc lập.
+P: - Niên độ kế toán: Từ ngày 01 tháng 01 đến ngày 31 tháng 12.
+P: - Đăng ký kê khai nộp thuế tại: Thuế Cơ sở 3 Thành phố Đồng Nai.
+P: - Hình thức kê khai nộp thuế Giá trị gia tăng: khấu trừ.
+P: - Mục lục Ngân sách: Cấp 3 Chương 855 Loại ...... Khoản .....
+P: - Tài khoản số: 
+P:  «Tai_khoan_NH»
+P: - Các đơn vị thành viên (nếu có): 
+P: + «Chi_nhanh»
+P: II. NỘI DUNG KIỂM TRA TẠI TRỤ SỞ CỦA NGƯỜI NỘP THUẾ:
+P: * NĂM 2022Đơn vị tính: Đồng
+[TABLE]
+  ROW: STT | Chỉ tiêu | Số báo cáo của người nộp thuế | Số kiểm tra | Chênh lệch
+  ROW: 1 | Chi phí quản lý doanh nghiệp | 13.776.004.215 | 13.776.004.215 | -
+  ROW: 2 | Chi phí bán hàng | - | - | -
+  ROW: 3 | «Phan_cong_TV» | 144.281.478 | 144.281.478 | 
+  ROW: 4 | Thu nhập tính thuế | 199.986.335 | 199.986.335 | -
+  ROW: 5 | Thuế suất thuế TNDN | 20% | 20% | 
+  ROW: 6 | Thuế TNDN từ hoạt động SXKD | 39.997.267 | 39.997.267 | -
+P: */ Không chênh lệch.
+P: * NĂM 2023Đơn vị tính: Đồng
+[TABLE]
+  ROW: STT | Chỉ tiêu | Số báo cáo của người nộp thuế | Số kiểm tra | Chênh lệch
+  ROW: 1 | Chi phí quản lý doanh nghiệp | 10.643.637.220 | 10.565.162.020 | (78.475.200)
+  ROW: 2 | Chi phí bán hàng | - | - | -
+  ROW: 3 | «Phan_cong_TV» | 1.748.198.921 | 1.748.198.921 | -
+  ROW: 4 | Thu nhập chịu thuế | (40.829.663) | 37.645.537 | 78.475.200
+  ROW: 5 | Thuế suất thuế TNDN | 20% | 20% | 
+  ROW: 6 | Thuế TNDN từ hoạt động SXKD | - | 7.529.107 | 7.529.107
+P: Giải trình số liệu chênh lệch qua kiểm tra:
+P: Công ty báo cáo lỗ 40.829.663 đồng, Đoàn kiểm tra xác định thu nhập chịu thuế 37.645.537 đồng, tăng 78.475.200 đồng, nguyên nhân:
+P: */ «Phan_cong_TD» giảm 78.475.200 đồng, do Công ty hạch toán chi phí giá vốn không tương ứng doanh thu. Căn cứ Điều 4 Thông tư 96/2015/TT-BTC ngày 22/06/2015 của Bộ Tài chính.. 
+P: =>Thuế TNDN truy thu qua kiểm tra: 7.529.107 đồng.
+P:                Giảm lỗ 40.829.663 đồng.
+P: * NĂM 2024Đơn vị tính: Đồng
+[TABLE]
+  ROW: STT | Chỉ tiêu | Số báo cáo của người nộp thuế | Số kiểm tra | Chênh lệch
+  ROW: 1 | Chi phí quản lý doanh nghiệp | 8.632.787.527 | 8.515.074.727 | (117.712.800)
+  ROW: 2 | Chi phí bán hàng | - | - | -
+  ROW: 3 | «Phan_cong_TV» | 285.191.642 | 285.191.642 | -
+  ROW: 4 | Thu nhập chịu thuế | (44.566.965) | 73.145.835 | 117.712.800
+  ROW: 5 | Thuế suất thuế TNDN | 20% | 20% | 
+  ROW: 6 | Thuế TNDN từ hoạt động SXKD | - | 14.629.167 | 14.629.167
+P: Giải trình số liệu chênh lệch qua kiểm tra:
+P: Công ty báo cáo lỗ 44.566.965 đồng, Đoàn kiểm tra xác định thu nhập tính thuế 73.145.835 đồng, tăng 117.712.800 đồng, nguyên nhân:
+P: */ «Phan_cong_TD» giảm 117.712.800 đồng, do Công ty hạch toán chi phí giá vốn không tương ứng doanh thu. Căn cứ Điều 4 Thông tư 96/2015/TT-BTC ngày 22/06/2015 của Bộ Tài chính.. 
+P: =>Thuế TNDN truy thu qua kiểm tra: 14.674.144  đồng.
+P: Giảm lỗ: 44.566.965 đồng.
+P: * NĂM 2025Đơn vị tính: Đồng
+[TABLE]
+  ROW: STT | Chỉ tiêu | Số báo cáo của người nộp thuế | Số kiểm tra | Chênh lệch
+  ROW: 1 | Chi phí quản lý doanh nghiệp | 11.260.000.000 | 11.260.000.000 | -
+  ROW: 2 | Chi phí bán hàng | - | - | -
+  ROW: 3 | «Phan_cong_TV» | 288.289.977 | 288.289.977 | 
+  ROW: 4 | Lợi nhuận kế toán trước thuế thu nhập doanh nghiệp | 247.658.136 | 297.072.695 | 49.414.559
+  ROW: 5 | Thu nhập tính thuế | 247.658.136 | 297.072.695 | 49.414.559
+  ROW: 6 | Thuế suất thuế TNDN | 20% | 17% | 
+  ROW: 7 | Thuế TNDN từ hoạt động SXKD | 49.531.627 | 50.502.358 | 970.731
+P: Giải trình số liệu chênh lệch qua kiểm tra:
+P: Công ty báo cáo thu nhập tính thuế 247.658.136 đồng, Đoàn kiểm tra xác định thu nhập tính thuế 297.072.695 đồng, tăng 49.414.559 đồng, nguyên nhân:
+P:  */ Lợi nhuận kế toán trước thuế thu nhập doanh nghiệp tăng 49.414.559 đồng do công ty cộng sai số học. Căn cứ quy định tại Điều 10 Nghị định số 320/2025/NĐ-CP ngày 15/12/2025 và Thông tư số 20/2026/TT-BTC ngày 12/03/2026.  
+P: =>Thuế TNDN truy thu qua kiểm tra: 970.731 đồng.
+P: III. TÌNH HÌNH THỰC HIỆN NGHĨA VỤ VỚI NGÂN SÁCH NHÀ NƯỚC:
+[TABLE]
+  ROW: STT | CHỈ TIÊU | Số kỳ trước chuyển sang | Số phát sinh trong kỳ | Số đã nộp | Số còn phải nộp
+  ROW:  |  |  | Số báo cáo phát sinh phải nộp trong kỳ | Số xử lý qua kiểm tra |  | 
+  ROW: (1) | (2) | (3) | (4) | (5) | (6) | (7)=(3)+(4)+(5)-(6)
+  ROW:  | Thuế TNDN |  |  |  | 
+  ROW:  | 2022 | (26.064.088) | 39.997.267 | - | 56.995.151 | (43.061.972)
+  ROW:  | 2023 | (43.061.972) | - | 7.529.107 | - | (35.532.865)
+  ROW:  | 2024 | (35.532.865) | - | 14.629.167 | 50.000.000 | (70.903.698)
+  ROW:  | 2025 | (70.903.698) | 49.531.627 | 970.731 | 50.000.000 | (70.401.340)
+P: (Tính đến ngày «Ngay_ky_BBKT»)
+P: IV. KẾT LUẬN, KIẾN NGHỊ VÀ YÊU CẦU:
+P: 1/ Kết luận:
+P: 1.1. Về việc mở, ghi chép, hạch toán trên sổ sách kế toán và hoá đơn chứng từ:
+P: Công ty đã thực hiện mở sổ sách kế toán, lưu trữ đầy đủ chứng từ, sổ sách kế toán.
+P: 1.2. Về việc kê khai thuế, nộp thuế:
+P: Công ty thực hiện kê khai thuế đúng thời hạn quy định, nộp thuế kịp thời và đầy đủ theo kê khai.
+P: 1.3. Về xử phạt vi phạm hành chính (nếu có):
+P: -  Hành vi vi phạm hành chính về: thuế TNDN theo quy định khoản 1 Điều 16 Mục 1 Chương II Nghị định số 125/2020/NĐ-CP ngày 19/10/2020 của Chính phủ và Nghị định 310/2025/NĐ-CP ngày 02/12/2025 của Chính phủ.
+P: - Hình thức xử phạt: Phạt tiền theo quy định tại Điều 138 của Luật quản lý thuế.
+P: 2. Kiến nghị và yêu cầu:
+P: 2.1. Kiến nghị Thuế Cơ sở 3 Thành phố Đồng Nai tiến hành xử lý vi phạm về thuế đã được phát hiện qua kiểm tra, như sau:
+P: a) Hình thức xử phạt hành chính:
+P: - Phạt tiền với số tiền: «Tong_tien_phat» đồng (Bằng chữ «Tong_tien_phat_chu»), trong đó:
+P: + Phạt về hành vi vi phạm thủ tục thuế: «Phat_thu_tuc» đồng;
+P: + Phạt về hành vi khai sai dẫn đến thiếu số tiền thuế phải nộp (theo tỷ lệ 20% trên số thuế truy thu): «Phat_20_phan_tram» đồng;
+P: b)  Biện pháp khắc phục hậu quả: 
+P: -  Số tiền thuế truy thu: «Tong_truy_thu» đồng (Bằng chữ: «Tong_truy_thu_chu»), trong đó:
+P: + Thuế TNDN (TM 1052), số tiền: «Truy_thu_TNDN» đồng.
+P: + Thuế GTGT (TM 1701), số tiền: «Truy_thu_GTGT» đồng;
+P: - Tiền chậm nộp tiền thuế: Xử phạt 0,03% mỗi ngày tính trên số tiền thuế chậm nộp được quy định tại Khoản 2 Điều 16 Luật Quản lý thuế 108/2025/QH15 của Quốc Hội, được tính từ ngày tiếp sau ngày cuối cùng của thời hạn nộp thuế đến thời điểm thực nộp số tiền thuế truy thu.
+P: Giảm lỗ: «Giam_lo» đồng;
+P: Giảm khấu trừ: «Giam_khau_tru» đồng; 
+P: - Biện pháp khắc phục hậu quả khác (nếu có): không.
+P: «Ten_NNT» có trách nhiệm tự tính và nộp số tiền chậm nộp tiền thuế kể từ sau ngày «Ngay_ky_BBKT», tiền chậm nộp tiền phạt kể từ ngày kế tiếp ngày hết thời hạn nộp tiền phạt (nếu có) đến thời điểm thực nộp số tiền thuế truy thu và tiền phạt (nêu trên ) vào ngân sách Nhà nước theo quy định.
+P: 2.2. Yêu cầu người nộp thuế nộp đầy đủ, kịp thời vào tài khoản của cơ quan thuế khi có quyết định xử lý của cơ quan quản lý thuế.
+P:  - Nếu còn nợ đọng thuế phải yêu cầu người nộp thuế nộp ngay vào Ngân sách Nhà nước.
+P: - Đối với các vi phạm về chế độ mở, ghi chép, hạch toán trên sổ sách kế toán và hoá đơn chứng từ phải yêu cầu người nộp thuế chấn chỉnh kịp thời.
+P: - Về số liệu kiểm tra: Số liệu kiểm tra theo biên bản này, Đoàn kiểm tra căn cứ số liệu trên hồ sơ khai thuế, sổ sách kế toán của đơn vị xuất trình. Do thời gian kiểm tra hạn chế và chứng từ, số liệu kiểm tra rất nhiều, vì vậy một vài nội dung kiểm tra Đoàn kiểm tra chỉ chọn mẫu để kiểm tra. Các chứng từ, số liệu không kiểm tra Đoàn kiểm tra ghi nhận theo số liệu từ sổ sách kế toán, hồ sơ khai thuế và Báo cáo tài chính do Công ty xuất trình. Trường hợp sau kiểm tra, cơ quan có thẩm quyền phát hiện số liệu đơn vị xuất trình không đúng thực tế, các chứng từ, số liệu chưa được kiểm tra có sai sót hoặc có sự chênh lệch giữa các liên hóa đơn mua hàng, hóa đơn tài chính hoặc hóa đơn không hợp pháp thì đơn vị phải hoàn toàn chịu trách nhiệm và bị xử phạt theo quy định của pháp luật.
+P: - Đoàn kiểm tra không kiểm tra về giao dịch liên kết, nếu sau này phát hiện có sự chênh lệch khác ngoài kết quả nêu trên thì đơn vị phải chịu hoàn toàn trách nhiệm trước Pháp luật và các cơ quan quản lý Nhà nước.
+P: V. Ý KIẾN CỦA NGƯỜI NỘP THUẾ (nếu có):
+P: ...................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................... .................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................... ....................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+P: VI. QUYỀN VÀ THỜI HẠN GIẢI TRÌNH CỦA NGƯỜI NỘP THUẾ:
+P: Trong thời hạn không quá 02 ngày làm việc, kể từ ngày lập biên bản này, «Ten_NNT» gửi yêu cầu giải trình trực tiếp hoặc trong thời hạn không quá 05 ngày, kể từ ngày lập được biên bản này «Ten_NNT» gửi văn bản giải trình đến Tổ Kiểm tra thuế 1 để thực hiện quyền giải trình.
+P: Biên bản được thông qua vào hồi 10 giờ 30 cùng ngày, gồm ...... trang được lập thành 05 bản có nội dung và giá trị như nhau, biên bản được giao cho «Ten_NNT», Đoàn kiểm tra, Tổ quản lý, hỗ trợ doanh nghiệp 01 bản lưu hồ sơ./.
+[TABLE]
+  ROW: NGƯỜI NỘP THUẾ HOẶC  / ĐẠI DIỆN HỢP PHÁP CỦA  / NGƯỜI NỘP THUẾ | ĐẠI DIỆN ĐOÀN KIỂM TRA
+  ROW: Giám đốc | Kế toán | Thành viên | Trưởng đoàn
+  ROW: /  /  / «Giam_doc» | /  /  / «Ke_toan_truong» | /  /  / «Thanh_vien» | /  /  / «Truong_doan»
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / ĐOÀN KIỂM TRA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: Mẫu số: 15/KTT(Kèm theo Thông tư số 89/2026/TT-BTC ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+P: BIÊN BẢN 
+P: Công khai và bàn giao dự thảo biên bản kiểm tra
+P: Căn cứ Quyết định số «So_QDKT» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại «Ten_NNT».
+P: Đoàn kiểm tra đã tiến hành kiểm tra thuế tại «Ten_NNT» và kết thúc kiểm tra ngày «Ngay_ket_thuc».
+P: Hôm nay, hồi 16 giờ 30 ngày «Ngay_ket_thuc»,
+P: Tại: văn phòng Tổ Kiểm tra số 1, Thuế Cơ sở 3 Thành phố Đồng Nai,
+P: Chúng tôi gồm:
+P: I. Đoàn kiểm tra thuế:
+P: - Ông/Bà: «Truong_doan»- Chức vụ: «Chuc_vu_TD»- Trưởng đoàn.
+P: - Ông/Bà: «Thanh_vien»- Chức vụ: «Chuc_vu_TV»- Thành viên.
+P: II. Người nộp thuế:
+P: - Ông/Bà: «Giam_doc»
+P: - Chức vụ: Giám đốc, đại diện cho «Ten_NNT»
+P: - Ông/Bà: «Ke_toan_truong»- Chức vụ: Kế toán.
+P: Nội dung
+P: Đoàn kiểm tra tiến hành công khai và bàn giao dự thảo Biên bản kiểm tra giữa Đoàn kiểm tra và «Ten_NNT» theo Quyết định số «So_QDKT» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai.
+P: Đại diện «Ten_NNT» và Đoàn kiểm tra đã được nghe toàn bộ dự thảo Biên bản và Đại diện «Ten_NNT» đã nhận bàn giao dự thảo Biên bản kiểm tra giữa Đoàn kiểm tra và «Ten_NNT» nêu trên.
+P: «Ten_NNT» có trách nhiệm rà soát dự thảo Biên bản, có ý kiến giải trình (nếu có) và ký Biên bản kiểm tra trong thời hạn 05 ngày làm việc, kể từ ngày kết thúc kiểm tra.
+P: Biên bản này gồm có 01 trang, được lập thành 02 bản có nội dung và giá trị pháp lý như nhau. 01 bản được giao cho đại diện «Ten_NNT».
+P: Sau khi đọc lại biên bản, những người có mặt đồng ý về nội dung biên bản, không có ý kiến gì khác và ký biên bản hoặc có ý kiến bổ sung khác (nếu có) như sau: …………………………………………………………………………………………...…………………………………………………………………………………………...
+[TABLE]
+  ROW: ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUẾ | TRƯỞNG ĐOÀN KIỂM TRA
+  ROW: GIÁM ĐỐC /  /  /  /  / «Giam_doc» | /  /  /  /  / «Truong_doan»
+[TABLE]
+  ROW: Mẫu số: 12/QTKT-TC / (Kèm theo Quyết định số 1161/QĐ-CT ngày 14/8/2026 của Cục Thuế )
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / ĐOÀN KIỂM TRA THEO QĐ / SỐ «So_QDKT» | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+  ROW:  | Trấn Biên, ngày «Ngay_bao_cao_dd»  tháng  «Ngay_bao_cao_MM» năm «Ngay_bao_cao_yyyy»
+P: BÁO CÁO
+P: Kết quả kiểm tra tại «Ten_NNT»
+P: Thực hiện Quyết định kiểm tra số «So_QDKT» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai. Từ ngày «Ngay_bat_dau» đến ngày «Ngay_ket_thuc» Đoàn kiểm tra đã tiến hành kiểm tra thuế tại «Ten_NNT». Căn cứ Biên bản kiểm tra ký ngày «Ngay_ky_BBKT» giữa Trưởng đoàn kiểm tra và đại diện người nộp thuế được kiểm tra và các hồ sơ, tài liệu có liên quan.
+P: Đoàn kiểm tra báo cáo kết quả kiểm tra:
+P: I. Đặc điểm tình hình chung:
+P: - Tên đối tượng được kiểm tra: «Ten_NNT».
+P: - Mã số thuế: «MST»
+P: - Địa chỉ: «Dia_chi», Thành phố Đồng Nai.
+P: - Mục lục Ngân sách: Chương 855
+P: - Loại hình doanh nghiệp: Công ty TNHH.
+P: - Hình thức hạch toán: Nhật ký chung.
+P: - Ngành nghề HĐKD chủ yếu: «Nganh_nghe»
+P: - Thời kỳ kiểm tra: «Thoi_ky_KT». 
+P: - Thời gian tiến hành kiểm tra: «Thoi_han_KT» ngày
+P: + Công bố Quyết định kiểm tra: Ngày «Ngay_cong_bo».
+P: + Thời gian bắt đầu: Ngày «Ngay_bat_dau»;
+P: + Thời gian kết thúc: Ngày «Ngay_ket_thuc»;
+P: II. Nội dung kiểm tra
+P: «Noi_dung_KT».
+P: III. Đánh giá với kết quả phân tích
+P: Căn cứ vào kết quả phân tích đánh giá rủi ro trước kiểm, Đoàn kiểm tra có đánh giá các nội dung đã phân tích với kết quả kiểm tra thực tế tại đơn vị như sau: 
+P: Đơn vị hạch toán kế toán theo hình thức nhật ký chung, hóa đơn chứng từ đầy đủ, sổ sách kế toán in từ máy vi tính đóng thành quyển rõ ràng đúng quy định. Tuy nhiên doanh nghiệp còn hạch toán một số chi phí không hợp lý hợp lệ, đã vi phạm quy định của Luật thuế TNDN và Luật thuế GTGT. 
+P: III. Kiến nghị xử lý:
+P: Doanh nghiệp còn kê khai một số chi phí không hợp lý hợp lệ, đã vi phạm quy định của Luật thuế TNDN, Luật thuế GTGT.
+P: - Kiến nghị xử lý truy thu: «Tong_truy_thu» đồng, trong đó: 
+P: + Thuế TNDN:  «Truy_thu_TNDN» đồng.
+P: + Thuế GTGT: «Truy_thu_GTGT» đồng.
+P: và số tiền phạt đối với hành vi kê khai sai và phạt chậm nộp.
+P: - Kiến nghị xử phạt: Tổng cộng số tiền phạt: «Tong_tien_phat» đồng, trong đó:
+P: + Tiền chậm nộp: Xử phạt 0,03% mỗi ngày tính trên số tiền thuế chậm nộp được quy định tại Khoản 2 Điều 16 Luật Quản lý thuế 108/2025/QH15 của Quốc Hội, được tính từ ngày tiếp sau ngày cuối cùng của thời hạn nộp thuế đến ngày ký Biên bản kiểm tra, với số tiền:  «Tong_cham_nop» đồng.
+P: + Phạt 20% đối với hành vi khai sai được quy định tại Khoản 1 Điều 16 Chương 1 Nghị Định 125/2020/NĐ-CP ngày 19/10/2020 của Chính phủ và Nghị định 310/2025/NĐ-CP ngày 02/12/2025 của Chính phủ, với số tiền: «Phat_20_phan_tram» đồng.
+P: + Phạt vi phạm hành chính về hành vi khai sai tại Khoản 3 Điều 12 Mục 1 Chương II Nghị định số 125/2020/NĐ-CP ngày 19/10/2020 của Chính phủ và Nghị định 310/2025/NĐ-CP ngày 02/12/2025 của Chính phủ: «Phat_thu_tuc» đồng;
+P: Trên đây là báo cáo kết quả kiểm tra tại «Ten_NNT», Đoàn kiểm tra báo cáo và trình dự thảo Kết luận kiểm tra/Quyết định xử phạt vi phạm hành chính để Lãnh đạo Thuế Cơ sở 3 xem xét, ký duyệt./.
+P: TRƯỞNG ĐOÀN KIỂM TRA
+P: (Ký và ghi rõ họ tên)
+P: «Truong_doan»
+[TABLE]
+  ROW: THUẾ THÀNH PHỐ ĐỒNG NAI / THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+  ROW:  | Trấn Biên, ngày «Ngay_QDKT_dd»  tháng  «Ngay_QDKT_MM»    năm «Ngay_QDKT_yyyy»
+P: KẾ HOẠCH GIÁM SÁT HOẠT ĐỘNG
+P: CỦA ĐOÀN KIỂM TRA THUẾ
+P: Thực hiện Quyết định số «So_QDGS» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai về việc giám sát đoàn kiểm tra theo QĐ kiểm tra tại doanh nghiệp số «So_QDKT» ngày «Ngay_QDKT» do ông Nguyễn Trường Giang làm giám sát đoàn kiểm tra, lập kế hoạch tiến hành giám sát như sau:
+P: I. Mục đích, yêu cầu
+P:  Căn chứ theo Quyết định số 1614/QĐ-TCT ngày 13/10/2022 của Tổng cục trưởng Tổng cục Thuế về việc ban hành Quy chế giám, sát hoạt động của Đoàn thanh tra, kiểm tra thuế.
+P: II. Nội dung giám sát
+P: 1. Giám sát việc chấp hành pháp luật của người được giám sát bao gồm các nội dung sau:
+P: a. Việc thực hiện các quy định của pháp luật về trình tự, thủ tục, thời hạn tiến hành một cuộc kiểm tra thuế theo quy trình kiểm tra thuế bao gồm: việc thu thập, tổng hợp, đánh giá thông tin; thực hiện chế độ thông tin, báo cáo; ghi nhật ký Đoàn kiểm tra;
+P: b. Việc thực hiện các quyền trong hoạt động kiểm tra thuế đối với người được giám sát, bao gồm: căn cứ, thẩm quyền, trình tự, thủ tục và kết quả thực hiện; việc xử lý ý kiến của đối tượng kiểm tra và các cơ quan, tổ chức, cá nhân có liên quan đến việc thực hiện các quyền trong hoạt động kiểm tra;
+P: c. Việc thực hiện các quy định của pháp luật đối với người được giám sát, bao gồm: quy định về những điều cấm trong hoạt động kiểm tra thuế; quy tắc ứng xử của công chức thực hiện nhiệm vụ kiểm tra thuế; ý thức chấp hành kỷ luật kiểm tra thuế và các quy định khác có liên quan.
+P: 2. Giám sát việc thực hiện nhiệm vụ và triển khai hoạt động kiểm tra thuế của Đoàn kiểm tra bao gồm các nội dung sau:
+P: a. Tiến độ và kết quả đã đạt được so với yêu cầu theo quyết định kiểm tra thuế, kế hoạch tiến hành kiểm tra;
+P: b. Khó khăn, vướng mắc phát sinh trong hoạt động kiểm tra thuế và tác động đối với việc hoàn thành kế hoạch tiến hành kiểm tra;
+P: c. Việc thực hiện nhiệm vụ, triển khai hoạt động kiểm tra thuế của người được giám sát;
+P: d. Việc xử lý ý kiến khác nhau giữa Trưởng đoàn và thành viên Đoàn kiểm tra về những vấn đề liên quan đến nội dung kiểm tra;
+P: e. Các nội dung tại Khoản 6, điều 7 Quy chế này;
+P: f. Các nội dung khác có liên quan đến việc thực hiện nhiệm vụ, triển khai hoạt động kiểm tra của Đoàn kiểm tra thuế.
+P: 3. Các nội dung giám sát hoạt động của Đoàn kiểm tra thuế được thực hiện theo mẫu 05-TTr ban hành kèm theo Quy chế này.
+P: III. Hình thức giám sát
+P: - Theo điều 14 của QĐ 1614 (tùy trường hợp)
+P: IV. Tổ chức thực hiện
+P: - Tiến độ thực hiện:
+P: + Chậm nhất 05 ngày làm việc sau khi quyết định giám sát hoạt động của Đoàn kiểm tra thuế được ký, người được phân công giám sát thực hiện nhiệm vụ giám sát của mình theo quy chế giám sát của QĐ 1614.
+P: + Yêu cầu Đoàn kiểm tra thực hiện theo khoản 1 Điều 7 của QĐ 1614
+P: - Chế độ thông tin báo cáo: Người được giám sát thực hiện tại khoản 2 Điều 16 của QĐ 1562 (nếu có).
+P: - Điều kiện vật chất đảm bảo hoạt động giám sát.
+P: - Những vấn đề khác (nếu có).
+[TABLE]
+  ROW: Phê duyệt của Lãnh đạo Đội Thuế /  /  /  / Nguyễn Thị Lệ An | Tổ trưởng Tổ giám sát hoặc công chức /  /  /  / Nguyễn Trường Giang
+  ROW: Nơi nhận:                                 / - Đoàn kiểm tra;  / - Lưu: Tổ KTR1. | 
+[TABLE]
+  ROW: THUẾ THÀNH PHỐ ĐỒNG NAI / THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+  ROW:  | Trấn Biên,  ngày «Ngay_bao_cao_dd»  tháng  «Ngay_bao_cao_MM»   năm «Ngay_bao_cao_yyyy»
+P: BÁO CÁO
+P: Nội dung và Kết quả giám sát hoạt động của Đoàn kiểm tra
+P: «Ten_NNT»
+P: Thực hiện Quyết định số «So_QDGS» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai về việc giám sát hoạt động của Đoàn kiểm tra tại «Ten_NNT», từ ngày «Ngay_bat_dau» đến ngày «Ngay_ket_thuc» Đoàn giám sát do ông Nguyễn Trường Giang thực hiện đã tiến hành triển khai công việc.
+P: Quá trình giám sát, ông Nguyễn Trường Giang đã làm việc với Đoàn kiểm tra và tiến hành xem xét, đối chiếu, đánh giá về nội dung giám sát.
+P: Sau đây là nội dung và kết quả giám sát:
+P: I. VỀ THỦ TỤC THỰC HIỆN KIỂM TRA TẠI TRỤ SỞ NGƯỜI NỘP THUẾ:
+P: 1. Việc công bố Quyết định kiểm tra có đúng thời hạn theo quy định (theo biên bản công bố Quyết định kiểm tra) và báo cáo người giám sát về việc biên bản công bố Quyết định kiểm tra theo thời hạn quy định:
+P: Công bố đúng thời hạn ☑                   Công bố không đúng thời hạn ☐
+P: Báo cáo người giám sát đúng thời hạn ☑
+P: Báo cáo người giám sát không đúng thời hạn ☐
+P: 2. Giao và giải thích tài liệu những điều người nộp thuế cần biết trong kiểm tra thuế và thông tin người giám sát tại trụ sở người nộp thuế (theo biên bản công bố Quyết định kiểm tra):
+P: Có ☑Không ☐
+P: 3. Thời hạn tiến hành cuộc kiểm tra tại doanh nghiệp (từ khi công bố quyết định kiểm tra đến khi kết thúc thời gian kiểm tra tại trụ sở NNT) thực hiện đúng quy định:
+P: Đúng ☑Không đúng ☐
+P: 4. Về thái độ ứng xử, tác phong làm việc của Đoàn (theo phản ánh của NNT tới người giám sát):
+P: Tốt ☑Không tốt ☐
+P: 5. Đoàn kiểm tra vi phạm yêu cầu cung cấp thông tin, tài liệu không liên quan đến nội dung, thời kỳ kiểm tra, hoặc yêu cầu những thông tin, tài liệu người nộp thuế đã nộp cho CQT theo quy định hiện hành (theo phản ánh của NNT):
+P: Không có phản ánh ☑
+P: Không vi phạm ☐
+P: Có vi phạm ☐
+P: 6. Về việc thực hiện theo quy chế giải quyết trước khi ký biên bản kiểm tra thuế tại trụ sở người nộp thuế đối với những trường hợp có khả năng khiếu nại ban hành kèm theo Quyết định số 1276/QĐ-TCT ngày 16/7/2015 của Tổng cục trưởng Tổng cục Thuế:
+P: Không phát sinh ☑
+P: Có thực hiện khi phát sinh ☐
+P: Không thực hiện khi phát sinh ☐
+P: 7. Đoàn kiểm tra có thực hiện kiểm tra theo các tiêu chí rủi ro để Xây dựng kế hoạch kiểm tra:
+P: Có ☑Không ☐
+P: 8. Đoàn kiểm tra có thực hiện kiểm tra theo các tiêu chí lựa chọn phân tích rủi ro trước khi ban hành Quyết định kiểm tra thuế:
+P: Có ☑ Không ☐
+P: 9. Đoàn kiểm tra có thực hiện kiểm tra theo các thông tin thụ thập từ các nguồn bên ngoài (nếu có):
+P: Có thực hiện kiểm tra ☐Không thực hiện kiểm tra ☑
+P: Không có thông tin thu thập từ bên ngoài ☑
+P: II. NHỮNG NỘI DUNG KHÁC PHÁT SINH TRONG QUÁ TRÌNH GIÁM SÁT (nếu có):
+P: .............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+P: III. Ý KIẾN ĐÁNH GIÁ VÀ ĐỀ XUẤT CỦA NGƯỜI SÁT ĐỐI VỚI KẾT QUẢ kiểm TRA VÀ ĐỀ XUẤT XỬ LÝ CỦA TRƯỞNG ĐOÀN (trên cơ sở hồ sơ trình của Đoàn kiểm tra):
+P: .............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+P: Trên đây là Báo cáo kết quả giám sát hoạt động của Đoàn kiểm tra về «Ten_NNT», kính  xin ý kiến chỉ đạo của Lãnh đạo Cục thuế. 
+P: Tổ trưởng Tổ giám sát hoặc công chức
+P: (Ký, ghi rõ họ tên)
+P: Nơi nhận:                                
+P: Lãnh đạo Cục; 
+P: Đoàn kiểm tra;
+P: - Lưu: KTr1.
+P: Nguyễn Trường Giang 
+[TABLE]
+  ROW: THUẾ THÀNH PHỐ ĐỒNG NAI / THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+  ROW:  | Trấn Biên, ngày «Ngay_bao_cao_dd» tháng  «Ngay_bao_cao_MM»  năm «Ngay_bao_cao_yyyy»
+P: Mẫu số 04-TTKT(Ban hành kèm theo Quy chếGiám sát hoạt động của đoàn  thanh tra thuế)BIÊN BẢN LÀM VIỆC
+P: Vào hồi 14 giờ 00 ngày «Ngay_bao_cao» tại Văn phòng Thuế Cơ sở 3 Thành phố Đồng Nai, ông Nguyễn Trường Giang làm việc với Đoàn kiểm tra theo quyết định kiểm tra tại doanh nghiệp số «So_QDKT» ngày «Ngay_QDKT» về việc giám sát Đoàn kiểm tra theo quyết định giám sát số «So_QDGS» ngày «Ngay_QDKT».
+P: 1. Đại diện Đoàn giám sát:
+P: - Ông:Nguyễn Trường Giang- Chức vụ: Tổ trưởng Tổ kiểm tra số 1.
+P: 2. Đại diện Đoàn kiểm tra :
+P: - Ông/Bà:«Truong_doan»- Chức vụ: Trưởng đoàn
+P: - Ông/Bà:«Thanh_vien»- Chức vụ: Thành viên
+P: 3. Nội dung làm việc
+P: Đánh giá về thực hiện nhiệm vụ của đoàn kiểm tra: Đoàn kiểm tra đã thực hiện đúng quy trình, nội dung trong quyết định kiểm tra, thực hiện đúng tiến độ kiểm tra và đã báo cáo tiến độ cho người phân công giám sát kịp thời.
+P: Người giám sát đã thực hiện theo đúng quy trình giám sát tại quyết định số 1614/QĐ-TCT ngày 13/10/2022 của Tổng cục trưởng Tổng cục Thuế, số liệu kiểm tra theo nội dung quyết định đoàn kiểm tra chịu trách nhiệm giải trình với người ra quyết định kiểm tra, người ra quyết định giám sát khi có yêu cầu.
+P: Các nội dung tại biên bản này được thống nhất giữa các bên tham dự.
+P: Biên bản kết thúc vào hồi 14 giờ 30 ngày «Ngay_bao_cao».
+P: Biên bản đã được đọc lại cho những người có tên nêu trên nghe và ký xác nhận; biên bản được lập thành 02  bản có giá trị như nhau, mỗi bên giữa 01 bản.
+[TABLE]
+  ROW: Người giám sát / (Ký, ghi rõ họ tên) /  /  /  /  / Nguyễn Trường Giang | Đoàn kiểm tra / (Ký, ghi rõ họ tên) /  /  /  /  /  / «Truong_doan»
+P: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI
+P: TỔ KIỂM TRA SỐ 1
+P: NHẬT KÝ THANH TRA KIỂM TRA
+P: I. THÔNG TIN CHUNG:
+P: 1. Đoàn kiểm tra:
+P: - Ông/Bà: «Truong_doan»- Chức vụ: Trưởng đoàn
+P: - Ông/Bà: «Thanh_vien»- Chức vụ: Thành Viên
+P: 2. Đối tượng được kiểm tra:
+P: - Tên doanh nghiệp: «Ten_NNT»;
+P: - Mã số thuế: «MST»;
+P: - Địa chỉ: «Dia_chi», Đồng Nai;
+P: - Ngành nghề KD hiện tại: «Nganh_nghe»
+P: II. NHẬT KÝ THANH TRA KIỂM TRA:
+P: 1/ Công việc chính:
+[TABLE]
+  ROW: Số TT | Nội dung công việc | Số hiệu văn bản | Ngày tháng thực hiện | Ghi chú
+  ROW: 1 | Ban hành quyết định | «So_QDKT» | «Ngay_QDKT» | 
+  ROW: 2 | Thông báo quyết định KT |  | «Ngay_QDKT» | 
+  ROW: 3 | Thu hồi quyết định KT |  |  | 
+  ROW: 4 | Tiến hành kiểm tra |  | «Ngay_cong_bo» | Công bố
+  ROW: 5 | Kết thúc kiểm tra |  | «Ngay_ket_thuc» | 
+  ROW: 6 | Lập biên bản thông báo kết quả KT |  | «Ngay_ky_BBKT» | 
+  ROW: 7 | Báo cáo kết quả kiểm tra |  | «Ngay_bao_cao» | 
+  ROW: 8 | Chuyển kết quả KT chờ xử lý |  | «Ngay_bao_cao» | 
+P: 2/ Phân công nhiệm vụ kiểm tra:
+[TABLE]
+  ROW: Số TT | Tên cán bộ thực hiện | Nội dung công việc được giao | Ngày tháng thực hiện | Kết quả & ý kiến đề xuất
+  ROW: 1 | «Truong_doan» | «Phan_cong_TD» | «Ngay_bat_dau»-«Ngay_ket_thuc» | 
+  ROW: 2 | «Thanh_vien» | «Phan_cong_TV» | «Ngay_bat_dau»-«Ngay_ket_thuc» | 
+P: 3/ Nội dung khác nếu có: Không
+P: Người lậpTrưởng đoànThành viên
+P: «Truong_doan»«Thanh_vien»
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / ĐOÀN KIỂM TRA |  | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: Mẫu số: 09/QTKT-TC(Kèm theo Quyết định số 1161/QĐ-CT ngày 14/8/2026 của Cục Thuế)
+P: BIÊN BẢN 
+P: PHÂN CÔNG CÔNG VIỆC 
+P: Tại «Ten_NNT»
+P: Căn cứ Quyết định số «So_QDKT» ngày «Ngay_QDKT» của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại «Ten_NNT»; địa chỉ: «Dia_chi», Đồng Nai; mã số thuế: «MST»;
+P: Căn cứ nội dung phân tích chuyên sâu về người nộp thuế.
+P: Hôm nay, ngày «Ngay_cong_bo» tại Văn phòng «Ten_NNT»; địa chỉ: «Dia_chi»,  Đồng Nai; mã số thuế: «MST»; 
+P: Trưởng đoàn kiểm tra phân công công việc cho các thành viên trong đoàn như sau:
+P: Trưởng đoàn kiểm tra: «Truong_doan»
+P: Nội dung công việc thực hiện:
+P: - «Phan_cong_TD».
+P: 2. Thành viên đoàn kiểm tra: «Thanh_vien»
+P: Nội dung công việc thực hiện:
+P: «Phan_cong_TV».
+P: Biên bản này được lập thành 02 (hai) bản và đọc cho các thành viên đoàn kiểm tra nghe và thống nhất thông qua.
+P: Trong trường hợp cần thiết, trưởng đoàn kiểm tra căn cứ vào thực tế công việc kiểm tra tại trụ sở người nộp thuế có thể điều chỉnh phân công công việc cho các thành viên đoàn kiểm tra./.
+P: THÀNH VIÊNTRƯỞNG ĐOÀN KIỂM TRA
+P: «Thanh_vien»«Truong_doan»
+[TABLE]
+  ROW: THUẾ THÀNH PHỐ ĐỒNG NAI / THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+  ROW: Số:              /QĐ-XPHC | Trấn Biên, ngày       tháng       năm
+P: QUYẾT ĐỊNH
+P: Xử phạt vi phạm hành chính về thuế
+P: TRƯỞNG THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI
+P: Căn cứ Luật Quản lý thuế 108/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc Hội;
+P: Căn cứ Điều 57, Điều 68, Điều 70, Điều 78 và Điều 85 Luật Xử lý vi phạm hành chính (sửa đổi, bổ sung năm 2022);
+P: Căn cứ Nghị định số 125/2020/NĐ-CP ngày 19/10/2020 của Chính phủ quy định về xử phạt vi phạm hành chính về thuế, hóa đơn;
+P: Căn cứ Nghị định 118/2021/NĐ-CP ngày 23/12/2021 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính và Nghị định 190/2025/NĐ-CP ngày 01/07/2025 của Chính phủ sửa đổi, bổ sung một số điều của nghị định số 118/2021/NĐ-CP ngày 23 tháng 12 năm 2021 của chính phủ;
+P: Căn cứ Nghị định 310/2025/NĐ-CP ngày 02/12/2025 của Chính phủ quy định sửa đổi, bổ sung một số điều của Nghị định số 125/2020/NĐ-CP ngày 19/10/2020 của Chính phủ quy định về xử phạt vi phạm hành chính về thuế, hóa đơn;
+P: Căn cứ Quyết định số 1377/QĐ-CT ngày 30/06/2025 của Cục trưởng Cục Thuế quy định chức năng, nhiệm vụ, quyền hạn của Thuế cơ sổ thuộc Thuế tỉnh, thành phố;
+P: Căn cứ Quyết định số 3737/QĐ-CT ngày 31/12/2025 của Cục thuế quyết định quy định mô hình tổ chức quản lý thuế của Thuế cơ sở;
+P: Căn cứ Quyết định số 7935/QĐ-TCS3 ngày 01/12/2026 của Trưởng Thuế cơ sở Thuế Cơ sở 3 Thành phố Đồng Nai về việc giao quyền xử phạt vi phạm hành chính về thuế và hóa đơn;
+P: Căn cứ Biên bản kiểm tra quyết toán ký ngày «Ngay_ky_BBKT» tại trụ sở người nộp thuế của Đoàn kiểm tra Thuế Cơ sở 3 Thành phố Đồng Nai theo Quyết định số «So_QDKT» ngày «Ngay_QDKT» về việc kiểm tra quyết toán tại «Ten_NNT»;
+P: Theo đề nghị của Tổ trưởng Tổ Kiểm tra số 1.
+P: QUYẾT ĐỊNH:
+P: Điều 1. Xử phạt vi phạm hành chính về thuế đối với ông (bà) tổ chức có tên sau đây:
+P: 1. Tên tổ chức vi phạm: «Ten_NNT»;
+P: Địa chỉ trụ sở chính: «Dia_chi», Thành phố Đồng Nai.
+P: Mã số doanh nghiệp: «MST».
+P: Giấy chứng nhận đăng ký doanh nghiệp số: «So_DKKD» Ngày cấp:  «Ngay_cap_DKKD» Nơi cấp Sở Tài chính Thành phố Đồng Nai cấp;
+P: Lĩnh vực hoạt động: «Nganh_nghe»...
+P: Người đại diện theo pháp luật: «Giam_doc».
+P: Chức danh: Giám đốc.
+P: Thời kỳ kiểm tra: «Thoi_ky_KT»
+P: 2. Đã thực hiện hành vi vi phạm hành chính: Khai sai dẫn đến thiếu tiền thuế phải nộp.
+P: 3. Hành vi vi phạm hành chính quy định tại: khoản 1 Điều 16 Mục 1 Chương II Nghị định số 125/2020/NĐ-CP ngày 19/10/2020 của Chính phủ và Nghị định 310/2025/NĐ-CP ngày 02/12/2025 của Chính phủ.
+P: 4. Các tình tiết tăng nặng, giảm nhẹ (nếu có): Không.
+P: 5. Các tình tiết liên quan đến việc giải quyết vi phạm (nếu có): Không.
+P: 6. Bị áp dụng hình thức xử phạt, biện pháp khắc phục hậu quả như sau:
+P: a) Hình thức xử phạt hành chính: phạt tiền, mức phạt: «Tong_tien_phat» đồng.
+P: Cụ thể: 
+P: + Phạt kê khai sai (TM 4254): «Phat_20_phan_tram» đồng.
+P:   + Phạt về hành vi vi phạm thủ tục thuế (TM 4254): «Phat_thu_tuc» đồng;
+P: b) Hình thức xử phạt bổ sung: Không.
+P: c) Biện pháp khắc phục hậu quả (nếu có): Buộc nộp đủ số tiền thuế truy thu và tiền chậm nộp vào ngân sách nhà nước:
+P: - Số tiền thuế truy thu:
+P: + Thuế TNDN (TM 1052), số tiền:  «Truy_thu_TNDN» đồng;
+P: + Thuế GTGT (TM 1701), số tiền:  «Truy_thu_GTGT» đồng;
+P: - Số tiền chậm nộp:
+P: + Tiền chậm nộp thuế TNDN (TM 4918), số tiền:  «Cham_nop_TNDN» đồng;
+P: + Tiền chậm nộp thuế GTGT (TM 4931), số tiền: «Cham_nop_GTGT» đồng;
+P: Tổng số tiền truy thu, phạt: «Tong_phat_sinh» đồng (bằng chữ: «Tong_phat_sinh_chu»).
+P: Số tiền chậm nộp tiền thuế nêu trên được tính đến hết ngày «Ngay_ky_BBKT», Doanh nghiệp có trách nhiệm tự tính và nộp số tiền chậm nộp tiền thuế kể từ sau ngày «Ngay_ky_BBKT», tiền chậm nộp tiền phạt kể từ ngày kế tiếp ngày hết thời hạn nộp tiền phạt (nếu có) đến ngày liền kề trước ngày thực nộp số tiền thuế truy thu và tiền phạt vào ngân sách Nhà nước theo quy định.
+P: Giảm lỗ: «Giam_lo» đồng;
+P: Giảm khấu trừ: «Giam_khau_tru» đồng;
+P: Mọi chi phí tổ chức thi hành biện pháp khắc phục hậu quả do tổ chức vi phạm có tên trong Điều này chi trả.
+P: - Biện pháp khắc phục hậu quả khác (nếu có): Không
+P: Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký;
+P: Điều 3. Quyết định này được:
+P: 1.Giao cho ông/bà «Giam_doc» là người đại diện của «Ten_NNT» để chấp hành.
+P: «Ten_NNT» có tên trong Điều 1 phải nghiêm chỉnh chấp hành quyết định xử phạt này. Nếu quá thời hạn «Ten_NNT» không tự nguyện chấp hành thì sẽ bị cưỡng chế thi hành theo quy định của pháp luật và cứ mỗi ngày chậm nộp tiền phạt thì cá nhân, tổ chức vi phạm phải nộp thêm 0,05% tính trên tổng số tiền phạt chưa nộp.
+P: a) «Ten_NNT» bị xử phạt phải nộp tiền phạt và tiền khắc phục hậu quả vào tài khoản số 7111.«Ma_CQT» của «Ten_CQT» mở tại Kho bạc Nhà nước khu vực XVII theo đúng các tiểu mục trên trong thời hạn 10 ngày, kể từ ngày nhận được Quyết định này.
+P: b) «Ten_NNT» có quyền khiếu nại hoặc khởi kiện hành chính đối với Quyết định này theo quy định của pháp luật.
+P: 2. Gửi cho Kho bạc Nhà nước khu vực XVII để thu tiền phạt.
+P: 3. Gửi cho Tổ Kiểm tra số 1, Tổ quản lý, hỗ trợ doanh nghiệp số 1 để tổ chức thực hiện và phối hợp thực hiện quyết định này.
+[TABLE]
+  ROW: Nơi nhận: / - Như Điều 3; / - Lãnh đạo Thuế Cơ sở 3; / - Lưu: VT, KTR1 (05b). | KT. TRƯỞNG THUẾ CƠ SỞ / PHÓ TRƯỞNG THUẾ CƠ SỞ /  /  /  /  /  / Nguyễn Thị Lệ An /
+P: Quyết định đã giao trực tiếp cho «Ten_NNT»  bị xử phạt vào hồi .... giờ .... phút, ngày ..../..../........
+[TABLE]
+  ROW:  | NGƯỜI NHẬN QUYẾT ĐỊNH(Ký, ghi rõ họ và tên) /  /  /  / «Giam_doc»
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / TỔ KIỂM TRA SỐ 1 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: TỜ TRÌNH LÃNH ĐẠO THUẾ CƠ SỞ 3
+P: Về việc: ban hành Quyết Định xử phạt vi phạm trong lĩnh vực thuế.
+P: Nội dung công việc: Ban hành Quyết định xử phạt vi phạm hành chính trong lĩnh vực thuế đối với «Ten_NNT», MST: «MST» theo kiến nghị tại Biên bản kiểm tra ngày «Ngay_ky_BBKT» của Đoàn kiểm tra của theo quyết định số «So_QDKT» ngày «Ngay_QDKT».
+P: Căn cứ pháp lý để giải quyết: Căn cứ khoản 1 Điều 16 Mục 1 Chương II Nghị định số 125/2022/NĐ-CP ngày 19/10/2022 của Chính phủ và Nghị định 310/2025/NĐ-CP ngày 02/12/2025 của Chính phủ.
+P: Ý kiến tham gia của các đơn vị liên quan:…………………………………………...  …….…………………………………………………………………………………...
+P: Đề xuất của cán bộ giải quyết: Đề nghị Lãnh đạo Thuế Cơ sở 3 Thành phố Đồng Nai ban hành quyết định xử lý đối với  «Ten_NNT».
+P: Trấn Biên, ngày ..... tháng ..... năm 2026     
+P: CÁN BỘ ĐỀ XUẤT
+P: «Truong_doan»
+P: Ý kiến của lãnh đạo Đội thuế:  Kính đề nghị Lãnh đạo Thuế Cơ sở 3 Thành phố Đồng Nai ban hành Quyết định xử phạt nêu trên./.
+P: Trấn Biên, ngày ..... tháng ..... năm 2026     
+P: TỔ TRƯỞNG
+P: Nguyễn Trường Giang
+P: Ý kiến phê duyệt của Lãnh đạo Thuế Cơ sở 3 Thành phố Đồng Nai: 
+P: - Nhất trí với ý kiến đề xuất của bộ phận giải quyết ☐
+P: - Ý kiến khác: ..............................................................
+P: Trấn Biên, ngày ..... tháng ..... năm 2026     
+P: KT. TRƯỞNG THUẾ CƠ SỞ
+P: PHÓ TRƯỞNG THUẾ CƠ SỞ
+P: Nguyễn Thị Lệ An
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / TỔ KIỂM TRA SỐ 1 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+  ROW:  | Trấn Biên, ngày ..... tháng ..... năm  2026
+P: VĂN BẢN ĐỀ NGHỊ THAM GIA Ý KIẾN PHÁP LÝ
+P: Kính gửi: Tổ Nghiệp vụ - Dự toán – Pháp chế.
+P: Tổ Kiểm tra số 1 đề nghị Tổ Nghiệp vụ - Dự toán – Pháp chế nghiên cứu và tham gia ý kiến pháp lý đối với dự thảo: Quyết định xử lý vi phạm về thuế theo kết quả kiểm tra đối với «Ten_NNT». 
+P: Hồ sơ đề nghị tham gia ý kiến pháp lý gồm:
+[TABLE]
+  ROW: STT | Trích yếu văn bản, tài liệu | Số văn bản, tài liệu | Ngày ban hành | Bút lục
+  ROW: 01 | Dự thảo Quyết định xử lý vi phạm về thuế (2 bản) |  | «Ngay_bao_cao» | 
+  ROW: 02 | Tờ trình xử lý kết quả kiểm tra |  | «Ngay_bao_cao» | 
+  ROW: 03 | Báo cáo kết quả kiểm tra |  | «Ngay_bao_cao» | 
+  ROW: 04 | Biên bản kiểm tra |  | «Ngay_ky_BBKT» | 
+  ROW: 05 | Biên bản xác nhận số liệu |  | «Ngay_ket_thuc» | 
+  ROW: 06 | Phiếu phân công công việc |  | «Ngay_cong_bo» | 
+  ROW: 07 | Biên bản công bố Quyết định kiểm tra |  | «Ngay_cong_bo» | 
+  ROW: 08 | Quyết định kiểm tra | «So_QDKT» | «Ngay_QDKT» | 
+  ROW: 09 | Hồ sơ phân tích thông tin |  | «Ngay_QDKT» | 
+P: Tổ Trưởng
+P: Nguyễn Trường Giang
+P: Mẫu số: 06/QTKT-MC(Kèm theo Quyết định số 1161/QĐ-CT ngày 14/8/2026 của Cục Thuế) 
+[TABLE]
+  ROW: THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI / ĐOÀN KIỂM TRA | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc
+P: BIÊN BẢN 
+P: Giao, nhận hồ sơ, tài liệu cuộc kiểm tra theo Quyết định 
+P: số «So_QDKT» ngày «Ngay_QDKT»
+P: Hôm nay, vào lúc ..... giờ ..... ngày ..... tháng ..... năm 2026 tại văn phòng Tổ Kiểm tra số 1 Đoàn kiểm tra theo Quyết định số: «So_QDKT» ngày «Ngay_QDKT» của Trưởng Thuế cơ sở Thuế Cơ sở 3 về việc kiểm tra thuế tại «Ten_NNT» tiến hành bàn giao hồ sơ kiểm tra. cụ thể như sau:
+P: Chúng tôi gồm có:
+P: + Đại diện Bên bàn giao (Đoàn kiểm tra):
+P: Ông/Bà: «Truong_doan» - Chức vụ: «Chuc_vu_TD»
+P: + Đại diện Bên nhận bàn giao:
+P: Ông/Bà: Nguyễn Thị Ánh Ngọc- Chức vụ: Kiểm tra viên
+P: Đã tiến hành giao, nhận hồ sơ, tài liệu cuộc kiểm tra theo Quyết định số «So_QDKT» ngày «Ngay_QDKT» của Trưởng Thuế cơ sở Thuế Cơ sở 3 về việc kiểm tra thuế tại «Ten_NNT».
+P: Hồ sơ gồm các tài liệu sau:
+P: 1/ Hồ sơ về người nộp thuế được kiểm tra:
+P: - Bản sao giấy phép kinh doanh;
+P: 2/ Hồ sơ. tài liệu do Đoàn kiểm tra thu thập được:
+P: - Không.
+P: 3/ Hồ sơ. tài liệu liên quan thủ tục hành chính tại cơ quan thuế:
+P: - Bản nhận xét phân tích hồ sơ ;
+P: - Quyết định kiểm tra;
+P: - Công bố quyết định kiểm tra
+P: - Phiếu phân công
+P: - Báo cáo kết quả cuộc kiểm tra;
+P: - Biên bản xác nhận số liệu kiểm tra;
+P: - Biên bản kiểm tra;
+P: - Quyết định xử phạt vi phạm hành chính 
+P:  (tất cả các tài liệu có liên quan đến việc xử lý sau kiểm tra)
+P: Việc giao nhận hoàn thành vào lúc ... giờ ... ngày ...../...../2026.
+P: Biên bản giao, nhận hồ sơ, tài liệu đã được đọc lại cho những người có tên nêu trên nghe và ký xác nhận; biên bản được lập thành 02 bản, mỗi bên giữ 01 bản./.
+P: ĐẠI DIỆN BÊN NHẬNĐẠI DIỆN BÊN GIAO
+P: (Ký và ghi rõ họ tên)(Ký và ghi rõ họ tên)
+P: Nguyễn Thị Ánh Ngọc 88«Truong_doan» 90

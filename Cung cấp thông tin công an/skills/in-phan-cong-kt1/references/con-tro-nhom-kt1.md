@@ -1,8 +1,8 @@
 ---
-updated: 2026-12-08
+updated: 2026-12-10
 ---
-Nhóm vừa giao (công văn KT1 mới gần nhất): 4
+Nhóm vừa giao (công văn KT1 mới gần nhất): 1
 
-Công văn: 13047/CSKT-Đ3 (folder 317; cùng đợt còn 2552→Nhóm 2, C46028→Nhóm 3)
+Công văn: 13202/CSKT-Đ2 (folder 320, số đến 6983; 68 đơn vị KT1, giao ngày 10/12)
 
-Nhóm kế tiếp: 1
+Nhóm kế tiếp: 2

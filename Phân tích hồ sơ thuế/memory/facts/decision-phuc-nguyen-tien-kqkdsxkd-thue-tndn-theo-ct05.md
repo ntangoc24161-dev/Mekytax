@@ -4,6 +4,7 @@ provenance: user
 origin: javis-learned
 created: 2026-12-09
 updated: 2026-12-09
+source: chat 2026-12-09 (337682f9)
 ---
 - Dòng 27 = tổng thuế TNDN cả năm của tờ khai (ctG hoặc C16 cột ct05). Không lấy ô chênh lệch so với tờ khai ban đầu (ct06 hoặc ô ct3 của PL01_KHBS), vì sẽ ra số sai (2020: 10.626.970 thay vì 41.972.077).
 - Giá trị đã chốt: 2020 = 41.972.077 (tờ khai bổ sung); 2021 = 18.367.896 (L01); 2022 = 21.005.044 (L01); 2023 = 13.531.072; 2024 = 11.633.725 (lấy từ bảng chi tiết L01; L02 không có bảng này); 2025 = 27.835.203 (L01).

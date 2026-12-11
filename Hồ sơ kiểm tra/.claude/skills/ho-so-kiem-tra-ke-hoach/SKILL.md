@@ -89,6 +89,8 @@ Không dùng nhầm `Ngay_ky_BBKT` cho Mẫu 15/KTT (Biên bản công khai và 
 
 **Nội dung và định dạng khi đổ số:**
 - Phân tích Mục III DI-01 và bảng biên bản chỉ theo **nội dung kiểm tra được phân công** (vd chỉ chi phí và chi phí tài chính, bỏ giá vốn nếu không kiểm tra). Chi phí quản lý (QLDN hoặc QLKD) = chi phí bán hàng + chi phí quản lý doanh nghiệp, ghi thành **một dòng**, không đưa dòng chi phí bán hàng riêng khi user dặn. Tên chỉ tiêu theo đúng **chốt của vụ** (vụ T&T giữ `Chi phí quản lý kinh doanh`, vụ khác `quản lý doanh nghiệp`): hỏi hoặc đọc memory của vụ, không tự đổi.
+- Mục "Báo cáo kết quả hoạt động kinh doanh" (PHÂN TÍCH THÔNG TIN, mục III.1.a): chỉ bóc tách tỷ lệ các chi phí thuộc nội dung kiểm tra (vd CPQLKD, CPTC), không nêu tỷ lệ giá vốn hay chi phí khác (chốt 2026-12-09, vụ Vina Minh Phát).
+- Điều 1 của Quyết định kiểm tra: mỗi nội dung kiểm tra một dòng, đầu dòng `- `, không gộp bằng dấu chấm phẩy trên một dòng (chốt 2026-12-09). Phôi trộn từ trường `Noi_dung_KT` của sổ nên vẫn ra một dòng; cần cách tách trước khi trộn (chưa chốt).
 - Công thức DTCHEP chỉ lấy dòng QLDN (KQKDSXKD dòng 21) chưa cộng bán hàng: nếu bán hàng > 0 phải sửa công thức hoặc cộng tay, báo user.
 - Năm chênh lệch: đọc **DTCHEP cột chênh lệch** (E) chứ không chỉ KQKDSXKD; vd CPTC bị loại 100% thì số kiểm tra = 0, chênh lệch = -số báo cáo, giải trình đúng mẫu `*/ ... Căn cứ ...` (BBXN không ghi thuế truy thu).
 - Mục III NSNN: lấy từ sheet **QHNS** của Bảng tính (vd `QHNS 970`) đủ cột (3) kỳ trước, (4) phát sinh báo cáo, (5) qua kiểm tra, (6) đã nộp, (7) còn phải nộp; số đã nộp gộp cả nợ năm trước là đúng. Không tự điền số không có trong sheet.
