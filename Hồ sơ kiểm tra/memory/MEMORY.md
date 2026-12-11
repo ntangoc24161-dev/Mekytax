@@ -162,3 +162,4 @@
 - [masothue.com chặn tra cứu tự động, cần người dùng tra tay](facts/reference-masothue-chan-truy-cap-tu-dong.md) - Tra trạng thái MST trên masothue.com không tự động được (08/12/2026): đưa danh sách mã để người dùng tra bằng trình duyệt
 - [Vina Minh Phát (MST 3602373999) đã ban hành, thư mục 16 trong 1. TD](facts/vina-minh-phat-3602373999-da-ban-hanh-va-thu-muc-1-td.md) - Chuyển 09/12/2026: dòng 22 sheet 01_DA_BAN_HANH, thư mục 16. VINA MINH PHAT
 - [Phúc Nguyên Tiến (MST 3603698904) đã ban hành, thư mục 17 trong 1. TD](facts/phuc-nguyen-tien-3603698904-da-ban-hanh-va-thu-muc-1-td.md) - Chuyển 09/12/2026: dòng 23 sheet 01_DA_BAN_HANH, thư mục 17. PHUC NGUYEN TIEN
+- [Thanh Thanh Phương: yêu cầu sửa Bảng tính và tạo hồ sơ đi (10/12/2026)](facts/thanh-thanh-phuong-yeu-cau-sua-bang-tinh-va-tao-ho-so-di.md) - MST 3600840461: user chốt sửa khối tỷ lệ Dọc - Ngang trên Bang tinh rồi tạo hồ sơ đi; lúc ghi nhớ chưa xác nhận đã làm xong

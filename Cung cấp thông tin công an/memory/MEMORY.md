@@ -158,3 +158,4 @@
 - [Nhánh A 09/12 B2 vẫn chờ chốt in 17 dòng KT1](facts/nhanh-a-b2-chua-chot-in-2026-12-09.md) - Sáng 09/12 anh hỏi đã xong chưa: B1 xong, B2 xem trước theo nhóm đã gửi bot CA, chưa chốt in.
 
 - [Quét CV MOI 12h 09/12: 0 file mới, còn 28311 hỏng](facts/quet-cv-moi-12h-2026-12-09.md)
+- [Vô sổ công văn theo thứ tự thư mục tăng dần](facts/vo-so-cong-van-theo-thu-tu-thu-muc-tang-dan.md) - Từ 10/12/2026: ghi sổ theo STT folder nhỏ đến lớn.

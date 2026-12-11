@@ -4,6 +4,7 @@ provenance: assistant
 origin: javis-learned
 created: 2026-12-09
 updated: 2026-12-09
+source: chat 2026-12-09 (337682f9)
 ---
 CÔNG TY TNHH TM DV VÀ SX HUY THÀNH PHÁT, MST 3603820015, kỳ 2021-2025. GĐ1 gần nhất 09/11/2026 xếp mức E mỏng (chưa có file v1.4 riêng trong bộ nhớ, khác với bản 4 sheet HĐĐT/bảng kê).
 

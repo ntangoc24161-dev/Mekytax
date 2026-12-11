@@ -4,6 +4,7 @@ provenance: assistant
 origin: javis-learned
 created: 2026-12-09
 updated: 2026-12-09
+source: chat 2026-12-09 (337682f9)
 ---
 CÔNG TY TNHH MTV NHẤT VINH (MST 3601946069) đã có file tổng hợp NLĐ từ tờ khai quyết toán TNCN đủ các năm 2016-2025.
 

@@ -24,3 +24,5 @@ Hồ sơ ĐGXL năm 2026 Tổ KT1: họp Tổ ghi 03/12/2026, gửi HCTH trướ
 - Tập thể: biên bản họp Tổ + DS KQ năm; Mẫu 02 và Mẫu 03 Tổ không gửi lại.
 - Bổ sung phiếu lẻ (03/12/2026): Nguyễn Thành Đồng (Tổ phó Tổ Kiểm tra thuế số 2, TB năm 94,53, xếp HTXSNV năm) xuất riêng 2 file `Mau03_xep_loai_nam_2026_Nguyen_Thanh_Dong_KT2.docx` và `Mau01_theo_doi_nam_2026_Nguyen_Thanh_Dong_KT2.docx`.
 - File: `exports/KT1_Ho_so_DGXL_nam_2026/` và thư mục cùng tên trong `THI DUA KHEN THUONG\2026`.
+
+- Sửa điểm Hoa Miên (10/12/2026): Quý IV 94,40 (thay 49,37), TB năm 93,88 (thay 82,62), Mẫu 01 DiemNV 67,38, vẫn HTTNV. Đã sửa Mẫu 03, Mẫu 01, Excel MailMerge. File nguồn `KQ theo doi DGXL 2026.xlsx` chưa sửa (còn 49,37).

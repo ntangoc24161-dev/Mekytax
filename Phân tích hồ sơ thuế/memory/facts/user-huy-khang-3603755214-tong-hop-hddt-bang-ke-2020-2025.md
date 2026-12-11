@@ -4,6 +4,7 @@ provenance: assistant
 origin: javis-learned
 created: 2026-12-09
 updated: 2026-12-09
+source: chat 2026-12-09 (337682f9)
 ---
 - Bảng kê chung 2021-2025: `2. HO SO NNT CUNG CAP/2.5. Bang ke mua vao ban ra/Bang_ke_mua_vao_ban_ra_chung_2021-2025_HuyKhang.xlsx` (Mua_vao 8.914 dòng, Ban_ra 8.865 dòng); 2021 giữ từ bản cũ, 2022-2025 từ 32 file bổ sung có chi tiết mặt hàng.
 - `4. KET QUA PHAN TICH/cau-thanh/Tong_hop_HDDT_BangKe_3603755214_2020-2025.xlsx`: Bang_ke_Mua_vao 8.951 dòng, Bang_ke_Ban_ra 8.887 dòng; bản cũ chuyển vào `cau-thanh/sao-luu/`.

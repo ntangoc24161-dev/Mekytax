@@ -4,6 +4,7 @@ provenance: assistant
 origin: javis-learned
 created: 2026-12-09
 updated: 2026-12-09
+source: chat 2026-12-09 (337682f9)
 ---
 Ngày 09/12/2026 user yêu cầu đánh giá thiếu hồ sơ 4 DN trong kế hoạch kiểm tra. Đánh giá lấy từ KQ1/GĐ1 gần nhất (09-25/11/2026), chưa kiểm kê live vì ổ G không gắn được.
 
