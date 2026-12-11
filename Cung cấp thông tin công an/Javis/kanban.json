@@ -1342,7 +1342,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "cancelled",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "cancelled",
       "block_reason": "worker cancelled (chat): Chủ bảo làm B1 thẳng trong chat, khỏi vòng CHỜ TRẢ LỜI / worker workflow",
@@ -1358,7 +1358,7 @@
       "current_run_id": "",
       "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt: theo báo cáo và file B1-trang-thai-2026-12-08.md, chưa ghi NHAP_HO_SO, chưa UPLOAD_UPDATE, chưa tạo 5 folder STT, chưa MOVE/COPY PDF, chưa cập nhật cột B, nên Cổng 1 không qua và không được sang B2. Phần báo chặn khớp thực tế: tôi list lại Composio googledrive chỉ thấy googledrive_baggy. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1796619975.5068483,
-      "updated_at": 1796737121.9039834,
+      "updated_at": 1796996322.8244817,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1441,10 +1441,6 @@
       "log": [
         {
           "ts": "2026-12-07 05:06",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-12-07 05:06",
           "msg": "claimed by worker:37:e269ec36"
         },
         {
@@ -1518,9 +1514,13 @@
         {
           "ts": "2026-12-08 13:38",
           "msg": "worker cancelled (chat): Chủ bảo làm B1 thẳng trong chat, khỏi vòng CHỜ TRẢ LỜI / worker workflow"
+        },
+        {
+          "ts": "2026-12-11 13:38",
+          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     }
   ],
-  "updated": 1796737121.922339
+  "updated": 1796996322.8390439
 }

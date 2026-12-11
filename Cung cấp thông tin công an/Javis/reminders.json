@@ -4,7 +4,7 @@
       "id": "r_7c63a0c056",
       "text": "Quét thư mục CV MOI. Phân loại TỪNG file theo checklist cứng rồi mới trigger.\n\nCỬA KIỂM SỔ (BẮT BUỘC trước mọi bóc tách/ghi sổ, chốt 20/11/2026): nếu nghi Bao_cao_cong_van.xlsx đang mở thì chạy `python scripts/cua-kiem-dong-bao-cao.py` - nhắc bot CA @Kiem_soat_dieu_phoi_bot, best-effort đóng Excel trên máy đang chạy Javis, chờ Drive sync ~60s, rồi TỰ chạy tiếp (KHÔNG chờ chủ trả lời chat). VPS Docker thường không tắt được Excel trên máy Windows của chủ. Chỉ ghi đè đúng 1 file sống Drive fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, không tạo bản dated mới.\n\nNHÁNH B (CV trả lời đã ký) nếu có ≥1 dấu hiệu: (a) số hiệu ban hành dạng …/TCS3-KTr1|KTr2|KTr3; (b) tên file có TRA LOI / TRA_LOI / .signed / ky so / đã ký; (c) OCR: cơ quan ban hành là Thuế cơ sở/Thuế TP, kính gửi Công an, có chữ ký+mộc đỏ, trích yếu kiểu báo cáo kết quả xử lý theo CV… → trigger workflow theo-doi-cv-tra-loi-da-ky (Đang xử lý → Đã hoàn thành). Ưu tiên xử lý đúng file vừa thấy trong CV MOI.\n\nNHÁNH A (CV Công an mới) nếu: cơ quan ban hành là Công an/CQCSĐT/CQANĐT/CSKT/ANĐT (hoặc số hiệu …/CSKT-…, …/ANĐT-…, …/YC-… từ CA) VÀ nội dung yêu cầu cung cấp hồ sơ/tài liệu/thông tin NNT → trigger workflow quản-lý-công-văn-công-an chỉ 2 bước bóc tách → phân công (KT1 in / KT2-KT3 Zalo, bắt buộc xem trước rồi chốt; sau bàn giao cập nhật cột O Đang xử lý). DỪNG sau phân công - không tự soạn thảo.\n\nKHÔNG CHẮC nhánh nào → báo chat kèm tên file + lý do, không tự chọn, không ghi Đã hoàn thành.\nCV MOI trống → báo \"không có CV mới\".",
       "mode": "task",
-      "due_at": 1796965200.0,
+      "due_at": 1797051600.0,
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -17,10 +17,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1794156270.8227534,
-      "fired_at": 1796878849.82725,
-      "result": "Lần quét CV MOI 12h hôm nay **không đọc được thư mục**, nên chưa phân loại file nào và chưa kích workflow nào.\n\n- Kết nối Google Drive đang hoạt động (`googledrive_baggy-mesail`) bị từ chối: lỗi 403 \"insufficient authentication scopes\", không liệt kê được thư mục CV MOI.\n- Tài khoản `cungcapthongtin-mac-dinh` (tài khoản ghi nhận trong bộ nhớ, đã quét OK sáng 09/12) không có trong phiên kết nối hiện tại. Thử alias `googledrive_ralph-urbane` cũng không tìm thấy.\n- Không có bản sao local của thư mục CV MOI trên VPS để đối chiếu.\n- Vì không có file nào để phân loại, tôi không chạy `cua-kiem-dong-bao-cao.py` và không ghi sổ hay bóc tách gì. Nhánh A và nhánh B đều không được kích.\n\nCần chủ làm: kết nối lại Google Drive với tài khoản `cungcapthongtin-mac-dinh` (hoặc cấp lại quyền scope Drive cho tài khoản hiện có), rồi chạy lại quét. Lần quét 09/12 vẫn còn file `28311YC-CSKT.pdf` dung lượng 67 byte (hỏng), chưa có bản tải lại.",
+      "fired_at": 1796965259.396218,
+      "result": "Quét CV MOI 12h hôm nay **chưa thực hiện được**. Không có file nào được phân loại và không kích workflow nào.\n\nLý do: lệnh liệt kê thư mục Drive `CV MOI` bị từ chối với lỗi 403 (token thiếu quyền Drive). Kết nối Drive đang hoạt động trong Composio là `googledrive_baggy-mesail`, còn tài khoản `cungcapthongtin-mac-dinh` mà workflow dùng không có trong danh sách kết nối. Vì vậy tôi không đọc được nội dung thư mục, nên không biết có CV mới, CV đã ký hay không.\n\nViệc đã làm:\n- Ghi nhật ký `ho-so-cv-moi-2026-12/00-xu-ly-cv-moi-2026-12-11.md` với trạng thái chưa quét.\n- Không chạy cửa kiểm sổ, vì không có bóc tách hay ghi sổ nào được kích.\n\nCần làm:\n- Kết nối lại Google Drive với đủ quyền cho tài khoản chứa thư mục CV MOI, rồi quét lại.\n- Lượt 09/12 còn file `28311YC-CSKT.pdf` hỏng (67 byte), cần tải lại bản đủ.",
       "error": "",
-      "last_slot": 1796878800.0
+      "last_slot": 1796965200.0
     },
     {
       "id": "r_9d1482cbe4",
@@ -45,5 +45,5 @@
       "last_slot": 1795136400.0
     }
   ],
-  "updated": 1796878849.8278277
+  "updated": 1796965259.3983018
 }
