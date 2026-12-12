@@ -1,4 +1,6 @@
 """Chạy: python -m unittest test_nkc -v. Dữ liệu giả."""
+import tempfile
+from pathlib import Path
 import datetime as dt
 import unittest
 
@@ -85,6 +87,24 @@ class MauS03a(unittest.TestCase):
         self.assertEqual([(x["tk"], x["du"], x["no"], x["co"]) for x in dong],
                          [("131", "5111", 110, 0), ("5111", "131", 0, 100), ("33311", "131", 0, 10)])
         self.assertEqual(dong[0]["ct"], "HDBR.1")
+
+class SoCaiGoNhamNamTest(unittest.TestCase):
+    def test_dong_go_nham_nam_dua_ve_nam_cua_so(self):
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "SC 2023.xlsx"
+            wb = openpyxl.Workbook()
+            wb.remove(wb.active)
+            for tk, du in (("111", "131"), ("131", "111"), ("154", "331"), ("331", "154"), ("642", "111")):
+                ws = wb.create_sheet(tk)
+                ws.append(["Chứng từ", "", "Diễn giải", "TKĐU", "Số tiền", ""])
+                ws.append(["Số", "Ngày", "", "", "Nợ", "Có"])
+                ws.append(["PT1", "31/05/2022" if tk == "111" else "31/05/2023", "x", du, 10, ""])
+            wb.save(p)
+            dong = nkc.doc_nkc(p)
+        self.assertEqual({x["gs"].year for x in dong}, {2023})
+        self.assertEqual([x["ngay_goc"].year for x in dong if "ngay_goc" in x], [2022])
+
 
 if __name__ == "__main__":
     unittest.main()

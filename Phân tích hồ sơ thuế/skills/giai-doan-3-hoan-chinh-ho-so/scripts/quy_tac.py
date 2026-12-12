@@ -9,10 +9,17 @@ import math
 
 from kq2_chung import N, so, tag, tv
 from kq21 import la_bat_thuong, ngay_doi, trang_thai
-from kq22 import khoa_hoa_don
+from kq22 import cach_ghep, khoa_hoa_don
 import ton_kho_lau
 
 RUN, NODATA, HOLD, NOIMPL, NA_ = "ĐÃ_CHẠY", "KHÔNG_ĐỦ_DỮ_LIỆU", "TREO", "CHƯA_TRIỂN_KHAI", "KHÔNG_ÁP_DỤNG"
+
+
+def quy_co_bang_ke(bk, chieu):
+    """Quý có bảng kê để so với tờ khai. Quý không có dòng nào, hoặc năm chỉ có dòng lạc ở một quý, là thiếu nguồn, không phải bằng 0."""
+    co = {(x["nam"], (x["ngay"].month - 1) // 3 + 1) for x in bk if x["chieu"] == chieu}
+    nhieu = {y for y, _ in co if sum(1 for z, _ in co if z == y) >= 2}
+    return {(y, q) for y, q in co if y in nhieu}
 
 
 def vn(v):
@@ -122,6 +129,13 @@ def thu_thap(d, ps):
     o["f0_tra"], o["db_tra"] = f0 is not None, db is not None
     o["mua_f0"] = [s for s in ncc if s["cv"]]
     o["ban_f0"] = sorted({x["mst"] for x in d.hddt if x["chieu"] == "BAN" and f0 and x["mst"] in f0})
+    # người bán F0 chỉ có trên bảng kê (không thấy trên cơ sở hóa đơn đang dùng): tính vào HD01
+    bk = {}
+    for x in d.bang_ke:
+        if x["chieu"] == "MUA" and f0 and x["mst"] in f0 and x["mst"] not in g:
+            s = bk.setdefault(x["mst"], dict(mst=x["mst_hien"], khoa=x["mst"], ten=x["ten"], gt=0.0))
+            s["gt"] += x["gt"]
+    o["mua_f0_bk"] = list(bk.values())
     # chứng từ doanh thu - giá vốn
     ct = {}
     dong = [l for l in d.nkc if l["tk"].startswith(("511", "632")) and not l["du"].startswith("911")]
@@ -131,17 +145,13 @@ def thu_thap(d, ps):
         if la_gop(l):
             o["gop"][l["y"]] += l["no"] - l["co"]
     dong = [l for l in dong if not la_gop(l)]
-    a = {(l["gs"], l["ct"]) for l in dong if l["tk"].startswith("511")}
-    o["theo_hd"] = len(a & {(l["gs"], l["ct"]) for l in dong if l["tk"].startswith("632")}) < len(a) / 2
-    ngay_ban = {}
-    if o["theo_hd"]:
-        for l in dong:
-            if l["tk"].startswith("511"):
-                ngay_ban.setdefault((l["y"], khoa_hoa_don(l)), l["gs"])
+    o["theo_hd"], theo_ten, khoa, ngay_ban = cach_ghep(dong)
     for l in dong:
-            so_ct = khoa_hoa_don(l) if o["theo_hd"] else l["ct"]
+            so_ct = khoa(l)
             ng = ngay_ban.get((l["y"], so_ct), l["gs"])
-            s = ct.setdefault((l["y"], ng, so_ct), dict(y=l["y"], ngay=ng, ct=so_ct, dt=0.0, gv=0.0, mh=[]))
+            s = ct.setdefault((l["y"], ng, so_ct), dict(y=l["y"], ngay=ng, ct=so_ct, dt=0.0, gv=0.0, mh=[], so_phieu=[]))
+            if l["ct"] not in s["so_phieu"]:
+                s["so_phieu"].append(l["ct"])
             if l["tk"].startswith("511"):
                 s["dt"] += l["co"] - l["no"]
             else:
@@ -150,6 +160,9 @@ def thu_thap(d, ps):
             if ten and ten not in s["mh"]:
                 s["mh"].append(ten)
     o["ct"] = list(ct.values())
+    for s in o["ct"]:
+        if s["ct"].startswith("~"):
+            s["ct"], s["theo_ten"] = ", ".join(sorted(s["so_phieu"]))[:60], True
     o["gop_thang"] = gv_theo_ky(o["ct"])
     o["lo"] =sorted((s for s in o["ct"] if round(s["dt"]) and round(s["gv"]) and s["dt"] <= s["gv"]), key=lambda s: s["dt"] - s["gv"])
     # doanh thu ghi trước ngày hóa đơn
@@ -159,7 +172,7 @@ def thu_thap(d, ps):
             hd[(x["nam"], x["so"])].append(x)
     som = []
     for s in o["ct"]:
-        if not round(s["dt"]) or (s["y"], (s["ngay"].month - 1) // 3 + 1) not in o["phu"]["BAN"]:
+        if (s.get("theo_ten") and len(s["so_phieu"]) > 1) or not round(s["dt"]) or (s["y"], (s["ngay"].month - 1) // 3 + 1) not in o["phu"]["BAN"]:
             continue
         ds = hd.get((s["y"], tv.so_hd(s["ct"])), [])
         if any(x["ngay"] == s["ngay"] for x in ds):
@@ -223,8 +236,10 @@ def danh_gia(d, o):
     def qsum(ds, chieu, y, q, k):
         return sum(x[k] for x in ds if x["chieu"] == chieu and x["nam"] == y and (x["ngay"].month - 1) // 3 + 1 == q)
 
+    co_bk = {c: quy_co_bang_ke(bk, c) for c in ("BAN", "MUA")}
+
     def lech_q(ds, chieu, ct, k, tol):
-        pham_vi = [x for x in Q if ds is not inv or x in o["phu"][chieu]]
+        pham_vi = [x for x in Q if x in (o["phu"][chieu] if ds is inv else co_bk[chieu])]
         ra = [(y, q, qsum(ds, chieu, y, q, k) - so(tk[(y, q)].get(ct))) for y, q in pham_vi]
         return [x for x in ra if abs(x[2]) > tol]
 
@@ -249,9 +264,17 @@ def danh_gia(d, o):
     else:
         add("DQ04", NOIMPL, missing="Chưa đọc được ký hiệu hóa đơn trên bố cục bảng kê này")
     trung = collections.Counter((x["chieu"], x["so"], x["mst"], x["ngay"], round(x["gt"])) for x in bk)
-    nh = [k for k, v in trung.items() if v > 1]
+    # nhiều dòng hàng giống nhau trên một hóa đơn: tổng các dòng bảng kê bằng hóa đơn điện tử thì không phải ghi trùng
+    khoa_hd = lambda chieu, mst, so, ngay: (chieu, mst if chieu == "MUA" else None, so, ngay)
+    tong_bk, tong_hd = collections.defaultdict(float), collections.defaultdict(float)
+    for x in bk:
+        tong_bk[khoa_hd(x["chieu"], x["mst"], x["so"], x["ngay"])] += x["gt"]
+    for x in d.hddt:
+        tong_hd[khoa_hd(x["chieu"], x["mst"], x["so"], x["ngay"])] += x["gt"]
+    khop = {k for k, v in tong_bk.items() if k in tong_hd and abs(tong_hd[k] - v) <= 1000}
+    nh = [k for k, v in trung.items() if v > 1 and khoa_hd(k[0], k[2], k[1], k[3]) not in khop]
     add("DQ05", RUN, bool(nh), label="Sơ bộ", A="Nhóm dòng bảng kê trùng chiều, số HĐ, MST, ngày, giá trị", Av=len(nh), V=sum(abs(k[4]) * (trung[k] - 1) for k in nh),
-        src="Bảng kê", docs="Hóa đơn gốc", note="Có thể là hai dòng hàng giống nhau trên một hóa đơn; cần xem hóa đơn")
+        src="Bảng kê, HĐĐT", docs="Hóa đơn gốc", note="Đã loại hóa đơn có tổng các dòng bảng kê khớp hóa đơn điện tử; phần còn lại cần xem hóa đơn")
     add("DQ06", NODATA, missing="Bảng kê không ghi kỳ kê khai của từng hóa đơn")
     tho = TH_loai(d)
     ex = [x for x in bk if (x["so"], x["mst"], x["ngay"]) in tho]
@@ -273,8 +296,13 @@ def danh_gia(d, o):
     # ---- GTGT
     for code, chieu, ds, ct, k, tol, ten in (("GT01", "BAN", inv, "ct34", "gt", p02, "Doanh thu HĐĐT trừ [34]"), ("GT02", "BAN", bk, "ct34", "gt", p02, "Doanh thu bảng kê trừ [34]")):
         h = lech_q(ds, chieu, ct, k, tol)
+        phu = o["phu"][chieu] if ds is inv else co_bk[chieu]
+        nguon = "hóa đơn điện tử" if ds is inv else "bảng kê"
+        if not set(Q) & set(phu):
+            add(code, NODATA, missing=f"Không quý nào có {nguon} bán ra để so", tax="GTGT")
+            continue
         add(code, RUN, bool(h), label="Sơ bộ", A=ten, Av=chu_q(h), thr=f"P02 = {vn(p02)}", tax="GTGT", V=sum(abs(v) for *_, v in h), src=S2, docs="Tờ khai, hóa đơn bán ra",
-            note=None if ds is not inv or len(o["phu"][chieu]) == len(Q) else f"Chỉ so {len(o['phu'][chieu])}/{len(Q)} quý có hóa đơn điện tử")
+            note=None if len(set(Q) & set(phu)) == len(Q) else f"Chỉ so {len(set(Q) & set(phu))}/{len(Q)} quý có {nguon}")
     h, b_ = lech_q(inv, "BAN", "ct35", "thue", p01), lech_q(bk, "BAN", "ct35", "thue", p01)
     add("GT03", RUN, bool(h or b_), label="Sơ bộ", A="Thuế HĐĐT trừ [35]", Av=chu_q(h), B="Thuế bảng kê trừ [35]", Bv=chu_q(b_), tax="GTGT",
         V=sum(abs(v) for *_, v in h), src=S2, docs="Hóa đơn bán ra theo quý")
@@ -387,11 +415,11 @@ def danh_gia(d, o):
     r17 = {y: tl(B[y]["311"], dt01[y]) for y in yb}
     add("TN17", RUN, any(v > P.get("P23", 0.1) for v in r17.values()), label="Sơ bộ", A="Phải trả người bán [311] / doanh thu", Av="; ".join(f"{y}: {pc(r17[y])}" for y in yb), tax="TNDN",
         V=(B[yb[-1]]["311"] if yb else None), src="BCTC; KQ2.2", docs="Sổ chi tiết 331, đối chiếu công nợ")
-    # lương, bảo hiểm, vay, mượn, nộp thuế không phải mua hàng
-    chi_mua = [p for p in o["chi_lon"] if not any(k.startswith(("341", "112", "111", "334", "338", "333")) for k in p["du"])]
+    # lương, bảo hiểm, vay, mượn, nộp thuế, trả lại tiền khách hàng không phải mua hàng
+    chi_mua = [p for p in o["chi_lon"] if not any(k.startswith(("131", "341", "112", "111", "334", "338", "333")) for k in p["du"])]
     if yn:
         add("TN18", RUN, bool(chi_mua), label="Sơ bộ", A="Phiếu chi tiền mặt đạt ngưỡng cho mua hàng, dịch vụ, chi phí", Av=len(chi_mua), V=sum(p["tong"] for p in chi_mua), tax="TNDN",
-            src="Nhật ký chung TK 111", note="Phiếu chi lương, bảo hiểm, vay mượn, nộp thuế xét ở TT03; chưa xét chi phí không được trừ khác" + (f". {ghi_yn}" if ghi_yn else ""))
+            src="Nhật ký chung TK 111", note="Phiếu chi trả lại khách hàng, lương, bảo hiểm, vay mượn, nộp thuế xét ở TT03; chưa xét chi phí không được trừ khác" + (f". {ghi_yn}" if ghi_yn else ""))
     else:
         add("TN18", NODATA, missing="Sổ nhật ký chung hoặc sổ quỹ tiền mặt", tax="TNDN")
     cit = {y: tl(L[y]["51"], dt10[y]) for y in yb}
@@ -414,7 +442,9 @@ def danh_gia(d, o):
     # ---- người bán, người mua
     mf = sum(s["gt"] for s in o["mua_f0"])
     if o["f0_tra"]:
-        add("HD01", RUN, bool(o["mua_f0"]), label="Sơ bộ", A="Người bán thuộc sheet F0", Av=f"{len(o['mua_f0'])} / {len(o['ncc'])}", V=mf, tax="GTGT",
+        bk_f0 = o["mua_f0_bk"]
+        add("HD01", RUN, bool(o["mua_f0"] or bk_f0), label="Sơ bộ", A="Người bán thuộc sheet F0" + (f" (gồm {len(bk_f0)} người bán chỉ có trên bảng kê)" if bk_f0 else ""),
+            Av=f"{len(o['mua_f0']) + len(bk_f0)} / {len(o['ncc']) + len(bk_f0)}", V=mf + sum(s["gt"] for s in bk_f0), tax="GTGT",
             src="KQ2.1, KQ2_NCC_mua_vao; sổ cảnh báo", note="Không thấy trong sổ chưa phải xác nhận an toàn")
         add("HD03", RUN, tl(mf, o["tong_mua"]) > P["P13"], A="Mua từ người bán F0 / tổng mua", Av=pc(tl(mf, o["tong_mua"])), thr=f"P13 = {pc(P['P13'])}", tax="GTGT", src="KQ2.1")
         add("HD08", RUN, bool(o["ban_f0"]), A="Người mua thuộc sheet F0", Av=len(o["ban_f0"]), tax="GTGT", src="HĐĐT bán ra; sổ cảnh báo")

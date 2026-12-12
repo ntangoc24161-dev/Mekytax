@@ -19,6 +19,32 @@ P7 thay thế P0-P6, khối Q cũ, hợp đồng KQ1/KQ2/KQ3 một-hai file, và
 - "phân tích hồ sơ kiểm tra thuế", "chạy GĐ1/GĐ2/GĐ3", "xuất KQ1.1", "Lệnh 1/2/3/4".
 - Mọi hồ sơ thuế của brain này. Không dùng mẫu 01-07, Master 8 sheet, KQ1/KQ2/KQ3 v1.2, sheet PL, workbook trọn gói làm sản phẩm giao.
 
+## Cách chạy bắt buộc cho mọi hồ sơ (chốt 11/12/2026)
+
+Chạy theo quy trình `workflows/phan-tich-ho-so-thue-3-giai-doan.md` (mỗi bước gọi script dùng chung) với tệp `ket-qua/<TEN>_<MST>/cau_hinh_ho_so.json` của đúng công ty. Không có quyền gọi quy trình thì tự chạy lần lượt các script đó trong phiên. Đọc skill và script ở `skills/` của brain; bản `shared-skills` chỉ là bản sao.
+
+Trước khi chạy phải có, thiếu thì hỏi cán bộ:
+- Loại hình doanh nghiệp và chủ sở hữu (quyết định việc loại lương chủ).
+- Kỳ kiểm tra.
+- Bản tờ khai, BCTC đã chọn: bản nộp sau cùng; ghi vào `ghi_chu_nguon` của cấu hình.
+
+Cấm:
+- Viết script phân tích riêng cho một công ty. Gặp bố cục sổ mới thì thêm nhánh đọc vào `thu_vien.py` hoặc `nkc.py` (nhận theo tiêu đề cột), kèm test.
+- Ghi `ĐÃ_CHẠY` hoặc "Không vượt" cho quy tắc không có phép tính đã chạy trên số liệu; chưa viết phép tính thì ghi `CHƯA_TRIỂN_KHAI`.
+- Dựng KQ3 theo mẫu cũ nhiều sheet (`KQ3_Phat_hien_tong`, `KQ3_Chuoi_bang_chung`, `KQ3_De_cuong`...).
+
+Chi tiết người bán bất thường và lao động thu nhập nhiều nơi (chốt 11/12/2026): chạy `giai-doan-3-hoan-chinh-ho-so/scripts/bo_sung_ncc_tncn.py <cấu hình>` sau `bo_sung_nop_lai.py`. KQ3 liệt kê từng hóa đơn (F0 tô đỏ) và từng người; bản gửi công ty có bảng hóa đơn, dòng F0 tô đỏ nhưng không ghi lý do, không ghi thu nhập nơi khác. Khai thêm nguồn `danh_ba` và `tncn_da_nguon` khi hồ sơ có.
+
+Trước khi giao bản gửi: chạy `giai-doan-3-hoan-chinh-ho-so/scripts/doi_chieu_cau_hoi.py <cấu hình>` và báo cán bộ mọi dòng BỎ QUA kèm lý do. Nguồn `danh_ba` phải là bản đầy đủ nhất, mới nhất: đếm số người bán tra được và báo tỷ lệ (không tra được không có nghĩa là đang hoạt động). Câu ghi thẳng 154, 632 chỉ liệt kê khoản từ `boc_tach.nguong_ghi_thang` (mặc định 20 triệu).
+
+## Chạy một lệnh (chốt 11/12/2026)
+
+Đã có cấu hình thì chạy lại cả hồ sơ bằng `python skills/phan-tich-ho-so-thue/scripts/chay_ho_so.py <cau_hinh_ho_so.json>`: dò nguồn, KQ1-KQ3, bản gửi gộp sheet, đối chiếu câu hỏi, phiếu người bán chưa tra được, kiểm tra, chép kết quả. Tự tăng phiên bản, tự sao lưu, lỗi thì khôi phục. Không chạy tay từng bước, không hỏi lại thứ tự. Thêm `--khong-chep` khi chỉ xem thử.
+
+- Hồ sơ mới: lập cấu hình rồi chạy `do_nguon.py`, báo cán bộ các dòng THIẾU, CHƯA KHAI, THIẾU NĂM trước khi phân tích.
+- Danh bạ: chỉ cần chép tệp (tên có "danh ba") vào thư mục 3.2 rồi chạy lại lệnh trên. Mọi tệp được gộp, tệp có ngày mới hơn thắng.
+- Giá trị tạm: cán bộ điền ba cột vàng trong `3.2/NCC_chua_tra_duoc_<MST>.xlsx`; chỉ vào tệp nội bộ, không vào bản gửi công ty; danh bạ có thì danh bạ thắng.
+
 ## Ba skill giai đoạn
 
 - GĐ1: `giai-doan-1-kiem-ke-danh-gia` (Lệnh 1: KQ1.1, KQ1.2, KQ1.3).
@@ -172,7 +198,7 @@ K12. Kỳ kiểm tra: cán bộ chỉ định cùng tên công ty lúc ra lệnh
 
 K13. Chưa có số liệu ngành: thứ tự lấy ngưỡng là (1) tham số có sẵn ở skill, (2) tra cứu trên mạng (WebSearch) số liệu ngành công khai gần nhất, (3) mặc định **2%** so năm trước, nhãn "tạm - ngưỡng mặc định 2%". Cả ba đều không có thì HD07 ghi TREO ("thiếu số liệu tham chiếu ngành"); TN03, TN04, TN19, TN22 chạy theo ngưỡng đã chọn, nhãn "sơ bộ - chưa so ngành" cho tới khi có số liệu ngành thật.
 
-K15. Đánh giá mặt hàng mua vào - bán ra (mục 9): nguồn duy nhất là sổ kho TK 156. Không suy mặt hàng từ HĐĐT hoặc bảng kê (không có tên hàng). Năm thiếu tháng không tính biên gộp, ghi cờ thiếu tháng. Đối chiếu nhập, xuất, tồn cuối với KQ2_Kho_Gia_thanh trước khi nhận xét.
+K15. Đánh giá mặt hàng mua vào - bán ra (mục 9) làm ở Lệnh 2. Công ty hàng hóa có sổ kho: nguồn chính là sổ kho TK 156. Không có sổ kho thì dùng tên hàng trên bảng kê và diễn giải nhật ký chung (mục 9.9). Không tự suy tên hàng khi nguồn không ghi. Năm thiếu tháng không tính biên gộp, ghi cờ thiếu tháng. Đối chiếu nhập, xuất, tồn cuối với KQ2_Kho_Gia_thanh trước khi nhận xét.
 
 K14. Ngưỡng TN17 = 10%: dư Có TK 331 cuối kỳ / doanh thu thuần BCTC [01] > 10% (tham số P23, đã chốt).
 
@@ -231,6 +257,12 @@ Mục đích: cho biết công ty mua và bán mặt hàng gì, mặt hàng nào
 - Tệp .xls có thể mã hóa VNI (ví dụ "Traàn Thò Tuyeát") ở dòng chữ ký. Dòng chữ ký không phải dữ liệu; mã "156." và tên hàng đọc được bình thường. Tên hàng có VNI cần chuyển Unicode theo Q16.
 - Đơn vị tính khác nhau trong cùng mặt hàng: không cộng SL chung giữa các ĐVT; tổng SL công ty không dùng để kết luận (như KQ2.2 đã ghi).
 
+9.9 Không có sổ kho TK 156, hoặc công ty vận tải, cho thuê xe (chốt 11/12/2026):
+- Công ty vận tải, cho thuê xe chạy ngay trong Lệnh 2: `python skills/phan-tich-ho-so-thue/scripts/danh_gia_mat_hang_van_tai.py --kq11 <KQ1.1> --kq12 <KQ1.2> --nkc 2024=<nhật ký chung> ... --ra Danh_gia_mat_hang_mua_ban_<MST>_<kỳ>.xlsx`, rồi mở Excel tính lại. Đây là tệp phụ đi kèm KQ2 (ngoại lệ của 9.6 cho trường hợp này).
+- Công ty ngành khác không có sổ kho: `scripts/mat_hang_bang_ke.py` (rà lại bộ từ khóa theo ngành).
+- Phải xem: xăng dầu mua vào so giá vốn và doanh thu từng năm; tỷ trọng xăng, dầu so với loại xe; nhớt, ắc quy, sửa chữa, thuê xe tăng đột biến và người bán chiếm phần lớn; doanh thu ngoài ngành; hàng mua không liên quan vận tải.
+- Đọc lại nhóm "Khác" trước khi nhận xét. Không có số lượng, đơn giá thì không tính định mức; ghi là điểm cần xác minh.
+
 ## Module ghi vào đâu (mục 4.6)
 
 | Bước | Ghi vào tệp đích |
@@ -276,6 +308,7 @@ Hỏi "xuất bản KQ2 có sheet PL" hoặc "xuất workbook trọn gói": từ
 - [2026-11-27] Thêm module Bước 4b skill `loai-luong-chu-dntn-tnhh-mtv`: loại lương chủ DNTN và chủ TNHH MTV kiêm GĐ (3 trường hợp + DNTN); ghi `KQ2_TNCN_LD2`; chưa trừ 642 khi chưa chốt.
 - [2026-12-08] Thêm quy tắc định danh NLĐ (số định danh 12 số là MST hợp lệ, ghép với MST 10 số cũ) và kiểm đối chiếu theo năm trước khi ghi Phần III (Bước 4); đối chiếu HĐĐT-bảng kê theo quý (BT5, D08); gộp bản giải trình và đồng bộ KQ3 (mục "Sau KQ3").
 - [2026-12-08] Đính chính: D08/BT5 trước đó ghi ngược cột đối chiếu (đúng là 0 khi có trên bảng kê); quy tắc bản gửi khớp lại với N10; bộ rà `kiem_ban_gui.py` bắt thêm HD08, HD09, LD05, LK, LS.
+- [2026-12-11] Mục 9.9: đánh giá mặt hàng ở Lệnh 2 cho công ty vận tải (`danh_gia_mat_hang_van_tai.py`); bản gửi công ty vận tải thêm bảng đơn giá xe (`them_bang_don_gia_xe.py`).
 
 ## Quy tắc xử lý dữ liệu và sổ nguyên tắc
 
@@ -302,3 +335,12 @@ Theo N09, N10: đọc `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-b
 - Bản gộp và KQ3 phải cùng số: đối chiếu từng câu với dòng KQ3 tương ứng trước khi giao.
 - Bản gửi theo N10 và `references/boc-tach-tndn-va-ban-gui-nnt.md`: không đưa danh sách cảnh báo F0, F1, Công an; mức rủi ro; số ước tính, tỷ lệ giả định; mã quy tắc; ghi chú nội bộ; thông tin bên thứ ba lấy từ dữ liệu ngành thuế (tên người khác đứng căn cước, thu nhập ở nơi khác). Thông tin lao động của chính công ty chỉ ghi ở mức câu hỏi cần, không kèm sheet danh sách định danh cá nhân. Tệp giải trình nội bộ không gửi nguyên trạng.
 - Mỗi câu có "Xem tại" trỏ đến sheet chứng minh nằm trong chính bản gửi.
+
+**Công ty kinh doanh vận tải, cho thuê xe (chốt 11/12/2026):** bản gửi bắt buộc có bảng tính đơn giá theo từng xe. Khai `"kinh_doanh_van_tai": true` trong cấu hình hồ sơ để `chay_ho_so.py` tự thêm; làm tay: `python skills/giai-doan-3-hoan-chinh-ho-so/scripts/them_bang_don_gia_xe.py <bản gửi> --ra <tệp mới> --ghi-chu "<số xăng dầu, giá vốn của công ty>"`, rồi mở Excel tính lại và chạy `kiem_ban_gui.py`. Mẫu gốc: `giai-doan-3-hoan-chinh-ho-so/references/mau/bang_tinh_don_gia_xe_van_tai.xls`. Công ty tự điền; không điền định mức, giá nhiên liệu thay công ty.
+
+## Giao kết quả và sửa bộ tính (chốt 11/12/2026)
+
+- Tệp ở thư mục hồ sơ đang mở trong Excel hoặc mới hơn bản trong brain thì không ghi đè. So ô với bản máy lập; có công thức, ghi chú cán bộ thêm tay thì giữ tệp đó, chép bản mới theo số phiên bản mới và báo rõ phần chưa mang sang. Chỉ mang sang khi cán bộ đồng ý.
+- Sửa cách tính: chạy kiểm thử, chạy lại hồ sơ, so số trước và sau, giải thích mọi chênh lệch kể cả chênh ngoài phần định sửa. Nêu bản cũ nào không được dùng.
+- Hồ sơ khác đã chạy trước khi sửa lỗi thì chạy lại trước khi dùng kết quả cũ.
+- Phân tích mới (ví dụ bảng lương): lập tệp nội bộ và báo cáo trước; cán bộ đồng ý mới đưa thành câu hỏi. Câu đã vào lệnh chung thì lần sau tự sinh, không hỏi lại.

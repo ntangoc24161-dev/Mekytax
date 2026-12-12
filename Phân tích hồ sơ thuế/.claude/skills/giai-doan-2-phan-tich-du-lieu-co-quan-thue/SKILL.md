@@ -147,6 +147,9 @@ Lập KQ2.1, KQ2.2 từ mẫu; không ghi đè. Sau đó viết `nhan_xet.json` 
 Giới hạn: tối đa 6 năm (2016-2025). Kỳ trên 2 năm: mục NCC gộp hai giai đoạn và thêm cột từng năm. Sổ ghép theo số hóa đơn khi phiếu bán và phiếu xuất kho khác số; giá vốn thành phẩm kết chuyển gộp cuối năm thì ghi chưa đủ nguồn. Cấu hình `co_so_mua: "bang_ke"` khi HĐĐT không phủ đủ kỳ, tờ khai GTGT theo quý; 511-632 ghép theo chứng từ trên nhật ký chung; chưa lập thu nhập nhiều nguồn, tờ khai TNCN quý, sổ mua hàng, sao kê.
 Mới chạy trên một hồ sơ thương mại TT133; chưa có test riêng. Đối khớp doanh thu, giá vốn, kho với BCTC trước khi viết nhận xét.
 
+## Đánh giá mặt hàng mua vào - bán ra (thuộc Lệnh 2)
+Sau khi lập KQ2.1, KQ2.2 thì đánh giá mặt hàng theo mục 9 của `skills/phan-tich-ho-so-thue/SKILL.md`: có sổ kho TK 156 dùng `danh_gia_mat_hang_nxt.py`; công ty vận tải, cho thuê xe dùng `danh_gia_mat_hang_van_tai.py` (mục 9.9); ngành khác dùng `mat_hang_bang_ke.py`. Báo cán bộ các điểm cần xác minh cùng kết quả Lệnh 2; chưa đủ nguồn thì ghi rõ.
+
 ## So các lần nộp tờ khai, BCTC (bổ sung 03/12/2026)
 `python skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/so_lan_nop.py <cau_hinh_ho_so.json> --ver v1 [--moc YYYY-MM-DD]`
 

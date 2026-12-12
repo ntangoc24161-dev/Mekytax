@@ -97,6 +97,8 @@ def ghi_bang(ws, header_row, rows):
             c = cot.get(k)
             if c is None or v is None:
                 continue
+            if isinstance(v, str) and v.startswith("#"):  # ô lỗi công thức của tệp nguồn: ghi thành chữ, không để Excel hiểu là lỗi
+                v = f"Lỗi ở tệp nguồn: {v}"
             o = ws.cell(i, c, v)
             o.font = FONT
             if isinstance(v, (dt.date, dt.datetime)):

@@ -83,7 +83,9 @@ def cau_hoi(h, d):
     thang = [(l["y"], l["gs"], l["ct"], l["tk"], l["no"], l["dg"]) for l in nkc if l["no"] and
              ((l["tk"].startswith("154") and (l["du"][:3] in ("331", "111", "112") if h.cfg.get("che_do") == "TT133" else l["du"][:3] not in ("621", "622", "627")))
               or (l["tk"].startswith("632") and l["du"][:3] not in ("154", "155", "156", "157")))]
-    them("C", "Giải trình các khoản ghi thẳng vào chi phí dở dang (154) hoặc giá vốn (632)", sum(x[4] for x in thang), CHUA,
+    nguong = h.tc.get("nguong_ghi_thang", 20_000_000)  # chỉ hỏi khoản từ ngưỡng, tránh liệt kê hàng nghìn dòng nhỏ
+    thang = [x for x in thang if x[4] >= nguong]
+    them("C", f"Giải trình các khoản từ {nguong:,.0f} đồng ghi thẳng vào chi phí dở dang (154) hoặc giá vốn (632)".replace(",", "."), sum(x[4] for x in thang), CHUA,
          "Hóa đơn, hợp đồng, nghiệm thu, hợp đồng bán tương ứng",
          (("Năm", "Ngày", "Chứng từ", "TK ghi Nợ", "Số tiền", "Nội dung"), thang, (4,), None))
     # D
@@ -96,13 +98,7 @@ def cau_hoi(h, d):
          sum(c["gt"] + c["thue"] for c in d["cum"]), GOM, "Ủy nhiệm chi, giấy báo nợ, sao kê có xác nhận ngân hàng",
          (("Ngày mua", "MST người bán", "Người bán", "Số hóa đơn", "Chưa thuế", "Thuế GTGT", "Tổng thanh toán"),
           [(c["ngay"], c["mst"], ten.get(c["mst"], ""), c["n"], c["gt"], c["thue"], c["gt"] + c["thue"]) for c in d["cum"]], (4, 5, 6), None))
-    bt = {m: v for m, v in kq2["ncc_trang_thai"].items() if "đã hoàn thành thủ tục" not in v["trang_thai"]}
-    dong = [(m, ten.get(m) or bt[m]["ten"], bt[m]["trang_thai"], x["so"], x["ngay"], x["gt"], x.get("thue", 0)) for m in bt
-            for x in sorted((y for y in hoa_don if y["mst"] == m), key=lambda y: y["ngay"])]
-    them("D", "Chứng minh giao dịch mua với người bán hiện không còn hoạt động bình thường theo thông tin đăng ký thuế", sum(x[5] for x in dong), CHUA,
-         "Hợp đồng, giao nhận, vận chuyển, thanh toán qua ngân hàng",
-         (("MST", "Người bán", "Trạng thái đăng ký thuế", "Số hóa đơn", "Ngày", "Chưa thuế", "Thuế GTGT"), dong, (5, 6),
-          "Trạng thái theo thông tin tra cứu tại thời điểm lập, không phải tại ngày hóa đơn."))
+    # người bán không còn hoạt động bình thường, F0: câu riêng theo từng hóa đơn ở giai-doan-3/scripts/bo_sung_ncc_tncn.py
     g = collections.defaultdict(float)
     for x in hoa_don:
         g[x["mst"]] += x["gt"]
@@ -148,6 +144,8 @@ def cau_hoi(h, d):
 
 
 def o(ws, r, c, v, dam=False, nen=None, mau="000000", co=10, nghieng=False, giua=False, vien=True):
+    if isinstance(v, str) and v.startswith("#"):  # ô lỗi công thức của tệp nguồn: ghi thành chữ
+        v = f"Lỗi ở tệp nguồn: {v}"
     x = ws.cell(r, c, v)
     x.font = Font(name=F, size=co, bold=dam, color=mau, italic=nghieng)
     x.alignment = Alignment(wrap_text=True, vertical="center" if giua else "top", horizontal="center" if giua else None)

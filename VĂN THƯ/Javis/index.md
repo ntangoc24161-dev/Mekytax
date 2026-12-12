@@ -29,9 +29,9 @@
 - **Trợ lý soạn thảo hồ sơ đi** (`soan-ho-so-di`) - Chuyên viên văn bản soạn hồ sơ đi và trình ký theo đúng thể thức. · skills: ho-so-kiem-tra-ke-hoach, soan-thao-van-ban · tags: Tài chính
 - **Soạn thảo trả lời Công an** (`soan-thao-tra-loi-cong-an`) - đầu ra giấy tờ của phòng - dự thảo công văn phúc đáp và tờ trình đúng thể thức NĐ 30/2020 từ gói bàn giao của Điều phối · skills: tra-loi-cong-van, soan-thao-van-ban · tags: Tài chính
 - **soan-thao-van-ban** (`soan-thao-van-ban`) - 
-- **Theo dõi chuyên đề** (`theo-doi-chuyen-de`) - Chủ loại chuyên đề (gồm chuyên đề trường học) - đôn đốc tiến độ và báo cáo trưởng phòng · tags: Vận hành, Văn thư
-- **Theo dõi kế hoạch kiểm tra** (`theo-doi-ke-hoach-kiem-tra`) - Chủ loại kế hoạch kiểm tra (KHBS + quyết toán) - đôn đốc tiến độ và báo cáo trưởng phòng · tags: Vận hành, Văn thư
-- **Theo dõi & Nhắc nhở - Deadline thông báo** (`theo-doi-tien-do`) - Kiểm tra deadline trên file Master, gửi nhắc Telegram, báo cấp đỏ cho trưởng phòng · tags: Vận hành
+- **Theo dõi chuyên đề** (`theo-doi-chuyen-de`) - Chủ loại chuyên đề (gồm chuyên đề trường học) - đôn đốc tiến độ và báo cáo trưởng phòng · model haiku · tags: Vận hành, Văn thư
+- **Theo dõi kế hoạch kiểm tra** (`theo-doi-ke-hoach-kiem-tra`) - Chủ loại kế hoạch kiểm tra (KHBS + quyết toán) - đôn đốc tiến độ và báo cáo trưởng phòng · model haiku · tags: Vận hành, Văn thư
+- **Theo dõi & Nhắc nhở - Deadline thông báo** (`theo-doi-tien-do`) - Kiểm tra deadline trên file Master, gửi nhắc Telegram, báo cấp đỏ cho trưởng phòng · model haiku · tags: Vận hành
 - **Thủ hồ sơ và Kiểm kê GĐ1** (`thu-ho-so-kiem-ke`) - Tổ chức cây thư mục 4 bước, checklist A4, manifest IN00-IN14, mức A-E, xuất KQ1. Cấm phân tích rủi ro. · skills: to-chuc-ho-so-kiem-tra-thue, giai-doan-1-kiem-ke-danh-gia · tags: Tài chính
 - **Tra cứu và tải công văn iOffice** (`tra-cuu-tai-cv-ioffice`) - Đăng nhập VNPT iOffice Đồng Nai, lọc công văn cảnh báo, tải tệp đính kèm về thư mục lưu trữ · skills: tra-cuu-ioffice-dong-nai · tags: Tài chính
 - **tri-thuc-second-brain** (`tri-thuc-second-brain`) - 
@@ -83,7 +83,7 @@
 - **Nhập số liệu Bảng tính từ báo cáo HĐKD ngành thuế** (`nhap-bang-tinh-tu-bao-cao-hdkd`) - Điền sheet KQKDSXKD của Bảng tính từ báo cáo phân tích HĐKD ngành thuế (PTDN02) theo mã chỉ tiêu; năm hoặc ô thiếu thì bù bằng BCTC sau cùng.
 - **Phân tích công nợ và tiền mặt** (`phan-tich-cong-no-tien-mat`) - Quét chi tiền mặt TK 111, cụm HĐ cùng ngày, công nợ 131/331 và sao kê ngân hàng 112.
 - **Phân tích giá thành và định mức** (`phan-tich-gia-thanh-dinh-muc`) - Bóc giá thành 621/622/627 hoặc cơ cấu GV thương mại, khớp 632 với BCTC [02], giải tỏa TC28.
-- **Phân tích hồ sơ kiểm tra thuế** (`phan-tich-ho-so-thue`) - Quy trình 3 giai đoạn phân tích hồ sơ thuế theo bộ biểu mẫu v1.1 (80 quy tắc), kết nối dữ liệu CQT và sổ sách DN, chốt Master 28 tiêu chí (KQ1-3).
+- **Phân tích hồ sơ kiểm tra thuế** (`phan-tich-ho-so-thue`) - Quy trình 1.4: 6 tệp KQ1.1-KQ3, 80 quy tắc; sao mẫu rồi điền; KQ2 chỉ số liệu, kết luận chỉ ở KQ3.
 - **Phân tích XNT kho** (`phan-tich-xnt-kho`) - Đối chiếu XNT kho 152/155/156 với BCTC HTK, xuất kho với giá vốn 632, giải tỏa TC3.
 - **Quản lý rủi ro tuân thủ thuế** (`quan-ly-rui-ro-tuan-thu-thue`) - QLRR tuân thủ thuế: Luật 108/2025, TT 31/2021, phân loại rủi ro, bộ chỉ số TCT, 5 bước xử lý rủi ro.
 - **Quy chế và phối hợp kiểm tra thuế** (`quy-che-phoi-hop-kiem-tra-thue`) - Quy chế kiểm tra kiến thức công chức QĐ 58, phối hợp liên ngành tố giác tội phạm QCPH 01 và cấp HĐĐT từng lần sau giải thể.

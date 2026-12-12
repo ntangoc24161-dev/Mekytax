@@ -5,7 +5,7 @@ slug: theo-doi-chuyen-de
 role: Chủ loại chuyên đề (gồm chuyên đề trường học) - đôn đốc tiến độ và báo cáo trưởng phòng
 tags: [Vận hành, Văn thư]
 skills: []
-model: ""
+model: haiku
 model_provider: ""
 updated: 2026-11-23
 ---

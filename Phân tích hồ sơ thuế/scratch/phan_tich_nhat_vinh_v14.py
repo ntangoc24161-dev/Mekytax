@@ -20,7 +20,7 @@ from openpyxl.utils import get_column_letter
 MST = "3601946069"
 TEN = "CÔNG TY TNHH MTV NHẤT VINH"
 KY = "2016-2025"
-VER = "v1"
+VER = "v4"  # v3: sửa dòng Cộng phát sinh bị cộng đôi + thêm sổ 2019
 TODAY = date(2026, 11, 9)
 CHE_DO = "TT133"
 
@@ -408,6 +408,10 @@ def parse_one_xml(path: Path):
             nam = int(ky.split("/")[-1])
         except ValueError:
             pass
+    # Uu tien nam ky khai trong XML (kyKKhai = 2024 cho file BCTC 2024).
+    # Khong lay nam tu ten file: ma so trong ten co the chua '2025' (vd 11320250302060107).
+    if not nam and re.fullmatch(r"20\d{2}", str(ky or "").strip()):
+        nam = int(str(ky).strip())
     if not nam:
         m = re.search(r"(20\d{2})", path.name + " " + (ky or ""))
         nam = int(m.group(1)) if m else 0
@@ -542,9 +546,10 @@ gtgt_eff = [r for r in gtgt_all if r.get("hieu_luc") == "Có"]
 
 
 def bctc_val(nam, bao, ma):
-    for rec in bctc_rows:
-        if rec["nam"] != nam:
-            continue
+    # Uu tien file co so khac 0 (co file BCTC rong 0), lay file nop sau cung trong cac file hop le.
+    cands = [rec for rec in bctc_rows if rec["nam"] == nam]
+    cands.sort(key=lambda r: (1 if any(float(nnum(v) or 0) for v in (r["kqkd"] or {}).values()) else 0, str(r.get("ngay_nop") or ""), str(r["file"])))
+    for rec in reversed(cands):
         src = rec["kqkd"] if bao == "KQKD" else rec["cdkt_cuoi"]
         if str(ma) in src:
             return src[str(ma)]
@@ -565,7 +570,8 @@ def tndn_val(nam, code):
 # HDDT
 # ---------------------------------------------------------------------------
 print("== HDDT ==")
-hddt_path = ROOT / "1. DU LIEU THO NGANH THUE" / "1.2. Hoa don dien tu" / "HDDT.xlsx"
+hddt_dir = ROOT / "1. DU LIEU THO NGANH THUE" / "1.2. Hoa don dien tu"
+hddt_path = hddt_dir / "HDDT _BAN RA.xlsx"  # file nay se duoc gan lai trong vong lap ben duoi
 in01 = []
 
 
@@ -649,13 +655,13 @@ def parse_hddt_sheet(ws, chieu_default):
         in01.append(rec)
 
 
-wb = load_workbook(lp(hddt_path), data_only=True, read_only=True)
-for s in wb.sheetnames:
-    sl = s.lower()
-    ch = "MUA" if "mua" in sl else "BAN" if "ban" in sl else ""
-    if ch:
+# Hai file rieng: HDDT _BAN RA.xlsx (chieu BAN) va HDDT_MUA VAO.xlsx (chieu MUA)
+for hp, ch in [(hddt_dir / "HDDT _BAN RA.xlsx", "BAN"), (hddt_dir / "HDDT_MUA VAO.xlsx", "MUA")]:
+    hddt_path = hp
+    wb = load_workbook(lp(hddt_path), data_only=True, read_only=True)
+    for s in wb.sheetnames:
         parse_hddt_sheet(wb[s], ch)
-wb.close()
+    wb.close()
 print("IN01", len(in01), "mua", sum(1 for x in in01 if x["Chieu"] == "MUA"), "ban", sum(1 for x in in01 if x["Chieu"] == "BAN"))
 
 
@@ -790,6 +796,7 @@ in09 = []
 ps_year = defaultdict(lambda: defaultdict(lambda: {"no": 0.0, "co": 0.0}))
 ck_year = defaultdict(dict)
 dk_year = defaultdict(dict)
+sctk_total = defaultdict(dict)  # dòng "Cộng phát sinh" của sổ, dùng để kiểm tra
 
 
 def add_ps(nam, tk, no, co):
@@ -821,6 +828,11 @@ def parse_sctk_sheet(ws, nam, tk_hint):
         no = nnum(ws.cell(r, 6).value)
         co = nnum(ws.cell(r, 7).value)
         if not so and not ngay and no == 0 and co == 0:
+            continue
+        # Dòng "Cộng phát sinh" của sổ: không có số CT, không có diễn giải.
+        # Không phải giao dịch - ghi lại để đối chiếu, KHÔNG cộng vào ps_year.
+        if not so and not ngay and not dg.strip() and (no or co):
+            sctk_total[nam][tk] = (no, co)
             continue
         dgl = dg.lower()
         if "dau ky" in dgl or "đầu kỳ" in dgl or "daàu kyø" in dgl or "soá dö" in dgl:
@@ -918,6 +930,14 @@ for y in range(2020, 2026):
     n = parse_sctk_file(cands[0], y)
     print("SCTK", y, n, "rows")
 
+# Kiểm tra: tổng các dòng chứng từ phải khớp dòng "Cộng phát sinh" của sổ
+for y in sorted(sctk_total):
+    for tk, (tn, tc) in sctk_total[y].items():
+        sn = ps_year[y][tk]["no"]
+        sc = ps_year[y][tk]["co"]
+        ok = abs(sn - tn) < 1 and abs(sc - tc) < 1
+        print("CHECK", y, tk, "dong_cong No/Co", round(tn), round(tc), "| tong_CT No/Co", round(sn), round(sc), "OK" if ok else "LECH")
+
 # 2018 so chi tiet 5113 / 632 / 1111
 def parse_2018_sct(path: Path, tk: str, nam=2018):
     try:
@@ -966,6 +986,11 @@ if p2018.exists():
     parse_2018_sct(p2018 / "331.xlsx", "331")
     parse_2018_sct(p2018 / "1331.xlsx", "1331")
     parse_2018_sct(p2018 / "154.xlsx", "154")
+# 2019: sổ chi tiết 5113 / 632 nằm ở nhtvinhnm2019 (không có SCTK111-911-2019)
+p2019 = so_dir / "nhtvinhnm2019" / "CHI TIET TAI KHOAN"
+if p2019.exists():
+    parse_2018_sct(p2019 / "5113.xlsx", "5113", nam=2019)
+    parse_2018_sct(p2019 / "632.xlsx", "632", nam=2019)
 print("IN08", len(in08), "IN10", len(in10), "IN13", len(in13))
 
 

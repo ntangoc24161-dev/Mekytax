@@ -10,7 +10,7 @@
       "cron": "0 12 * * *",
       "script": "",
       "label": "Quét hồ sơ công an lúc 12h00 hàng ngày",
-      "status": "pending",
+      "status": "cancelled",
       "muc_quyen": "full",
       "remember_last": false,
       "speak": false,
@@ -43,7 +43,29 @@
       "result": "",
       "error": "",
       "last_slot": 1795136400.0
+    },
+    {
+      "id": "r_a76c1b3e47",
+      "text": "Quét thư mục CV MOI lúc 12h, chỉ báo file mới",
+      "mode": "script",
+      "due_at": 1797051600.0,
+      "chat_id": "web:mwlp8ddhcfj9yn08",
+      "repeat_min": 0,
+      "cron": "0 12 * * *",
+      "script": "quet-cv-moi.py",
+      "label": "Quét CV MOI 12h (chỉ báo)",
+      "status": "pending",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "user",
+      "created_at": 1796964234.3875763,
+      "fired_at": 1796965219.9015346,
+      "result": "",
+      "error": "",
+      "last_slot": 1796965200.0
     }
   ],
-  "updated": 1796888609.4434104
+  "updated": 1796965219.9015346
 }

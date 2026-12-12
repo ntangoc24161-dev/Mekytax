@@ -220,3 +220,4 @@
 - [Bang tinh lưu trong thư mục 0. BIEN BAN, không giữ bản sao](facts/pref-lap-bang-tinh-vao-0-bien-ban.md) - Bang tinh phải nằm ở 0. BIEN BAN của folder DN; user chốt chuyển hẳn, không giữ bản sao ở 4. KET QUA PHAN TICH.
 - [Phúc Nguyên Tiến: dòng 27 KQKDSXKD lấy thuế TNDN cả năm, 2024 dùng L01, 2020 dùng tờ khai bổ sung](facts/decision-phuc-nguyen-tien-kqkdsxkd-thue-tndn-theo-ct05.md) - Dòng 27 lấy tổng thuế cả năm (cột ct05 sau điều chỉnh), không lấy phần chênh lệch ct3/ct06; dòng 29 = dòng 26 - dòng 27.
 - [Bang tinh Phúc Nguyên Tiến 3603698904: đã chèn 2 dòng ctC3 và ctC12 vào KQKDSXKD](facts/user-bang-tinh-phuc-nguyen-tien-chen-2-dong-kqkdsxkd.md) - 09/12/2026: file trong 0. BIEN BAN đã chèn dòng 27 (ctC3) và 29 (ctC12), liên kết đã dịch đúng; còn chờ điền số 2020.
+- [Nhất Vinh 2025: lợi nhuận đã đối chiếu](facts/nhat-vinh-loi-nhuan-2025-da-doi-chieu.md) - LN trước thuế 2,26 tỷ khớp tờ khai TNDN, sổ cái và Bang tinh; chưa đối chiếu hóa đơn/BCTC 2025.

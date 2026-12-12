@@ -4,6 +4,8 @@
 
 Cấu hình cần nguon.nkc và nguon.so_cai (mẫu tên có {nam}). Xuất NKC_Doi_chieu_<MST>_<KY>.xlsx vào thư mục kết quả.
 """
+import calendar
+import datetime as dt
 import json
 import re
 import sys
@@ -103,6 +105,9 @@ def _nkc_tu_so_cai_sheets(p, sheets):
     tk_sheets = [(t.strip(), rs) for t, rs in sheets if re.fullmatch(r"[1-9]\d{2,3}", t.strip())]
     if len(tk_sheets) < 5:
         return None
+    # Sổ cái của một năm (năm trên tên tệp): dòng gõ nhầm năm được đưa về năm của sổ, giữ ngày gốc ở "ngay_goc".
+    nam_tep = re.findall(r"(?<!\d)(20\d\d)(?!\d)", p.stem)
+    nam = int(nam_tep[-1]) if len(nam_tep) == 1 else None
     out = []
     for tk, rows in tk_sheets:
         h = next((i for i, r in enumerate(rows[:15]) if any(tv.chuan(c) == "diễn giải" for c in r)), None)
@@ -126,11 +131,14 @@ def _nkc_tu_so_cai_sheets(p, sheets):
             co = round(tv.so_tien(r[c_co])) if c_co < len(r) else 0
             if not (no or co):
                 continue
+            goc = None
+            if nam and d.year != nam:
+                goc, d = d, d.replace(year=nam, day=min(d.day, calendar.monthrange(nam, d.month)[1]))
             ct = tv.chu(r[c_so]) if c_so is not None and c_so < len(r) and tv.chu(r[c_so]) else f"{tk}-{d:%m%d}"
             du = _tk_ma(r[c_du]) if c_du < len(r) else ""
             if du == tk and c_du + 1 < c_no and c_du + 1 < len(r) and _tk_ma(r[c_du + 1]):
                 du = _tk_ma(r[c_du + 1])
-            sheet_rows.append(dict(dong=i, gs=d, ct=ct, dg=tv.chu(r[c_dg]) if c_dg < len(r) else "", tk=tk, du=du, no=no, co=co))
+            sheet_rows.append(dict(dong=i, gs=d, ct=ct, dg=tv.chu(r[c_dg]) if c_dg < len(r) else "", tk=tk, du=du, no=no, co=co, **({"ngay_goc": goc} if goc else {})))
         if tk.startswith("632") and sheet_rows and all(x["no"] >= x["co"] for x in sheet_rows if x["du"].startswith("911")) and any(x["du"].startswith("911") and x["no"] for x in sheet_rows):
             for x in sheet_rows:
                 x["no"], x["co"] = x["co"], x["no"]
@@ -142,11 +150,40 @@ def _nkc_tu_so_cai_sheets(p, sheets):
     return out or None
 
 
+def _nkc_no_co_hai_cot(p, sheets):
+    """Sổ kế toán lập trên Excel, sheet "NKC": mỗi dòng một cặp "TK NỢ | TK CÓ | Số tiền". Trả hai bút toán mỗi dòng."""
+    rows = next((r for t, r in sheets if t.strip().upper() == "NKC"), None)
+    if rows is None:
+        return None
+    gon = lambda x: " ".join(tv.chuan(x).split())
+    h = next((i for i, r in enumerate(rows[:20]) if "tk nợ" in [gon(c) for c in r] and "tk có" in [gon(c) for c in r]), None)
+    if h is None:
+        return None
+    H, tren = [gon(c) for c in rows[h]], [gon(c) for c in rows[h - 1]]
+    no, co = H.index("tk nợ"), H.index("tk có")
+    tien = next(j for j, c in enumerate(tren) if "số tiền" in c)
+    dg = next(j for j, c in enumerate(tren) if c == "diễn giải")
+    out = []
+    for i, r in enumerate(rows[h + 1:], h + 2):
+        v = r[0]
+        d = dt.date(1899, 12, 30) + dt.timedelta(days=int(v)) if isinstance(v, float) and 30000 < v < 60000 else tv.ngay(v)
+        ct, a, b, so = tv.chu(r[1]), tv.chu(r[no]), tv.chu(r[co]), round(tv.so_tien(r[tien]) if tv.la_so(r[tien]) else 0)
+        if not (d and ct and a and b and so):
+            continue
+        chung = dict(dong=i, gs=d, ct=ct, dg=tv.chu(r[dg]))
+        out.append(dict(chung, tk=a, du=b, no=so, co=0))
+        out.append(dict(chung, tk=b, du=a, no=0, co=so))
+    return out or None
+
+
 def doc_nkc(p):
     sheets = tv.cac_sheet(p)
     nhieu = _nkc_tu_so_cai_sheets(p, sheets)
     if nhieu is not None:
         return nhieu
+    hai_cot = _nkc_no_co_hai_cot(p, sheets)
+    if hai_cot is not None:
+        return hai_cot
     rows = sheets[0][1]
     h = next(i for i, r in enumerate(rows[:20]) if any(tv.chuan(c) == "diễn giải" for c in r))
     H = rows[h]
@@ -266,7 +303,8 @@ def main(cfg_path):
         le += [(y, x["gs"], x["ct"], x["dg"], x["tk"], x["du"], x["no"], x["co"], x["dong"]) for x in con]
         tu += [(y, x["gs"], x["ct"], x["dg"], x["tk"], x["du"], x["no"], x["co"], x["dong"]) for x in d if x["tk"] == x["du"]]
         mau = cfg["nguon"].get("so_cai", "")
-        ps = tv.tim(goc, mau.replace("{nam}", str(y))) if mau else None
+        m = mau.get(str(y), "") if isinstance(mau, dict) else mau
+        ps = tv.tim(goc, m.replace("{nam}", str(y))) if m else None
         if not ps:
             tom.append((y, "Đối chiếu sổ cái", None, "Không có sổ cái (sổ chi tiết tài khoản đối khớp ở bước kiểm đọc)"))
             continue

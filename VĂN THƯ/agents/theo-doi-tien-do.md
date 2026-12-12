@@ -5,7 +5,7 @@ slug: theo-doi-tien-do
 role: Kiểm tra deadline trên file Master, gửi nhắc Telegram, báo cấp đỏ cho trưởng phòng
 tags: [Vận hành]
 skills: []
-model: ""
+model: haiku
 model_provider: ""
 updated: 2026-11-20
 ---

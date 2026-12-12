@@ -739,7 +739,35 @@ def doc_cong_no(p, tk):
             out.append(dict(ma=chu(v[0]), ten=chu(v[1]), so=[so_tien(x) for x in v[3:]]))
         elif len(v) == 7 and chuan(v[0]).startswith(("tổng", "số dòng")):
             tong = [so_tien(x) for x in v[1:]]
+    if not out:
+        return _cong_no_theo_tieu_de(p, rows, tk) or (out, tong)
     return out, tong
+
+
+def _cong_no_theo_tieu_de(p, rows, tk):
+    """Bảng có dòng tiêu đề "Mã/Tên khách hàng, nhà cung cấp | ... | Số dư đầu kỳ | Phát sinh | Số dư cuối kỳ" (cột TK công nợ có thể trống)."""
+    dau = ("mã khách", "mã nhà cung", "mã ncc", "mã kh", "tên khách", "tên nhà cung")
+    h = next((i for i, r in enumerate(rows[:20]) if r and chuan(r[0]).startswith(dau) and any("đầu kỳ" in chuan(x) for x in r)), None)
+    if h is None or not any(re.search(rf"tài khoản\s*:?\s*\[?\s*{tk}(?!\d)", chuan(x)) for r in rows[:h] for x in r):
+        return None
+    H = [chuan(x) for x in rows[h]]
+    vi_tri = [next((j for j, x in enumerate(H) if lab in x), None) for lab in ("đầu kỳ", "phát sinh", "cuối kỳ")]
+    if None in vi_tri:
+        return None
+    cot_so = [j + k for j in vi_tri for k in (0, 1)]
+    co_ma = chuan(rows[h][0]).startswith("mã")
+    out, tong = [], None
+    for r in rows[h + 2:]:
+        so = [so_tien(r[j]) if j < len(r) and la_so(r[j]) else 0.0 for j in cot_so]
+        if r and any(chuan(x).startswith(("tổng", "cộng", "số dòng")) for x in r[:3]):
+            if any(so):
+                tong = so
+            continue
+        if r and chu(r[0]) and any(so):
+            out.append(dict(ma=chu(r[0]), ten=chu(r[1]) if co_ma else chu(r[0]), so=so))
+    if not out:
+        return None
+    return out, tong or [sum(x["so"][i] for x in out) for i in range(6)]
 
 
 # ---------------------------------------------------------------- XML

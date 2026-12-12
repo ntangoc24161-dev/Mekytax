@@ -61,5 +61,14 @@ class PhanTich(unittest.TestCase):
         self.assertEqual(DN.ten_khop("Đặng Ngọc Tú", "Hồ Mạnh Giao"), "")
 
 
+class MauCuTest(unittest.TestCase):
+    def test_doc_mau_tra_cuu_cu(self):
+        r = DN.doc_tra_cuu([
+            ["MST cá nhân", "Tên cá nhân", "Nguồn dữ liệu", "Thu nhập chịu thuế TNCN", "Thuế TNCN",
+             "MST cơ quan chi trả", "Tên cơ quan chi trả", "Ủy quyền quyết toán", "Số thuế còn phải nộp"],
+            ["8", "A", "Bảng kê 05-2/BK-QTT-TNCN", "100", "10", "99", "B", "X", "5"]])[0]
+        self.assertEqual((r["tnct"], r["thue_kt"], r["mst_ct"], r["uq"], r["con_pn"]), (100, 10, "99", True, 0))
+
+
 if __name__ == "__main__":
     unittest.main()

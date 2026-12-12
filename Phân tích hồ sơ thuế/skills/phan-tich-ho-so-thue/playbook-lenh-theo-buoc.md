@@ -203,6 +203,13 @@ Không xuất Tong_hop_TNCN_va_Da_nguon_* làm sản phẩm giao.
 - Dòng trống MST, cùng họ tên với một MST duy nhất ở năm khác: gộp theo tên.
 - Trùng tên mà có từ hai mã trở lên, hoặc không ghép được: để riêng, ghi "cần xác định".
 - Nguồn thường không có CCCD. Cột "đa nguồn" và "trùng CCCD" chỉ kiểm được khi có CCCD; dòng thiếu ghi rõ "chưa kiểm được", không ghi "Không".
+- Trùng CCCD chỉ xét trong cùng một năm (N13). Cùng CCCD ở hai năm với hai MST khác nhau là ghép một người.
+- CCCD trùng nhưng khác họ tên qua các năm: ghi là **rủi ro cần giải trình** (N12), kèm cặp CCCD, họ tên và MST từng năm. Không kết luận sai phạm khi chưa có CCCD gốc.
+
+**Ánh xạ và nguồn (N14, N15):**
+- ct19 (thuế đã khấu trừ) và ct22 (thu nhập tính thuế) theo tên thẻ XML là chưa kiểm chứng. Đánh dấu rõ cho đến khi đối chiếu với nhãn mẫu tờ khai chính thức. Số 0 ở ct19 không tự coi là lỗi ánh xạ; ghi là dữ liệu cần giải trình nếu cùng thu nhập nhưng khấu trừ khác nhau.
+- Khi có cả bản bổ sung và bản chính thức cùng kỳ, dùng bản bổ sung và ghi ở dòng QTT số người, tổng TNCT chênh so với bản chính thức.
+- Lương 05-1 hạch toán vào TK 622 hay 6421 cần bảng lương để tách. Khi chưa có, ghi "chưa tách được" và không gán cho chi phí QLDN hay giá vốn.
 
 **Sửa sheet có công thức:** khối Phần III của mẫu chỉ có 25 dòng, số người thật thường nhiều hơn. Không dùng chèn dòng tự động của thư viện (openpyxl không cập nhật tham chiếu). Khi mở rộng, dịch toàn bộ tham chiếu tới các dòng nằm sau khối (cùng sheet và sheet khác trỏ vào, ví dụ `KQ2_Tong_hop_co`), cập nhật merge, chiều cao dòng, định dạng có điều kiện. Sao lưu tệp gốc trước; mỗi lần chạy lại dựng từ bản sao lưu.
 

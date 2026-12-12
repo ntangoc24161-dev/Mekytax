@@ -1,7 +1,7 @@
 ---
 type: wiki
 title: Playbook 3 giai đoạn phân tích hồ sơ thuế (v1.2 - 80 quy tắc & Quyết định K1-K13)
-updated: 2026-10-15
+updated: 2026-12-08
 ---
 
 # Playbook 3 giai đoạn phân tích hồ sơ thuế (Chuẩn v1.2)
@@ -42,8 +42,8 @@ KHỐI QUY TẮC CHUNG (Q) - PHIÊN BẢN 1.2
 
 QUYẾT ĐỊNH CỦA CÁN BỘ (K1–K13 - NGÀY 15/10/2026):
 K1. Nguồn gốc dữ liệu theo thư mục cấp 1: "1. DU LIEU THO NGANH THUE" = CQT; "2. HO SO NNT CUNG CAP" = DN. Thư mục con: 1.1 = tờ khai XML; 1.3 = Nghĩa vụ nộp thuế & Thông báo TMS; 2.5 = bảng kê; 3.3 = tra cứu đa nguồn; 4 = kết quả.
-K2. Nhóm F: F0 = cảnh báo rủi ro hoặc danh sách Công an (CA); F1 = mua hàng từ F0. Mức rủi ro: NCC thuộc F0 xếp CAO; NCC thuộc F1 (tầng hai) cũng xếp CAO. NNT đang kiểm tra thuộc F1 là phát hiện Cao của HD01. IN07 có cột Nhom_F và Nguon_F0; BM04 có cột S (Nhóm F) và T (Mức rủi ro).
-K3. Master 8 sheet: Nếu không tìm thấy mẫu thì bỏ qua, CHỈ DỰNG SHEET 28 TIÊU CHÍ (sheet 08). Không tự dựng 7 sheet còn lại, không báo như lỗi.
+K2. N03 (30/11/2026): NCC mua vào CHỈ so sheet F0 của sổ CVCBRR; không lấy danh sách Công an, không xét sheet F1 cho NCC. Công ty đang xét (NNT) vẫn tra F0, F1 và danh sách Công an. HD01 = NNT nằm F1 hoặc danh sách Công an, hoặc mua từ NCC thuộc sheet F0.
+K3. Master 8 sheet tách ngoài: không dùng (chốt 08/12/2026). Sheet `Danh_gia_28_tieu_chi_rui_ro` nằm trong KQ3 là chuẩn vòng 2. Đủ 28/28 tiêu chí, 7 cột, không rút gọn.
 K4. Đối chiếu 511–632: Do skill doi-chieu-511-632 thực hiện. Khóa ghép và cột xuất lấy từ skill, thay khóa giả định.
 K5. Ngưỡng thanh toán không dùng tiền mặt: Chốt dùng dấu ≥ ở cả hai giai đoạn: ≥ 20.000.000 đ đến 30/06/2025 và ≥ 5.000.000 đ từ 01/07/2025. Sửa mọi chỗ ghi ">20 triệu" thành ">= 20 triệu".
 K6. Hàng tồn kho theo mẫu BCTC: B01-DN (TT200, TT99) dùng [141] = 152+155+156. B01-DNN (TT133) dùng ct140. ct141 = 0 trên mẫu DNN không có nghĩa HTK = 0.
@@ -62,7 +62,7 @@ K13. Số liệu tham chiếu ngành: Chưa có dữ liệu: HD07 ghi TREO; TN03
 
 | Giai đoạn | Số QT | Danh sách quy tắc | Ghi chú nguồn dữ liệu |
 |---|---|---|---|
-| **Giai đoạn 2** (Chỉ dữ liệu CQT) | **57** | `DQ02`–`DQ08`<br>`GT01`–`GT05`, `GT07`–`GT15`<br>`TN01`–`TN03`, `TN05`–`TN16`, `TN19`–`TN22`<br>`HD01`–`HD09`<br>`TT01`<br>`LD01`, `LD03`, `LD04`<br>`LK01`, `LK02`<br>`LS01`, `LS02` | Cần HĐĐT (IN01), Bảng kê (IN02), Tờ khai GTGT (IN03), QTT TNDN & BCTC (IN04), NLĐ & QTT TNCN (IN05, IN06), Cảnh báo rủi ro (IN07), GDLK (IN12), Lịch sử TMS (IN14).<br>- `HD01`, `HD03`, `HD08`: F0 và F1 đều xếp mức **Cao** (K2).<br>- `TT01`: Ngưỡng $\ge 20$ triệu và $\ge 5$ triệu (K5).<br>- `LS01`, `LS02`: Đọc IN14 từ thư mục 1.3 (K10).<br>- `HD07`: Ghi **TREO** do thiếu tham chiếu ngành (K13).<br>- BCTC: Quy tắc so BCTC mang nhãn **"sơ bộ"** khi chưa có sổ DN. |
+| **Giai đoạn 2** (Chỉ dữ liệu CQT) | **57** | `DQ02`–`DQ08`<br>`GT01`–`GT05`, `GT07`–`GT15`<br>`TN01`–`TN03`, `TN05`–`TN16`, `TN19`–`TN22`<br>`HD01`–`HD09`<br>`TT01`<br>`LD01`, `LD03`, `LD04`<br>`LK01`, `LK02`<br>`LS01`, `LS02` | Cần HĐĐT (IN01), Bảng kê (IN02), Tờ khai GTGT (IN03), QTT TNDN & BCTC (IN04), NLĐ & QTT TNCN (IN05, IN06), Cảnh báo rủi ro (IN07), GDLK (IN12), Lịch sử TMS (IN14).<- NCC chỉ xét cờ sheet F0, mức **Cao** (K2, theo N03).<br>- `TT01`: Ngưỡng $\ge 20$ triệu và $\ge 5$ triệu (K5).<br>- `LS01`, `LS02`: Đọc IN14 từ thư mục 1.3 (K10).<br>- `HD07`: Ghi **TREO** do thiếu tham chiếu ngành (K13).<br>- BCTC: Quy tắc so BCTC mang nhãn **"sơ bộ"** khi chưa có sổ DN. |
 | **Giai đoạn 3** (Cần dữ liệu DN) | **23** | `DQ01`<br>`GT06`, `GT16`<br>`TN04`, `TN17`, `TN18`<br>`TT02`–`TT06`<br>`KH01`–`KH07`<br>`DT01`–`DT03`<br>`LD02`, `LD05` | Cần Sổ kế toán tổng hợp (IN08), Sổ kho và Giá thành (IN09), Sổ chi tiết tiền mặt (IN10), Sao kê ngân hàng và UNC (IN11), Sổ chi tiết 511/632 (IN13).<br>- `TT02`, `GT16`: Ngưỡng $\ge 20$ triệu và $\ge 5$ triệu (K5).<br>- `DT01`–`DT03`: Ghép theo skill `doi-chieu-511-632` (K4).<br>- `KH04`: B01-DN dùng [141], B01-DNN dùng ct140 (K6). |
 
 ---
@@ -98,11 +98,11 @@ Giai đoạn 1 – Kiểm kê hồ sơ <FOLDER>, MST <MST>, kỳ <KY>. Áp dụn
 ```text
 Giai đoạn 2 – Phân tích bằng dữ liệu CQT cho <FOLDER>, MST <MST>, kỳ <KY>. Áp dụng khối Q và K1-K13. Công ty chưa gửi sổ sách.
 1. Chuẩn hóa một lần vào IN01–IN07, IN12 và IN14 (thư mục 1.3): HĐĐT (gắn Tinh_vao_tong, ký hiệu|số|MST chuẩn), bảng kê (bỏ Tổng cộng, chuẩn MST BT6), tờ khai GTGT, BCTC-TNDN, TNCN, cảnh báo rủi ro, TMS.
-2. Chạy 57 quy tắc GĐ2. Quy tắc so BCTC ghi "sơ bộ". HD07 ghi TREO. HD01, HD03, HD08 xếp F0 và F1 đều mức Cao (K2). TT01 dùng ngưỡng >= 20tr và >= 5tr (K5). LS01, LS02 đọc IN14 (K10).
-3. 100% NCC mua vào kèm cờ F0/F1 (mức Cao) và ĐKKD (cột S, T).
+2. Chạy 57 quy tắc GĐ2. Quy tắc so BCTC ghi "sơ bộ". HD07 ghi TREO. HD01, HD03, HD08 theo K2 (N03). TT01 dùng ngưỡng >= 20tr và >= 5tr (K5). LS01, LS02 đọc IN14 (K10). Nếu loại hình DNTN hoặc TNHH MTV cá nhân: chạy skill `loai-luong-chu-dntn-tnhh-mtv` (Bước 4b) trên IN05+IN14.
+3. 100% NCC mua vào kèm cờ sheet F0 (mức Cao) và ĐKKD (cột S, T).
 4. Ánh xạ năm BCTC sheet 07 kèm độ tin cậy; cờ MƠ HỒ chờ cán bộ duyệt.
 5. 23 quy tắc GĐ3 ghi KHÔNG_ĐỦ_DỮ_LIỆU và nêu nguồn cần xin.
-Đầu ra: KQ2_<MST>_<KY>_v1.xlsx gồm 7 sheet theo hợp đồng đầu ra.
+Đầu ra v1.4 vòng 2: KQ2.1_Phan_tich_CQT_<MST>_<KY>_v<n>.xlsx và KQ2.2_Phan_tich_ho_so_cty_<MST>_<KY>_v<n>.xlsx. Không xuất 1 file KQ2 gộp kiểu v1.2.
 ```
 
 ### Lệnh P3: Hoàn chỉnh hồ sơ khi có sổ sách doanh nghiệp
@@ -110,12 +110,12 @@ Giai đoạn 2 – Phân tích bằng dữ liệu CQT cho <FOLDER>, MST <MST>, k
 Giai đoạn 3 – Hoàn chỉnh hồ sơ <FOLDER>, MST <MST>, kỳ <KY>. Áp dụng khối Q và K1-K13. Đã có KQ2, công ty vừa gửi sổ sách.
 1. Chạy lại P1 cho phần mới nhận, cập nhật mức hồ sơ C/D/E.
 2. Chuẩn hóa nguồn công ty vào IN08–IN11, IN13. Lệch giữa bản DN và CQT ghi phát hiện DQ07.
-3. Chạy 23 quy tắc GĐ3. Ghép 511-632 theo skill doi-chieu-511-632 (K4). B01-DN dùng [141], B01-DNN dùng ct140 (K6). Lọc theo loại hình: <LOẠI HÌNH>.
+3. Chạy 23 quy tắc GĐ3. Ghép 511-632 theo skill doi-chieu-511-632 (K4). B01-DN dùng [141], B01-DNN dùng ct140 (K6). Lọc theo loại hình: <LOẠI HÌNH>. DNTN/TNHH MTV cá nhân: hoàn thiện skill `loai-luong-chu-dntn-tnhh-mtv` với bảng lương/HĐLĐ/BHXH.
 4. Nâng quy tắc "sơ bộ" GĐ2 thành "chắc" hoặc giải tỏa rủi ro; ghi rõ khác biệt so với KQ2.
 5. Dựng chuỗi bằng chứng 5 mắt xích cho NCC/HĐ trọng điểm; mắt xích thiếu ghi "Không đủ dữ liệu" (K11).
-6. Lập Master 28 tiêu chí 7 cột (nếu không có mẫu 8 sheet thì chỉ dựng 28 TC - K3). Đề cương kiểm tra xếp theo điểm có cột Nhánh xử lý (để cán bộ chọn).
+6. Điền sheet `Danh_gia_28_tieu_chi_rui_ro` (7 cột, 28 dòng) trong KQ3, nhất quán với bảng 80 quy tắc. Không lập Master 8 sheet tách ngoài (K3). Đề cương kiểm tra xếp theo điểm có cột Nhánh xử lý (để cán bộ chọn).
 7. Kiểm tra độc lập 10 phát hiện điểm cao nhất từ dữ liệu gốc.
-Đầu ra: KQ3_<MST>_<KY>_v1.xlsx gồm 9 sheet theo hợp đồng đầu ra.
+Đầu ra: KQ3_Ket_luan_danh_gia_<MST>_<KY>_v<n>.xlsx (2 sheet: KQ3 + Danh_gia_28_tieu_chi_rui_ro), file dấu hiệu bất thường, file giải trình NNT 10 sheet.
 ```
 
 ### Lệnh P4: Nhận hồ sơ bổ sung sau khi đã phân tích
@@ -134,7 +134,7 @@ Công ty gửi thêm hồ sơ vào <FOLDER> (MST <MST>, kỳ <KY>). Áp dụng k
 2. Đối chiếu mã TT99: B01-DN, B02-DN (DT_CHUA_THUC_HIEN mã 319, VON_CSH mã 411). Thông tư 133 không bị thay thế.
 3. Chạy lại đúng các quy tắc bị ảnh hưởng:
    - K5: TT01, TT02, GT16 (các HĐ đúng bằng 20.000.000 đ hoặc cụm đúng ngưỡng).
-   - K2: HD01, HD03, HD08 (xếp F1 mức Cao).
+   - K2: HD01, HD03, HD08 (đã thay bởi N03).
    - K6, K7: B01-DN [141], B01-DNN ct140; quy tắc đọc BCTC kỳ từ 2026.
    - K10: LS01, LS02 đọc file 1.3 nếu có.
    - K13: Đổi nhãn HD07 thành TREO; TN03, TN04, TN19, TN22 thành "sơ bộ - chưa so ngành".

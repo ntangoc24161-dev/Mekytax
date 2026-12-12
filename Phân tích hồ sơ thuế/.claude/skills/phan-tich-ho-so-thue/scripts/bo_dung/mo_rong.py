@@ -48,7 +48,7 @@ def so_mua_tu_nkc(h, o):
             bk[(x["ngay"].year, x["so"], x["mst"], x["ngay"])].append(x)
     theo_so = collections.defaultdict(list)
     for (y, s, m, ngay), ds in bk.items():
-        theo_so[(y, s)].append(dict(mst=m, ngay=ngay, gt=sum(v["gt"] for v in ds), ten=ds[0]["ten"]))
+        theo_so[(y, s)].append(dict(mst=m, ngay=ngay, gt=sum(v["gt"] for v in ds), thue=sum(v.get("thue") or 0 for v in ds), ten=ds[0]["ten"]))
     but = collections.defaultdict(float)
     ten_hang, tk_no, dien_giai = {}, {}, {}
     for l in d.nkc:
@@ -58,17 +58,40 @@ def so_mua_tu_nkc(h, o):
             tk_no.setdefault(k, l["tk"])
             dien_giai.setdefault(k, l["dg"] or "")
             ten_hang.setdefault(k, (l["dg"] or "").split(" - ", 1)[-1].strip())
-    ra, da = [], set()
+    thue_ct, ngay_ct = collections.defaultdict(float), {}
+    for l in d.nkc:
+        k = (l["y"], l["ct"], l["gs"])
+        ngay_ct.setdefault(k, l.get("ngay") or l["gs"])
+        if l["no"] and l["tk"].startswith("133"):
+            thue_ct[k] += l["no"]
+    ra, da, sot = [], set(), []
+
+    def them(k, v, s, i, c):
+        y, ct, gs = k
+        da.add((y, s, i))
+        ra.append(dict(y=y, so=ct, hd=s, mst=c["mst"], thieu_mst=not c["mst"], ncc=c["ten"], ghi=gs, ngay=c["ngay"], ten=ten_hang[k], gt=v, tk=tk_no[k]))
+
     for (y, ct, gs), v in sorted(but.items(), key=lambda a: (a[0][0], a[0][2], str(a[0][1]))):
         # số hóa đơn ghi trong diễn giải (phần mềm đánh số chứng từ riêng); không có thì dùng số chứng từ
         m_ = re.search(r"h(?:óa|oá) đơn(?: số)? *0*(\d+)", unicodedata.normalize("NFC", dien_giai[(y, ct, gs)]), re.I)
         so_hd = m_[1] if m_ else tv.so_hd(ct)
         ung = [(i, c) for i, c in enumerate(theo_so.get((y, so_hd), [])) if abs(c["gt"] - v) <= 1000 and (y, so_hd, i) not in da]
         if not ung:
+            sot.append(((y, ct, gs), v))
             continue
-        i, c = ung[0]
-        da.add((y, so_hd, i))
-        ra.append(dict(y=y, so=ct, hd=so_hd, mst=c["mst"], thieu_mst=not c["mst"], ncc=c["ten"], ghi=gs, ngay=c["ngay"], ten=ten_hang[(y, ct, gs)], gt=v, tk=tk_no[(y, ct, gs)]))
+        them((y, ct, gs), v, so_hd, *ung[0])
+    # sổ không ghi số hóa đơn: ghép theo tiền hàng, thuế GTGT và ngày (lệch tối đa 3 ngày), làm sau khi đã ghép theo số
+    for k, v in sot:
+        ngay, thue = ngay_ct.get(k), thue_ct.get(k)
+        if not ngay or not thue:
+            continue
+        ung = [(abs((ngay - c["ngay"]).days), s, i, c) for (y, s), ds in theo_so.items() if y == k[0] for i, c in enumerate(ds)
+               if (y, s, i) not in da and abs(c["gt"] - v) <= 10 and abs(c["thue"] - thue) <= 10]
+        ung = [u for u in ung if u[0] <= 3]
+        if ung:
+            _, s, i, c = min(ung, key=lambda u: u[0])
+            them(k, v, s, i, c)
+    ra.sort(key=lambda r: (r["y"], r["ghi"], str(r["so"])))
     h.thieu.append(f"sổ chi tiết mua hàng: người bán suy từ nhật ký chung và bảng kê, ghép được {len(ra)}/{sum(len(v) for v in theo_so.values())} hóa đơn")
     return ra
 
@@ -202,7 +225,8 @@ def cau_hoi(h, o):
     for y in ky:
         so_ = round(sum(l["no"] for l in d.nkc if l["y"] == y and l["tk"].startswith("632") and not l["du"].startswith("911")))
         bc = d.bc(y, "KQKD", "11")
-        if bc is not None and abs(so_ - bc) > 1_000_000:
+        # Năm không đọc được sổ là thiếu nguồn, không phải giá vốn bằng 0.
+        if y in d.nam_nkc and bc is not None and abs(so_ - bc) > 1_000_000:
             gv.append((y, so_, bc, round(so_ - bc)))
     them("C", "Giải trình chênh lệch giá vốn giữa sổ kế toán và báo cáo tài chính đã nộp", sum(abs(r[3]) for r in gv), "Chênh lệch tuyệt đối",
          "Sổ cái TK 632, bút toán điều chỉnh, báo cáo tài chính", (("Năm", "Sổ kế toán", "Báo cáo tài chính", "Chênh lệch"), gv, (), None))

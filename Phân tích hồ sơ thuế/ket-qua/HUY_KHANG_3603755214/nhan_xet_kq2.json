@@ -1,0 +1,33 @@
+{
+ "KQ2.1": {
+  "KQ2_Tong_hop_co": [
+   "Điểm cần xác minh chính của KQ2.1: 5 người bán lớn nhất chiếm 71,4% giá trị mua 26.774.609.421; 6 người bán trùng sheet F0 (73.377.800); mua vào theo hóa đơn điện tử, bảng kê và chỉ tiêu [23] lệch ở nhiều quý; quyết toán TNCN 2022 kê cùng 2 người ở cả phụ lục 05-1 và 05-2."
+  ],
+  "KQ2_Doi_chieu_GTGT": [
+   "Quý 2/2024 bảng kê mua vào 1.624.447.517 khớp chỉ tiêu [23]; hóa đơn điện tử 1.634.574.890, cao hơn 10.127.373.",
+   "Hóa đơn điện tử chỉ có từ quý 2/2022 và bảng kê thiếu quý 2 đến quý 4/2021: các kỳ này là thiếu nguồn, không phải chênh lệch.",
+   "Doanh thu: hóa đơn điện tử cao hơn [34] ở quý 4/2024 (1.350.000) và quý 4/2025 (17.600); bảng kê cao hơn [34] ở quý 3/2022 (10.920.000) và quý 4/2025 (480.000)."
+  ],
+  "KQ2_NCC_mua_vao": [
+   "139 người bán, giá trị mua 26.774.609.421; 5 người bán lớn nhất 19.107.272.447, chiếm 71,4% (vượt ngưỡng 50%).",
+   "6 người bán trùng sheet F0, giá trị 73.377.800 (0,27%): cần hóa đơn, hợp đồng, giao nhận, thanh toán."
+  ],
+  "KQ2_TNCN_LD2": [
+   "Năm 2022 tổng thu nhập chịu thuế trên quyết toán 966.077.706 bằng đúng hai lần số trên phụ lục 05-1 (483.038.853): cùng 2 người được kê ở cả 05-1 và 05-2. Cần công ty xác nhận và kê khai bổ sung nếu kê trùng.",
+   "Chưa có tệp tra cứu thu nhập nhiều nơi nên chưa kiểm điều kiện ủy quyền quyết toán."
+  ]
+ },
+ "KQ2.2": {
+  "KQ2_511_632": [
+   "Doanh thu TK 511 cả kỳ 31.763.753.869, giá vốn TK 632 27.343.145.980. Tỷ lệ lãi gộp 2025 là 11,9%, thấp hơn 2023 (16,0%) và 2024 (15,0%).",
+   "Sổ không dùng chung số chứng từ cho phiếu bán và phiếu xuất kho: ghép theo số hóa đơn trong diễn giải; dòng không ghi số thì ghép theo ngày và khách hàng. Dòng còn lệch là điểm cần đối chiếu, chưa phải kết luận."
+  ],
+  "KQ2_Kho_Gia_thanh": [
+   "Chỉ có tổng hợp nhập xuất tồn 2023-2025. Năm 2025 trị giá xuất kho 9.327.209.857, cao hơn giá vốn TK 632 (9.318.517.627) là 8.692.230."
+  ],
+  "KQ2_Cong_no_Tien_mat": [
+   "Cuối 2025 phải thu khách hàng 636.324.796, phải trả người bán 356.052.655.",
+   "7 phiếu chi tiền mặt đạt ngưỡng, trong đó có phiếu trả nợ vay và nộp lệ phí; 115 cụm hóa đơn mua cùng ngày cùng người bán đạt ngưỡng, chưa có sao kê ngân hàng để kiểm chứng từ thanh toán."
+  ]
+ }
+}

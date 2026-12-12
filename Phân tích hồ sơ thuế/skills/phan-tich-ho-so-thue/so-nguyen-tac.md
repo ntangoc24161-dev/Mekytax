@@ -18,6 +18,10 @@ Quy tắc: thêm dòng mới, không sửa dòng cũ; quyết định thay thế
 | N09 | 30/11/2026 | Sau KQ3 lập bóc tách chi phí TNDN và sheet cấu thành: ba mức cộng riêng; số dự kiến loại tính theo phần đã vào chi phí (tỷ lệ kết chuyển, sửa được); mục chi phí theo cách công ty kê khai; doanh thu gồm cả chưa ghi nhận và hợp đồng dưới giá vốn | `references/boc-tach-tndn-va-ban-gui-nnt.md` |
 | N10 | 01/12/2026 | Gửi công ty bằng bản riêng, không chứa danh sách cảnh báo, mức rủi ro, số ước tính, mã quy tắc; các nội dung cùng chủ đề gộp một sheet chia phần | `references/boc-tach-tndn-va-ban-gui-nnt.md` |
 | N11 | 30/11/2026 | KQ2.1, KQ2.2 có khối diễn giải, nhận xét, nội dung cần kiểm tra ở cuối từng sheet | `references/bieu-mau-bo-sung.md` |
+| N12 | 11/12/2026 | 05-1/05-2: một CCCD khai nhiều họ tên khác nhau qua các năm là rủi ro cần giải trình, không kết luận sai phạm. Ghi cặp CCCD, họ tên và MST từng năm; yêu cầu CCCD gốc và giải trình bằng văn bản | `playbook-lenh-theo-buoc.md` Bước 4 |
+| N13 | 11/12/2026 | 05-1/05-2: trùng CCCD chỉ xét trong cùng một năm. Một người có mặt ở hai năm với hai MST khác nhau được ghép, không tính là trùng | `playbook-lenh-theo-buoc.md` Bước 4 |
+| N14 | 11/12/2026 | 05-1/05-2: ánh xạ ct19 (thuế đã khấu trừ) và ct22 (thu nhập tính thuế) theo tên thẻ XML là chưa kiểm chứng; đánh dấu "chưa kiểm chứng" cho đến khi đối chiếu với nhãn mẫu tờ khai chính thức | `playbook-lenh-theo-buoc.md` Bước 4 |
+| N15 | 11/12/2026 | Quyết toán TNCN có bản bổ sung và bản chính thức cùng kỳ: dùng bản bổ sung, nhưng ghi ở dòng QTT số người và tổng TNCT chênh so với bản chính thức (thêm, bớt từng người) | `playbook-lenh-theo-buoc.md` Bước 4 |
 
 ## B. Ngoại lệ theo hồ sơ (không tự áp cho hồ sơ khác)
 

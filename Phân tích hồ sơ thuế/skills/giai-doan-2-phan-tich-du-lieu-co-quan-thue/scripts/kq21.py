@@ -48,7 +48,8 @@ def gtgt(ws, d):
             x = tk.get((y, q))
             loc = lambda ds, c: [v for v in ds if v["chieu"] == c and v["nam"] == y and quy(v["ngay"]) == q]
             hb, bb, hm, bm = loc(d.hddt, "BAN"), loc(d.bang_ke, "BAN"), loc(d.hddt, "MUA"), loc(d.bang_ke, "MUA")
-            tong = lambda ds, k: round(sum(v[k] for v in ds))
+            # Quý không có hóa đơn của một nguồn là thiếu nguồn: để trống, không ghi 0.
+            tong = lambda ds, k: round(sum(v[k] for v in ds)) if ds else None
             put(ws, f"A{r}", f"Q{q}/{y}")
             vals = dict(B=tong(hb, "gt"), C=tong(hb, "thue"), D=tong(bb, "gt"), E=tong(bb, "thue"),
                         F=so(x.get("ct34")) if x else None, G=so(x.get("ct35")) if x else None)
@@ -63,7 +64,8 @@ def gtgt(ws, d):
         t = r0 + 4
         put(ws, f"A{t}", f"Năm {y}")
         for col in "BCDEFG":
-            put(ws, f"{col}{t}", f"=SUM({col}{r0}:{col}{t - 1})", MONEY)
+            if any(ws[f"{col}{r}"].value is not None for r in range(r0, t)):
+                put(ws, f"{col}{t}", f"=SUM({col}{r0}:{col}{t - 1})", MONEY)
         tndn, dt01 = d.doanh_thu_tndn(y), d.bc(y, "KQKD", "01")
         for col, v in (("H", tndn), ("I", dt01)):
             if v is not None:

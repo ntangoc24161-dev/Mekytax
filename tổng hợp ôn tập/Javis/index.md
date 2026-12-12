@@ -37,7 +37,7 @@ _(chưa có)_
 - **Ôn tập Luật Phòng chống tham nhũng** (`on-tap-luat-phong-chong-tham-nhung`) - Ôn tập thi trắc nghiệm Luật Phòng chống tham nhũng 2018: 96 điều, 10 chương, bẫy đề thi, thời hạn, định mức kê khai TSTN, xử lý trách nhiệm.
 - **Ôn tập nghiệp vụ thuế tháng 09/2026** (`on-tap-nghiep-vu-thue-thang-09-2026`) - Ôn tập chuyên môn nghiệp vụ thuế đợt 09/2026: 14 chuyên đề, ngân hàng 1.204 câu, 27 bộ đề, gom câu sinh đôi, highlight keyword và xuất Word/Excel.
 - **Phân tích công nợ và tiền mặt** (`phan-tich-cong-no-tien-mat`) - Quét chi tiền mặt TK 111, cụm HĐ cùng ngày, công nợ 131/331 và sao kê ngân hàng 112.
-- **Phân tích hồ sơ kiểm tra thuế** (`phan-tich-ho-so-thue`) - Quy trình 3 giai đoạn phân tích hồ sơ thuế theo bộ biểu mẫu v1.1 (80 quy tắc), kết nối dữ liệu CQT và sổ sách DN, chốt Master 28 tiêu chí (KQ1-3).
+- **Phân tích hồ sơ kiểm tra thuế** (`phan-tich-ho-so-thue`) - Quy trình 1.4: 6 tệp KQ1.1-KQ3, 80 quy tắc; sao mẫu rồi điền; KQ2 chỉ số liệu, kết luận chỉ ở KQ3.
 - **Trả lời công văn Công an** (`tra-loi-cong-van`) - Dự thảo công văn phúc đáp và tờ trình phê duyệt cung cấp hồ sơ cho cơ quan Công an theo quy chuẩn thể thức và dữ liệu quản lý thuế.
 - **Xử phạt vi phạm hành chính về thuế và hóa đơn** (`xu-phat-vphc-thue-hoa-don`) - Xử phạt VPHC thuế và hóa đơn: NĐ 125, NĐ 310, NĐ 291, NĐ 68: sai thời điểm, không lập HĐ, trốn thuế, trao đổi thông tin QT, xử lý DN 03-06.
 

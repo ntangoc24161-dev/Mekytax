@@ -5,7 +5,7 @@ slug: theo-doi-ke-hoach-kiem-tra
 role: Chủ loại kế hoạch kiểm tra (KHBS + quyết toán) - đôn đốc tiến độ và báo cáo trưởng phòng
 tags: [Vận hành, Văn thư]
 skills: []
-model: ""
+model: haiku
 model_provider: ""
 updated: 2026-11-23
 ---

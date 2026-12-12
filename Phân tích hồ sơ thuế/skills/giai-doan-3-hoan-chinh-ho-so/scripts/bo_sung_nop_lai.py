@@ -204,10 +204,11 @@ def ban_gui(h, ds, t, moc, vao, ra):
     if dm.cell(r, 1).value not in (None, ""):
         dm.insert_rows(r)
     ma = f"{so_cau}BS"
+    chieu = lambda v: ("tăng " if v >= 0 else "giảm ") + f"{abs(round(v)):,}".replace(",", ".") + " đồng"
     vals = [so_cau, "Hồ sơ khai thuế nộp lại",
             f"Đề nghị giải trình việc nộp lại {t['n']} tờ khai, báo cáo tài chính ({t['theo']}): lý do điều chỉnh, ngày phát hiện sai sót, "
             "bút toán điều chỉnh sổ kế toán; đã nộp số thuế tăng thêm và tiền chậm nộp chưa. Trả lời theo từng dòng ở sheet " + TEN_SHEET_GUI + ".",
-            t["tong"], "Thuế GTGT còn phải nộp và thuế TNDN phát sinh tăng thêm theo các tờ khai nộp lại",
+            abs(t["tong"]), f"Chênh lệch thuần {'tăng' if t['tong'] >= 0 else 'giảm'}: GTGT còn phải nộp {chieu(t['gtgt'])}, TNDN phát sinh {chieu(t['tndn'])}",
             "Tờ khai các lần nộp, thuyết minh điều chỉnh, sổ cái sau điều chỉnh, chứng từ nộp thuế và tiền chậm nộp", f"Sheet {TEN_SHEET_GUI}"]
     for c, v in enumerate(vals, 1):
         x = dm.cell(r, c, v)
