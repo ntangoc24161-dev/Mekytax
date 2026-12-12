@@ -1,0 +1,11 @@
+{
+ "KQ2.1": {
+  "KQ2_Tong_hop_co": ["Điểm cần xác minh chính: chênh giữa bảng kê, hóa đơn điện tử và tờ khai GTGT; ba người bán trùng danh sách F0; giá trị mua tập trung vào nhóm người bán lớn nhất.", "Chưa đủ nguồn: tờ khai GTGT từ quý 1/2016 đến quý 2/2017; hóa đơn điện tử 2018-2021; danh bạ trạng thái người nộp thuế."],
+  "KQ2_Doi_chieu_GTGT": ["Quý 2/2024 doanh thu bảng kê thấp hơn chỉ tiêu [34] 117.236.000; năm 2025 bảng kê bán ra cao hơn tờ khai 117.236.000: cần xem hóa đơn này kê khai kỳ nào.", "Quý không có bảng kê hoặc không có hóa đơn điện tử để trống, không so."],
+  "KQ2_NCC_mua_vao": ["Người bán trùng sheet F0: MST 0314130578 (mua 400.726.000), 3603748231 (257.349.885), 0316293761 (14.030.000). Cần kiểm chứng từ giao nhận, thanh toán.", "Công ty không có trong F0, F1, sổ Công an. Kết quả tra cứu chưa phải xác nhận an toàn."]
+ },
+ "KQ2.2": {
+  "KQ2_511_632": ["Chưa đọc được sổ năm 2016, 2017, 2019 nên không so 511 với 632 các năm này.", "Sổ không ghi giá vốn theo từng chứng từ bán nên không so được lãi gộp từng hóa đơn."],
+  "KQ2_Cong_no_Tien_mat": ["250 phiếu chi tiền mặt đạt ngưỡng, tổng 30.197.251.165; 39 cụm cùng ngày, tổng 2.031.648.130: cần xem phiếu chi và người nhận.", "Chưa có sao kê ngân hàng, sổ chi tiết công nợ."]
+ }
+}

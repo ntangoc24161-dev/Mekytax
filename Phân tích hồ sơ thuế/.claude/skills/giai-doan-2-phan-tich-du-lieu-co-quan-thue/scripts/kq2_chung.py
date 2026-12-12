@@ -12,12 +12,14 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 
 sys.dont_write_bytecode = True
 BRAIN = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 for _p in ("phan-tich-ho-so-thue/scripts/bo_dung", "giai-doan-1-kiem-ke-danh-gia/scripts", "tong-hop-hddt-bang-ke-4-sheet/scripts"):
     sys.path.insert(0, str(BRAIN / "skills" / _p))
 import lap_kq1 as K1  # noqa: E402
 import nguon as N  # noqa: E402
 import tong_hop_bang_ke as TH  # noqa: E402
 import da_nguon as DN  # noqa: E402
+import danh_ba as DB  # noqa: E402
 
 tv = N.tv
 MAU = K1.MAU
@@ -194,32 +196,19 @@ class DuLieu:
 
     @cached_property
     def danh_ba(self):
-        """{MST: {tên cột: giá trị}} từ danh bạ trạng thái; None nếu không có."""
+        """{MST: {tên cột: giá trị}} gộp từ mọi tệp danh bạ của hồ sơ (tệp mới hơn thắng); None nếu không có."""
         mau = self.h.nguon.get("danh_ba")
-        p = tv.tim(self.h.goc, mau) if mau else None
-        if not p:
+        khai = tv.tim(self.h.goc, mau) if mau else None
+        ra, self.nhat_ky_danh_ba = DB.doc(self.h.goc, khai, lambda v: tv.mst(TH.bt6(v)))
+        if not ra:
             self.ghi_chu.append("Không có danh bạ trạng thái NNT")
             return None
-        ns, ra = TH.NS, {}
-        for ws in ET.parse(p).getroot().findall(f"{ns}Worksheet"):
-            cot = None
-            for row in ws.iter(f"{ns}Row"):
-                o, i = {}, 0
-                for c in row.findall(f"{ns}Cell"):
-                    i = int(c.get(f"{ns}Index") or i + 1)
-                    d = c.find(f"{ns}Data")
-                    if d is not None:
-                        o[i] = "".join(d.itertext()).strip()
-                    i += int(c.get(f"{ns}MergeAcross") or 0)
-                if cot is None:
-                    if "Mã số thuế" in o.values():
-                        cot = o
-                    continue
-                dong = {cot[k]: v for k, v in o.items() if k in cot}
-                m = tv.mst(TH.bt6(dong.get("Mã số thuế", "")))
-                if m:
-                    ra.setdefault(m, dong)
         return ra
+
+    @cached_property
+    def trang_thai_tam(self):
+        """Trạng thái cán bộ nhập tạm cho người bán chưa có trong danh bạ; chỉ dùng cho tệp nội bộ."""
+        return DB.doc_tam(self.h.goc, self.h.mst, lambda v: tv.mst(TH.bt6(v)))
 
     @cached_property
     def f0(self):

@@ -85,7 +85,7 @@
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue": {
-      "hash": "beac9f64e39920c89f0def7715a5fdd9b59496a7a918db6c0b4f80ff9c4700c3",
+      "hash": "5d7b1a2873e3706cb199264d8db9c187070a8c8734b000d2364281939629aca8",
       "status": "managed"
     },
     "skills/doi-chieu-ncc-mua-vao-rui-ro": {
@@ -101,11 +101,11 @@
       "status": "managed"
     },
     "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue": {
-      "hash": "fae5807f3e7b472fb89b190d1d1f041499b8afb054e9c84f447a737fa914cb84",
+      "hash": "a5add0b448c9bfec16685b92954ac985113fc7710c88beb4e5a527388ccbb680",
       "status": "managed"
     },
     "skills/giai-doan-3-hoan-chinh-ho-so": {
-      "hash": "f9b80b314eba971079323507f43f6f9386db6c6ea965282c9bc1be1b20173393",
+      "hash": "7ef74d1355c59ac0c836fe6b9fa499aa5f8444277b344f7d348d098b1a9f6ce4",
       "status": "managed"
     },
     "skills/phan-tich-cong-no-tien-mat": {
@@ -149,7 +149,7 @@
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/engine/ingest/excel_hd.py": {
-      "hash": "6c142dca9e1c561a3a2cdb79b7d1f0d10ff02d90a1cc5ff1ff1f2bf595913989",
+      "hash": "7c7e4f8a8905299343d8203e5c7d2baf995d0c7d7a0f3b2513d7cc0fd4731a79",
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/engine/ingest/hoso.py": {
@@ -157,11 +157,11 @@
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/engine/ingest/xml_tkhai.py": {
-      "hash": "12eee951b6f379525003363dd82c27620abb2766ec6c2a5bc6963057aaa028b1",
+      "hash": "6c02c11ac9517606f88784883fe8d0ef93d19b339139ba37922ddfaffaf68bbb",
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/engine/mapping.yaml": {
-      "hash": "a600aed67f9e764682cd8d96f6cf486a2f603c233ec5301b4230f7d9979f00e9",
+      "hash": "0f71ae64eaf82033c73b50017992cd0328267fc25150d4644ef6ad4237cb4f57",
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/engine/models.py": {
@@ -181,15 +181,15 @@
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/playbook-3-giai-doan.md": {
-      "hash": "42fb3aac74fe43005ed12c77731c6a58ddf2cfcadbb4c2bb4c294af20f79dce9",
+      "hash": "1ca7b5611f5f6e8413bd5b4c5169c79d7f22ea98c1dcb66e3a148f885ff0c547",
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/playbook-lenh-theo-buoc.md": {
-      "hash": "7779093a9b726af6506cf0d77daebae189883693ab517004c8a890b6e0a7db39",
+      "hash": "fd1bc231fa128d8a356a9e3a8847567d1a327055324fb58826be5a114d4d0618",
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/playbook-tat-ca-skill.md": {
-      "hash": "1cf20092464abb6a3db7f2368c5384d59022464b8e4d7d49bd3e4cf327ad125b",
+      "hash": "cfed28e437a704e1608d7788a0451f72f48c0fc25856c4b686976cc31fd41671",
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/portable/build/PhanTichHoSoThue/Analysis-00.toc": {
@@ -4071,8 +4071,200 @@
     "skills/security-audit/WEB-PROTOCOL-AND-AUTH.md": {
       "hash": "4f3066dffa23c5635859187be9b96c32f2aff29a688186b91ff0c63e47d62b5c",
       "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/da_nguon.py": {
+      "hash": "820726fefc215984d68ac89121de46d096787bc9563a6e22abbc3e1e32479b27",
+      "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/danh_ba.py": {
+      "hash": "46df1823bfa93c52f0b1702cf1feb45dbb561cce90441b8ff3feef33241d5caf",
+      "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/kq21.py": {
+      "hash": "d0892407173aa8461a4b19f9aa66115f65e9bdc631cb5372eca9673f54e0b001",
+      "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/kq22.py": {
+      "hash": "93de0bf23981eb74b20880fd23fe680bb2c36f6fd3fce678ffa04cd614f082b7",
+      "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/kq2_chung.py": {
+      "hash": "ae26129fef528a4116c7f306a4801715ce44e0cde9e98e64036d7b90748aeac6",
+      "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/kq2_them.py": {
+      "hash": "0bc60baec0d83ea30b054e6fd14e440cca0c46a866a7fb5ec455cc4b3509a9ae",
+      "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/lap_kq2.py": {
+      "hash": "6307edf2bea98dbf97890886505ce371ea8d30cce5011f798b5e312183e6e046",
+      "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/so_lan_nop.py": {
+      "hash": "bceb218ee5a3b2675d35d4c98300a8f63abfc07a040af1e43d74a6c3458724c6",
+      "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/test_da_nguon.py": {
+      "hash": "d8763cbd41da96546b600e84e6426954030378c94ddccd2c2815ee0a4807a4ff",
+      "status": "managed"
+    },
+    "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/test_so_lan_nop.py": {
+      "hash": "59b1fe60d8e9d22176da249e95882c53730e42de65e32cdfacc46d2e4b534598",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/bo_sung_ncc_tncn.py": {
+      "hash": "5787ca9344c03219d740e8ba144b256d9d2c7d754c3bb756391aebf79ed22622",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/bo_sung_nhap_truoc.py": {
+      "hash": "ebba2394188a458c6d1c21cb8126e78bd00becf1ba1b4b495fa5c5c05b9dd118",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/bo_sung_nop_lai.py": {
+      "hash": "46109b2c013a54831a88a0361ee17048ab984e09f909eada94a39e61877f032c",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/cau_con_sot.py": {
+      "hash": "021eaf2fcab123909f12c6a71ca7d29916eaaf8ff67b47c1294d90e39ea7c128",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/doi_chieu_cau_hoi.py": {
+      "hash": "64ed219a4043114836a8e111099c9be1efdf7c457aa4535dae4426e15c49e4e3",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/gop_sheet_ban_gui.py": {
+      "hash": "9599ceeb6cdd2b404db381719f3dd0a9d501e4d06bd7938608c47972b4d40f6f",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/lap_kq3.py": {
+      "hash": "c31280d485324bd0ee23bd075065502654e6bd0a7b55ab6194d010aef167dda1",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/ncc_chua_tra.py": {
+      "hash": "e0e4184c96472acc1b0b792715379e4987536f6445478c25b1eb3dfbdd4eade9",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/phan_tich_bang_luong.py": {
+      "hash": "1f7ce97c21367fa3c95c23a4b8653bc28c154ac4b61f6862d3fd53c2de12161a",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/quy_tac.py": {
+      "hash": "79e8d33d9e67156b36c78a3d963c77addbb05bc97cdb79beb4b563aaf2002960",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/test_danh_ba.py": {
+      "hash": "a09a1c70f39554834032eee67092e6868ef2fd609ae287bde921dc6b7bad24d8",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/test_quy_tac.py": {
+      "hash": "9206688d2240f0cd71619768e8c51ee2867b1ef06025e324a36706da0151b369",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/test_tncn_bo_sung.py": {
+      "hash": "3aba530b3045a8914f7b83720919be8eef016976f5d241d75f0ebfdaf30059bd",
+      "status": "managed"
+    },
+    "skills/giai-doan-3-hoan-chinh-ho-so/scripts/them_bang_don_gia_xe.py": {
+      "hash": "8304daa14e23e2762b8acbfb71b81523fde2ec24cf3d275af0dea335a39efee3",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/engine/ingest/test_xml_tkhai.py": {
+      "hash": "fd570daa8d392a2e466bf68016d77b0b9a0579ca499568a5a7155de21a3b0fac",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/references/bieu-mau-bo-sung.md": {
+      "hash": "cb6f2028b7978a65b3aa17c4a0accd04c8d4831ae1039ac53edc5a0a4615b99d",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md": {
+      "hash": "32302a146e9196201d735b8ea01bef88c5ad1a3151000180c71b0689033c34eb",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/references/dien-giai-kq2.json": {
+      "hash": "04fa4cc7a34d7b19ed7675e6a37a1c26ef3f2880426d8d2d320fc62503d87a7b",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/references/Prompt_P7_AI_chi_dung_bo_quy_trinh_1.4.md": {
+      "hash": "ae01d45db77e9f8462c162625626e434fa825e26433703a0e767c961ca0757ee",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/references/Quy_trinh_3_giai_doan_va_mau_bieu_chot_v1.4.md": {
+      "hash": "a7dd3bd5c716b60e35abeb3ad306f27261782cb7f9481bf0a112870249238f04",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/bo_dung/ban_gui.py": {
+      "hash": "82944b43fb3c93ef989a5e32f8977753dbcc872abda27aaa2fa6e6b7b687c542",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/bo_dung/boc_tach.py": {
+      "hash": "5d7a32ff6a994d818f2ce77b70bfd0a71280871669be87f2b75825214136b9be",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/bo_dung/chay.py": {
+      "hash": "3e10a0b5cc77415ede9556cfb59c7f7e920b069f98c608cdad9f10c2851495c0",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/bo_dung/mo_rong.py": {
+      "hash": "ee7e656050c4de32262ddec8aa570715fc12df06000168f11f472fc2d19bccd2",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/bo_dung/nguon.py": {
+      "hash": "7197c5672ab2019c7218127aa90e929209848ad4750ab2ac97dbea1c1d27aa5e",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/bo_dung/test_bo_dung.py": {
+      "hash": "c507b8671fd512f2ffb66f857382b1445ce6583ab3bd68b0a1dba26b35e327e7",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/chay_ho_so.py": {
+      "hash": "105ec5ec8093f2fbdbf01175a71dc2aaefaed99c782986008d0441e96434c5ba",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/chep_ket_qua.py": {
+      "hash": "7312087d18e2ae0f6484a3406d2d63e63c40173ba3d7c427e185bf739ce991d8",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/danh_gia_mat_hang_nxt.py": {
+      "hash": "4b781f38daf281d3337b2085fe0e3323a866a13f8a31f40f91cc7a9c15fcd063",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/danh_gia_mat_hang_van_tai.py": {
+      "hash": "0d3bdb6f37940542e43120693346d3cda4b4417548b46ce61d7f022502e88d11",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/dien_giai_kq2.py": {
+      "hash": "0c1c947faebeac515896d2ee11ab7548fe8dfb69d72763bde475beec9660fd35",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/do_nguon.py": {
+      "hash": "c9851d86efc7814784c6827a06f971cd0f0fa32ff0b05f1c943d1926955d4b39",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/kiem_ban_gui.py": {
+      "hash": "83079ca13aad9736f769abf0094e53af47415559ba99c021954bf4af29b5c903",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/mat_hang_bang_ke.py": {
+      "hash": "568926b40de257df199dfcf990c89b24fb39a1152488579abce534b1d63cbeed",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/test_chep_ket_qua.py": {
+      "hash": "6818c21065a690478574d9466fa4f80d5adf8708ac87132ea5031ec3c833e0ef",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/test_dien_giai_kq2.py": {
+      "hash": "b98419af93c90ab3de7b88d3ef390e6c8e9f0d86d39be0618fb244b2198bdb87",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/scripts/test_kiem_ban_gui.py": {
+      "hash": "bfdb4a3fed6c3bb0f56eb771c51c1ab4ff57c74cec5def997357eb23c56e918b",
+      "status": "managed"
+    },
+    "skills/phan-tich-ho-so-thue/so-nguyen-tac.md": {
+      "hash": "c6bb7dc58d8622227875e44785f0e47d165727404a80b8c8dba10fa253989426",
+      "status": "managed"
     }
   },
   "app_version": "0.593.0",
-  "synced_at": "2026-12-06T14:55:43+07:00"
+  "synced_at": "2026-12-12T10:29:54+07:00"
 }

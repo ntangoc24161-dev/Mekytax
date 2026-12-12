@@ -22,8 +22,55 @@ def ten_gon(s):
 
 
 def khoa_hoa_don(l):
-    m = re.search(r"h(?:óa|oá) đơn(?: số)? *0*(\d+)", unicodedata.normalize("NFC", l["dg"] or ""), re.I)
+    dg = unicodedata.normalize("NFC", l["dg"] or "")
+    # sổ viết tắt "HĐ 005"; số có "/" hoặc "-" phía sau là số hợp đồng, không lấy
+    m = re.search(r"h(?:óa|oá|ĩa) đơn(?: số)? *0*(\d+)", dg, re.I) or re.search(r"\bHĐ(?: số)? *0*(\d+)(?![\d/\-])", dg)
     return f"HĐ {m[1]}" if m else l["ct"]
+
+
+def khoa_ten(l):
+    """Tên mặt hàng hoặc khách hàng trong diễn giải, bỏ phần mở đầu khác nhau giữa phiếu bán và phiếu xuất kho."""
+    s = unicodedata.normalize("NFC", l["dg"] or "")
+    s = re.sub(r"^\s*(Thu tiền từ bán hàng( của)?|Thu tiền bán hàng( của| cho)?|Bán hàng chưa thu tiền( cho)?|Xuất kho bán hàng( cho)?|Bán hàng( cho)?)\s*", "", s, flags=re.I)
+    return " ".join(s.split()).upper()
+
+
+def cach_ghep(dong_nk):
+    """Cách ghép dòng 511 với 632, dùng chung cho KQ2.2 và bộ quy tắc KQ3. Trả (theo_hd, theo_ten, khoa, ngay_ban)."""
+    a = {(l["gs"], l["ct"]) for l in dong_nk if l["tk"].startswith("511")}
+    b = {(l["gs"], l["ct"]) for l in dong_nk if l["tk"].startswith("632")}
+    # phiếu bán và phiếu xuất kho khác số: ghép theo số hóa đơn ghi trong diễn giải
+    theo_hd = len(a & b) < len(a) / 2
+    # năm sổ không ghi số hóa đơn trong diễn giải và phiếu bán, phiếu xuất khác số: ghép theo ngày và diễn giải
+    theo_ten = set()
+    if theo_hd:
+        for y in {l["y"] for l in dong_nk}:
+            dt_ = [l for l in dong_nk if l["y"] == y and l["tk"].startswith("511")]
+            co_so = sum(1 for l in dt_ if khoa_hoa_don(l) != l["ct"])
+            xuat = {(l["gs"], l["ct"]) for l in dong_nk if l["y"] == y and l["tk"].startswith("632")}
+            if dt_ and co_so < len(dt_) / 2 and len({(l["gs"], l["ct"]) for l in dt_} & xuat) < len(dt_) / 2:
+                theo_ten.add(y)
+    # phiếu xuất kho không ghi số hóa đơn: ghép với doanh thu cùng ngày, cùng khách hàng
+    khach = lambda l: (l["y"], l["gs"], re.sub(r"\s*THEO H\S+ ĐƠN.*$", "", khoa_ten(l)))
+    ban_theo_khach = {}
+    if theo_hd:
+        for l in dong_nk:
+            if l["tk"].startswith("511") and l["y"] not in theo_ten:
+                ban_theo_khach.setdefault(khach(l), khoa_hoa_don(l))
+
+    def khoa(l):
+        if l["y"] in theo_ten:
+            return "~" + khoa_ten(l)
+        if not theo_hd:
+            return l["ct"]
+        k = khoa_hoa_don(l)
+        return ban_theo_khach.get(khach(l), k) if k == l["ct"] and l["tk"].startswith("632") else k
+    ngay_ban = {}  # ghép theo số hóa đơn: lấy ngày ghi doanh thu, ngày xuất kho có thể khác
+    if theo_hd:
+        for l in dong_nk:
+            if l["tk"].startswith("511") and l["y"] not in theo_ten:
+                ngay_ban.setdefault((l["y"], khoa_hoa_don(l)), l["gs"])
+    return theo_hd, theo_ten, khoa, ngay_ban
 
 
 def sheet_511(ws, d):
@@ -34,13 +81,7 @@ def sheet_511(ws, d):
     dong_nk = [l for l in d.nkc if l["tk"].startswith(("511", "632")) and not l["du"].startswith("911")]  # bỏ kết chuyển
     a = {(l["gs"], l["ct"]) for l in dong_nk if l["tk"].startswith("511")}
     b = {(l["gs"], l["ct"]) for l in dong_nk if l["tk"].startswith("632")}
-    # phiếu bán và phiếu xuất kho khác số: ghép theo số hóa đơn ghi trong diễn giải
-    theo_hd = len(a & b) < len(a) / 2
-    ngay_ban = {}  # ghép theo số hóa đơn: lấy ngày ghi doanh thu, ngày xuất kho có thể khác
-    if theo_hd:
-        for l in dong_nk:
-            if l["tk"].startswith("511"):
-                ngay_ban.setdefault((l["y"], khoa_hoa_don(l)), l["gs"])
+    theo_hd, theo_ten, khoa, ngay_ban = cach_ghep(dong_nk)
     # giá vốn thành phẩm kết chuyển gộp cuối kỳ không phải một lần bán: tách riêng, không ghép
     la_gop = lambda l: (l["tk"].startswith("632") and l["du"].startswith("155") and "giá vốn" in unicodedata.normalize("NFC", l["dg"] or "").lower()
                         and "đơn" not in l["dg"].lower())
@@ -52,16 +93,18 @@ def sheet_511(ws, d):
     g = {}
     for l in dong_nk:
         tk = l["tk"]
-        kh_ = khoa_hoa_don(l) if theo_hd else l["ct"]
+        kh_ = khoa(l)
         k = (l["y"], ngay_ban.get((l["y"], kh_), l["gs"]), kh_)
-        s = g.setdefault(k, dict(dt=0.0, gv=0.0, dg=[]))
+        s = g.setdefault(k, dict(dt=0.0, gv=0.0, dg=[], ct=[]))
+        if l["ct"] not in s["ct"]:
+            s["ct"].append(l["ct"])
         if tk.startswith("511"):
             s["dt"] += l["co"] - l["no"]
         else:
             s["gv"] += l["no"] - l["co"]
         ten = l["dg"].split(" - ", 1)[-1].strip()
         if theo_hd:
-            ten = re.sub(r"\s*theo h(?:óa|oá) đơn.*$", "", re.sub(r"^(Bán hàng( cho)?|Xuất kho bán hàng|Thu tiền bán hàng)\s*", "", ten, flags=re.I), flags=re.I)
+            ten = re.sub(r"\s*theo h(?:óa|oá|ĩa) đơn.*$", "", re.sub(r"^(Bán hàng( cho)?|Xuất kho bán hàng|Thu tiền bán hàng)\s*", "", ten, flags=re.I), flags=re.I)
         if ten and ten not in s["dg"]:
             s["dg"].append(ten)
     dong = sorted(g.items(), key=lambda kv: (kv[0][0], kv[0][1], str(kv[0][2])))
@@ -72,12 +115,16 @@ def sheet_511(ws, d):
                        + ("cùng số hóa đơn ghi trong diễn giải)" if theo_hd else "cùng số chứng từ)"))
     if theo_hd:
         ws["A19"].value = "II. BẢNG CHI TIẾT ĐỐI CHIẾU (nhật ký chung; doanh thu và giá vốn ghép theo số hóa đơn ghi trong diễn giải, trong cùng năm)"
+    if theo_ten:
+        ws["A19"].value += f". Năm {', '.join(map(str, sorted(theo_ten)))}: sổ không ghi số hóa đơn, ghép theo ngày và diễn giải"
     ws["B20"].value, ws["E20"].value = "Chứng từ", "Giá vốn TK 632"
     ws["J20"].value, ws["J20"]._style = "Mặt hàng", copy(ws["I20"]._style)
     kieu = [copy(ws.cell(21, c)._style) for c in range(1, 10)]
     duoi = collections.defaultdict(lambda: [0, 0.0, 0.0])
     khong = collections.Counter()
     for i, ((y, ngay, ct), s) in enumerate(dong):
+        if ct.startswith("~"):
+            ct = ", ".join(sorted(s["ct"]))[:60]
         r = dau + i
         for c in range(1, 10):
             ws.cell(r, c)._style = copy(kieu[c - 1])

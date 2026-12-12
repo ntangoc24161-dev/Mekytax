@@ -39,6 +39,14 @@ tndn_ct:
   "18": "LN kế toán trước thuế"
   "22": "Thu nhập chịu thuế TNDN"
 
+# 03/TNDN TT 80 (XML quyết toán, mã ct...) -> dòng KQKDSXKD (sheet Bang tinh)
+# Nguyên tắc cập nhật theo chỉ đạo của người dùng. Dòng mới chưa chèn vào sheet (chèn dòng làm lệch công thức).
+tndn_kqkdsxkd:
+  "30": { ma: ctB1,  ten: "Điều chỉnh tăng lợi nhuận" }
+  "31": { ma: ctB8,  ten: "Điều chỉnh giảm lợi nhuận" }
+  "mới - chuyển lỗ": { ma: ctC3, ten: "Lỗ chuyển kỳ này (chuyển lỗ)" }
+  "mới - thuế TNDN được miễn giảm": { ma: ctC12, ten: "Thuế TNDN được miễn, giảm trong kỳ" }
+
 # BCTC TT200 - mã dùng trong 28 tiêu chí
 bctc_cdkt_tt200:
   "141": "Hàng tồn kho"

@@ -96,7 +96,7 @@ def chi_tiet(h, d):
             ra.append(dict(muc=muc, nhom=nhom, y=y, ct=ct, hd=hd, mst=mst, ten=ten, tk=taikhoan, mc=mc, kieu=kieu, gt=round(gia),
                            ghi=ghi, ngay=ngay, noidung=noi_dung))
 
-    def chung_tu(muc, nhom, key, ghi, gia=None, noi_dung=None):
+    def chung_tu(muc, nhom, key, ghi, gia=None, noi_dung=None, tai=None):
         if key in da_dung:
             trung[nhom] += 1
             return
@@ -105,7 +105,7 @@ def chi_tiet(h, d):
         if not tong:
             return
         da_dung.add(key)
-        phan = {t: v / sum(a.values()) for t, v in a.items()} if a and sum(a.values()) else {"?": 1.0}
+        phan = {tai: 1.0} if tai else {t: v / sum(a.values()) for t, v in a.items()} if a and sum(a.values()) else {"?": 1.0}
         for t, p in phan.items():
             them(muc, nhom, key[0], key[1], t, tong * p, ghi, m["ncc"] if m else "", m["mst"] if m else "", m["ngay"] if m else None,
                  ", ".join(sorted(set(m["hd"])))[:40] if m else "", noi_dung or ("; ".join(m["ten"])[:600] if m else ""))
@@ -135,10 +135,13 @@ def chi_tiet(h, d):
         ten_vt[k] = str(r.get("Mặt hàng") or "")
     for k, gia in sorted(kho.items()):
         chung_tu(GT, "Mua vật tư không qua kho", k, "Chỉ lấy phần mã vật tư. Cần: giao nhận, nơi sử dụng, hợp đồng nhận vật tư", gia, ten_vt[k])
+    ghi_thang = collections.OrderedDict()  # chỉ cộng dòng Nợ 154 đúng điều kiện, không lấy cả phiếu (phiếu gộp có thể kèm lương)
     for l in nkc:
         # Thông tư 133 tập hợp thẳng TK 154 từ 152, 334, 214 là bình thường: chỉ xét khoản từ mua ngoài, không qua kho
         if l["no"] and l["tk"].startswith("154") and (l["du"][:3] in ("331", "111", "112") if h.cfg.get("che_do") == "TT133" else l["du"][:3] not in ("621", "622", "627")):
-            chung_tu(GT, "Ghi thẳng chi phí dở dang TK 154", (l["y"], l["ct"]), "Cần: hợp đồng, nghiệm thu, hợp đồng được phục vụ")
+            ghi_thang[(l["y"], l["ct"])] = ghi_thang.get((l["y"], l["ct"]), 0) + l["no"]
+    for key, v in ghi_thang.items():
+        chung_tu(GT, "Ghi thẳng chi phí dở dang TK 154", key, "Cần: hợp đồng, nghiệm thu, hợp đồng được phục vụ", v, tai="154")
     thang = collections.defaultdict(float)
     for l in nkc:
         if l["no"] and l["tk"].startswith("632") and l["du"][:3] not in ("154", "155", "156", "157"):

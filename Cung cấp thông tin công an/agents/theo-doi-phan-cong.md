@@ -9,7 +9,7 @@ skills:
 - gui-phan-cong-zalo-kt23
 - theo-doi-cung-cap-ca
 - tra-cuu-nnt-tu-dong
-model: sonnet
+model: haiku
 avatar:
   shape: square
   palette: slate

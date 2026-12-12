@@ -90,7 +90,7 @@ class HoSo:
             if not mau or (isinstance(mau, dict) and str(y) not in mau):  # không khai: công ty chưa nộp sổ năm đó
                 self.thieu.append(f"nkc {y}")
                 continue
-            ra += [dict(l, y=y) for l in doc_nkc(self.tep("nkc", y, bat_buoc=True)) if l["gs"].year == y]
+            ra += sua_doi_ung(tach_phieu_lap([dict(l, y=y) for l in doc_nkc(self.tep("nkc", y, bat_buoc=True)) if l["gs"].year == y]))
             self.nam_nkc.add(y)
         return ra
 
@@ -229,6 +229,34 @@ class HoSo:
         return ra
 
 
+def tach_phieu_lap(dong):
+    """Số phiếu (PC01, PT01, PKT.001...) đánh lại mỗi tháng thì thêm ngày vào số, để không cộng nhiều tháng thành một chứng từ."""
+    ngay = collections.defaultdict(set)
+    for l in dong:
+        ngay[l["ct"]].add(l["gs"])
+    lap = {c for c, v in ngay.items() if len(v) > 1 and re.match(r"[A-Za-z]{2,4}\W?\d", str(c))}
+    for l in dong:
+        if l["ct"] in lap:
+            l["ct"] = f"{l['ct']} ({l['gs']:%d/%m})"
+    return dong
+
+
+def sua_doi_ung(dong):
+    """Sổ ghi cột đối ứng trùng chính tài khoản của dòng (lỗi kết xuất): lấy lại từ sổ tài khoản bên kia, cùng chứng từ, cùng ngày."""
+    theo = collections.defaultdict(list)
+    for l in dong:
+        theo[(l["ct"], l["gs"])].append(l)
+    for l in dong:
+        if not l["du"] or l["du"][:3] != l["tk"][:3]:
+            continue
+        ben, kia = ("no", "co") if l["no"] else ("co", "no")
+        ung = [x for x in theo[(l["ct"], l["gs"])] if x["tk"][:3] != l["tk"][:3] and x["du"][:3] == l["tk"][:3] and x[kia]]
+        dung = [x for x in ung if abs(x[kia] - l[ben]) <= 1] or ung
+        if len({x["tk"] for x in dung}) == 1:
+            l["du"] = dung[0]["tk"]
+    return dong
+
+
 def tach_tai_khoan(nkc):
     """{(năm, chứng từ): {tài khoản Nợ: tiền}} lấy từ vế Có tiền mặt, ngân hàng, phải trả (bỏ thuế 133)."""
     ra = collections.defaultdict(lambda: collections.defaultdict(float))
@@ -248,10 +276,12 @@ def nguong_ngay(tc, ngay):
 
 
 def chi_tien_mat(nkc, tc):
-    """Phiếu chi tiền mặt đạt ngưỡng: [dict(y, ct, ngay, nd, tong, thue, du)]. Bỏ nộp tiền vào ngân hàng."""
+    """Phiếu chi tiền mặt đạt ngưỡng: [dict(y, ct, ngay, nd, tong, thue, du)]. Bỏ nộp tiền vào ngân hàng.
+
+    Phần chi lương, bảo hiểm (334, 338) trong phiếu gộp không tính vào tổng và ngưỡng: không phải mua hàng, đã hỏi ở câu lương."""
     ph = {}
     for l in nkc:
-        if l["tk"].startswith("111") and l["co"] and not l["du"].startswith(("112", "111")):
+        if l["tk"].startswith("111") and l["co"] and not l["du"].startswith(("112", "111", "334", "338")):
             p = ph.setdefault((l["y"], l["ct"]), dict(y=l["y"], ct=l["ct"], ngay=l["gs"], nd=l["dg"], tong=0, thue=0, du=collections.defaultdict(float)))
             p["tong"] += l["co"]
             if l["du"].startswith("133"):

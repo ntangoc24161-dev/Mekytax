@@ -9,7 +9,11 @@ from models import ToKhai
 
 NS_HINT = "kekhaithue.gdt.gov.vn"
 
-MA_LOAI = {"842": "gtgt", "892": "tndn", "953": "tncn", "402": "bctc"}
+MA_LOAI = {
+    "01": "gtgt", "03": "tndn", "395": "tncn",
+    "842": "gtgt", "892": "tndn", "953": "tncn",
+    "402": "bctc", "50": "bctc", "683": "bctc", "684": "bctc",
+}
 
 
 def _ln(tag: str) -> str:
@@ -120,7 +124,7 @@ def parse_xml(path: Path) -> ToKhai | None:
         for code, val in _deep_ct(root).items():
             tk.chi_tieu.setdefault(code, val)
     elif loai == "tndn":
-        pl = _find(root, "PLuc_03_1A_TNDN")
+        pl = _find(root, "PLuc_03_1A_TNDN") or _find(root, "PL03_1A_TNDN")
         tk.chi_tieu = _ct_map(pl) if pl is not None else _deep_ct(root)
     elif loai == "tncn":
         tk.chi_tieu = _deep_ct(_find(root, "CTieuTKhaiChinh") or root)

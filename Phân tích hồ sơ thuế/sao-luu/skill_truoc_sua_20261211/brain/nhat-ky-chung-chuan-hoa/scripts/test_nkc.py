@@ -1,0 +1,90 @@
+"""Chạy: python -m unittest test_nkc -v. Dữ liệu giả."""
+import datetime as dt
+import unittest
+
+import nkc
+
+D = dt.date(2025, 1, 6)
+
+
+def dong(ct, tk, du, no=0, co=0, gs=D):
+    return dict(gs=gs, ct=ct, tk=tk, du=du, no=no, co=co, dg="", dong=0)
+
+
+class CanTheoCap(unittest.TestCase):
+    def test_doi_ung_o_chung_tu_khac(self):
+        d = [dong("NK1", "152", "1111", no=100), dong("PC1", "1111", "152", co=100)]
+        self.assertEqual(nkc.can_theo_cap(d), [])
+
+    def test_mot_dong_co_gom_nhieu_dong_no(self):
+        d = [dong("A", "152", "331", no=60), dong("B", "152", "331", no=40), dong("C", "331", "152", co=100)]
+        self.assertEqual(nkc.can_theo_cap(d), [])
+
+    def test_thieu_mot_ben_thi_lo_ra(self):
+        d = [dong("NK1", "152", "1111", no=100), dong("PC1", "1111", "152", co=90)]
+        self.assertEqual(len(nkc.can_theo_cap(d)), 2)
+
+    def test_khac_ngay_khong_ghep(self):
+        d = [dong("NK1", "152", "1111", no=100), dong("PC1", "1111", "152", co=100, gs=dt.date(2025, 1, 7))]
+        self.assertEqual(len(nkc.can_theo_cap(d)), 2)
+
+
+class SoCai(unittest.TestCase):
+    def test_cong_ca_tai_khoan_con(self):
+        d = [dong("A", "1111", "152", no=100), dong("A", "152", "1111", co=100)]
+        rows, thieu = nkc.doi_chieu_so_cai(d, {"111": dict(cs=(100, 0)), "152": dict(cs=(0, 90))})
+        self.assertEqual({r[0]: (r[3], r[6]) for r in rows}, {"111": (0, 0), "152": (0, 10)})
+        self.assertEqual(thieu, [])
+
+
+
+class MauS03a(unittest.TestCase):
+    def test_doc_va_gan_doi_ung(self):
+        import tempfile
+        from pathlib import Path
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "NKC 2024.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.append(["NHẬT KÝ CHUNG"])
+            ws.append(["Ngày tháng ghi sổ", "Chứng từ", "", "Diễn giải", "Đã ghi sổ cái", "STT dòng", "Số hiệu Tk Đối ứng", "Số phát sinh", ""])
+            ws.append(["", "Số hiệu", "Ngày tháng", "", "", "", "", "Nợ", "Có"])
+            ws.append(["02/01/2024", "PT01", "02/01/2024", "Bán hàng lẻ", "", "", "", 110, 110])
+            ws.append(["", "", "", "Tiền mặt", "", "", "1111", 110, 0])
+            ws.append(["", "", "", "Doanh thu", "", "", "5111", 0, 100])
+            ws.append(["", "", "", "Thuế GTGT", "", "", "33311", 0, 10])
+            ws.append(["03/01/2024", "PC01", "03/01/2024", "Mua hàng", "", "", "", 50, 50])
+            ws.append(["", "", "", "Hàng hóa", "", "", "1561", 50, 0])
+            ws.append(["", "", "", "Tiền mặt", "", "", "1111", 0, 50])
+            wb.save(p)
+            d = nkc.doc_nkc(p)
+        self.assertEqual([(x["tk"], x["du"], x["no"], x["co"]) for x in d],
+                         [("1111", "5111", 110, 0), ("5111", "1111", 0, 100), ("33311", "1111", 0, 10), ("1561", "1111", 50, 0), ("1111", "1561", 0, 50)])
+        self.assertEqual(d[0]["dg"], "Bán hàng lẻ")
+        self.assertEqual(d[0]["ct"], "PT01")
+
+    def test_s03a_dnn_tieu_de_xuong_dong(self):
+        """S03A-DNN: 'Ngày Ghi Sổ', 'Số hiệu TK ĐƯ', 'Phát sinh trong kỳ' (tiêu đề xuống dòng)."""
+        import tempfile
+        from pathlib import Path
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "NKC 2021.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.append(["SỔ NHẬT KÝ CHUNG"])
+            ws.append(["Ngày\nGhi\nSổ", "Chứng từ", "", "Diễn giải", "Đã\nGhi\nSổ\nCái", "STT", "Số hiệu\nTK\nĐƯ", "Phát sinh trong kỳ (Vnd)", ""])
+            ws.append(["", "Số hiệu", "Ngày", "", "", "Dòng", "", "Nợ", "Có"])
+            ws.append(["02/01/2021", "HDBR.1", "02/01/2021", "Bán hàng", "", "1", "", 110, 110])
+            ws.append(["", "", "", "Phải thu", "", "2", "131", 110, 0])
+            ws.append(["", "", "", "Doanh thu", "", "3", "5111", 0, 100])
+            ws.append(["", "", "", "Thuế GTGT", "", "4", "33311", 0, 10])
+            wb.save(p)
+            dong = nkc.doc_nkc(p)
+        self.assertEqual([(x["tk"], x["du"], x["no"], x["co"]) for x in dong],
+                         [("131", "5111", 110, 0), ("5111", "131", 0, 100), ("33311", "131", 0, 10)])
+        self.assertEqual(dong[0]["ct"], "HDBR.1")
+
+if __name__ == "__main__":
+    unittest.main()

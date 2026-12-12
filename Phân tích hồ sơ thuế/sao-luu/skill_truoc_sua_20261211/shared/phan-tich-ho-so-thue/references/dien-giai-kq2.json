@@ -1,0 +1,45 @@
+{
+ "KQ2.1": {
+  "KQ2_Tong_hop_co": {
+   "dien_giai": ["Bảng gom các cờ máy của KQ2.1. Cờ chỉ cho biết điều kiện so sánh có xảy ra, không phải mức rủi ro. Mức và số tiền xem ở KQ3."],
+   "can_kiem": ["Xử lý lần lượt các sheet có chỉ tiêu bất thường.", "Liệt kê chỉ tiêu chưa đủ nguồn và hồ sơ cần đề nghị bổ sung."]},
+  "KQ2_Doi_chieu_GTGT": {
+   "dien_giai": ["Phần I: số trên tờ khai GTGT theo kỳ. Phần II: doanh thu bán ra theo hóa đơn điện tử, bảng kê, tờ khai, tờ khai TNDN và BCTC. Phần III: mua vào theo hóa đơn điện tử, bảng kê, tờ khai, và thuế so với phát sinh Nợ TK 133.", "Chênh lệch dương nghĩa là nguồn đứng trước lớn hơn nguồn đứng sau."],
+   "can_kiem": ["Kỳ lệch doanh thu hoặc thuế đầu ra: mở hóa đơn bán, xem thuế suất, tiền thuế, hóa đơn thay thế, hủy.", "Hóa đơn mua có trên hóa đơn điện tử nhưng không kê khai: lý do, có ghi vào chi phí không.", "TK 133 lệch tờ khai: bảng đối chiếu theo hóa đơn, xét ghi khác kỳ.", "Tờ khai bổ sung, chỉ tiêu điều chỉnh [37], [38]; thuế còn được khấu trừ kéo dài so với hàng tồn kho.", "Thuế suất 8% có đúng thời gian giảm và đúng nhóm hàng (skill giam-thue-tndn)."]},
+  "KQ2_NCC_mua_vao": {
+   "dien_giai": ["Phần I so công ty với F0, F1, danh sách công an. Phần II tổng hợp. Phần III mỗi nhà cung cấp một dòng, chỉ so với sheet F0. Phần IV trạng thái đăng ký thuế theo danh bạ."],
+   "can_kiem": ["Nhà cung cấp lớn và nhà cung cấp trùng F0: hợp đồng, giao nhận, vận chuyển, thanh toán qua ngân hàng, quan hệ liên kết.", "Trạng thái đăng ký thuế bất thường: giao dịch có thật tại thời điểm mua; hóa đơn lập từ ngày đổi trạng thái.", "Hóa đơn chỉ có ở một nguồn: tra cổng hóa đơn điện tử, kê khai, hạch toán.", "Tra lại danh sách cảnh báo và trạng thái trước khi kết luận; ghi ngày tra."]},
+  "KQ2_NCC_chi_tiet_HD": {
+   "dien_giai": ["Danh sách hóa đơn mua vào theo nhà cung cấp, dùng để truy ngược các dòng ở KQ2_NCC_mua_vao."],
+   "can_kiem": ["Chọn hóa đơn của nhà cung cấp cần xem để đối chiếu chứng từ gốc."]},
+  "IN07_NCC_CanhBao": {
+   "dien_giai": ["Kết quả tra cứu công ty và nhà cung cấp trên sổ cảnh báo rủi ro, khớp theo mã số thuế."],
+   "can_kiem": ["Kết quả chỉ đúng tại ngày tra: tra bản sổ mới nhất trước khi kết luận và ghi ngày."]},
+  "KQ2_TNCN_LD2": {
+   "dien_giai": ["Tổng hợp quyết toán TNCN; thu nhập nhiều nơi; định danh người lao động; tờ khai quý và chi phí lương; thông tin sai; chưa có mã số thuế; bảo hiểm và khấu trừ 10%."],
+   "can_kiem": ["Người phụ lục 05-2 không khấu trừ: cam kết 02/CK-TNCN và điều kiện cam kết, nhất là người có thu nhập nơi khác.", "Người lao động có thật: hợp đồng, chấm công, bảng lương có chữ ký, chứng từ chi trả, danh sách đóng bảo hiểm.", "So lương trên sổ (TK 334 và khoản ghi thẳng chi phí) với quyết toán TNCN.", "Xác minh căn cước, mã số thuế sai lệch trước khi tính lại thuế hoặc loại chi phí."]}
+ },
+ "KQ2.2": {
+  "KQ2_Tong_hop_co": {
+   "dien_giai": ["Bảng gom các cờ máy của KQ2.2 (dữ liệu sổ công ty). Cờ không phải mức rủi ro."],
+   "can_kiem": ["Xử lý các sheet có bất thường; liệt kê hồ sơ còn thiếu, nhất là sao kê ngân hàng."]},
+  "KQ2_511_632": {
+   "dien_giai": ["Bảng I so doanh thu TK 511 với giá vốn TK 632 theo năm. Bảng II ghép theo hợp đồng, mặt hàng hoặc hóa đơn tùy dữ liệu sổ."],
+   "can_kiem": ["Dòng lãi gộp âm hoặc bằng 0 và dòng lãi rất cao: hợp đồng, nghiệm thu, bảng tập hợp chi phí, tiêu thức phân bổ.", "Doanh thu không có giá vốn hoặc ngược lại: ghép lại mã, xét chuyển kỳ.", "Mã gần giống: công ty xác nhận trước khi gộp.", "Khách hàng chiếm tỷ trọng lớn: quan hệ liên kết, giá bán."]},
+  "KQ2_Kho_Gia_thanh": {
+   "dien_giai": ["Cân đối nhập, xuất, tồn nguyên vật liệu và thành phẩm; so tồn kho sổ (TK 152, 154, 155) với hàng tồn kho trên BCTC."],
+   "can_kiem": ["Chi tiết dở dang theo công trình, đơn hàng: đã nghiệm thu, đã xuất hóa đơn chưa; so tiền ứng trước.", "Biên bản kiểm kê cuối năm; tồn kho âm hoặc về 0 bất thường.", "Hai bản BCTC khác nhau: yêu cầu giải trình.", "Số lượng nhiều đơn vị tính: không dùng tổng số lượng để kết luận."]},
+  "KQ2_NhapKho_HoaDon": {
+   "dien_giai": ["A: nhập kho so TK 152 và sổ mua hàng. B: mua mã vật tư ghi thẳng chi phí. C: hóa đơn trên sổ lệch hóa đơn điện tử, bảng kê. D: cùng mã hàng nhưng đơn giá chênh lớn."],
+   "can_kiem": ["Mua không qua kho: giao hàng, người nhận, nơi sử dụng, vận chuyển.", "Ghi nhập trước ngày hóa đơn: ngày giao thực tế và thời điểm lập hóa đơn.", "Đơn giá chênh lớn: xem hóa đơn gốc để loại sai đơn vị tính trước khi nghi nâng giá."]},
+  "KQ2_Gia_thanh_va_Dinh_muc": {
+   "dien_giai": ["Tập hợp chi phí 621, 622, 627 vào TK 154; so giá vốn sổ với BCTC; biên lãi gộp."],
+   "can_kiem": ["So TK 621 với xuất kho và mua thẳng; chứng từ phần chênh.", "Bút toán ghi thẳng TK 154.", "Định mức và quyết toán vật tư.", "Biến động cơ cấu chi phí giữa các năm so với doanh thu."]},
+  "KQ2_Cong_no_Tien_mat": {
+   "dien_giai": ["Biến động công nợ 131, 331; tài khoản ngân hàng và sao kê; phiếu chi tiền mặt đạt ngưỡng; hóa đơn mua cùng ngày cùng nhà cung cấp đạt ngưỡng.", "Ngưỡng thanh toán không dùng tiền mặt theo thời kỳ ghi trên sheet."],
+   "can_kiem": ["Sao kê có xác nhận ngân hàng; ghép với cụm hóa đơn đạt ngưỡng.", "Mua hàng trả tiền mặt đạt ngưỡng: thuế đầu vào và chi phí; đối chiếu chỉ tiêu B4 xem đã tự loại chưa.", "Khoản chi lương, lệ phí xét theo quy định riêng, không mặc nhiên loại.", "Nguồn tiền mặt cho khoản chi lớn."]},
+  "KQ2_CongNo_DoiTuong": {
+   "dien_giai": ["Số dư cuối năm theo tổng hợp công nợ, sổ cái, BCTC; từng khách hàng, người bán so hóa đơn điện tử; tiền trả lại hai chiều."],
+   "can_kiem": ["Nhận trước tiền lâu không xuất hóa đơn: tiến độ, nghiệm thu, thời điểm tính doanh thu.", "Trả lại tiền, hoàn cọc: biên bản thanh lý, xác nhận người nhận, chứng từ tiền vào ban đầu.", "Dư treo và số dư lớn: thư xác nhận công nợ."]}
+ }
+}

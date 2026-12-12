@@ -24,8 +24,19 @@ def doc(p):
     """{mã: dict(ten, dvt, dk, dkt, nh, nht, x, xt, ck, ckt)}; kiểm cộng với dòng tổng của chính tệp."""
     rows = tv.cac_sheet(p)[0][1]
     h = next((i for i, r in enumerate(rows[:30]) if r and tv.chuan(r[0]) == "mã vt"), None)
-    if h is None:
-        raise ValueError(f"{p.name}: chưa đọc được bố cục này (cần cột 'Mã vt')")
+    if h is None:  # mẫu có cột kho đứng trước mã hàng: bỏ cột kho, một mã ở nhiều kho thì cộng lại
+        h = next((i for i, r in enumerate(rows[:30]) if r and len(r) > 1 and tv.chuan(r[1]) == "mã hàng"), None)
+        if h is None:
+            raise ValueError(f"{p.name}: chưa đọc được bố cục này (cần cột 'Mã vt' hoặc 'Mã hàng')")
+        gop = {}
+        for r in rows[h + 2:]:
+            if tv.chuan(r[0]).startswith("tổng cộng"):
+                gop["\0"] = ["Tổng cộng", "", ""] + list(r[4:12])
+            elif tv.chu(r[1]):
+                g = gop.setdefault(tv.chu(r[1]), [tv.chu(r[1]), r[2], r[3]] + [0.0] * 8)
+                g[3:] = [a + tv.so_tien(b) for a, b in zip(g[3:], r[4:12])]
+        rows = [[c for c in rows[h]][1:], list(rows[h + 1])[1:]] + list(gop.values())
+        h = 0
     H = rows[h]
     dau = [tv.cot(H, k) for k in ("Đầu kỳ", "Nhập", "Xuất", "Cuối kỳ")]
     ra, tong = {}, None
@@ -273,6 +284,12 @@ def main(argv=None):
     ap.add_argument("--ghi", action="store_true")
     a = ap.parse_args(argv)
     h = N.HoSo(a.cau_hinh)
+    co = [y for y in h.ky if h.tep("ton_kho", y)]  # năm chưa có tổng hợp tồn kho thì bỏ, báo rõ
+    if not co:
+        raise SystemExit("Không có tổng hợp nhập xuất tồn năm nào")
+    if co != list(h.ky):
+        print("Thiếu tổng hợp tồn kho các năm:", [y for y in h.ky if y not in co])
+        h.ky = co
     h.kiem_dung_ho_so()
     kq = phan_tich(h)
     ds = kq["ds"]

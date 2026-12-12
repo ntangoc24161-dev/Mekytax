@@ -7,6 +7,9 @@ import unicodedata
 
 # tên cột trên tệp tra cứu -> khóa nội bộ (so khớp sau khi chuẩn hóa: chữ thường, bỏ khoảng trắng thừa)
 COT = {
+    # mẫu tra cứu cũ (các năm trước 2021)
+    "thu nhập chịu thuế tncn": "tnct", "thuế tncn": "thue_kt", "mst cơ quan chi trả": "mst_ct",
+    "tên cơ quan chi trả": "ten_ct", "ủy quyền quyết toán": "uq", "uỷ quyền quyết toán": "uq",
     "mst cá nhân": "mst", "tên cá nhân": "ten", "số cccd": "cccd", "nguồn dữ liệu": "nguon",
     "mst cq chi trả": "mst_ct", "tên mst cq chi trả": "ten_ct", "tên cqt quản lý của mst cq chi trả": "cqt_ct",
     "cá nhân uỷ quyền quyết toán thay": "uq", "cá nhân ủy quyền quyết toán thay": "uq",

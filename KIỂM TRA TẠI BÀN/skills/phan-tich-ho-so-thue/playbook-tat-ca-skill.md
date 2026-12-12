@@ -1,35 +1,37 @@
 ---
 type: wiki
 title: Playbook tất cả skill phân tích hồ sơ thuế
-updated: 2026-10-15
+updated: 2026-10-23
 ---
 
 # Playbook tất cả skill phân tích hồ sơ thuế
 
-Catalog lệnh copy-paste của **mọi skill** phục vụ phân tích hồ sơ kiểm tra thuế tại brain này. Mỗi skill một khối: cần gì, lệnh, file ra, thiếu thì làm gì.
+Catalog lệnh copy-paste. **Chuẩn v1.4 vòng 2:** đầu ra giao sáu tệp KQ1.1-KQ3; GĐ3 thêm 2 file phụ (dấu hiệu + giải trình NNT 10 sheet). Skill A0-B3 là module nội bộ, ghi đúng sheet đích, không giao tệp chuyên đề kiểu cũ.
+
+**Phòng 6 thư ký:** Thủ hồ sơ GĐ1, Dữ liệu đầu vào, KQ2.1 CQT, KQ2.2 sổ công ty, Kết luận GĐ3, Trưởng phòng. Workflow 7 bước `phan-tich-ho-so-thue-3-giai-doan`.
 
 Thay placeholder:
 
 - `<FOLDER>` = đường dẫn tuyệt đối thư mục DN (`...\<TEN>_<MST>`)
 - `<MST>`, `<TEN>`, `<KY>` = mã số thuế, tên ngắn ASCII, niên độ (vd `2022-2025`)
 
-Chuẩn cuối: Master **8 sheet**, **28/28** tiêu chí đủ 7 cột, font Times New Roman. Thiếu nguồn thì ghi thiếu, không để số 0 giả. Ô text Excel không bắt đầu bằng `=`.
+Thiếu nguồn thì ô trống, không để số 0 giả. Ô text Excel không bắt đầu bằng `=`. Font Times New Roman.
 
-Playbook chạy theo bước (công ty mới): `playbook-lenh-theo-buoc.md`.
+Playbook chạy theo bước: `playbook-lenh-theo-buoc.md`. Lệnh 1-4: `playbook-3-giai-doan.md`.
 
-Song song được khi đã có dữ liệu: **GTGT + NCC + TNCN**; **511-632 + XNT + công nợ**.
+Song song được khi đã có dữ liệu: **GTGT + NCC + TNCN**; **loại lương chủ sau TNCN**; **511-632 + XNT + công nợ**.
 
 ---
 
 ## Bản đồ skill
 
-### A. Ba skill giai đoạn chủ lực (Pipeline Skills v1.1)
+### A. Ba skill giai đoạn chủ lực (Pipeline Skills v1.4)
 
 | Giai đoạn | Skill | Việc chính | Đầu ra |
 |---|---|---|---|
-| **1** | `giai-doan-1-kiem-ke-danh-gia` | Kiểm kê manifest IN00–IN13, xác định mức hồ sơ A–E, rà soát 80 quy tắc, danh mục đề nghị bổ sung | `KQ1_<MST>_<KY>_v1.xlsx` |
-| **2** | `giai-doan-2-phan-tich-du-lieu-co-quan-thue` | Chuẩn hóa CQT, chạy 57 quy tắc CQT (khi chưa có sổ DN), 100% NCC rủi ro, phân loại Chắc/Sơ bộ | `KQ2_<MST>_<KY>_v1.xlsx` |
-| **3** | `giai-doan-3-hoan-chinh-ho-so` | Hoàn chỉnh 23 quy tắc sổ DN, chuỗi bằng chứng 5 mắt xích, Master 28 tiêu chí 7 cột, đề cương kiểm tra | `KQ3_<MST>_<KY>_v1.xlsx` |
+| **1** | `giai-doan-1-kiem-ke-danh-gia` | Kiểm kê IN00-IN14, mức A-E, 80 quy tắc, đề nghị bổ sung | KQ1.1, KQ1.2, KQ1.3 |
+| **2** | `giai-doan-2-phan-tich-du-lieu-co-quan-thue` | Số liệu, chênh lệch, tỷ lệ, cờ máy; lập IN07 | KQ2.1, KQ2.2 |
+| **3** | `giai-doan-3-hoan-chinh-ho-so` | 80 quy tắc + 28 tiêu chí, chống trùng T1-T10, dấu hiệu + giải trình NNT | KQ3 2 sheet + 2 file phụ |
 
 Chi tiết lệnh 3 giai đoạn: `skills/phan-tich-ho-so-thue/playbook-3-giai-doan.md`.
 
@@ -43,6 +45,7 @@ Chi tiết lệnh 3 giai đoạn: `skills/phan-tich-ho-so-thue/playbook-3-giai-d
 | 2 | `doi-chieu-gtgt-tndn-cbrr` | `skills/doi-chieu-gtgt-tndn-cbrr/playbook-lenh.md` |
 | 3 | `doi-chieu-ncc-mua-vao-rui-ro` | `skills/doi-chieu-ncc-mua-vao-rui-ro/playbook-lenh.md` |
 | 4 | `tong-hop-tncn-da-nguon` | `skills/tong-hop-tncn-da-nguon/playbook-lenh.md` |
+| 4b | `loai-luong-chu-dntn-tnhh-mtv` | `skills/loai-luong-chu-dntn-tnhh-mtv/playbook-lenh.md` |
 | 5 | `doi-chieu-511-632` | `skills/doi-chieu-511-632/playbook-lenh.md` |
 | 6 | `phan-tich-xnt-kho` | `skills/phan-tich-xnt-kho/playbook-lenh.md` |
 | 7 | `phan-tich-gia-thanh-dinh-muc` | `skills/phan-tich-gia-thanh-dinh-muc/playbook-lenh.md` |
@@ -96,7 +99,7 @@ MST <MST> kỳ <KY> theo mẫu 02_Tong_hop_dau_vao_HDDT_BangKe_NLD_MAU.xlsx:
 3) NLĐ qua các năm → 1 sheet Tong_hop_NLD; ghi nguồn 05-1 hoặc 05-2.
    Nếu nguồn 05-2 mà công ty không trích 10% → Đề xuất kiểm tra cam kết = Có.
 4) Điền Tom_tat_kiem_tra (Đủ/Thiếu/Mỏng).
-Lưu Tong_hop_dau_vao_HDDT_BangKe_NLD_<MST>_<KY>.xlsx vào cau-thanh.
+Ghi KQ1.1!IN01,IN05 và KQ1.2!IN02. Không giao file mẫu 02.
 Không trộn HĐĐT với Bảng kê chung một sheet chi tiết.
 ```
 
@@ -111,8 +114,8 @@ Map cột theo header, khử trùng kỳ bổ sung (lấy bản BS mới nhất)
 Sao lưu thêm vào 4. KET QUA PHAN TICH\cau-thanh\
 ```
 
-**Ra:** file mẫu 02 (7 sheet) và/hoặc bảng kê 2 sheet.
-**Thiếu 1 nguồn:** vẫn xuất sheet có dữ liệu; Tom_tat ghi Thiếu/Mỏng.
+**Ra:** phiên bản mới của KQ1.1 và/hoặc KQ1.2.
+**Thiếu 1 nguồn:** ô trống, không điền 0.
 
 ---
 
@@ -127,11 +130,11 @@ Chạy CD1 BT5-BT9 tại <FOLDER> kỳ <KY> và gắn vào bảng biểu (không
 2) BT5 đối chiếu HĐĐT ↔ bảng kê: cột trùng khớp / không khớp + thống kê.
 3) BT7 cụm cùng ngày cùng NCC (ngưỡng 20tr đến 06/2025; 5tr từ 07/2025).
 4) BT8/BT9 thuế theo tháng BKMV vs HĐĐT vs Nợ 133 NKC; khóa SoHD|MST / SoHD.
-Lưu Doi_chieu_BT5_BT9_<MST>_<KY>.xlsx vào cau-thanh; nhúng tóm tắt vào Master.
+Gắn cột vào IN01/IN02/KQ2. Không giao Doi_chieu_BT5_BT9.
 Tham chiếu skills/lam-sach-cd1-mst-hoa-don/references/excel-cd1-hv-bt5-bt9.md.
 ```
 
-**Ra:** file chuyên đề `Doi_chieu_BT5_BT9_*.xlsx` (không phải mẫu 03).
+**Ra:** phiên bản mới của KQ1.1/KQ1.2 (cột CD1 trên IN).
 **Bỏ qua khi:** đã chuẩn hóa trong pipeline trước và ghi rõ trên báo cáo.
 
 ---
@@ -144,13 +147,12 @@ Tham chiếu skills/lam-sach-cd1-mst-hoa-don/references/excel-cd1-hv-bt5-bt9.md.
 ```
 Đối chiếu tờ khai GTGT - QTT TNDN - bảng kê - HĐĐT chuẩn CBRR
 cho <TEN> MST <MST> tại <FOLDER> kỳ <KY>.
-Xuất Tong_hop_doi_chieu_GTGT_TNDN_<MST>.xlsx
-(2 sheet chuẩn CBRR nếu đủ dữ liệu).
-Bóc tách kỳ BS, HĐ hủy/thay thế, nguyên nhân lệch.
+Ghi KQ2.1!KQ2_Doi_chieu_GTGT (số, chênh lệch, cờ máy; nhận xét nguyên nhân trọng yếu khi lệch lớn - 3.4).
+Bóc tách kỳ BS, HĐ hủy/thay thế. Không xuất Tong_hop_doi_chieu_GTGT_TNDN.
 Nếu có HĐĐT mua + BKMV + NKC: đối chiếu thêm khóa SoHD|MST và thuế BKMV vs PS Nợ 133* theo tháng (CD1 BT8/BT9).
 ```
 
-**Ra:** `Tong_hop_doi_chieu_GTGT_TNDN_*.xlsx` + nhúng Master `Tong_hop_GTGT_TNDN`.
+**Ra:** phiên bản mới của KQ2.1.
 **Thiếu XML quý:** chạy năm có; liệt kê quý thiếu.
 
 ---
@@ -164,15 +166,12 @@ Nếu có HĐĐT mua + BKMV + NKC: đối chiếu thêm khóa SoHD|MST và thu�
 Đối chiếu NCC mua vào với CVCBRR và danh bạ cho <FOLDER>
 Phần 1: NNT <MST> với sheet F1 và Bao_cao_cong_van.xlsx, ghi số CV + nguồn trích.
 Phần 2: người bán sheet mua vao với sheet F0.
-Xuất Tong_hop_NCC_mua_vao_CV_trang_thai.xlsx đủ chuẩn Vạn Phát Thành:
-- Sheet Tong_hop_doi_chieu: Phần 1 + Bảng 2.1 F0 + Bảng 2.2 ĐỦ 100% NCC + Phần 3 nhận xét
-- Sheet Chi_tiet_hoa_don: đủ cột chuẩn, gắn cờ F0/ĐKKD
-- Cột Nguồn dữ liệu = Bảng kê / HĐĐT / Chung; có Bảng 2.3 theo kỳ.
-Không rút gọn chỉ lấy NCC bất thường.
+Ghi KQ2.1!IN07_NCC_CanhBao và KQ2_NCC_mua_vao. 100% NCC. Giữ HD04 Top-5 gộp theo người bán. Nhận xét module Phần 1/3 (3.4); mức Cao chỉ ở KQ3.
+Không xuất Tong_hop_NCC_mua_vao_CV_trang_thai. Không rút gọn.
 ```
 
-**Ra:** file NCC 2 sheet + Master `Tong_hop_NCC_CVCBRR`.
-**Thiếu danh bạ:** vẫn đối F0/F1/CA; ghi thiếu ĐKKD.
+**Ra:** phiên bản mới của KQ2.1.
+**Thiếu danh bạ:** vẫn đối NCC với sheet F0; ghi thiếu ĐKKD.
 
 ---
 
@@ -184,13 +183,35 @@ Không rút gọn chỉ lấy NCC bất thường.
 ```
 Tổng hợp QTT TNCN và danh sách NLĐ MST <MST> kỳ <KY>
 từ XML tại <FOLDER>\1. DU LIEU THO NGANH THUE\1.1. To khai XML
-xuất vào 1.4 và cau-thanh.
+Ghi KQ2.1!KQ2_TNCN_LD2. Kèm nhận xét module ngắn (3.4).
 Nếu có file tra cứu đa nguồn ở 3.3 thì đối chiếu TC22/TC23, trùng CCCD.
-Xuất Tong_hop_TNCN_va_Da_nguon_<MST>_<KY>.xlsx.
+Không xuất Tong_hop_TNCN_va_Da_nguon.
 ```
 
-**Ra:** bảng TNCN + NLĐ + Master `Tong_hop_TNCN_va_Da_nguon`.
+**Ra:** phiên bản mới của KQ2.1.
 **Thiếu đa nguồn:** vẫn lập QTT; ghi thiếu `3.3`.
+
+---
+
+## A4b - Loại lương chủ DNTN / TNHH MTV (`loai-luong-chu-dntn-tnhh-mtv`)
+
+**Cần:** loại hình DNTN hoặc TNHH MTV do cá nhân làm chủ; XML 05-1. Tốt hơn có TMS `1.3` (`DIRNA`/`NAME_FIRS`) và bảng lương `2.4`.
+
+**Lệnh:**
+```
+Xét loại chi phí lương chủ DNTN / chủ TNHH MTV kiêm GĐ
+cho <TEN> MST <MST> tại <FOLDER> kỳ <KY>
+theo skill loai-luong-chu-dntn-tnhh-mtv.
+Ghép TMS chủ/GĐ với 05-1 từng năm. Chỉ loại A1 (chủ DNTN) và B1 (chủ kiêm GĐ).
+GĐ thuê (A2/B2) không loại theo điều này; thiếu HĐLĐ ghi rủi ro chứng từ riêng.
+Ghi KQ2.1!KQ2_TNCN_LD2. Kết luận truy thu chỉ ở KQ3.
+Nếu có Bang tinh: điền sheet LOẠI LƯƠNG, chưa trừ 642 Số kiểm tra.
+Không loại nhân viên khác. Không điền 0 giả.
+```
+
+**Ra:** phiên bản mới của KQ2.1 (khối loại lương trên `KQ2_TNCN_LD2`).
+**Không đúng loại hình:** ghi `KHÔNG_ÁP_DỤNG`, bỏ qua bước.
+**Thiếu 05-1:** `KHÔNG_ĐỦ_DỮ_LIỆU`.
 
 ---
 
@@ -202,12 +223,11 @@ Xuất Tong_hop_TNCN_va_Da_nguon_<MST>_<KY>.xlsx.
 ```
 Đối chiếu tự động doanh thu - giá vốn theo skill doi-chieu-511-632
 cho công ty <TEN> MST <MST> tại <FOLDER> kỳ <KY>.
-Xuất Doi_chieu_511_632_<MST>_<KY>.xlsx/.xlsm vào cau-thanh
-và nhúng sheet Doi_chieu_511_632 vào Master.
-Báo lãi gộp theo năm, dòng P<=0, dòng không khớp 632.
+Ghi KQ2.2!KQ2_511_632 (tổng hợp năm + Đánh giá tuân thủ) và KQ2_511_632_Chi_tiet (bán dưới giá). Không xuất Doi_chieu_511_632_*.
+Báo lãi gộp theo năm, dòng P<=0, dòng không khớp 632 (cờ máy).
 ```
 
-**Ra:** `Doi_chieu_511_632_*.xlsx` + tỷ lệ lãi gộp.
+**Ra:** phiên bản mới của KQ2.2.
 **Chưa có sổ:** treo bước này; vẫn làm A2 từ tờ khai.
 
 ---
@@ -222,10 +242,10 @@ Phân tích XNT kho tại <FOLDER> kỳ <KY>.
 DN thương mại: TK 156. DN sản xuất: 152+155 (+156 nếu có).
 Đối chiếu tồn CK với BCTC: DNN dùng ct140; đầy đủ dùng [141] = 152+155+156.
 Đối chiếu xuất kho với GV 632.
-Xuất/cập nhật sheet Tong_hop_XNT_va_Kho, không để giá trị 0 nếu đã có sổ.
+Ghi KQ2.2!KQ2_Kho_Gia_thanh, không để giá trị 0 nếu đã có sổ.
 ```
 
-**Ra:** bảng XNT theo năm + Master `Tong_hop_XNT_va_Kho`.
+**Ra:** phiên bản mới của KQ2.2.
 **Bẫy:** đừng kết luận HTK=0 chỉ vì ct141=0 trên BCTC DNN.
 
 ---
@@ -239,17 +259,17 @@ Xuất/cập nhật sheet Tong_hop_XNT_va_Kho, không để giá trị 0 nếu �
 ```
 Phân tích giá thành và định mức tại <FOLDER> kỳ <KY>.
 Bóc 621/622/627, khớp GV với BCTC [02] và TK 632.
-Cập nhật sheet Gia_thanh_va_Dinh_muc.
+Ghi KQ2.2!KQ2_Gia_thanh_va_Dinh_muc.
 ```
 
 **Lệnh thương mại:**
 ```
 DN thương mại: lập sheet Gia_thanh_va_Dinh_muc theo cơ cấu
 Doanh thu - GV 632 - lãi gộp - chi phí bán hàng/QLDN (từ TNDN),
-không bắt buộc 621/622/627.
+không bắt buộc 621/622/627. Ghi KQ2.2!KQ2_Gia_thanh_va_Dinh_muc.
 ```
 
-**Ra:** Master `Gia_thanh_va_Dinh_muc`.
+**Ra:** phiên bản mới của KQ2.2.
 
 ---
 
@@ -263,45 +283,27 @@ Phân tích công nợ 131/331 và quét chi tiền mặt TK 111 tại <FOLDER> 
 Ngưỡng: >= 20 triệu đến 06/2025; >= 5 triệu từ 07/2025 (K5 đã chốt >=).
 Quét cụm HĐ mua cùng ngày cùng NCC bằng SUMIFS (CD1 BT7A/BT7B); flag nhóm vượt ngưỡng.
 Phân loại mục đích chi; nêu rõ sao kê đang PDF thì chưa kết luận thiếu UNC.
-Cập nhật sheet Cong_no_va_Ngan_hang bằng số liệu thật.
+Ghi KQ2.2!KQ2_Cong_no_Tien_mat bằng số liệu thật. Không xuất file chuyên đề.
 ```
 
-**Ra:** `Phan_tich_Tien_mat_va_Ngan_hang_*.xlsx` + Master `Cong_no_va_Ngan_hang`.
+**Ra:** phiên bản mới của KQ2.2.
 
 ---
 
-## A9 - Master 8 sheet + 28 tiêu chí (`phan-tich-ho-so-thue`)
+## A9-A11 - GĐ3 đầy đủ (`giai-doan-3-hoan-chinh-ho-so`)
 
-**Cần:** tối thiểu đã có A2. Có thể lập khung 28 TC sớm rồi cập nhật dần.
-
-**Lệnh:**
-```
-Tái lập đầy đủ Master Excel theo chuẩn Vạn Phát Thành cho <FOLDER>
-MST <MST> kỳ <KY>:
-- Đủ 28/28 tiêu chí, 7 cột chuẩn, không rút gọn
-- Đủ 8 sheet: Danh_gia_28_tieu_chi_rui_ro, Tong_hop_GTGT_TNDN,
-  Tong_hop_NCC_CVCBRR, Tong_hop_TNCN_va_Da_nguon, Tong_hop_XNT_va_Kho,
-  Gia_thanh_va_Dinh_muc, Doi_chieu_511_632, Cong_no_va_Ngan_hang
-- Sheet nào thiếu dữ liệu: ghi rõ "Thiếu nguồn ..." chứ không để 0 giả
-- Mỗi sheet có khối đánh giá / nhận xét / kết luận / trọng tâm kiểm tra
-- Đồng bộ: 4. KET QUA PHAN TICH\, cau-thanh\, 7. Sao luu tong hop\, ket-qua\, sao-luu\
-Map năm BCTC theo doanh thu nếu kyKKhai lệch.
-```
-
-**Ra:** `Phan_tich_ho_so_cong_ty_<TEN>_<MST>.xlsx`
-
----
-
-## A10 - Đề cương (`phan-tich-ho-so-thue`)
-
-**Cần:** Master đã có tiêu chí Cao/Trung bình.
+Sheet `Danh_gia_28_tieu_chi_rui_ro` nằm trong KQ3 là chuẩn vòng 2. Không xuất Master 8 sheet tách ngoài.
 
 **Lệnh:**
 ```
-Từ Master <TEN> MST <MST>, lập đề cương kiểm tra tại trụ sở:
-liệt kê tiêu chí Cao/Trung bình, mẫu chứng từ cần xem,
-NCC/HĐ trọng điểm, nội dung đã giải tỏa.
+Hoàn chỉnh GĐ3 hồ sơ <FOLDER> MST <MST> kỳ <KY> xuất KQ3 và chi tiết giải trình.
+1) Sheet KQ3 80 quy tắc + sheet Danh_gia_28_tieu_chi_rui_ro.
+2) Đề cương cột AB, AC, AH; AD để trống cho cán bộ. Không tách KQ3_De_cuong kiểu cũ.
+3) Xuất KQ3_Danh_gia_Dau_hieu_Bat_thuong và KQ3_NNT_Giai_trinh_Chi_tiet (10 sheet có số liệu thật).
+Áp Q14-Q20.
 ```
+
+**Ra:** KQ3 2 sheet + 2 file phụ GĐ3.
 
 ---
 
@@ -316,7 +318,7 @@ theo skill mo-ho-so-ttkt, checklist A→F.
 Đối chiếu BCTC - tờ khai - HĐĐT, GDLK nếu có.
 Phân nhánh thủ tục / thiếu thuế / trốn thuế.
 Liệt kê 5-10 vấn đề Cao/Trung/Thấp và hồ sơ còn thiếu.
-Không sắp thư mục, không xuất Master 8 sheet.
+Không sắp thư mục, không xuất Master 8 sheet, không xuất workbook trọn gói.
 ```
 
 ---
@@ -342,7 +344,7 @@ Khung chọn NNT / bộ chỉ số TCT. Không mổ 1 bộ sổ DN.
 
 **Lệnh:**
 ```
-Áp khung QLRR tuân thủ thuế (Luật 108/2025, TT 31/2021)
+Áp khung QLRR tuân thủ thuế (Luật 108/2025, TT 94/2026/TT-BTC)
 cho nghiệp vụ <TTKT / hoàn thuế / hóa đơn / hộ KD>.
 Nêu bộ chỉ số TCT đúng nghiệp vụ, mức tuân thủ/rủi ro,
 biện pháp hỗ trợ / giám sát / kiểm tra.
@@ -361,14 +363,16 @@ Không chạy đối chiếu XML/HĐĐT của một MST cụ thể.
 | `lam-sach-cd1-mst-hoa-don` | `Chuẩn hóa MST + quét HĐ trùng <FOLDER>` |
 | `doi-chieu-gtgt-tndn-cbrr` | `Đối chiếu CBRR GTGT-TNDN-HĐĐT <FOLDER>` |
 | `lam-sach-cd1-mst-hoa-don` | `Đối chiếu BKMV vs HĐĐT vs Nợ 133 <FOLDER>` |
-| `doi-chieu-ncc-mua-vao-rui-ro` | `Đối chiếu NCC F0/F1/CA chuẩn VPT <FOLDER>` |
+| `doi-chieu-ncc-mua-vao-rui-ro` | `Đối chiếu NCC F0 chuẩn VPT <FOLDER>` |
 | `tong-hop-tncn-da-nguon` | `Tổng hợp TNCN <MST> <FOLDER>` |
+| `loai-luong-chu-dntn-tnhh-mtv` | `Xét loại lương chủ DNTN/TNHH MTV <FOLDER>` |
 | `doi-chieu-511-632` | `Đối chiếu 511-632 <FOLDER>` |
 | `phan-tich-xnt-kho` | `Phân tích XNT kho <FOLDER>` |
 | `phan-tich-gia-thanh-dinh-muc` | `Phân tích giá thành/định mức <FOLDER>` hoặc `Cơ cấu GV thương mại <FOLDER>` |
 | `phan-tich-cong-no-tien-mat` | `Quét 111, cụm cùng ngày NCC và công nợ 131/331 <FOLDER>` |
-| `phan-tich-ho-so-thue` | `Tái lập Master 8 sheet đủ 28 TC chuẩn VPT <FOLDER>` |
-| `phan-tich-ho-so-thue` | `Lập đề cương từ Master <FOLDER>` |
+| `giai-doan-1-kiem-ke-danh-gia` | `Kiểm kê GĐ1 <FOLDER> MST <MST> kỳ <KY> xuất KQ1.1 KQ1.2 KQ1.3` |
+| `giai-doan-2-phan-tich-du-lieu-co-quan-thue` | `Phân tích GĐ2 <FOLDER> xuất KQ2.1 KQ2.2` |
+| `giai-doan-3-hoan-chinh-ho-so` | `Hoàn chỉnh GĐ3 <FOLDER> xuất KQ3 và chi tiết giải trình` |
 | `mo-ho-so-ttkt` | `Checklist mở hồ sơ TTKT A-F <FOLDER>` |
 | `tong-hop-ben-mua-tu-so-cvcbrr` | `Tổng hợp bên mua sổ CVCBRR` |
 | `quan-ly-rui-ro-tuan-thu-thue` | `Khung QLRR chọn đối tượng nghiệp vụ <X>` |
@@ -378,6 +382,6 @@ Không chạy đối chiếu XML/HĐĐT của một MST cụ thể.
 ## Nguyên tắc
 
 1. **Không chờ đủ mới chạy** - module nào đủ đầu vào thì chạy trước.
-2. **Một lệnh = một file ra.**
-3. **Thiếu thì ghi thiếu**; không để 0 giả.
-4. Skill trục `phan-tich-ho-so-thue` giữ Master 8 sheet, 28 TC, đề cương. Không lặp thân skill vệ tinh.
+2. **Một lệnh = một phiên bản mới của tệp đích** trong sáu tệp 1.4.
+3. **Thiếu thì ô trống**; không để 0 giả.
+4. Skill trục `phan-tich-ho-so-thue` giữ Hướng dẫn thường trực P7. Không giao mẫu cũ, PL, workbook trọn gói, Master 8 sheet tách ngoài. Sheet 28 tiêu chí nằm trong KQ3 là chuẩn.

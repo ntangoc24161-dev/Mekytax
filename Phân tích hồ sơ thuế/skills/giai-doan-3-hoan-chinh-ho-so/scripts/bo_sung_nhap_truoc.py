@@ -37,13 +37,15 @@ def doc_so(d):
         mau = d.h.nguon["so_chi_tiet"].replace("{nam}", str(y)).replace("{tk}", d.h.cfg.get("tk_kho", "156"))
         p = tv.tim(d.h.goc, mau)
         if not p:
-            raise SystemExit(f"Không thấy sổ chi tiết kho năm {y}")
+            print(f"Chưa có sổ chi tiết kho năm {y}: không xét năm này")
+            continue
         rows = tv.cac_sheet(p)[0][1]
         h = next(i for i, r in enumerate(rows[:20]) if tv.cot(r, "Diễn giải") is not None)
         H = rows[h]
         c = {k: tv.cot(H, v) for k, v in dict(ct="Số chứng từ", dg="Diễn giải", du="TK Đối Ứng", ps="Phát sinh", nhd="Ngày HD", shd="Số HD").items()}
         if None in c.values():
-            raise SystemExit(f"{p.name}: thiếu cột {[k for k, v in c.items() if v is None]}")
+            print(f"{p.name}: thiếu cột {[k for k, v in c.items() if v is None]}: không xét năm {y}")
+            continue
         g = collections.OrderedDict()
         for r in rows[h + 2:]:
             nct, nhd = tv.ngay(r[c["ct"]]), tv.ngay(r[c["nhd"]])

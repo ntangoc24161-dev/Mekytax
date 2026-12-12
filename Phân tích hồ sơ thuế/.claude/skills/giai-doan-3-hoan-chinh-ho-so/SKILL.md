@@ -159,3 +159,42 @@ Khi cán bộ yêu cầu thêm một phát hiện vào bộ đã giao mà không
 - Công ty nộp lại tờ khai, BCTC (BS02): `python skills/giai-doan-3-hoan-chinh-ho-so/scripts/bo_sung_nop_lai.py <cau_hinh_ho_so.json> --gui <bản gửi hiện hành.xlsx> --ver v6 --ver-gui v2 [--moc YYYY-MM-DD]`. Thêm sheet đỏ Nop_lai_to_khai (lần đầu so lần cuối, chỉ tiêu chính), dòng BS02 vào KQ3, dòng đỏ vào dấu hiệu, câu hỏi đỏ và sheet G_Nop_lai_to_khai vào bản gửi. Năm nào chênh giá vốn sổ so BCTC (DT03) bằng đúng phần điều chỉnh khi nộp lại BCTC thì ghi chú đỏ vào DT03. Số tiền là thuế công ty tự điều chỉnh tăng (thuần), không cộng với quy tắc khác. Cổng C10 không đếm dòng BS vào 80 quy tắc.
 - Hàng tồn lâu chưa xuất: skill `phan-tich-xnt-kho`, `ton_kho_lau.py --ghi` thêm sheet KQ2_Kiem_tra_ton_kho vào KQ2.2.
 - Tệp người lập đã đổi tên (ví dụ bỏ tiền tố `KQ3_`): giữ tên đó, sửa trên bản sao, không dựng đè.
+
+## Bản gửi công ty: quy tắc cố định (chốt 11/12/2026)
+
+- Chạy bằng `python skills/phan-tich-ho-so-thue/scripts/chay_ho_so.py <cau_hinh_ho_so.json>`.
+- Bản gửi chỉ gồm Huong_dan, Danh_muc_cau_hoi và các sheet nội dung A-F. Câu mới phải vào đúng sheet nội dung (`gop_sheet_ban_gui.py` lo việc này), không để sheet rời.
+- Người bán bất thường: F0 (tô đỏ), không hoạt động tại địa chỉ, ngừng chưa hoàn thành thủ tục, tạm ngừng; liệt kê từng hóa đơn.
+- Câu ghi thẳng 154, 632 chỉ lấy khoản từ 20 triệu (`boc_tach.nguong_ghi_thang`).
+- Chạy `doi_chieu_cau_hoi.py`, báo cán bộ mọi dòng BỎ QUA.
+- Số chênh lệch âm ghi bằng chữ "giảm" kèm số dương.
+- HD01 tính cả người bán F0 chỉ có trên bảng kê.
+- Có bảng lương tháng trong thư mục 2.4 thì bản gửi tự thêm các câu P1-P7 (so quyết toán TNCN, so TK 334, chi tiền mặt, ngày công và làm thêm, khoản miễn, bảo hiểm, bảng lương thiếu hoặc trùng); phân tích nội bộ bằng `phan_tich_bang_luong.py`.
+
+## Phân tích bảng lương các năm (chốt 11/12/2026)
+
+Lệnh chạy chung đã gồm bước này. Chạy riêng: `python skills/giai-doan-3-hoan-chinh-ho-so/scripts/phan_tich_bang_luong.py <cau_hinh_ho_so.json> [--thu-muc "..."]`.
+
+1. Nguồn: tệp `BANG LUONG-T<m>.<năm>.xlsx` trong thư mục 2.4 (sheet `LCT`, `BCC`), tệp theo dõi đóng bảo hiểm. Tệp chép trùng ở thư mục con chỉ đọc một lần; hai tệp khác nội dung cho cùng tháng thì báo.
+2. Mẫu bảng lương: bộ đọc lấy cột theo vị trí quanh cột "Tổng thu nhập" của mẫu Nhất Vinh. Công ty khác phải so tổng đọc được với dòng cộng trên tệp trước khi dùng; không đọc được thì báo, không coi là không có lương.
+3. Đối chiếu: sổ TK 334 theo tháng và năm, chi tiền mặt và ngân hàng, quyết toán TNCN theo từng người (so theo họ tên), danh sách đóng bảo hiểm.
+4. Điểm cần xem: thiếu tháng hoặc năm, hai tháng giống hệt nhau, ngày công vượt chuẩn hoặc khác chấm công, làm thêm quá trần, lương dưới tối thiểu vùng, người bị trừ bảo hiểm ít hơn số người có lương, khoản ghi miễn.
+5. Đầu ra: `Phan_tich_bang_luong_<MST>_<kỳ>.xlsx` là tệp nội bộ; bản gửi chỉ nhận các câu trung tính P1-P7. Năm không có nguồn để trống. Chỉ là điểm cần xác minh, làm thêm giờ không phải căn cứ loại chi phí.
+6. Tệp trong thư mục lương nhưng tên người không thuộc công ty (ví dụ `LUONG & PIT`): không đưa vào, báo cán bộ.
+
+## Phiếu chi gộp và số "chưa tách được mục" (chốt 11/12/2026)
+
+- Một phiếu có thể vừa trả lương (334, 338) vừa mua hàng, trả tiền thuê. Phần lương không tính vào tổng và ngưỡng tiền mặt; nhóm "ghi thẳng 154" chỉ cộng đúng dòng Nợ 154, không lấy cả phiếu.
+- Trước khi giao, đọc nhóm "Chưa tách được mục" của `Boc_tach_Cau_thanh`: mỗi nhóm trong đó phải giải thích được (thường là hóa đơn chỉ có trên bảng kê). Thấy tài khoản 334, 111 hoặc số lớn bất thường thì coi là lỗi bộ tính.
+- Câu bản gửi có số tiền lớn: dò vài dòng xem nội dung có khớp số tiền không.
+
+## Đặc điểm sổ cần xử lý trước khi cộng (chốt 11/12/2026)
+
+- Số phiếu lặp lại giữa các tháng: gắn thêm ngày, nếu không sẽ cộng dồn cả năm vào một phiếu.
+- Cột tài khoản đối ứng sai (trùng chính tài khoản): lấy lại từ vế bên kia cùng phiếu.
+- Sổ không có số hóa đơn: ghép theo tiền, thuế và ngày.
+- Bảng kê của công ty có thể nằm lẫn trong thư mục sổ: xem dòng báo của `do_nguon.py`.
+- Một số chứng từ gồm nhiều hóa đơn (tiền điện nhiều tháng): tính đủ theo dòng sổ.
+
+## Công ty vận tải, cho thuê xe
+Bản gửi công ty phải có bảng tính đơn giá theo từng xe: khai `"kinh_doanh_van_tai": true` trong cấu hình hồ sơ, hoặc chạy `scripts/them_bang_don_gia_xe.py` (xem mục "Sau KQ3" của skill `phan-tich-ho-so-thue`).

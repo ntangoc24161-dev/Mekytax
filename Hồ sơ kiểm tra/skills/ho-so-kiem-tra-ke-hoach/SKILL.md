@@ -164,3 +164,8 @@ Không dùng nhầm `Ngay_ky_BBKT` cho Mẫu 15/KTT (Biên bản công khai và 
 ## Quy ước nhật ký và văn bản đề nghị ý kiến pháp lý
 - Mẫu Nhật ký thanh tra kiểm tra, mục 4 (Tiến hành kiểm tra): cột ngày là trường trộn `Ngay_cong_bo`, không gõ ngày cứng.
 - Văn bản đề nghị tham gia ý kiến pháp lý, mục 08 (Quyết định kiểm tra): cột số văn bản là `So_QDKT`, không dùng `Ke_toan_truong`.
+
+## Chốt 11/12/2026: tiêu đề QĐXPHC và tên trường trộn
+- Tiêu đề quyết định xử phạt ghi "Về việc xử phạt vi phạm hành chính" (không có "về thuế").
+- Mọi trường trộn trong TONG HOP (kể cả phần xác minh, cam kết nối thêm) phải trùng tên cột sheet `01_DA_BAN_HANH`. Tên lạ (`TĐ`, `TV`, `GĐ`, `QĐKT`, `Tên_công_ty`, `Địa_chỉ`, `Thời_kỳ_kiểm_tra`, `Ngày_QĐ`, `NNKD`) làm Word bật hộp hỏi giá trị: đổi sang `Truong_doan`, `Thanh_vien`, `Giam_doc`, `So_QDKT` + `Ngay_QDKT`, `Ten_NNT`, `Dia_chi`; trường rỗng thì bỏ.
+- Sau khi nối thêm khối từ phôi khác, quét lại tên trường trước khi báo xong.

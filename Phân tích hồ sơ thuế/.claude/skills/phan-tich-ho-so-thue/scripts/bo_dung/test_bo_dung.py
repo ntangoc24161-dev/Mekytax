@@ -77,5 +77,34 @@ class TinhToan(unittest.TestCase):
         self.assertEqual(b.muc_tk("2412")[0], b.XD)
 
 
+class PhieuLapTest(unittest.TestCase):
+    def test_so_phieu_danh_lai_moi_thang(self):
+        import datetime as dt
+        import nguon
+        d = [dict(ct="PC01", gs=dt.date(2020, 1, 7)), dict(ct="PC01", gs=dt.date(2020, 2, 3)), dict(ct="PC02", gs=dt.date(2020, 1, 8)),
+             dict(ct="0002273", gs=dt.date(2020, 1, 9)), dict(ct="0002273", gs=dt.date(2020, 3, 9))]
+        self.assertEqual([l["ct"] for l in nguon.tach_phieu_lap(d)], ["PC01 (07/01)", "PC01 (03/02)", "PC02", "0002273", "0002273"])
+
+
+class DoiUngTest(unittest.TestCase):
+    def test_doi_ung_trung_tai_khoan_lay_tu_so_ben_kia(self):
+        import nguon
+        d = [dict(ct="13", gs=1, tk="154", du="154", no=100, co=0), dict(ct="13", gs=1, tk="331", du="154", no=0, co=100),
+             dict(ct="14", gs=1, tk="154", du="154", no=5, co=0)]
+        nguon.sua_doi_ung(d)
+        self.assertEqual([l["du"] for l in d], ["331", "154", "154"])
+
+
+class PhieuGopLuongTest(unittest.TestCase):
+    def test_phieu_chi_gop_luong_khong_tinh_phan_luong(self):
+        import datetime as dt
+        import nguon
+        goc = dict(y=2023, ct="PC1", gs=dt.date(2023, 2, 28), tk="111", no=0)
+        d = [dict(goc, du="334", co=119_000_000, dg="Thanh toán lương"), dict(goc, du="154", co=10_800_000, dg="Thuê vp")]
+        self.assertEqual(nguon.chi_tien_mat(d, {}), [])
+        p = nguon.chi_tien_mat(d + [dict(goc, du="154", co=30_000_000, dg="Mua")], {})[0]
+        self.assertEqual((p["tong"], p["nd"], dict(p["du"])), (40_800_000, "Thuê vp", {"154": 40_800_000}))
+
+
 if __name__ == "__main__":
     unittest.main()

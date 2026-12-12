@@ -42,5 +42,13 @@ class GiaVonTheoKy(unittest.TestCase):
         self.assertEqual(Q.gv_theo_ky(ds), {})
 
 
+class QuyCoBangKe(unittest.TestCase):
+    def test_nam_thieu_va_dong_lac_khong_duoc_so(self):
+        import datetime as dt
+        bk = [dict(chieu="BAN", nam=y, ngay=dt.date(y, m, 5)) for y, m in ((2018, 1), (2018, 4), (2019, 2))]
+        self.assertEqual(Q.quy_co_bang_ke(bk, "BAN"), {(2018, 1), (2018, 2)})
+        self.assertEqual(Q.quy_co_bang_ke(bk, "MUA"), set())
+
+
 if __name__ == "__main__":
     unittest.main()
