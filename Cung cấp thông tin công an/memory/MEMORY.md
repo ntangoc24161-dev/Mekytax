@@ -159,4 +159,5 @@
 
 - [Quét CV MOI 12h 09/12: 0 file mới, còn 28311 hỏng](facts/quet-cv-moi-12h-2026-12-09.md)
 - [Quét CV MOI 12h 13/12: 1 CV mới 28311 + 2 bản ký 23368/23098](facts/quet-cv-moi-12h-2026-12-13.md)
+- [Quét CV MOI 12h 14/12: 0 file mới, 2 việc 13/12 vẫn todo](facts/quet-cv-moi-12h-2026-12-14.md)
 - [Vô sổ công văn theo thứ tự thư mục tăng dần](facts/vo-so-cong-van-theo-thu-tu-thu-muc-tang-dan.md) - Từ 10/12/2026: ghi sổ theo STT folder nhỏ đến lớn.
