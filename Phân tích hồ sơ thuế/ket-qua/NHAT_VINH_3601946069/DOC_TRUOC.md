@@ -8,6 +8,10 @@ Tên đầy đủ ở `tep_ket_qua` trong cấu hình (KQ3 kết luận v19, cá
 
 ## Còn mở
 - Kiểm độc lập: giao kèm lưu ý.
-- Còn 57 người bán chưa tra được: điền tạm hoặc chép danh bạ vào thư mục 3.2.
+- Còn 10/150 người bán chưa tra được (phần lớn MST sai độ dài hoặc mã hộ kinh doanh): sửa theo hóa đơn gốc hoặc điền tạm.
 - Chủ sở hữu chưa xác nhận. Thiếu sổ 2016, 2017; BCTC 2016, 2025.
 - Dòng tô đỏ trong bản gửi là hóa đơn người bán F0.
+
+## Cập nhật 12/12/2026
+
+Bản hiện hành: v34 (kết luận và dấu hiệu v35). Người bán bất thường 18 (4 F0), 305 hóa đơn, 2.449.342.224 đồng. Không dùng v32 trở về trước.

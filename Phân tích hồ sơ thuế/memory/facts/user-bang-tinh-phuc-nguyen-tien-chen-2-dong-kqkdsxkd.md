@@ -1,4 +1,5 @@
 ---
+superseded_by: decision-pnt-dtchep-chuyen-lo-dong-27-khong-them-dieu-chinh-
 type: business
 provenance: assistant
 origin: javis-learned
@@ -11,3 +12,7 @@ updated: 2026-12-09
 - Các bản nháp `D:\tmp_insert\work.xlsx` và `D:\tmp_bangtinh_backup_before_insert.xlsx` là bản CHƯA chèn (65 dòng, công thức cũ). KHÔNG copy đè lên file trong `0. BIEN BAN`, vì sẽ mất hai dòng mới.
 - Chưa xác nhận được giá trị đã tính lại trong Excel; cần người dùng mở file kiểm số.
 - Việc chờ người dùng chốt: điền dòng 29 năm 2020 = 17.988.033 (ctC12 của tờ khai bổ sung 2020). Dòng 27 (ctC3) năm 2020 = 0.
+
+
+## Lịch sử
+- [2026-12-14] Bị thay thế bởi [[decision-pnt-dtchep-chuyen-lo-dong-27-khong-them-dieu-chinh-]] (user đổi thông tin).

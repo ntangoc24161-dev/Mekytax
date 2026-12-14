@@ -144,5 +144,54 @@ def tai_san(d):
                 cot=["Năm", "Khấu hao trong năm", "Giải trình của công ty", "Chứng từ kèm theo"], dong=dong, rong=(10, 8, 22, 50, 30))
 
 
+def _cau(ten_sheet, nhom, noi_dung, so_tien, cach_hieu, chung_tu, cot, dong, rong):
+    if not dong:
+        return None
+    return dict(ten_sheet=ten_sheet, nhom=nhom, noi_dung=noi_dung, so_tien=so_tien, cach_hieu=cach_hieu, chung_tu=chung_tu,
+                cot=cot + ["Giải trình của công ty", "Chứng từ kèm theo"], dong=[r + [None, None] for r in dong], rong=(10,) + rong + (40, 26))
+
+
+def ho_so_con_thieu(d):
+    dong = [["Sổ kế toán (nhật ký chung, sổ cái, sổ chi tiết)", str(y)] for y in d.ky if y not in d.nam_nkc]
+    dong += [["Báo cáo tài chính kèm bảng cân đối số phát sinh", str(y)] for y in d.ky if y not in d.bctc]
+    nam = f"{d.ky[0]}-{d.ky[-1]}"
+    for khoa, ten in (("chi_phi", "Bảng tập hợp chi phí, giá thành theo hợp đồng, đơn hàng"), ("so_mua", "Sổ chi tiết mua hàng theo người bán, mặt hàng"),
+                      ("ton_kho", "Sổ nhập, xuất, tồn kho theo số lượng và giá trị; biên bản kiểm kê")):
+        if not d.h.nguon.get(khoa):
+            dong.append([ten, nam])
+    return _cau("Q1_Ho_so_thieu", "Lãi vay, tài sản và nội dung khác", "Cung cấp bổ sung sổ sách, tài liệu còn thiếu theo danh mục; trường hợp không có thì nêu lý do.",
+                None, "Danh mục hồ sơ", "Bản sao có đóng dấu hoặc tệp điện tử", ["Tài liệu", "Năm"], dong, (80, 14))
+
+
+def chu_so_huu(d):
+    ten = d.h.ten.upper()
+    if not any(k in ten for k in ("MTV", "MỘT THÀNH VIÊN", "TƯ NHÂN")):
+        return None
+    dong = [["Họ tên, số căn cước, mã số thuế của chủ sở hữu trong từng giai đoạn"], ["Chủ sở hữu có trực tiếp điều hành, giữ chức danh gì"],
+            ["Tiền lương, tiền công, phụ cấp, thưởng đã chi cho chủ sở hữu theo từng năm và tài khoản hạch toán"],
+            ["Tiền chủ sở hữu cho công ty vay, ứng hoặc góp vốn và chứng từ"]]
+    return _cau("Q2_Chu_so_huu", LD, "Xác nhận chủ sở hữu, việc trực tiếp điều hành và các khoản đã chi cho chủ sở hữu.", None, "Nội dung cần xác nhận",
+                "Giấy chứng nhận đăng ký doanh nghiệp, quyết định bổ nhiệm, bảng lương, chứng từ chi", ["Nội dung"], dong, (90,))
+
+
+def xac_nhan_mst(d):
+    """Người bán chưa đối chiếu được mã số thuế: đề nghị công ty xác nhận (không nêu lý do nội bộ)."""
+    db = d.danh_ba
+    if db is None:
+        return None
+    g = {}
+    for x in d.bang_ke:
+        if x["chieu"] == "MUA" and x["mst"] and x["mst"] not in db:
+            o = g.setdefault(x["mst"], dict(mst=x["mst_hien"], ten=x["ten"], n=0, gt=0.0, nam=set()))
+            o["n"] += 1
+            o["gt"] += x["gt"]
+            o["nam"].add(x["ngay"].year)
+    dong = [[o["mst"], o["ten"], ", ".join(map(str, sorted(o["nam"]))), o["n"], round(o["gt"])] for o in sorted(g.values(), key=lambda o: -o["gt"])]
+    return _cau("Q3_Xac_nhan_MST", "Thanh toán và người bán", "Xác nhận đúng mã số thuế, tên, địa chỉ của các người bán theo danh sách và cung cấp hóa đơn gốc; "
+                "trường hợp ghi sai trên bảng kê thì nêu số đúng.", sum(r[4] for r in dong), "Giá trị mua chưa thuế trên bảng kê",
+                "Hóa đơn gốc, hợp đồng, chứng từ thanh toán", ["MST ghi trên bảng kê", "Tên người bán", "Năm", "Số hóa đơn", "Giá trị chưa thuế"], dong,
+                (18, 56, 16, 11, 18))
+
+
 def tat_ca(d):
-    return [q for q in (f(d) for f in (doanh_thu, lech_tien, cong_no, khong_bao_hiem, ho_so_vay, tai_san)) if q]
+    return [q for q in (f(d) for f in (doanh_thu, lech_tien, cong_no, khong_bao_hiem, ho_so_vay, tai_san, ho_so_con_thieu, chu_so_huu, xac_nhan_mst)) if q]
