@@ -49,19 +49,32 @@ class DuLieu:
         self.ghi_chu = []  # điều chưa làm được, in ra cuối
 
     @cached_property
+    def sua_mst(self):
+        """MST ghi sai trên bảng kê, hóa đơn: MST đúng do cán bộ xác định (không sửa dữ liệu gốc)."""
+        return DB.doc_sua_mst(self.h.goc, lambda v: tv.mst(TH.bt6(v)))
+
+    def _mst(self, v):
+        m = tv.mst(TH.bt6(v))
+        return tv.mst(TH.bt6(self.sua_mst[m])) if m in self.sua_mst else m
+
+    def _mst_hien(self, v):
+        m = tv.mst(TH.bt6(v))
+        return self.sua_mst.get(m, TH.bt6(v))  # giữ đúng chuỗi cán bộ ghi (số căn cước 12 số)
+
+    @cached_property
     def hddt(self):
         ra = []
         for x in K1.in01(self.h):
             if x["Tinh_vao_tong"] != "Có":
                 continue
-            ra.append(dict(chieu=x["Chieu"], nam=x["Nam"], ngay=x["Ngay_HD"], so=tv.so_hd(x["So_HD"]), mst=tv.mst(TH.bt6(x["MST_DoiTac_chuan"])),
-                           mst_hien=TH.bt6(x["MST_DoiTac_chuan"]), ten=x["Ten_NB"] if x["Chieu"] == "MUA" else x["Ten_NM"], hang=x["Mat_hang"],
+            ra.append(dict(chieu=x["Chieu"], nam=x["Nam"], ngay=x["Ngay_HD"], so=tv.so_hd(x["So_HD"]), mst=self._mst(x["MST_DoiTac_chuan"]),
+                           mst_hien=self._mst_hien(x["MST_DoiTac_chuan"]), ten=x["Ten_NB"] if x["Chieu"] == "MUA" else x["Ten_NM"], hang=x["Mat_hang"],
                            gt=x["GT_chua_thue"] or x["Tong_TT"], thue=x["Thue_GTGT"], tt=x["Tong_TT"]))
         return ra
 
     @cached_property
     def bang_ke(self):
-        return [dict(chieu=x["Chieu"], nam=x["Nam"], ngay=x["Ngay_HD"], so=x["So_HD"], mst=tv.mst(TH.bt6(x["MST_chuan"])), mst_hien=TH.bt6(x["MST_chuan"]),
+        return [dict(chieu=x["Chieu"], nam=x["Nam"], ngay=x["Ngay_HD"], so=x["So_HD"], mst=self._mst(x["MST_chuan"]), mst_hien=self._mst_hien(x["MST_chuan"]),
                      ten=x["Ten_DoiTac"] or "", gt=x["GT_chua_thue"], thue=x["Thue_GTGT"], tt=x["GT_chua_thue"] + x["Thue_GTGT"]) for x in K1.in02(self.h)]
 
     def co_so(self, chieu):

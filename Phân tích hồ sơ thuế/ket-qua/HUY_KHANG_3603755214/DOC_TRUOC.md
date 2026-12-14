@@ -3,7 +3,7 @@
 ## Bộ hiện hành
 - KQ1.1-1.3, KQ2.1, KQ2.2, giải trình chi tiết: v10
 - KQ3 kết luận và dấu hiệu: v11
-- Tệp gửi công ty: chỉ `KQ3_Gui_NNT_Giai_trinh_3603755214_2020-2025_v12.xlsx` (33 câu)
+- Tệp gửi công ty: chỉ `KQ3_Gui_NNT_Giai_trinh_3603755214_2020-2025_v14.xlsx` (35 câu)
 - Không dùng bản v3 (nằm trong `sao-luu`): bảng kê quý 2 và quý 4/2024 sai, ghép 511-632 hỏng.
 
 Kết quả kiểm tra độc lập: GIAO KÈM LƯU Ý.
@@ -18,7 +18,7 @@ Kết quả kiểm tra độc lập: GIAO KÈM LƯU Ý.
 7. Hóa đơn mua trên HĐĐT chưa có trên bảng kê 153.350.840; lệch HĐĐT mua so [23] 156.558.449 (câu 2, 5).
 8. Tồn cuối 2025 bằng từ một năm xuất trở lên: 168 mặt hàng, 504.622.317 (sheet KQ2_Kiem_tra_ton_kho, chưa đưa vào bản gửi).
 
-Bản gửi công ty hiện hành: `KQ3_Gui_NNT_Giai_trinh_3603755214_2020-2025_v12.xlsx` (33 câu; thêm câu 14 bán tập trung B41/6205/6206, câu 17 tồn dây Bando, câu 23 mua Phúc Lộc bán lại). Không dùng bản v10.
+Bản gửi công ty hiện hành: `KQ3_Gui_NNT_Giai_trinh_3603755214_2020-2025_v14.xlsx` (35 câu; câu 14 bán tập trung B41/6205/6206, câu 17 tồn dây Bando, câu 18 có 511 chưa thấy 632, câu 19 tồn kho lâu năm 33 mã 109.408.106, câu 25 mua Phúc Lộc bán lại). Không dùng bản v10, v12, v13.
 
 ## Mặt hàng mua vào, bán ra
 Chi tiết: `Danh_gia_mat_hang_3603755214_2020-2025.xlsx` (nội bộ).

@@ -39,3 +39,5 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [2026-11-30] Tỷ suất ngành Đồng Nai: hai ngưỡng ở mục 3 trang wiki không có trong tệp nguồn; bảng Chi cục và Văn phòng Cục khác nhau; chưa rõ văn bản ban hành và chuẩn 2024-2025.
 
 - [ ] (2026-12-08) [[Nguyên tắc và chuẩn hóa phôi Bảng tính biên bản kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-08 (dedup) - status: open
+
+- [ ] (2026-12-14) [[Chính sách miễn giảm thuế TNDN, TNCN và GTGT giai đoạn 2020-2026]]: đề xuất bổ sung từ chat 2026-12-14 (dedup) - status: open
