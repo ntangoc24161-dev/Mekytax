@@ -26,3 +26,8 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Kỹ Thuật Xử Lý Số Hiệu Văn Bản Ghi Tay Trong Số Hóa Hồ Sơ]]
+
+## [2026-12-14] ingest | tự học từ chat
+
+Đã tạo:
+- [[Đọc Số Ngày Công Văn Từ Dấu Hệ Thống Lấy Số]]

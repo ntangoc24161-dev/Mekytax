@@ -89,6 +89,28 @@ def doc(goc, khai, chuan_mst):
     return ra, nhat_ky
 
 
+def doc_sua_mst(goc, chuan_mst):
+    """{MST ghi sai (đã chuẩn hóa): chuỗi MST đúng} từ mọi tệp xlsx trong thư mục 3.2 có hai cột "MST ghi trên bảng kê", "MST đúng"."""
+    d = thu_muc(goc)
+    ra = {}
+    for p in sorted(d.glob("*.xlsx"), key=lambda p: p.stat().st_mtime) if d else []:
+        if p.name.startswith("~$"):
+            continue
+        wb = openpyxl.load_workbook(p, read_only=True, data_only=True)
+        dong = list(wb.worksheets[0].iter_rows(values_only=True))
+        wb.close()
+        cot = None
+        for r in dong:
+            if cot is None:
+                if "MST ghi trên bảng kê" in r and "MST đúng" in r:
+                    cot = r.index("MST ghi trên bảng kê"), r.index("MST đúng")
+                continue
+            sai, dung = (str(r[i] or "").strip() if i < len(r) else "" for i in cot)
+            if chuan_mst(sai) and dung and sai != dung:
+                ra[chuan_mst(sai)] = dung
+    return ra
+
+
 def doc_tam(goc, mst, chuan_mst):
     """{MST người bán: dict(tt, ngay, nguon)} cán bộ đã nhập trong phiếu chưa tra được."""
     d = thu_muc(goc)

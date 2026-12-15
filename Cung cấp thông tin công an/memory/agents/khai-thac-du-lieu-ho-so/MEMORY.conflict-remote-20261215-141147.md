@@ -1,0 +1,16 @@
+## Bài học (tự học)
+- Đọc sổ XLSX lớn trên Drive: dùng COMPOSIO_MULTI_EXECUTE_TOOL GOOGLEDRIVE_DOWNLOAD_FILE (account=alias) → s3url → requests.get + openpyxl.load_workbook trong COMPOSIO_REMOTE_WORKBENCH; sandbox giữ state giữa các cell.
+- Trong COMPOSIO_MULTI_EXECUTE_TOOL, `account` phải là sibling của `tool_slug` (cùng cấp tools[]), không nhét trong `arguments` nếu không sẽ bị lỗi Multiple googledrive accounts.
+- Một file PDF có thể là bó nhiều công văn (44321 gồm 10 DN). Đếm trang và đọc số từng trang trước khi tính số dòng sổ.
+- `ghi-so-bao-cao-an-toan.py` chỉ ghi chuỗi, không ghi được ô ngày dạng số. Cần đường ghi ngày riêng trước khi ghi cột D, G, Q, R.
+- Ghi ngày vào sổ phải dùng số serial Excel (lệnh set-dates), không ghi chuỗi dd/mm/yyyy; upload Drive qua upload_local_file lấy s3key rồi GOOGLEDRIVE_UPLOAD_UPDATE_FILE, và kiểm md5 Drive trước và sau khi ghi.
+- GOOGLEDRIVE_UPLOAD_UPDATE_FILE cần tham số `file_to_upload` {name, s3key, mimetype} cùng `fileId`; s3key lấy từ upload_local_file trong sandbox. Sau upload luôn tải lại, kiểm md5 và validate.
+- Tra MST bổ sung qua api.vietqr.io/v2/business/{MST} có địa chỉ Cục Thuế, nhưng có thể lệch địa bàn CV (ví dụ 1001286522 ghi Hưng Yên). Đối chiếu trước khi gán Tổ.
+- Trước khi báo lỗi trùng STT, liệt kê lại folder năm trên Drive (`name contains`/folder_id) rồi mới báo; lần này lỗi STT 310 trước đó không còn tồn tại.
+- Đọc sổ sống không cần openpyxl: tải qua GOOGLEDRIVE_DOWNLOAD_FILE, curl s3url vào thư mục tạm riêng, rồi parse sheet2.xml và sharedStrings bằng zipfile/regex (`python3 -I`).
+- DB NNT 03.06 local: MST nằm trong sharedStrings, không grep được trong sheet. Sheet KTR1 cột I là CBQL, sheet NNT không có cột CBQL.
+- Trước khi chạy B1, gọi GOOGLEDRIVE_GET_FILE_METADATA trên sổ sống; nếu 403 scope thì dừng ngay và cấp link kết nối lại, vì tài khoản có thể active nhưng thiếu quyền Drive.
+- Cửa kiểm sổ chạy được trên VPS dù lệnh đóng Excel báo lỗi "không điều khiển máy chủ"; cảnh báo này bình thường, không phải lý do dừng B1.
+- Khi Composio list báo googledrive `initializing`, GOOGLEDRIVE_* trên alias đó sẽ trả "No account found"; báo đúng là chưa ACTIVE, không báo đã kết nối.
+- Trước khi ghi sổ Drive, phải xác nhận alias trong danh sách COMPOSIO_MANAGE_CONNECTIONS (list) ACTIVE. Lời báo "đã kết nối" không thay được kết quả list, và thử đọc metadata qua alias chưa nối chỉ trả "No account found".
+- Trước khi báo "đã cách ly" hay "đã chuyển" file, phải tìm lại file bằng `find` ở toàn brain, vì đường dẫn staging có thể khác với ghi chú.

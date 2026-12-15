@@ -102,3 +102,14 @@
 - [Chỉ đạo đối chiếu sổ và dọn dẹp thư mục HO SO MOI](facts/yeu-cau-doi-chieu-so-va-di-chuyen-tep-ho-so-moi.md) - User yêu cầu đối chiếu sổ, CV nào đã bóc tách xong thì di chuyển và xóa file trung gian.
 - [Phương pháp bóc tách số công văn ghi tay và kết quả nạp F0 ngày 27/11/2026](facts/phuong-phap-boc-tach-so-cv-ghi-tay-va-ket-qua-nap-f0-dot-27-.md) - Xử lý số công văn ghi tay bằng trích xuất ảnh tiêu đề và nạp 19 doanh nghiệp F0 từ HO SO MOI.
 - [Dọn HO SO MOI ngày 27/11/2026, bỏ qua 5645 và 9955](facts/don-dep-ho-so-moi-bo-qua-5645-9955-ngay-27-11-2026.md) - Đã lưu trữ 12 PDF F0 đã nạp; hộp thư đến còn 4 tệp của CV 5645 và cv 9955.
+- [Thư mục mặc định bóc tách CVMOI trên Google Drive](facts/thu-muc-mac-dinh-boc-tach-cvmoi.md) - Brain này mặc định bóc tách tại thư mục 0. CV MOI (CVMOI) trên ổ I:\My Drive.
+- [Mặc định nhận và phân tích hồ sơ tại HO SO MOI](facts/mac-dinh-boc-tach-ho-so-moi-khong-cvmoi.md) - User đính chính: brain này vẫn mặc định xử lý trên HO SO MOI, không lấy CVMOI.
+- [Tạm dừng mọi việc với thư mục CVMOI](facts/tam-dung-xu-ly-thu-muc-cvmoi-14-12-2026.md) - User yêu cầu tạm dừng công việc đối với CVMOI cho đến khi cho phép lại.
+- [Tiếp tục các việc dang dở tại HO SO MOI](facts/tiep-tuc-viec-dang-do-ho-so-moi-14-12-2026.md) - User yêu cầu làm tiếp tồn đọng HO SO MOI trong khi CVMOI đang tạm dừng.
+- [Xác nhận bỏ qua CV 5645 và 9955](facts/xac-nhan-bo-qua-5645-va-9955-14-12-2026.md) - User xác nhận lần nữa ngày 14/12/2026: không OCR/nạp 5645 và 9955.
+- [Bỏ qua việc Kanban kẹt xử lý 39 hồ sơ HO SO MOI](facts/bo-qua-viec-kanban-t-c80c52630a48-ho-so-moi.md) - User chọn bỏ qua việc nền t_c80c52630a48, không hủy và không chạy tiếp.
+- [Dùng số và ngày từ dấu hệ thống lấy số khi nạp công văn](facts/dung-so-ngay-tu-dau-he-thong-lay-so-khi-nap-cv.md) - User: tệp trông như nháp vẫn có số/ngày do hệ thống lấy số, phải đọc lại để nạp.
+- [Nạp F0 các CV 9404, 13073, 5347 và 4 CV dấu hệ thống ngày 14/12/2026](facts/nap-f0-cv-9404-13073-5347-va-4-cv-dau-he-thong-14-12-2026.md) - Đã ghi F0 STT 17136–17142; F1 chưa nạp; đã sao lưu trước khi ghi.
+- [Chuyển 7 công văn đã nạp F0 sang thư mục lưu trữ ngày 14/12/2026](facts/chuyen-7-cv-f0-sang-02-nguon-rui-ro-14-12-2026.md) - Đã chuyển và đổi tên 7 PDF đã nạp F0 sang 02_NGUON RUI RO NGANH THUE\2026, khớp dung lượng rồi xóa nguồn.
+- [Tồn đọng HỒ SƠ MỚI sau chuyển 7 công văn ngày 14/12/2026](facts/ton-dong-ho-so-moi-sau-chuyen-7-cv-14-12-2026.md) - Sau dọn 7 CV đã nạp, HỒ SƠ MỚI còn 5645, 9955 (bỏ qua) và vài tệp chưa xử lý.
+- [MST 3603861886 Heo Vàng Châu Á còn 3 dòng F0 chờ quyết định trùng](facts/mst-3603861886-heo-vang-3-dong-f0-cho-xu-ly-trung.md) - Heo Vàng Châu Á có 2 dòng F0 cũ cộng dòng 21783 (STT 17142); chờ user quyết có xóa trùng.
