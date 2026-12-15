@@ -159,6 +159,7 @@
 
 - [Quét CV MOI 12h 09/12: 0 file mới, còn 28311 hỏng](facts/quet-cv-moi-12h-2026-12-09.md)
 - [Quét CV MOI 12h 13/12: 1 CV mới 28311 + 2 bản ký 23368/23098](facts/quet-cv-moi-12h-2026-12-13.md)
+- [Quét CV MOI 12h 14/12: 0 file mới, 2 việc 13/12 vẫn todo](facts/quet-cv-moi-12h-2026-12-14.md)
 - [Vô sổ công văn theo thứ tự thư mục tăng dần](facts/vo-so-cong-van-theo-thu-tu-thu-muc-tang-dan.md) - Từ 10/12/2026: ghi sổ theo STT folder nhỏ đến lớn.
 - [Bóc tách CV MOI 14/12: 8 CV Công an, chưa ghi sổ](facts/boc-tach-cv-moi-chua-ghi-so-2026-12-14.md) - Ngày 14/12 đã OCR/bóc tách 8 CV trong 0. CV MOI; chưa ghi Bao_cao, chưa tra CQT, chưa lưu .md.
 - [Skill đối chiếu công văn với Thuế thành phố](facts/skill-doi-chieu-cong-van-thue-tp.md) - Skill `doi-chieu-cong-van-thue-tp`: đối chiếu file Thuế TP với sổ TCS3, Excel đôn đốc KT1-KT3 và bảng báo Thuế TP; không ghi sổ sống, không soạn phúc đáp.
