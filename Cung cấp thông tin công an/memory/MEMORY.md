@@ -74,7 +74,7 @@
 - [Kế hoạch đồng bộ trợ lý và workflow xử lý công văn Công an](facts/ke-hoach-dong-bo-tro-ly-va-workflow-cong-an.md) - Đồng thuận xoá conflict remote, chuẩn hoá workflow 4 bước và cập nhật trigger loop cùng frontmatter trợ lý.
 - [Thống nhất kế hoạch điều chỉnh quy trình 4 bước xử lý hồ sơ Công an](facts/thong-nhat-ke-hoach-dieu-chinh-quy-trinh-4-buoc-ho-so-ca.md) - Người dùng duyệt kế hoạch điều chỉnh quy trình 4 bước có kiểm soát chéo từng khâu
 - [Người dùng chọn để Javis app tự quản lý brain local thay vì backup repo code](facts/preference-quan-ly-brain-local-khong-commit-git-repo-code.md) - Dữ liệu brain cá nhân để Javis app quản lý local, không đẩy hay backup vào git repo code chính.
-- [Thiết lập Reminder quét CV MOI lúc 12h00 hàng ngày](facts/thiet-lap-reminder-quet-cv-moi-12h00-hang-ngay.md) - Reminder r_7c63a0c056 chạy 12:00 hàng ngày trigger workflow quét công văn Công an mới với mức quyền full
+- [Thiết lập Reminder quét CV MOI lúc 12h00 hàng ngày](facts/thiet-lap-reminder-quet-cv-moi-12h00-hang-ngay.md) - Cron script r_1cc2d1abeb lúc 12:00: trống/[SILENT]; có mới thì kích task xử lý (đã huỷ cron AI r_7c63a0c056).
 - [Hiện trạng kiểm soát nghiệm thu 4 cổng hồ sơ Công an ngày 08/11/2026](facts/hien-trang-nghiem-thu-4-cong-ho-so-ca-2026-11-08.md) - Kết quả rà soát 4 cổng nghiệm thu hồ sơ Công an: 0 dòng Mới thuộc KT1, lệch folder 12083 và lẫn 2 file ký số tại folder 276.
 - [Quy định cột Q và R trên sheet NHAP_HO_SO file Bao_cao_cong_van.xlsx](facts/quy-dinh-cot-q-r-sheet-nhap-ho-so.md) - Cột Q ghi Ngày giao công văn (ngày cập nhật lên sổ) và Cột R ghi Hạn thực hiện theo yêu cầu
 - [Cấu trúc cột Q (Ngày giao công văn) và cột R (Hạn thực hiện) trên sheet NHAP_HO_SO](facts/cau-truc-cot-q-r-sheet-nhap-ho-so.md) - Cột Q là Ngày giao công văn (ngày cập nhật lên file) và Cột R là Hạn thực hiện yêu cầu cung cấp thông tin.
@@ -160,4 +160,8 @@
 - [Quét CV MOI 12h 09/12: 0 file mới, còn 28311 hỏng](facts/quet-cv-moi-12h-2026-12-09.md)
 - [Quét CV MOI 12h 13/12: 1 CV mới 28311 + 2 bản ký 23368/23098](facts/quet-cv-moi-12h-2026-12-13.md)
 - [Quét CV MOI 12h 14/12: 0 file mới, 2 việc 13/12 vẫn todo](facts/quet-cv-moi-12h-2026-12-14.md)
+- [Quét CV MOI 15/12: 18 file mới, 8 nhánh A đã kích](facts/quet-cv-moi-12h-2026-12-15.md)
 - [Vô sổ công văn theo thứ tự thư mục tăng dần](facts/vo-so-cong-van-theo-thu-tu-thu-muc-tang-dan.md) - Từ 10/12/2026: ghi sổ theo STT folder nhỏ đến lớn.
+- [Dừng xử lý 18 CV MOI mới đến 12h ngày 15/12/2026](facts/dung-xu-ly-18-cv-moi-den-12h-2026-12-15.md) - Anh chốt dừng việc sớm r_688d8b66c0; hoàn lại đã thấy để cron 12h nhận lại là mới
+- [Nhánh A 15/12 B1 tám CV mới chưa qua kiểm chứng](facts/nhanh-a-b1-8-cv-chua-xong-2026-12-15.md) - B1 đợt 8 CV MOI 15/12 dừng sau 3 lượt Cổng 1: thiếu folder/MOVE 5893 và 7055; 7076 vào folder 321
+- [Quét CV MOI 12h 15/12: chỉ 7072.pdf, không chắc nhánh](facts/quet-cv-moi-12h-chinh-7072-2026-12-15.md) - Cron 12:00 còn 1 file 7072.pdf (CV 3567/CSMT-P2 ngăn chặn kê khai Gia Chí); không kích A/B

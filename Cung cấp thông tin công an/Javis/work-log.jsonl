@@ -35,3 +35,6 @@
 {"ts": 1797051658.4, "kind": "reminder", "ref": "r_7c63a0c056", "title": "Quét hồ sơ công an lúc 12h00 hàng ngày", "status": "ok", "seconds": 41.5, "mode": "task"}
 {"ts": 1797138289.9, "kind": "reminder", "ref": "r_7c63a0c056", "title": "Quét hồ sơ công an lúc 12h00 hàng ngày", "status": "ok", "seconds": 288.1, "mode": "task"}
 {"ts": 1797224616.4, "kind": "reminder", "ref": "r_7c63a0c056", "title": "Quét hồ sơ công an lúc 12h00 hàng ngày", "status": "ok", "seconds": 206.8, "mode": "task"}
+{"ts": 1797301714.1, "kind": "reminder", "ref": "r_688d8b66c0", "title": "Xử lý 18 CV MOI mới", "status": "ok", "seconds": 376.9, "mode": "task"}
+{"ts": 1797310814.4, "kind": "reminder", "ref": "r_1cc2d1abeb", "title": "Quét CV MOI 12h (tiết kiệm token)", "status": "ok", "seconds": 2.1, "mode": "script"}
+{"ts": 1797310985.9, "kind": "reminder", "ref": "r_4571246c9f", "title": "Xử lý 1 CV MOI mới", "status": "ok", "seconds": 143.4, "mode": "task"}
