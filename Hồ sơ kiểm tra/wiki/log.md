@@ -258,3 +258,43 @@ Liên quan: [[Chuẩn định dạng TONG HOP hồ sơ kiểm tra thuế]], [[K�
 
 Đã tạo:
 - [[Ba bước đánh giá NCC từ file tổng hợp HĐĐT-Bảng kê]]
+
+## [2026-12-14] ingest | tự học từ chat
+
+Đã tạo:
+- [[Sheet LOAI CHI PHI liên kết sheet tính phạt trên Bảng tính]]
+
+## [2026-12-14] ingest | tự học từ chat
+
+Đã tạo:
+- [[Ưu tiên hóa đơn đã hủy hoặc đã bị thay thế khi chọn loại chi phí]]
+
+## [2026-12-14] ingest | tự học từ chat
+
+Đã tạo:
+- [[Bảng kê loại chi phí không hợp lệ (BANG KE LOAI CP)]]
+
+## [2026-12-14] ingest | tự học từ chat
+
+Đã tạo:
+- [[Thời hiệu xử phạt VPHC thuế 5 năm theo Điều 8 Nghị định 125/2020]]
+
+## [2026-12-14] ingest | tự học từ chat
+
+Đã tạo:
+- [[Quy chuẩn lý do loại chi phí không phục vụ hoạt động sản xuất kinh doanh]]
+
+## [2026-12-14] ingest | tự học từ chat
+
+Đã tạo:
+- [[Thời hạn kiểm tra lấy theo sổ Danh sách kiểm tra quyết toán]]
+
+## [2026-12-14] ingest | tự học từ chat
+
+Đã tạo:
+- [[Không chỉnh sửa nội dung Quyết định kiểm tra đã gắn chữ ký số]]
+
+## [2026-12-14] ingest | tự học từ chat
+
+Đã tạo:
+- [[Giải trình thuế GTGT đầu vào theo mốc 01/07/2025]]

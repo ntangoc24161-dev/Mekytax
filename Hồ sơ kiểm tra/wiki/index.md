@@ -49,3 +49,11 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Trường trộn Biên bản giao nhận hồ sơ và mẫu cam kết]] - Mẫu cam kết doanh thu, chi phí dùng trường trộn `Dia_chi` cho địa chỉ NNT; dưới
 - [[Quy cách lấy ngày hóa đơn từ bảng kê và tách phụ lục theo chuyên đề]] - Khi lập phụ lục hóa đơn kèm biên bản xác nhận hoặc biên bản kiểm tra, ngày hóa đ
 - [[Ba bước đánh giá NCC từ file tổng hợp HĐĐT-Bảng kê]] - Hồ sơ xác minh lấy danh sách và trạng thái NCC từ kết quả skill tổng hợp HĐĐT-Bả
+- [[Sheet LOAI CHI PHI liên kết sheet tính phạt trên Bảng tính]] - - Khi bổ sung danh sách loại chi phí vào Bảng tính, tạo sheet `LOAI CHI PHI` ghi
+- [[Ưu tiên hóa đơn đã hủy hoặc đã bị thay thế khi chọn loại chi phí]] - - Khi tinh chỉnh danh sách loại chi phí trên Bảng tính: giảm bớt hóa đơn xăng dầ
+- [[Bảng kê loại chi phí không hợp lệ (BANG KE LOAI CP)]] - Khi lập phụ lục/bảng kê chi phí bị loại trong hồ sơ kiểm tra, dùng mẫu **bảng kê
+- [[Thời hiệu xử phạt VPHC thuế 5 năm theo Điều 8 Nghị định 125/2020]] - - Thời hiệu xử phạt vi phạm hành chính về thuế (phạt 20% khai sai) là **5 năm**,
+- [[Quy chuẩn lý do loại chi phí không phục vụ hoạt động sản xuất kinh doanh]] - Khi ghi lý do loại chi phí trên biên bản xác nhận/biên bản kiểm tra, có thể dùng
+- [[Thời hạn kiểm tra lấy theo sổ Danh sách kiểm tra quyết toán]] - Thời hạn kiểm tra ghi trên Quyết định kiểm tra và các văn bản hồ sơ lấy theo số
+- [[Không chỉnh sửa nội dung Quyết định kiểm tra đã gắn chữ ký số]] - Quyết định kiểm tra thuế dạng PDF đã gắn **chữ ký số** (ký nháy và/hoặc chữ ký l
+- [[Giải trình thuế GTGT đầu vào theo mốc 01/07/2025]] - Khi loại hóa đơn chi phí có thuế GTGT đầu vào được khấu trừ tương ứng, phần giải

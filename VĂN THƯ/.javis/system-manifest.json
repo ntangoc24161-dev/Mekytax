@@ -13,7 +13,7 @@
       "status": "managed"
     },
     "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue": {
-      "hash": "a5add0b448c9bfec16685b92954ac985113fc7710c88beb4e5a527388ccbb680",
+      "hash": "057be6f7b9aec85b368028f6f0c0210a5df0efceffa5f59beba775a21b7291ce",
       "status": "managed"
     },
     "skills/giai-doan-3-hoan-chinh-ho-so": {
@@ -4077,7 +4077,7 @@
       "status": "managed"
     },
     "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/danh_ba.py": {
-      "hash": "46df1823bfa93c52f0b1702cf1feb45dbb561cce90441b8ff3feef33241d5caf",
+      "hash": "4bb866add974fbd1fe76e8d525e98b6261e7df8386db4a6ed44d2331e09080cd",
       "status": "managed"
     },
     "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/kq21.py": {
@@ -4089,7 +4089,7 @@
       "status": "managed"
     },
     "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/kq2_chung.py": {
-      "hash": "ae26129fef528a4116c7f306a4801715ce44e0cde9e98e64036d7b90748aeac6",
+      "hash": "52119571910617faa816c88adfb4893a8950f58d63ceacc893141c6f5c587cfb",
       "status": "managed"
     },
     "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/kq2_them.py": {
@@ -4125,7 +4125,7 @@
       "status": "managed"
     },
     "skills/giai-doan-3-hoan-chinh-ho-so/scripts/cau_con_sot.py": {
-      "hash": "021eaf2fcab123909f12c6a71ca7d29916eaaf8ff67b47c1294d90e39ea7c128",
+      "hash": "e18fdc2e821286f1fd98e63eb8b9f34e42d0a4b6ed6bb500f2330dc3783270b5",
       "status": "managed"
     },
     "skills/giai-doan-3-hoan-chinh-ho-so/scripts/doi_chieu_cau_hoi.py": {
@@ -4266,5 +4266,5 @@
     }
   },
   "app_version": "0.593.0",
-  "synced_at": "2026-12-12T10:29:51+07:00"
+  "synced_at": "2026-12-14T19:33:32+07:00"
 }

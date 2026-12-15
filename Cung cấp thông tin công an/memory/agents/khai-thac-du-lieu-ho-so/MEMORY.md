@@ -1,5 +1,4 @@
 ## Bài học (tự học)
-- vietqr.io/v2/business/{MST} là API tra cứu MST thay thế khi masothue.com trả 403 - trả JSON chuẩn gồm tên DN, địa chỉ, tình trạng pháp lý, nguồn gdt.gov.vn.
 - Đọc sổ XLSX lớn trên Drive: dùng COMPOSIO_MULTI_EXECUTE_TOOL GOOGLEDRIVE_DOWNLOAD_FILE (account=alias) → s3url → requests.get + openpyxl.load_workbook trong COMPOSIO_REMOTE_WORKBENCH; sandbox giữ state giữa các cell.
 - Trong COMPOSIO_MULTI_EXECUTE_TOOL, `account` phải là sibling của `tool_slug` (cùng cấp tools[]), không nhét trong `arguments` nếu không sẽ bị lỗi Multiple googledrive accounts.
 - Một file PDF có thể là bó nhiều công văn (44321 gồm 10 DN). Đếm trang và đọc số từng trang trước khi tính số dòng sổ.
@@ -14,3 +13,4 @@
 - Cửa kiểm sổ chạy được trên VPS dù lệnh đóng Excel báo lỗi "không điều khiển máy chủ"; cảnh báo này bình thường, không phải lý do dừng B1.
 - Khi Composio list báo googledrive `initializing`, GOOGLEDRIVE_* trên alias đó sẽ trả "No account found"; báo đúng là chưa ACTIVE, không báo đã kết nối.
 - Trước khi ghi sổ Drive, phải xác nhận alias trong danh sách COMPOSIO_MANAGE_CONNECTIONS (list) ACTIVE. Lời báo "đã kết nối" không thay được kết quả list, và thử đọc metadata qua alias chưa nối chỉ trả "No account found".
+- Trước khi báo "đã cách ly" hay "đã chuyển" file, phải tìm lại file bằng `find` ở toàn brain, vì đường dẫn staging có thể khác với ghi chú.

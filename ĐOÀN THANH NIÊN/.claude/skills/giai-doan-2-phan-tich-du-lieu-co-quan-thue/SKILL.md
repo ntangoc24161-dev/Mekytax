@@ -157,3 +157,5 @@ Sau khi lập KQ2.1, KQ2.2 thì đánh giá mặt hàng theo mục 9 của `skil
 - `--moc` (hoặc `moc_kiem_tra` trong cấu hình) là ngày công bố kế hoạch hoặc thông báo kiểm tra: lần nộp từ ngày đó được đánh dấu. Không biết ngày thì để trống, không đoán.
 - Chạy sau Lệnh 1, trước Lệnh 2. KQ2, KQ3 dùng bản nộp cuối; số lần đầu dùng để nêu nội dung công ty tự điều chỉnh (tăng thuế, giảm khấu trừ) và hỏi lý do.
 - Chỉ đặt tên cho chỉ tiêu chính của GTGT, TNDN, BCTC KQKD; các chỉ tiêu khác ghi mã. Tên chỉ tiêu PL 03-1A theo mẫu TT80, đối chiếu tờ khai khi mẫu khác.
+
+- MST người bán ghi sai: đặt tệp xlsx có hai cột "MST ghi trên bảng kê", "MST đúng" vào thư mục 3.2; bộ đọc tự thay khi chạy, không sửa bảng kê gốc. Trạng thái tra tay ghi vào tệp danh bạ bổ sung, đúng chữ "NNT đang hoạt động".

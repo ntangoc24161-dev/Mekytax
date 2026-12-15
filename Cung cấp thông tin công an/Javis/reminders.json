@@ -48,7 +48,7 @@
       "id": "r_a76c1b3e47",
       "text": "Quét thư mục CV MOI lúc 12h, chỉ báo file mới",
       "mode": "script",
-      "due_at": 1797224400.0,
+      "due_at": 1797310800.0,
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -61,11 +61,11 @@
       "call": false,
       "created_by": "user",
       "created_at": 1796964234.3875763,
-      "fired_at": 1797213642.911189,
+      "fired_at": 1797232679.5402882,
       "result": "",
       "error": "",
-      "last_slot": 1797138000.0
+      "last_slot": 1797224400.0
     }
   ],
-  "updated": 1797213642.9131405
+  "updated": 1797232679.5402882
 }

@@ -80,3 +80,17 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-12-07) [[Quy chuẩn ngày tháng các văn bản trong bộ hồ sơ kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-07 (dedup) - status: open
 
 - [ ] (2026-12-08) [[Cấu trúc bộ hồ sơ xác minh NCC rủi ro và TNCN nhiều nguồn thu nhập]]: đề xuất bổ sung từ chat 2026-12-08 (dedup) - status: open
+
+- [ ] (2026-12-14) [[Quy trình chuyển trạng thái và đồng bộ số liệu trên sổ theo dõi kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-14 (dedup) - status: open
+
+- [ ] (2026-12-14) [[Diễn giải loại chi phí giá vốn không tương ứng doanh thu]]: provenance=assistant (Javis tự nói, cần xác minh) - status: open
+
+- [ ] (2026-12-14) [[Thời hiệu xử phạt VPHC thuế 5 năm theo Điều 8 Nghị định 125/2020]]: model báo trùng với 'Thời hiệu xử phạt VPHC thuế 5 năm theo Điều 8 Nghị định 125/2020' nhưng không tìm thấy trang đó - status: open
+
+- [ ] (2026-12-14) [[Quy cách lấy ngày hóa đơn từ bảng kê và tách phụ lục theo chuyên đề]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-14) [[Bảng kê loại chi phí không hợp lệ (BANG KE LOAI CP)]]: đề xuất bổ sung từ chat 2026-12-14 (dedup) - status: open
+
+- [ ] (2026-12-14) [[Quy cách lấy ngày hóa đơn từ bảng kê và tách phụ lục theo chuyên đề]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-14) [[2025]]: mâu thuẫn với quan điểm mới - status: open

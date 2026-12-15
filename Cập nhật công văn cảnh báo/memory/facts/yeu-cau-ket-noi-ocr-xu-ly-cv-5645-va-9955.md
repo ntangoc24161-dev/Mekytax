@@ -1,4 +1,5 @@
 ---
+superseded_by: xac-nhan-bo-qua-5645-va-9955-14-12-2026
 type: decision
 provenance: user
 origin: javis-learned
@@ -9,3 +10,7 @@ updated: 2026-11-09
 
 **Vì sao:** Tệp CV 7268 đã có bản số hóa sạch và file Excel đi kèm nên không cần OCR; các tệp scan cần xử lý OCR trọng tâm là 5645 và cv 9955.
 **Áp dụng:** Bật PaddleOCR và chỉ định xử lý OCR cho hai công văn 5645 và 9955, không chạy OCR tràn lan cho các tệp đã có dữ liệu số hóa.
+
+
+## Lịch sử
+- [2026-12-14] Bị thay thế bởi [[xac-nhan-bo-qua-5645-va-9955-14-12-2026]] (user đổi thông tin).
