@@ -76,3 +76,18 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Form báo cáo giải trình hóa đơn rủi ro trong công văn trả lời]]
+
+## [2026-12-15] ingest | tự học từ chat
+
+Đã tạo:
+- [[Ưu tiên tên doanh nghiệp theo DB NNT khi OCR lệch]]
+
+## [2026-12-15] ingest | tự học từ chat
+
+Đã tạo:
+- [[Ghi sổ từng phần khi chưa xác định đủ mã số thuế]]
+
+## [2026-12-15] ingest | tự học từ chat
+
+Đã tạo:
+- [[Tra cứu mã số thuế qua cổng công khai]]

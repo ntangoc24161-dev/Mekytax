@@ -15,9 +15,20 @@
    "source": "owner",
    "status": "active",
    "text": "Dòng KT1: ghi chung cột N Nhóm 1-4 theo cách A (một CV một nhóm, tuần tự, không luân phiên thành viên). Không tra KTR1. Đọc/ghi con trỏ skills/in-phan-cong-kt1/references/con-tro-nhom-kt1.md. Hồ sơ cũ đã có tên người: giữ nguyên."
+  },
+  {
+   "created_at": 1797345729.474922,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi bóc tách và nạp sổ, cột O = Mới. Không ghi Đang xử lý. Đang xử lý chỉ sau khi in KT1 đã chốt hoặc Zalo KT2/KT3 đã gửi thành công."
   }
  ],
  "presentation": [],
- "updated": "2026-12-08T13:36:00Z",
+ "updated": "2026-12-15T14:45:45Z",
  "version": 1
 }

@@ -1,7 +1,7 @@
 ---
 type: wiki
 title: Playbook lệnh theo bước - Phân tích hồ sơ thuế
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 # Playbook lệnh theo bước (công ty mới)
@@ -336,7 +336,7 @@ Không lập Master 8 sheet tách ngoài, không tách lại De_cuong / Chuoi_ba
 Map năm BCTC theo doanh thu nếu kyKKhai lệch.
 ```
 
-**Ra:** `KQ3_Ket_luan_danh_gia_<MST>_<KY>_v<n>.xlsx` (2 sheet) + file dấu hiệu bất thường + file giải trình NNT 10 sheet.
+**Ra:** `KQ3_Ket_luan_danh_gia_<MST>_<KY>_v<n>.xlsx` (2 sheet) + file dấu hiệu bất thường + file giải trình NNT 10 sheet (nội bộ) + `KQ3_Gui_NNT_Giai_trinh_<MST>_<KY>.xlsx` (gửi công ty). Chat "chạy lệnh 3" chạy luôn `bo_dung/chay.py` (thử rồi ghi) và `kiem_ban_gui.py`.
 
 **Bắt buộc trên từng sheet KQ:** khối **đánh giá / nhận xét / kết luận / trọng tâm kiểm tra / hồ sơ cần giải trình** - không chỉ bảng số. Thiếu dữ liệu thì viết hiện trạng `thiếu/chưa đủ đầu vào`, không bỏ trống cả khối kết luận.
 
@@ -372,7 +372,7 @@ mẫu chứng từ cần xem, NCC/HĐ trọng điểm, nội dung đã giải t�
 | XNT | `phan-tich-xnt-kho` | `Phân tích XNT kho <FOLDER>` |
 | Giá thành | `phan-tich-gia-thanh-dinh-muc` | `Phân tích giá thành/định mức <FOLDER>` hoặc `Cơ cấu GV thương mại <FOLDER>` |
 | Công nợ/TM | `phan-tich-cong-no-tien-mat` | `Quét 111, cụm cùng ngày NCC và công nợ 131/331 <FOLDER>` |
-| KQ3 2 sheet | `giai-doan-3-hoan-chinh-ho-so` | `Lập KQ3 2 sheet đủ 80 QT + 28 TC <FOLDER>` |
+| KQ3 2 sheet + bản gửi NNT | `giai-doan-3-hoan-chinh-ho-so` | `Lệnh 3: KQ3 2 sheet đủ 80 QT + 28 TC và bản gửi NNT <FOLDER>` |
 | Đề cương | `giai-doan-3-hoan-chinh-ho-so` | `Lập đề cương từ KQ3 <FOLDER>` |
 
 ---

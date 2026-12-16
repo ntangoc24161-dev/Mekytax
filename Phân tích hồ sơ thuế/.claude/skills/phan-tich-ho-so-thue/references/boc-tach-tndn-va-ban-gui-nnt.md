@@ -1,6 +1,6 @@
-# Bóc tách chi phí TNDN và bản gửi công ty giải trình (sau KQ3)
+# Bóc tách chi phí TNDN và bản gửi công ty giải trình (Lệnh 3, sau lap_kq3.py)
 
-Đúc từ hồ sơ đầu tiên (30/11 và 01/12/2026). Làm sau khi KQ3 đã chốt. Không đổi trạng thái, mức, số tiền của KQ3.
+Đúc từ hồ sơ đầu tiên (30/11 và 01/12/2026). Chat "chạy lệnh 3" chạy bước này luôn sau `lap_kq3.py`. Không đổi trạng thái, mức, số tiền của KQ3.
 
 ## Điều kiện đầu vào
 Nhật ký chung, sổ cái, sổ chi tiết mua hàng, KQ2.1, KQ2.2, KQ3, tờ khai 03/TNDN (phụ lục 03-1A), bảng tổng hợp chi phí theo hợp đồng.

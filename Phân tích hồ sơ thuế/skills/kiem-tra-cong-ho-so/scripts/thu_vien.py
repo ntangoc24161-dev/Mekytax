@@ -7,6 +7,7 @@ Các quy tắc ở đây rút từ lỗi thật của hồ sơ đầu tiên:
 - dòng cộng của phần mềm không phải dòng dữ liệu.
 """
 import datetime as dt
+import os
 import re
 import unicodedata
 from collections import defaultdict
@@ -147,10 +148,25 @@ def tim(goc, mau, nhieu=False):
     return cur[0] if cur else None
 
 
+def duong_doc(p):
+    """Windows: thêm \\\\?\\ khi đường dẫn tuyệt đối dài, để mở tệp trên ổ đồng bộ (MAX_PATH 260)."""
+    s = os.fspath(p)
+    if os.name != "nt" or s.startswith("\\\\?\\"):
+        return s
+    if not os.path.isabs(s):
+        s = os.path.abspath(s)
+    if len(s) < 240:
+        return s
+    if s.startswith("\\\\"):
+        return "\\\\?\\UNC\\" + s[2:]
+    return "\\\\?\\" + s
+
+
 def cac_sheet(p):
-    if p.suffix.lower() == ".xls":
-        return [(s.name, [s.row_values(i) for i in range(s.nrows)]) for s in xlrd.open_workbook(str(p)).sheets()]
-    wb = openpyxl.load_workbook(p, read_only=True, data_only=True)
+    mo = duong_doc(p)
+    if Path(p).suffix.lower() == ".xls":
+        return [(s.name, [s.row_values(i) for i in range(s.nrows)]) for s in xlrd.open_workbook(mo).sheets()]
+    wb = openpyxl.load_workbook(mo, read_only=True, data_only=True)
     try:
         for ws in wb.worksheets:  # tệp kết xuất khai sai kích thước (1x1) sẽ đọc ra rỗng nếu không đặt lại
             if ws.max_row in (None, 1) and ws.max_column in (None, 1):
@@ -589,11 +605,48 @@ def _nxt_theo_thang(p, sheets):
     return items, [sum(x["so"][i] for x in items) for i in range(8)]
 
 
+def _nxt_ma_hieu(p, sheets):
+    """Sheet tổng hợp SMART: 'Mã'/'hiệu', 'Tên VTHH', 'Tồn đầu kỳ' | 'Nhập trong kỳ' | 'Xuất trong kỳ' | 'Tồn cuối' (SL, GT)."""
+    for _ten, rows in sheets:
+        h = next((i for i, r in enumerate(rows[:20])
+                  if any("tên vthh" in chuan(c) or chuan(c) in ("tên vt", "tên hàng") for c in r)
+                  and any("tồn" in chuan(c) and "đầu" in chuan(c) for c in r)), None)
+        if h is None:
+            continue
+        H = rows[h]
+        c_ma = next((i for i, c in enumerate(H) if chuan(c) in ("mã", "mã hiệu", "mã hàng")), 0)
+        dau = []
+        for labs in (("tồn đầu kỳ", "tồn đầu"), ("nhập trong kỳ", "nhập"), ("xuất trong kỳ", "xuất"), ("tồn cuối kỳ", "tồn cuối")):
+            j = next((i for i, c in enumerate(H) if any(chuan(c) == lab or chuan(c).startswith(lab) for lab in labs)), None)
+            if j is None:
+                dau = []
+                break
+            dau.append(j)
+        if len(dau) != 4:
+            continue
+        items, tong = [], None
+        for r in rows[h + 2:]:
+            ma = chu(r[c_ma]) if c_ma < len(r) else ""
+            if not ma:
+                continue
+            nums = [so_tien(r[s + k]) if s + k < len(r) else 0.0 for s in dau for k in (0, 1)]
+            if chuan(ma).startswith(("tổng", "cộng")):
+                tong = nums
+            else:
+                items.append(dict(ma=ma, so=nums))
+        if items:
+            return items, tong or [sum(x["so"][i] for x in items) for i in range(8)]
+    return None
+
+
 def doc_ton_kho(p):
     """Trả (mặt hàng, dòng tổng). Mỗi dòng 8 số: ĐK, Nhập, Xuất, CK, mỗi nhóm (lượng, tiền)."""
     sheets = cac_sheet(p)
     if _nxt_mot_sheet(sheets[0][1]) is not None:
         return _nxt_theo_thang(p, sheets)
+    ma_hieu = _nxt_ma_hieu(p, sheets)
+    if ma_hieu is not None:
+        return ma_hieu
     rows = sheets[0][1]
     h = next((i for i, r in enumerate(rows[:30]) if cot(r, "Mã hàng", "Mã vt") is not None), None)
     if h is None:
@@ -677,7 +730,15 @@ def _cong_no_chi_tiet(p, rows, tk):
 
 def doc_cong_no(p, tk):
     """Bảng tổng hợp công nợ: mỗi đối tượng 6 số (ĐK Nợ, ĐK Có, PS Nợ, PS Có, CK Nợ, CK Có)."""
-    rows = [r for _, rs in cac_sheet(p) for r in rs]
+    sheets = cac_sheet(p)
+    uu = []
+    for ten, rs in sheets:
+        if chuan(ten) == "th":
+            uu.append((ten, rs))
+            continue
+        if any("sổ tổng hợp công nợ" in chuan(x) for r in rs[:12] for x in r):
+            uu.append((ten, rs))
+    rows = [r for _, rs in (uu or sheets) for r in rs]
     if any(chuan(x).startswith("chi tiết công nợ") for r in rows[:8] for x in r):
         return _cong_no_chi_tiet(p, rows, tk)
     out, tong = [], None

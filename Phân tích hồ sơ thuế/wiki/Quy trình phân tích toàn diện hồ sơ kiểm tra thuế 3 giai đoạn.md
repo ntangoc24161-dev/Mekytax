@@ -52,3 +52,12 @@ Quy trình chuẩn hóa phục vụ công tác thanh tra - kiểm tra thuế t�
    - Báo cáo rõ các điểm đã giải tỏa (khớp đúng).
    - Báo cáo rõ các trọng tâm rủi ro cần kiểm tra thực địa tại trụ sở NNT.
    - Báo cáo danh mục các nội dung thiếu dữ liệu / chứng từ chưa thực hiện được để yêu cầu NNT cung cấp khi công bố Quyết định kiểm tra.
+
+
+## Mâu thuẫn
+- Quan điểm mới ([[conversations/2026-12-15]]): Chat chạy lệnh 3 gồm lập KQ3 nội bộ rồi bản gửi công ty, không chờ cán bộ hỏi thêm lập bản gửi NNT. (thực tế tính đến 15/12/2026) [[conversations/2026-12-15]]
+
+Thứ tự trong cùng Lệnh 3: `lap_kq3.py`, rồi `bo_dung/chay.py` (thử rồi ghi), rồi `kiem_ban_gui.py`. Không gọi `chay_ho_so.py` khi chỉ chạy Lệnh 3. (thực tế tính đến 15/12/2026) [[conversations/2026-12-15]]
+
+Tệp gửi NNT là `KQ3_Gui_NNT_Giai_trinh` (sheet Huong_dan, Danh_muc_cau_hoi, A-F). Tệp giải trình 10 sheet `KQ3_NNT_Giai_trinh_Chi_tie
+- Cần xác minh (append _open-questions).

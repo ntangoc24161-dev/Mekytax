@@ -165,3 +165,11 @@
 - [Skill đối chiếu công văn với Thuế thành phố](facts/skill-doi-chieu-cong-van-thue-tp.md) - Skill `doi-chieu-cong-van-thue-tp`: đối chiếu file Thuế TP với sổ TCS3, Excel đôn đốc KT1-KT3 và bảng báo Thuế TP; không ghi sổ sống, không soạn phúc đáp.
 - [C46028 và C46027 là cùng một công văn](facts/cv-c46028-la-c46027.md) - Anh xác nhận C46028/CSKT-Đ7 trùng C46027 (2552/CAP-PCTP) trên sổ
 - [Danh bạ tổng hợp NNT trên Drive](facts/danh-ba-tong-hop-nnt.md) - File gộp danh bạ 2 và 3 nằm ở I:\My Drive\Danh-ba-tong-hop.xlsx
+- [Alias Drive cungcapthongtin-mac-dinh đã nối lại bằng tài khoản cungcapthongtin.tcs3tdn@gmail.com](facts/alias-drive-cungcapthongtin-mac-dinh-noi-lai-2026-12-15.md) - Từ 15/12/2026 alias cungcapthongtin-mac-dinh đọc được Drive qua kết nối mới; ralph-urbane không còn trong connector Composio.
+- [Trạng thái CV 11583 và 28309 ngày 15/12/2026](facts/trang-thai-cv-11583-28309-2026-12-15.md) - 8/11 DN đã ghi sổ, 3 MST để trống, 4 dự thảo đã lưu
+- [Khi MST chưa rõ: ghi phần đã xác định, để trống phần còn lại](facts/quyet-dinh-ghi-luon-khi-mst-chua-ro.md) - Ghi ngay DN đã rõ trong DB, đọc lại ảnh trước khi bỏ qua, không hỏi lại từng bước
+- [CV 28311 (folder 330) ghi ở dòng 948 sổ NHAP_HO_SO](facts/cv-28311-folder-330-dong-948.md) - CV 28311/YC-CSKT(D3) đã có dòng 948; B948 = 330, Q/R còn trống
+- [Đọc sổ trước khi nói công văn chưa được ghi](facts/kiem-tra-so-truoc-khi-noi-chua-ghi.md) - Không khẳng định công văn chưa có trong sổ NHAP_HO_SO khi chưa đọc sổ
+- [Xác nhận trước khi ghi sổ Bao_cao_cong_van dùng chung](facts/xac-nhan-truoc-khi-ghi-so-dung-chung.md) - Mỗi lần ghi sổ phải được người dùng xác nhận, sao lưu trước và kiểm tra lại sau
+- [Nhóm đã in phiếu giữ nguyên, CV chưa in phân tiếp theo vòng nhóm](facts/quyet-dinh-giu-nhom-da-in-cv-con-lai-theo-vong.md) - File in phân công đã phát giữ nhóm ban đầu; CV còn lại phân tiếp theo thứ tự vòng 1-4
+- [CV 7072 ngăn chặn và CV 3567 của Thuế TP triển khai](facts/cv-7072-ngan-chan-va-3567-thue-tp.md) - 7072 là CV ngăn chặn tạm ngưng của Công an; 3567 là CV Thuế TP triển khai, ghi dòng 975

@@ -3,7 +3,7 @@ name: Theo dõi cung cấp hồ sơ Công an
 description: Bóc tách CV điều tra, tra CQT, phân tổ KT; KT1 ghi nhóm xử lý tuần tự theo công văn, cập nhật Bao_cao_cong_van.xlsx.
 group: Tài chính
 updated: '2026-12-08'
-learned_updated: '2026-12-08'
+learned_updated: '2026-12-15'
 ---
 ## Khi nào dùng
 - Khi tiếp nhận file PDF công văn yêu cầu cung cấp hồ sơ từ cơ quan Công an trong thư mục `CV MOI`.
@@ -57,6 +57,7 @@ learned_updated: '2026-12-08'
    - **Thứ tự vô sổ (chủ dặn 10/12/2026):** ghi công văn theo STT thư mục lưu trữ từ nhỏ đến lớn; gán STT folder trước rồi mới ghi.
    - Cột `L` = Địa chỉ (bắt buộc điền), cột `M` = Tổ KT, cột `N` = Cán bộ xử lý.
    - Ghi thông tin công văn và danh sách doanh nghiệp vào file `Bao_cao_cong_van.xlsx` tại sheet `NHAP_HO_SO`.
+   - **Cột O khi nạp sổ lần đầu = `Mới`.** Bóc tách và ghi sổ chỉ là tiếp nhận. Không ghi `Đang xử lý` ở bước này. `Đang xử lý` chỉ sau khi in KT1 đã chốt hoặc Zalo KT2/KT3 đã gửi thành công (skill `in-phan-cong-kt1` / `gui-phan-cong-zalo-kt23`).
    - **Quy chuẩn ghi sổ từ VPS:** chỉ ghi chữ/số thô cột `A`–`Z`. Không đụng công thức `AE`–`BG`, không đụng sheet `DASHBOARD`/chart. Kéo công thức phụ do máy Windows khi mở file.
    - **KPI DASHBOARD (chốt 01/12/2026):** công văn giữ số dư cũ (A9=218); từ 01/12 đếm CV khi **có ít nhất 1 DN TCS3**. Công ty theo mốc mới: TCS3 theo dòng (G9=482). Ô Tổ chức/HKD TCS3 vẫn MST duy nhất. Chi tiết: `references/dashboard-kpi-tcs3.md`.
    - **Linux/VPS (BẮT BUỘC):** dùng `scripts/ghi-so-bao-cao-an-toan.py`:
@@ -79,12 +80,14 @@ learned_updated: '2026-12-08'
 - File gộp nhiều công văn: nếu không bóc tách từng công văn sẽ bị sót việc và sai STT theo dõi.
 - **Cột MST bị Excel tự chuyển sang số:** MST có số 0 đầu hoặc MST chi nhánh có dấu gạch ngang nếu ghi trực tiếp sẽ bị Excel tự rút gọn/làm mất ký tự. Luôn ép định dạng cột MST thành Text (chữ) trước khi ghi giá trị.
 - **Cột STT (cột A sheet NHAP_HO_SO) dùng công thức tự tính:** khi chèn dòng mới không theo đúng thứ tự, công thức có thể tính ra STT trùng với dòng khác (thực tế gặp: STT 1740 trùng STT 202). Sau khi ghi dòng mới, luôn kiểm tra lại giá trị STT và sửa công thức cột A nếu phát hiện trùng.
+- **Ghi O = Đang xử lý ngay khi bóc tách/nạp sổ:** sai. "Javis đang xử lý file" khác với tình trạng trên sổ. Script in KT1 lọc đúng dòng `Mới`, ghi sớm làm sót phiếu in và làm Dashboard tưởng đã bàn giao.
 
 ## Kiểm chứng
 - Kiểm tra cột Tổ KT: NNT ngoài địa bàn quản lý hiển thị rõ tên CQT quản lý; NNT thuộc Thuế cơ sở 3 hiển thị đúng KT1, KT2, KT3 (Vĩnh Cửu là KT2).
 - Cột N chỉ ghi `Nhóm 1`…`Nhóm 4` cho dòng KT1 mới; KT2/KT3/CQT khác để trống; không lấy tên từ `KTR1`.
 - File `.md` xuất hiện đầy đủ trong `D:\HSO CONG AN FILE MD`.
 - Cột MST hiển thị đúng số 0 đầu/dấu gạch ngang như công văn gốc, không bị rút gọn thành số; cột STT không trùng giữa 2 dòng.
+- Cột O các dòng vừa nạp (chưa in, chưa Zalo) phải là `Mới`, không phải `Đang xử lý`.
 - Khi đọc DASHBOARD: A9 = 218 công văn (chốt số cũ); G9 = 482 dòng công ty TCS3. Không kéo công ty về 701 mọi CQT và không cắt mốc bằng `DATE()`/`AI`.
 
 ## Lịch sử (tự học)
@@ -102,3 +105,4 @@ learned_updated: '2026-12-08'
 - [2026-11-20] VPS bắt buộc `scripts/ghi-so-bao-cao-an-toan.py` (validate/set-status/set-cells) trước khi upload Drive.
 - [2026-12-01] DASHBOARD: công văn chốt 218 (trước 01/12 mọi CQT, từ 01/12 CV có ít nhất 1 DN TCS3). Công ty đổi theo mốc mới = 482 dòng TCS3. Ô Tổ chức/HKD = 374+10 MST. Chi tiết `references/dashboard-kpi-tcs3.md`.
 - [2026-12-08] KT1: bỏ tra `KTR1`; mỗi công văn một nhóm (cách A), cột N ghi chung `Nhóm 1`…`Nhóm 4`, không luân phiên thành viên. In: skill `in-phan-cong-kt1` đóng `NHÓM n (tên ngắn)` lên bản sao CV.
+- [2026-12-15] Anh chốt: bóc tách + nạp sổ thì cột O = `Mới`. Chưa in, chưa Zalo thì không ghi `Đang xử lý`.

@@ -131,5 +131,29 @@ class NxtThangVaCongNo(unittest.TestCase):
             with self.assertRaises(ValueError):
                 tv.doc_cong_no(p, "331")
 
+    def test_ton_kho_ma_hieu_th156(self):
+        import tempfile
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "SO CHI TIET THE KHO HH 2023.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "CT156"
+            ws.append(["TỔNG HỢP VÀ CHI TIẾT NHẬP XUẤT TỒN"])
+            th = wb.create_sheet("TH156")
+            th.append(["SỔ TỔNG HỢP NHẬP XUẤT TỒN KHO"])
+            th.append(["Tài khoản : 1561 - Hàng hóa"])
+            th.append([""] * 12)
+            th.append([""] * 12)
+            th.append([""] * 12)
+            th.append(["Mã", "Tên VTHH", "Đơn vị", "Tồn đầu kỳ", "", "Nhập trong kỳ", "", "Xuất trong kỳ", "", "Tồn cuối", "", "Đơn giá"])
+            th.append(["hiệu", "", "tính", "S.Lượng", "G.Trị", "S.Lượng", "G.Trị", "S.Lượng", "G.Trị", "S.Lượng", "G.Trị", ""])
+            th.append(["BAP", "Bắp khô", "kg", 10, 100, 0, 0, 0, 0, 10, 100, 10])
+            th.append(["CO", "Khô dầu cọ", "kg", 5, 50, 20, 200, 8, 80, 17, 170, 10])
+            wb.save(p)
+            items, tong = tv.doc_ton_kho(p)
+        self.assertEqual(sorted(x["ma"] for x in items), ["BAP", "CO"])
+        self.assertEqual(tong, [15, 150, 20, 200, 8, 80, 27, 270])
+
 if __name__ == "__main__":
     unittest.main()

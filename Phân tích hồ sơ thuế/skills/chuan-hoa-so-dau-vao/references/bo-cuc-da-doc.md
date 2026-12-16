@@ -43,3 +43,11 @@ Nhận theo tiêu đề và tên sheet, không theo công ty. Gặp bố cục k
 | Sổ chi tiết tài khoản | S03b-DNN: "Mã hiệu : {tk}", sheet đầu có thể là trang ký (SHN); tiêu đề hai tầng Nợ/Có; dòng Số dư đầu / Cộng phát sinh / Số dư cuối | `doc_so_chi_tiet` (`_so_chi_tiet_s03b`) | Chọn sheet có mã hiệu đúng TK, không lấy sheet đầu nếu trống |
 | Công nợ | "SỔ TỔNG HỢP CÔNG NỢ THEO ĐỐI TƯỢNG", cột TT / Mã / Tên đối tượng / Số dư đầu kỳ / Phát sinh / Số dư cuối kỳ | `doc_cong_no` | Không có dòng Tổng cộng thì cộng các đối tượng |
 | BCTC XML | Bộ B01b-DNN TT133, `maTKhai` 684; BCTC HTKK cũ `maTKhai` 50 | `xml_tkhai.parse_xml` | 683 (B01a-DNN) và 402 đã có; thiếu 684 thì parse trả None và Lệnh 2 dừng |
+
+## Bố cục thêm 15/12/2026
+
+| Nguồn | Bố cục | Hàm | Lưu ý |
+|---|---|---|---|
+| Nhật ký chung | Sheet `NKC`, tiêu đề hai dòng: "Tài khoản" (Nợ, Có) + "Thành tiền"; mỗi dòng một cặp đối ứng | `nkc._nkc_tk_no_co_thanh_tien` | Phần mềm SMART; không lấy sheet chữ ký KTCHUKY |
+| Nhập xuất tồn | Sheet tổng hợp `TH156`: "Mã"/"hiệu", "Tên VTHH", "Tồn đầu kỳ" / "Nhập trong kỳ" / "Xuất trong kỳ" / "Tồn cuối" (SL, GT) | `doc_ton_kho` (`_nxt_ma_hieu`) | Sheet chi tiết CT156 không dùng để lấy tổng |
+| Công nợ | SMART PHAI THU/TRA hai sheet: `CT` "SỔ CHI TIẾT CÔNG NỢ THEO ĐỐI TƯỢNG" rồi `TH` "SỔ TỔNG HỢP CÔNG NỢ THEO ĐỐI TƯỢNG" | `doc_cong_no` | Ưu tiên sheet tên `TH` hoặc tiêu đề "SỔ TỔNG HỢP CÔNG NỢ"; không ghép CT vì CT chiếm rows[:20] |

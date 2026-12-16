@@ -118,6 +118,33 @@ class BoCucBa(unittest.TestCase):
             with self.assertRaises(ValueError):
                 tv.doc_cong_no(p, "331")
 
+    def test_cong_no_ct_roi_th(self):
+        """SMART PHAI THU/TRA: sheet CT đứng trước sheet TH; lấy TH, không ghép CT."""
+        with tempfile.TemporaryDirectory() as d:
+            ct = [
+                ["SỔ CHI TIẾT CÔNG NỢ THEO ĐỐI TƯỢNG"],
+                ["Tài khoản : 131 - Phải thu của khách hàng"],
+                ["Từ ngày 01/01/2022 đến 31/12/2022"],
+                [],
+                ["Ngày", "Chứng từ", "", "Diễn giải", "TK", "Phát sinh", ""],
+                ["ghi sổ", "Số", "Ngày", "", "ĐU", "Nợ", "Có"],
+            ]
+            ct += [["01/01/2022", "PT.1", "01/01/2022", "Thu", "111", 1, 0]] * 20
+            th = [
+                ["SỔ TỔNG HỢP CÔNG NỢ THEO ĐỐI TƯỢNG"],
+                ["Tài khoản : 131 - Phải thu"],
+                ["TT", "Mã", "Tên đối tượng", "Số dư đầu kỳ (Vnd)", "", "Phát sinh trong kỳ (Vnd)", "", "Số dư cuối kỳ (Vnd)", ""],
+                ["", "", "", "Nợ", "Có", "Nợ", "Có", "Nợ", "Có"],
+                ["1", "A01", "Khách A", 10, 0, 20, 5, 25, 0],
+                ["", "", "Tổng cộng", 10, 0, 20, 5, 25, 0],
+            ]
+            p = tep(d, "PHAI THU.xlsx", {"CT": ct, "TH": th})
+            o, tc = tv.doc_cong_no(p, "131")
+            self.assertEqual(len(o), 1)
+            self.assertEqual(o[0]["ma"], "A01")
+            self.assertEqual(o[0]["so"], [10, 0, 20, 5, 25, 0])
+            self.assertEqual(tc, [10, 0, 20, 5, 25, 0])
+
     def test_bang_ke_chuan_hoa_bo_sheet_hoa_don(self):
         with tempfile.TemporaryDirectory() as d:
             p = tep(d, "b.xlsx", {"HDDT_Mua_vao": [["x"]], "Bang_ke_Mua_vao": [["t"], ["So_HD", "Ngay_HD", "MST_goc", "GT_chua_thue", "Thue_GTGT", "Ten_DoiTac", "Mat_hang"],

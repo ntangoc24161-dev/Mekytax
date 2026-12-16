@@ -88,6 +88,31 @@ class MauS03a(unittest.TestCase):
                          [("131", "5111", 110, 0), ("5111", "131", 0, 100), ("33311", "131", 0, 10)])
         self.assertEqual(dong[0]["ct"], "HDBR.1")
 
+
+class MauSmartThanhTien(unittest.TestCase):
+    def test_doc_cap_no_co_thanh_tien(self):
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "SO NHAT KY CHUNG 2023.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "NKC"
+            ws.append(["SỔ NHẬT KÝ CHUNG"])
+            ws.append(["Từ ngày 01/01/23 đến ngày 31/12/23"])
+            ws.append([""] * 9)
+            ws.append(["Ngày", "Chứng từ", "", "Hóa đơn", "", "Diễn giải", "Tài khoản", "", "Thành tiền"])
+            ws.append(["ghi sổ", "Loại", "Số", "Số", "Ngày", "", "Nợ", "Có", ""])
+            ws.append([dt.date(2023, 1, 9), "CTNH", "001/01", "Q01", dt.date(2023, 1, 9), "Nộp tiền mặt", "11214", "1111", 5000000])
+            ws.append([dt.date(2023, 2, 1), "HDBR", "0001", "1", dt.date(2023, 2, 1), "Bán hàng", "131", "5111", 100])
+            wb.save(p)
+            dong = nkc.doc_nkc(p)
+        self.assertEqual([(x["tk"], x["du"], x["no"], x["co"]) for x in dong],
+                         [("11214", "1111", 5000000, 0), ("1111", "11214", 0, 5000000),
+                          ("131", "5111", 100, 0), ("5111", "131", 0, 100)])
+        self.assertEqual(dong[0]["ct"], "001/01")
+        self.assertEqual(dong[0]["dg"], "Nộp tiền mặt")
+
+
 class SoCaiGoNhamNamTest(unittest.TestCase):
     def test_dong_go_nham_nam_dua_ve_nam_cua_so(self):
         import openpyxl

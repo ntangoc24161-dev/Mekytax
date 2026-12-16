@@ -1,0 +1,11 @@
+﻿ToolOCR - các chỗ đã tự động sửa (9 chỗ). Trong Word: nền xanh nhạt = đã sửa, tô vàng = nghi ngờ cần soát.
+
+Trang 1	Từ điển	HOA  ->  HÒA
+Trang 1	Từ điển	CHU  ->  CHỦ
+Trang 1	Từ điển	Tiên  ->  Tiền
+Trang 1	Từ điển	uo,  ->  uở,
+Trang 1	Từ điển	dụng  ->  dựng
+Trang 1	Từ điển	Trong  ->  Trọng
+Trang 1	Từ điển	Noi  ->  Nơi
+Trang 1	Từ điển	THẮNH  ->  THÀNH
+Trang 1	Từ điển	PHÔ  ->  PHỐ

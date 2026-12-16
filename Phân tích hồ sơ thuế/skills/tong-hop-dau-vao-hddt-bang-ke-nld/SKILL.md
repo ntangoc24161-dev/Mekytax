@@ -2,7 +2,7 @@
 name: Tổng hợp đầu vào HĐĐT, bảng kê và NLĐ
 description: "Gộp HĐĐT portal, bảng kê NNT (lọc Tổng cộng) và NLĐ QTT TNCN thành file mẫu 02, không trộn nguồn."
 group: Tài chính
-updated: '2026-10-15'
+updated: '2026-12-15'
 ---
 > **Hợp đồng đầu ra v1.4:** module nội bộ. Kết quả ghi vào sheet đích của sáu tệp KQ (xem skills/phan-tich-ho-so-thue/playbook-lenh-theo-buoc.md). Không giao tệp chuyên đề Tong_hop_*/Doi_chieu_* / Master 8 sheet như sản phẩm.
 
@@ -25,7 +25,12 @@ Không dùng khi đã có file gộp sạch và user muốn đối chiếu số:
 2. `1.2. Hoa don dien tu/` = HĐĐT portal (`HDDT.xlsx` hoặc file mua/bán cổng CQT).
 3. `2.5. Bang ke mua vao ban ra/` = bảng kê NNT (file rời theo kỳ hoặc đã gộp).
 4. XML QTT TNCN / phụ lục 05-1, 05-2 tại `1.1. To khai XML/` nếu làm sheet NLĐ.
-5. Mẫu: `thu-muc-mau-ho-so-doanh-nghiep/MAU_FILE_TONG_HOP/02_Tong_hop_dau_vao_HDDT_BangKe_NLD_MAU.xlsx`.
+5. Mẫu: `thu-muc-mau-ho-so-doanh-nghiep/MAU_FILE_TONG_HOP/02_Tong_hop_dau_vao_HDDT_BangKe_NLD_MAU.xlsx` (nếu không có ở gốc thì lấy `cu-v1.2/`).
+
+## Chạy bằng script
+`python skills/tong-hop-dau-vao-hddt-bang-ke-nld/scripts/lap_mau_02.py <cau_hinh_ho_so.json>`
+
+Sao phôi mẫu 02 rồi điền. Tệp ra: `02_Tong_hop_dau_vao_HDDT_BangKe_NLD_<MST>_<KY>.xlsx` tại `cau-thanh/` của hồ sơ và `ket-qua/<HO_SO>/cau-thanh/`. Không ghi đè. Cán bộ yêu cầu file 02 thì lập; không đưa file này thay sáu tệp KQ.
 
 ## Quy trình
 

@@ -67,6 +67,24 @@ Khi có sổ chi tiết mua hàng:
 
 HĐĐT tải dạng danh sách không có dòng hàng, nên mặt hàng chỉ đối chiếu được qua sổ mua hàng.
 
+## Giải trình hàng tồn kho cao (rút từ hồ sơ Thành Sen 2024-2025)
+
+Khi HTK + XDCB dở dang vượt 30% doanh thu (ngưỡng TC3), đây là **rủi ro cần giải trình**, không phải kết luận sai phạm. Không tính truy thu chỉ từ tỷ lệ này.
+
+1. **Tách hai khoản trước khi nêu con số.** Tồn 152/155/156/154 (HTK) và XDCB dở dang (241) phải ghi riêng. Nếu KQ3 gộp hai khoản, ghi rõ phần chênh. Thành Sen 2025: KQ3 ghi 13,27 tỷ, HTK sổ 12,27 tỷ, phần còn lại là XDCB dở dang chưa tách.
+2. **Tính tỷ lệ cả hai năm và so cùng kỳ.** Một năm vượt ngưỡng cần đối chiếu với năm trước và với doanh thu đột biến. Thành Sen: 147% (2024) và 58% (2025), đều vượt 30%.
+3. **Kiểm sổ với BCTC trước.** Ghi số lệch giữa tồn sổ và BCTC. Nếu DN có hai bản BCTC cùng kỳ, ghi cả hai và chưa chọn bản nộp sau cùng khi chưa xác minh (Thành Sen 2025: chênh khoảng 2,8 tỷ giữa bản công ty và bản CQT).
+4. **Xem TK 152 cuối năm.** Tồn 152 về 0 cuối năm mà toàn bộ chuyển sang 154 là dấu hiệu cần giải thích: yêu cầu phiếu xuất cuối năm và lý do chuyển.
+5. **Mua vật tư ghi thẳng chi phí, không qua kho** (621, 632, 241): lập danh sách, yêu cầu chứng từ nhập kho hoặc giao nhận. Thành Sen 2025 có 2,94 tỷ.
+6. **Số lượng tồn chỉ dùng khi một đơn vị tính.** Sổ tồn nhiều đơn vị tính thì không kết luận theo số lượng.
+7. **Dở dang 154/XDCB:** cần bảng tính giá thành và khối lượng nghiệm thu theo hợp đồng để kiểm so với hóa đơn.
+
+**Yêu cầu DN giải trình (ghi vào danh mục bổ sung):** biên bản kiểm kê 31/12 từng năm; phiếu xuất kho cuối năm; bảng tính giá thành 154/621/622/627; chi tiết dở dang theo hợp đồng; giải trình các khoản mua không qua kho; xác nhận bản BCTC đã nộp.
+
+**Cách ghi kết quả:** ghi "Cần giải trình", kèm số và nguyên nhân đã biết hoặc "chưa rõ". Không ghi "sai phạm" khi chưa có kiểm kê. Mức rủi ro và điểm chỉ ở KQ3.
+
+**Bẫy:** tỷ lệ HTK/DT cao có thể do doanh thu thấp trong năm hoặc chu kỳ sản xuất, xây dựng dài. Đối chiếu cả nhiều năm và so với ngành trước khi kết luận.
+
 ## Rà hàng tồn lâu chưa xuất (script)
 `python skills/phan-tich-xnt-kho/scripts/ton_kho_lau.py <cau_hinh_ho_so.json> --ghi`
 
