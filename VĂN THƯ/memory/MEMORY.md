@@ -47,3 +47,8 @@
 - [Sổ theo dõi văn bản quy định](facts/so-theo-doi-van-ban-quy-dinh.md) - Sổ So_theo_doi_van_ban_quy_dinh.xlsx đặt ở thư mục gốc 1. CONG TAC KIEM TRA, còn văn bản thì lưu theo năm/tháng trong 5- QUY DINH
 - [Tách 2 skill dọn hộp thư Văn thư và vào sổ quy định](facts/tach-hai-skill-phan-loai-van-thu-va-luu-so-quy-dinh.md) - Người dùng chốt tạo 2 skill riêng: phân loại hộp thư VAN THU và lưu sổ văn bản quy định.
 - [Cấm đoán loại việc theo tên file khi dọn hộp thư VAN THU](facts/preference-cam-doan-loai-viec-theo-ten-file-van-thu.md) - Phải đọc nội dung PDF/ảnh rồi mới chuyển; không xếp theo tên file.
+- [Danh sách cấp mới thiết bị tin học 2026 (QĐ 3875/QĐ-DON)](facts/danh-sach-cap-laptop-qd-3875-cs3-2026.md) - CS3 Đồng Nai cấp 18 laptop theo QĐ 3875/QĐ-DON ngày 26/10/2026.
+- [Nhu cầu mua màn hình/HDMI/combo từ giấy ghi tay (7 cán bộ)](facts/nhu-cau-mua-man-hinh-hdmi-combo-giay-tay-7-nguoi.md) - Giấy tay riêng: 7 người cần 8 màn, 8 HDMI, 7 combo; không gắn vào 18 người cấp laptop.
+- [File Excel nhu cầu mua màn hình HDMI combo 2026](facts/file-excel-nhu-cau-mua-man-hinh-hdmi-combo-2026.md) - exports/...2026-12-15.xlsx đang theo 18 người cấp laptop, số lượng trống.
+- [Để trống khi chưa chốt; tách combo có dây / không dây](facts/preference-de-trong-va-tach-combo-day-khi-lap-ds-mua.md) - Lập danh sách mua phụ kiện: chưa chốt thì để trống; combo chia có dây và không dây.
+- [Chốt lập danh sách mua màn hình theo 18 người cấp laptop](facts/quyet-dinh-lap-ds-mua-man-hinh-theo-18-nguoi-cap-laptop.md) - User chọn sửa file mua màn hình theo danh sách cấp thiết bị 18 người, không giữ 7 tên cũ.

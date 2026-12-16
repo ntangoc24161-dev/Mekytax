@@ -16,11 +16,16 @@ updated: '2026-11-18T15:00'
 ---
 
 ## Mục tiêu
-Mốc quét cố định **12:00 giờ Việt Nam** do reminder cron `r_7c63a0c056` (loop này **tắt**, chỉ giữ bản mô tả quy trình). Khi cron chạy: quét CV MOI, **phân loại file**, xử lý đúng nhánh; soạn thảo vẫn chỉ khi có lệnh riêng.
+Mốc quét cố định **12:00 giờ Việt Nam** do reminder cron script `r_1cc2d1abeb` (`quet-cv-moi.py`, loop này **tắt**, chỉ giữ bản mô tả quy trình). Cửa kiểm **không đụng LLM**: trống / không file mới → `[SILENT]` rồi dừng; có file mới → tự tạo việc mode=task để phân loại và chạy đúng nhánh. Soạn thảo vẫn chỉ khi có lệnh riêng.
 
 ## Quy trình khi cron 12h chạy
-1. **Quét thư mục CV MOI** (`I:\My Drive\HS CONG AN-2025-2026\HS CUNG CAP CA 2026\1. CUNG CAP CONG AN NAM 2026\CV MOI\`)
-   - Tìm PDF/Word; đối chiếu sổ `Bao_cao_cong_van.xlsx`
+0. **Cửa kiểm script** `Javis/scripts/quet-cv-moi.py` (cron `r_1cc2d1abeb`)
+   - Liệt kê Drive folder `CV MOI` (`1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6`) qua hub/Composio
+   - So với `quet-cv-moi.state.json`; không mới → `[SILENT]` và dừng (0 token LLM)
+   - Có mới → tạo nhắc mode=task chạy ngay với danh sách file mới
+
+1. **Khi đã có việc xử lý** (do script kích hoặc lệnh tay)
+   - Tìm PDF/Word/ảnh; đối chiếu sổ `Bao_cao_cong_van.xlsx`
    - Drive sống: Composio `googledrive_ralph-urbane`
    - **Phân loại từng file theo checklist cứng** (mục dưới) trước khi trigger workflow
 
@@ -57,8 +62,9 @@ Mốc quét cố định **12:00 giờ Việt Nam** do reminder cron `r_7c63a0c0
 - **Windows có Excel:** Excel COM (`win32com`)
 
 ## Ghi chú
-- CV MOI trống → báo "Không có CV mới", không kích hoạt workflow
+- CV MOI trống / không file mới → `[SILENT]`, không kích workflow, không báo chat
 - Không đổi `Đang xử lý` trước khi chốt in / gửi Zalo thành công (nhánh A)
 - Phân loại bắt buộc theo checklist cứng ở trên; không chắc thì báo chat
-- Loop `enabled: false` theo chốt 2A (18/11/2026): chỉ cron 12h là kênh quét
+- Loop `enabled: false` theo chốt 2A (18/11/2026): chỉ cron script 12h là kênh quét
+- Chốt 15/12/2026: thay cron AI `r_7c63a0c056` bằng script `r_1cc2d1abeb` để tiết kiệm token
 - Chốt 18/11/2026: bản ký trong CV MOI → nhánh B xử lý luôn lúc trưa

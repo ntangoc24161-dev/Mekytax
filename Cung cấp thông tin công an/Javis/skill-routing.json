@@ -8,7 +8,7 @@
   },
   "xuat-danh-sach-ho-so-ca": {
    "learned": [],
-   "shown": 6,
+   "shown": 7,
    "used": 0
   },
   "dong-bo-thu-muc-ca": {
@@ -23,7 +23,7 @@
   },
   "doc-ocr": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "tra-cuu-nnt-tu-dong": {
@@ -58,7 +58,7 @@
   },
   "tra-cuu-ioffice-dong-nai": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "xu-phat-vphc-thue-hoa-don": {
@@ -104,6 +104,16 @@
   "gui-phan-cong-zalo-kt23": {
    "learned": [],
    "shown": 2,
+   "used": 0
+  },
+  "giai-doan-1-kiem-ke-danh-gia": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "quy-che-phoi-hop-kiem-tra-thue": {
+   "learned": [],
+   "shown": 1,
    "used": 0
   }
  }
