@@ -55,7 +55,7 @@ def ma_in(rel):
     if "/2.5" in r:
         return "IN02"
     if "/2.1" in r:
-        if "tk111" in ten or "tien_mat" in ten:
+        if any(k in r for k in ("tk111", "tien_mat", "quy tm", "quy_tm", "so quy", "phieu chi", "phieu_chi")):
             return "IN10"
         if "tk511" in ten or "tk632" in ten or "so_chi_tiet_ban_hang" in ten:
             return "IN13"
@@ -63,7 +63,7 @@ def ma_in(rel):
     if "/2.2" in r:
         return "IN09"
     if "/2.3" in r:  # sổ tiền gửi của công ty không phải sao kê ngân hàng
-        return "IN11" if any(k in ten for k in ("sao kê", "sao ke", "sao_ke", "saoke", "statement")) else "IN08"
+        return "IN11" if any(k in r for k in ("sao kê", "sao ke", "sao_ke", "saoke", "statement")) else "IN08"
     if "/2.4" in r:
         return "IN08" if "tk214" in ten else "Khác"
     if "/3.1" in r or "/3.2" in r:

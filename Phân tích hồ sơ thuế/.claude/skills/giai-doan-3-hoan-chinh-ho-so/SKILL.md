@@ -1,8 +1,8 @@
 ---
 name: Giai đoạn 3 - Hoàn chỉnh hồ sơ & Sổ sách DN
-description: "Hoàn chỉnh hồ sơ khi có sổ sách DN: 23 quy tắc GĐ3, chuỗi bằng chứng 5 mắt xích, Master 28 tiêu chí 7 cột, đề cương kiểm tra (KQ3)."
+description: "Hoàn chỉnh hồ sơ khi có sổ sách DN: 23 quy tắc GĐ3, 28 tiêu chí, KQ3 và bản gửi NNT (KQ3_Gui_NNT_Giai_trinh)."
 group: Tài chính
-updated: '2026-10-15'
+updated: '2026-12-15'
 ---
 
 # Giai đoạn 3 – Hoàn chỉnh hồ sơ khi có sổ sách doanh nghiệp
@@ -17,7 +17,7 @@ Thực hiện phân tích toàn diện chuyên sâu khi Người nộp thuế (N
 
 - Đã có kết quả Giai đoạn 2 (`KQ2_<MST>_<KY>_v<n>.xlsx`), NNT vừa bàn giao bổ sung sổ sách kế toán.
 - Hồ sơ kiểm tra đã đạt mức **C** (có sổ kế toán tổng hợp, 511/632), mức **D** (có thêm kho, giá thành) hoặc mức **E** (có thêm chi tiền mặt, sao kê ngân hàng).
-- Các câu lệnh/yêu cầu: "phân tích giai đoạn 3", "chạy hoàn chỉnh hồ sơ", "đối chiếu sổ kế toán với tờ khai", "dựng chuỗi bằng chứng", "tái lập Master 28 tiêu chí", "lập đề cương kiểm tra", "lệnh P3".
+- Các câu lệnh/yêu cầu: "phân tích giai đoạn 3", "chạy lệnh 3", "chạy hoàn chỉnh hồ sơ", "lập bản gửi NNT", "KQ3_Gui_NNT_Giai_trinh", "đối chiếu sổ kế toán với tờ khai", "dựng chuỗi bằng chứng", "tái lập Master 28 tiêu chí", "lập đề cương kiểm tra", "lệnh P3".
 
 ---
 
@@ -130,7 +130,7 @@ Giai đoạn 3 – Hoàn chỉnh hồ sơ <FOLDER>, MST <MST>, kỳ <KY>. Áp d�
 
 ### Lệnh siêu ngắn:
 ```text
-Hoàn chỉnh GĐ3 hồ sơ <FOLDER> MST <MST> kỳ <KY> loại hình <LOẠI HÌNH> xuất KQ3
+Hoàn chỉnh GĐ3 hồ sơ <FOLDER> MST <MST> kỳ <KY> loại hình <LOẠI HÌNH> xuất KQ3 và bản gửi NNT
 ```
 
 ## Nguyên tắc dùng chung
@@ -140,18 +140,26 @@ Hoàn chỉnh GĐ3 hồ sơ <FOLDER> MST <MST> kỳ <KY> loại hình <LOẠI H�
 Có sổ TSCĐ, sổ công cụ dụng cụ: chạy `skills/khau-hao-tscđ/scripts/kiem_khau_hao.py` từng năm, kèm `--tk214` từ sổ cái. KH01 đến KH07 là điểm cần xem của TN20, không tự đổi mức hay cộng số tiền truy thu. Đối chiếu chỉ tiêu B4 tờ khai trước khi nêu phần không được trừ.
 Khi có phát sinh thu nhập tính thuế tăng thêm: xác định thuế suất và giảm thuế theo skill `giam-thue-tndn`.
 
-## Đầu ra thêm sau KQ3 (N09, N10)
-1. Sheet `Boc_tach_TNDN` và `Boc_tach_Cau_thanh` trong KQ3 kết luận.
-2. Bản gửi công ty (tệp riêng), kiểm bằng `kiem_ban_gui.py`.
+## Đầu ra thêm của Lệnh 3 (N09, N10)
+Thuộc cùng Lệnh 3, chạy ngay sau `lap_kq3.py`. Không chờ cán bộ hỏi "lập bản gửi NNT".
+1. Sheet `Boc_tach_TNDN` và `Boc_tach_Cau_thanh` trong KQ3 kết luận (ghi vào đúng tệp KQ3 vừa lập, sao lưu `_sao_luu/<timestamp>` trước).
+2. Bản gửi công ty `KQ3_Gui_NNT_Giai_trinh_<MST>_<kỳ>.xlsx` (tệp riêng), kiểm bằng `kiem_ban_gui.py`. Ghi `tep_ket_qua.kq3_ban_gui`. Tệp giải trình 10 sheet chỉ dùng nội bộ, không gửi NNT.
 Cách làm, ba mức, lỗi cần tránh (B1 đến B8): `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Số tham gia là dự kiến để yêu cầu giải trình, không phải số truy thu.
 
 ## Chạy bằng script (đọc tệp cấu hình)
-`python skills/giai-doan-3-hoan-chinh-ho-so/scripts/lap_kq3.py <cau_hinh_ho_so.json> --ver v1`
+
+Lệnh 3 gồm KQ3 nội bộ rồi bản gửi công ty, chạy liền. Chat "chạy lệnh 3" chạy đủ ba lệnh dưới. Không gọi `chay_ho_so.py` khi chỉ chạy Lệnh 3 (script đó chạy lại cả KQ1-KQ3).
+
+1. `python skills/giai-doan-3-hoan-chinh-ho-so/scripts/lap_kq3.py <cau_hinh_ho_so.json> --ver v1`
 
 Cần đã có KQ1.3, KQ2.1, KQ2.2. Lập KQ3 kết luận (80 quy tắc, 28 tiêu chí), danh sách dấu hiệu, tệp giải trình 10 sheet; không ghi đè.
 Giới hạn: ánh xạ BCTC Thông tư 133 và Thông tư 200 (`doi_tt200` đổi mã B01-DN, B02-DN sang mã 133; TN07, TN08 chỉ chạy với TT200); đã chạy hồ sơ thương mại 2 năm và sản xuất 6 năm; quý không đủ HĐĐT thì không so; năm không có sổ nhật ký chung thì các phép kiểm dựa trên sổ (GT06, TN18, TT03, DT01-DT03) chỉ xét năm có sổ, không có năm nào thì KHÔNG_ĐỦ_DỮ_LIỆU; test mới phủ phần ánh xạ (`test_quy_tac.py`); chưa lập chuỗi bằng chứng 5 mắt xích và đề cương riêng (cột trong KQ3 để cán bộ điền).
-Bóc tách TNDN và bản gửi: `skills/phan-tich-ho-so-thue/scripts/bo_dung/chay.py <cau_hinh_ho_so.json>` (chạy `--thu <thư mục>` trước).
-Trước khi giao: `skills/kiem-tra-cong-ho-so/scripts/kiem_doc_lap.py <cau_hinh_ho_so.json>` (Q12).
+
+2. `python skills/phan-tich-ho-so-thue/scripts/bo_dung/chay.py <cau_hinh_ho_so.json> --thu <thư mục thử>` rồi, nếu số ổn, chạy lại không có `--thu`. Thêm `Boc_tach_TNDN`, `Boc_tach_Cau_thanh` vào KQ3 kết luận; lập `KQ3_Gui_NNT_Giai_trinh_<MST>_<kỳ>.xlsx`; ghi `tep_ket_qua.kq3_ban_gui`. Mở Excel tính lại và lưu.
+
+3. `python skills/phan-tich-ho-so-thue/scripts/kiem_ban_gui.py <bản gửi>`. Nếu còn sheet rời: `python skills/giai-doan-3-hoan-chinh-ho-so/scripts/gop_sheet_ban_gui.py <cau_hinh_ho_so.json> --ver vN`.
+
+Trước khi giao cả bộ: `skills/kiem-tra-cong-ho-so/scripts/kiem_doc_lap.py <cau_hinh_ho_so.json>` (Q12). Đó là bước kiểm độc lập, không gộp vào Lệnh 3.
 
 ## Bổ sung phát hiện sau khi đã giao (tô đỏ)
 Khi cán bộ yêu cầu thêm một phát hiện vào bộ đã giao mà không dựng lại: làm trên bản sao, tô đỏ để phân biệt, đổi `--ver`.
@@ -162,7 +170,7 @@ Khi cán bộ yêu cầu thêm một phát hiện vào bộ đã giao mà không
 
 ## Bản gửi công ty: quy tắc cố định (chốt 11/12/2026)
 
-- Chạy bằng `python skills/phan-tich-ho-so-thue/scripts/chay_ho_so.py <cau_hinh_ho_so.json>`.
+- Lệnh 3 lập bản gửi bằng `bo_dung/chay.py` (thử rồi ghi), không bằng `chay_ho_so.py`. `chay_ho_so.py` chỉ khi cán bộ bảo chạy lại cả hồ sơ.
 - Bản gửi chỉ gồm Huong_dan, Danh_muc_cau_hoi và các sheet nội dung A-F. Câu mới phải vào đúng sheet nội dung (`gop_sheet_ban_gui.py` lo việc này), không để sheet rời.
 - Người bán bất thường: F0 (tô đỏ), không hoạt động tại địa chỉ, ngừng chưa hoàn thành thủ tục, tạm ngừng; liệt kê từng hóa đơn.
 - Câu ghi thẳng 154, 632 chỉ lấy khoản từ 20 triệu (`boc_tach.nguong_ghi_thang`).
@@ -197,4 +205,8 @@ Lệnh chạy chung đã gồm bước này. Chạy riêng: `python skills/giai-
 - Một số chứng từ gồm nhiều hóa đơn (tiền điện nhiều tháng): tính đủ theo dòng sổ.
 
 ## Công ty vận tải, cho thuê xe
-Bản gửi công ty phải có bảng tính đơn giá theo từng xe: khai `"kinh_doanh_van_tai": true` trong cấu hình hồ sơ, hoặc chạy `scripts/them_bang_don_gia_xe.py` (xem mục "Sau KQ3" của skill `phan-tich-ho-so-thue`).
+Bản gửi công ty phải có bảng tính đơn giá theo từng xe: khai `"kinh_doanh_van_tai": true` trong cấu hình hồ sơ, hoặc chạy `scripts/them_bang_don_gia_xe.py` (xem mục "Lệnh 3: bóc tách chi phí và bản gửi công ty" của skill `phan-tich-ho-so-thue`).
+
+## Pitfalls
+- Chat "chạy lệnh 3" phải chạy luôn `bo_dung/chay.py` (thử rồi ghi) và `kiem_ban_gui.py`. `lap_kq3.py` một mình không lập `KQ3_Gui_NNT_Giai_trinh`.
+- Không gọi `chay_ho_so.py` khi chỉ chạy Lệnh 3.

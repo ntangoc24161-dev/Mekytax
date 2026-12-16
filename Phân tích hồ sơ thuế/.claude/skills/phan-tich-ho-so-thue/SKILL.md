@@ -49,7 +49,7 @@ Trước khi giao bản gửi: chạy `giai-doan-3-hoan-chinh-ho-so/scripts/doi_
 
 - GĐ1: `giai-doan-1-kiem-ke-danh-gia` (Lệnh 1: KQ1.1, KQ1.2, KQ1.3).
 - GĐ2: `giai-doan-2-phan-tich-du-lieu-co-quan-thue` (Lệnh 2: KQ2.1, KQ2.2).
-- GĐ3: `giai-doan-3-hoan-chinh-ho-so` (Lệnh 3: KQ3 2 sheet + dấu hiệu + giải trình NNT 10 sheet). Công ty gửi thêm: Lệnh 4.
+- GĐ3: `giai-doan-3-hoan-chinh-ho-so` (Lệnh 3: KQ3 2 sheet + dấu hiệu + giải trình nội bộ 10 sheet + bản gửi `KQ3_Gui_NNT_Giai_trinh`). Công ty gửi thêm: Lệnh 4.
 - Phòng điều phối: 6 thư ký (`thu-ho-so-kiem-ke`, `chuyen-vien-du-lieu-dau-vao`, `phan-tich-vien-cqt`, `phan-tich-vien-so-cty`, `phan-tich-vien-so-sach-dn`, `truong-phong-phan-tich-ho-so`); workflow 7 bước.
 
 Skill A0-B3 là module nội bộ: một lệnh tạo đúng một phiên bản mới của tệp đích, ghi đúng sheet mục 4.6 quy trình, không xuất tệp chuyên đề.
@@ -93,7 +93,8 @@ GĐ3 - kết luận, sai phạm, gợi ý kiểm tra trọng điểm:
 
 - KQ3_Ket_luan_danh_gia: sheet `KQ3` chính (39 cột A-AM, tích lũy đủ 80 quy tắc) + sheet `Danh_gia_28_tieu_chi_rui_ro` (bổ sung lại 19/10/2026 vòng 2, 7 cột: ID, Tên tiêu chí, Phân loại, Ngưỡng rủi ro, Kết quả phân tích trên hồ sơ, Mức độ rủi ro, Kiến nghị kiểm tra - lấy từ mẫu 06 cũ, narrative độc lập với bảng 80 quy tắc).
 - KQ3_Danh_gia_Dau_hieu_Bat_thuong: bảng tổng hợp các dấu hiệu bất thường trọng yếu, gợi ý hướng kiểm tra và chứng từ cần chuẩn bị.
-- KQ3_NNT_Giai_trinh_Chi_tiet: bảng tổng hợp chi tiết toàn bộ các dấu hiệu bất thường bóc tách từ KQ2.1 và KQ2.2 thành số liệu thật (10 sheet: gồm sheet `00_Tong_hop_chi_tiet` và 9 sheet chuyên đề), phục vụ đối chiếu và NNT giải trình trực tiếp.
+- KQ3_NNT_Giai_trinh_Chi_tiet: bảng tổng hợp chi tiết toàn bộ các dấu hiệu bất thường bóc tách từ KQ2.1 và KQ2.2 thành số liệu thật (10 sheet: gồm sheet `00_Tong_hop_chi_tiet` và 9 sheet chuyên đề). Chỉ dùng nội bộ, không gửi NNT.
+- KQ3_Gui_NNT_Giai_trinh: bản gửi công ty (Huong_dan, Danh_muc_cau_hoi, A-F). Đây là tệp duy nhất gửi NNT. Lệnh 3 lập luôn sau `lap_kq3.py`.
 
 Quy tắc có bảng chứng cứ ở KQ2: theo cột "Tệp phân tích" và "Sheet chứng cứ" ở KQ1_Kha_nang_phan_tich. Quy tắc KHÔNG có bảng (cột "Tệp phân tích" = Trực tiếp) ghi thẳng vào KQ3, cột B = "Trực tiếp", chứng cứ ở cột Y và AB.
 
@@ -142,7 +143,7 @@ Q8. Giá trị chưa xác minh (ngưỡng, thuế suất theo kỳ, mã BCTC TT9
 
 Q9. Chạy lại là tăng dần: tăng số phiên bản, cùng Mã_PH, cột AE ghi thay đổi; bản cũ giữ làm lịch sử.
 
-Q10. Đầu ra chuẩn: sáu tệp KQ1.1-KQ3 ở mục 2; GĐ3 thêm đúng 2 file phụ đã nêu (dấu hiệu bất thường và giải trình NNT). Không xuất sheet hướng dẫn, tham chiếu, tham số, danh mục quy tắc, workbook trọn gói, tệp chuyên đề module cũ.
+Q10. Đầu ra chuẩn: sáu tệp KQ1.1-KQ3 ở mục 2; GĐ3 thêm 2 file phụ nội bộ (dấu hiệu bất thường và giải trình NNT 10 sheet) và bản gửi công ty `KQ3_Gui_NNT_Giai_trinh` (Lệnh 3 lập luôn). Không xuất sheet hướng dẫn, tham chiếu, tham số, danh mục quy tắc, workbook trọn gói, tệp chuyên đề module cũ. Tệp giải trình 10 sheet không gửi NNT.
 
 Q11. Dữ liệu rủi ro (cảnh báo, công văn, danh bạ, bên mua) chỉ lấy từ NGUỒN CHỈ ĐỊNH (mục 7). Không thấy nguồn hoặc nguồn quá cũ thì quy tắc cần IN07 ghi KHÔNG_ĐỦ_DỮ_LIỆU và báo cán bộ; không tự tìm nguồn khác.
 
@@ -280,7 +281,8 @@ Mục đích: cho biết công ty mua và bán mặt hàng gì, mặt hàng nào
 | 6, 7 kho, giá thành | KQ2.2 `KQ2_Kho_Gia_thanh`, `KQ2_Gia_thanh_va_Dinh_muc` |
 | 8 tiền mặt, ngân hàng | KQ2.2 `KQ2_Cong_no_Tien_mat` |
 | 9-10 KQ3 + 28 tiêu chí + đề cương | KQ3 sheet `KQ3` + `Danh_gia_28_tieu_chi_rui_ro`; cột AB-AD, AH |
-| 11 dấu hiệu bất thường & chi tiết giải trình | `KQ3_Danh_gia_Dau_hieu_Bat_thuong`, `KQ3_NNT_Giai_trinh_Chi_tiet` (10 sheet) |
+| 11 dấu hiệu bất thường & chi tiết giải trình | `KQ3_Danh_gia_Dau_hieu_Bat_thuong`, `KQ3_NNT_Giai_trinh_Chi_tiet` (10 sheet, nội bộ) |
+| 12 bản gửi công ty (N09, N10) | `KQ3_Gui_NNT_Giai_trinh` (Huong_dan, Danh_muc_cau_hoi, A-F); sheet bóc tách ghi vào KQ3 kết luận |
 
 Hỏi "xuất bản KQ2 có sheet PL" hoặc "xuất workbook trọn gói": từ chối, nói bộ 1.4 không dùng, đề nghị sáu tệp.
 
@@ -309,6 +311,7 @@ Hỏi "xuất bản KQ2 có sheet PL" hoặc "xuất workbook trọn gói": từ
 - [2026-12-08] Thêm quy tắc định danh NLĐ (số định danh 12 số là MST hợp lệ, ghép với MST 10 số cũ) và kiểm đối chiếu theo năm trước khi ghi Phần III (Bước 4); đối chiếu HĐĐT-bảng kê theo quý (BT5, D08); gộp bản giải trình và đồng bộ KQ3 (mục "Sau KQ3").
 - [2026-12-08] Đính chính: D08/BT5 trước đó ghi ngược cột đối chiếu (đúng là 0 khi có trên bảng kê); quy tắc bản gửi khớp lại với N10; bộ rà `kiem_ban_gui.py` bắt thêm HD08, HD09, LD05, LK, LS.
 - [2026-12-11] Mục 9.9: đánh giá mặt hàng ở Lệnh 2 cho công ty vận tải (`danh_gia_mat_hang_van_tai.py`); bản gửi công ty vận tải thêm bảng đơn giá xe (`them_bang_don_gia_xe.py`).
+- [2026-12-15] Chat "chạy lệnh 3" gồm `lap_kq3.py` rồi `bo_dung/chay.py` (thử rồi ghi) rồi `kiem_ban_gui.py`. Bản gửi `KQ3_Gui_NNT_Giai_trinh` thuộc Lệnh 3. Tệp giải trình 10 sheet vẫn nội bộ.
 
 ## Quy tắc xử lý dữ liệu và sổ nguyên tắc
 
@@ -327,8 +330,8 @@ Trước mọi hồ sơ: đọc `so-nguyen-tac.md` (cùng thư mục). Ngoại l
 
 **Trước khi giao:** chạy skill `kiem-tra-cong-ho-so`. Có LỖI thì không giao. Sheet, cột bổ sung bắt buộc: `references/bieu-mau-bo-sung.md`.
 
-## Sau KQ3: bóc tách chi phí và bản gửi công ty
-Theo N09, N10: đọc `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Thứ tự: KQ3 chốt, bóc tách TNDN và cấu thành, bản gửi công ty, kiểm bằng `scripts/kiem_ban_gui.py`. Tệp giải trình 10 sheet chỉ dùng nội bộ.
+## Lệnh 3: bóc tách chi phí và bản gửi công ty (sau `lap_kq3.py`)
+Theo N09, N10: đọc `skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md`. Chat "chạy lệnh 3" không dừng ở `lap_kq3.py`. Thứ tự trong cùng Lệnh 3: KQ3 chốt (`lap_kq3.py`), bóc tách TNDN và cấu thành, bản gửi công ty (`bo_dung/chay.py --thu` rồi không `--thu`), kiểm bằng `scripts/kiem_ban_gui.py`. Tệp giải trình 10 sheet chỉ dùng nội bộ. Không gọi `chay_ho_so.py` khi chỉ chạy Lệnh 3.
 
 **Gộp bản giải trình và đồng bộ KQ3:**
 - Chỉ một bản gửi công ty. Nếu có hai bản giải trình (danh mục câu hỏi và bản chi tiết), gộp nội dung trùng vào một câu, giữ số liệu của bản đã đối chiếu với nguồn; câu nào lệch số thì sửa theo nguồn.

@@ -1,7 +1,7 @@
 ---
 type: wiki
 title: Playbook 3 giai đoạn phân tích hồ sơ thuế (v1.2 - 80 quy tắc & Quyết định K1-K13)
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 # Playbook 3 giai đoạn phân tích hồ sơ thuế (Chuẩn v1.2)
@@ -115,7 +115,8 @@ Giai đoạn 3 – Hoàn chỉnh hồ sơ <FOLDER>, MST <MST>, kỳ <KY>. Áp d�
 5. Dựng chuỗi bằng chứng 5 mắt xích cho NCC/HĐ trọng điểm; mắt xích thiếu ghi "Không đủ dữ liệu" (K11).
 6. Điền sheet `Danh_gia_28_tieu_chi_rui_ro` (7 cột, 28 dòng) trong KQ3, nhất quán với bảng 80 quy tắc. Không lập Master 8 sheet tách ngoài (K3). Đề cương kiểm tra xếp theo điểm có cột Nhánh xử lý (để cán bộ chọn).
 7. Kiểm tra độc lập 10 phát hiện điểm cao nhất từ dữ liệu gốc.
-Đầu ra: KQ3_Ket_luan_danh_gia_<MST>_<KY>_v<n>.xlsx (2 sheet: KQ3 + Danh_gia_28_tieu_chi_rui_ro), file dấu hiệu bất thường, file giải trình NNT 10 sheet.
+8. Lập bản gửi công ty: bo_dung/chay.py --thu rồi không --thu; kiem_ban_gui.py. Tệp giải trình 10 sheet chỉ dùng nội bộ.
+Đầu ra: KQ3_Ket_luan_danh_gia_<MST>_<KY>_v<n>.xlsx (2 sheet: KQ3 + Danh_gia_28_tieu_chi_rui_ro), file dấu hiệu bất thường, file giải trình NNT 10 sheet (nội bộ), KQ3_Gui_NNT_Giai_trinh_<MST>_<KY>.xlsx (gửi công ty).
 ```
 
 ### Lệnh P4: Nhận hồ sơ bổ sung sau khi đã phân tích

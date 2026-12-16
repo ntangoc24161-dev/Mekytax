@@ -7,6 +7,7 @@ Sau khi chạy, mở Excel tính lại, lưu; rồi chạy kiem_ban_gui.py cho b
 """
 import argparse
 import datetime as dt
+import json
 import shutil
 import sys
 from pathlib import Path
@@ -111,6 +112,10 @@ def main(argv=None):
         print("bản gửi:", xuat, "| câu", len(cau))
         for q in cau:
             print(f"   {q['so']:2d} {q['nhom']} dòng {q['so_dong']:3d} | {'-' if q['so_tien'] is None else format(round(q['so_tien']), ',')}")
+        if not a.thu:
+            h.cfg.setdefault("tep_ket_qua", {})["kq3_ban_gui"] = xuat.name
+            h.path.write_text(json.dumps(h.cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            print("ghi cau_hinh tep_ket_qua.kq3_ban_gui:", xuat.name)
     print("NGUỒN CÒN THIẾU:", sorted(set(h.thieu)) or "không")
 
 

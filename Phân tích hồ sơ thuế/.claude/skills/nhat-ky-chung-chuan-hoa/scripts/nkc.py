@@ -150,6 +150,40 @@ def _nkc_tu_so_cai_sheets(p, sheets):
     return out or None
 
 
+def _nkc_tk_no_co_thanh_tien(p, sheets):
+    """Mẫu SMART: sheet NKC, tiêu đề hai dòng 'Tài khoản' (Nợ, Có) + 'Thành tiền'. Mỗi dòng một cặp đối ứng."""
+    rows = next((r for t, r in sheets if t.strip().upper() == "NKC"), None)
+    if rows is None:
+        return None
+    gon = lambda x: " ".join(tv.chuan(x).split())
+    h = next((i for i, r in enumerate(rows[:20])
+              if any(gon(c) == "diễn giải" for c in r) and any("tài khoản" in gon(c) for c in r)), None)
+    if h is None or h + 1 >= len(rows):
+        return None
+    H, phu = [gon(c) for c in rows[h]], [gon(c) for c in rows[h + 1]]
+    if "nợ" not in phu or "có" not in phu:
+        return None
+    if not any("thành tiền" in c or "số tiền" in c for c in H):
+        return None
+    no, co = phu.index("nợ"), phu.index("có")
+    tien = next(j for j, c in enumerate(H) if "thành tiền" in c or "số tiền" in c)
+    dg = next(j for j, c in enumerate(H) if c == "diễn giải")
+    so_idx = [j for j, c in enumerate(phu) if c == "số"]
+    c_so = so_idx[0] if so_idx else 2
+    out = []
+    for i, r in enumerate(rows[h + 2:], h + 3):
+        d = tv.ngay(r[0]) if r else None
+        ct = tv.chu(r[c_so]) if c_so < len(r) else ""
+        a, b = _tk_ma(r[no] if no < len(r) else ""), _tk_ma(r[co] if co < len(r) else "")
+        so = round(tv.so_tien(r[tien]) if tien < len(r) and tv.la_so(r[tien]) else 0)
+        if not (d and ct and a and b and so):
+            continue
+        chung = dict(dong=i, gs=d, ct=ct, dg=tv.chu(r[dg]) if dg < len(r) else "")
+        out.append(dict(chung, tk=a, du=b, no=so, co=0))
+        out.append(dict(chung, tk=b, du=a, no=0, co=so))
+    return out or None
+
+
 def _nkc_no_co_hai_cot(p, sheets):
     """Sổ kế toán lập trên Excel, sheet "NKC": mỗi dòng một cặp "TK NỢ | TK CÓ | Số tiền". Trả hai bút toán mỗi dòng."""
     rows = next((r for t, r in sheets if t.strip().upper() == "NKC"), None)
@@ -184,6 +218,9 @@ def doc_nkc(p):
     hai_cot = _nkc_no_co_hai_cot(p, sheets)
     if hai_cot is not None:
         return hai_cot
+    thanh_tien = _nkc_tk_no_co_thanh_tien(p, sheets)
+    if thanh_tien is not None:
+        return thanh_tien
     rows = sheets[0][1]
     h = next(i for i, r in enumerate(rows[:20]) if any(tv.chuan(c) == "diễn giải" for c in r))
     H = rows[h]

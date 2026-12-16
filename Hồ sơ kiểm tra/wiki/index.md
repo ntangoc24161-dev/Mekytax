@@ -57,3 +57,4 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Thời hạn kiểm tra lấy theo sổ Danh sách kiểm tra quyết toán]] - Thời hạn kiểm tra ghi trên Quyết định kiểm tra và các văn bản hồ sơ lấy theo số
 - [[Không chỉnh sửa nội dung Quyết định kiểm tra đã gắn chữ ký số]] - Quyết định kiểm tra thuế dạng PDF đã gắn **chữ ký số** (ký nháy và/hoặc chữ ký l
 - [[Giải trình thuế GTGT đầu vào theo mốc 01/07/2025]] - Khi loại hóa đơn chi phí có thuế GTGT đầu vào được khấu trừ tương ứng, phần giải
+- [[Chuyển lỗ thuế TNDN trong 5 năm]] - Lỗ TNDN chuyển toàn bộ và liên tục tối đa 5 năm FIFO từ năm tiếp theo năm phát sinh lỗ; hết hạn thì mất quyền; tăng TNCT năm lãi mặc định bị FIFO ăn tiếp.

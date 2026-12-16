@@ -298,3 +298,13 @@ Liên quan: [[Chuẩn định dạng TONG HOP hồ sơ kiểm tra thuế]], [[K�
 
 Đã tạo:
 - [[Giải trình thuế GTGT đầu vào theo mốc 01/07/2025]]
+
+## [2026-12-15] ingest | tổng hợp nguyên tắc chuyển lỗ vào skill
+
+Đã tạo:
+- skill `chuyen-lo-tndn`
+- [[Chuyển lỗ thuế TNDN trong 5 năm]]
+
+## [2026-12-15] update | phạt 6.500.000 khi chuyển lỗ không hết
+
+Đã cập nhật skill `chuyen-lo-tndn` và [[Chuyển lỗ thuế TNDN trong 5 năm]]: còn lỗ sau chuyển thì cộng thêm phạt cố định 6.500.000, không phạt 20% năm đó.

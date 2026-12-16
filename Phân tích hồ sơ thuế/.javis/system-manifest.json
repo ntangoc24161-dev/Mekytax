@@ -86,7 +86,7 @@
     },
     "skills/phan-tich-ho-so-thue": {
       "hash": "5d7b1a2873e3706cb199264d8db9c187070a8c8734b000d2364281939629aca8",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/doi-chieu-ncc-mua-vao-rui-ro": {
       "hash": "7533211cceacb85abd6121937126713f0aa48d45f748b63d53b832dae886bec1",
@@ -106,7 +106,7 @@
     },
     "skills/giai-doan-3-hoan-chinh-ho-so": {
       "hash": "7ef74d1355c59ac0c836fe6b9fa499aa5f8444277b344f7d348d098b1a9f6ce4",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-cong-no-tien-mat": {
       "hash": "720da4009a6ed5126d8672a9eb0e988f15c222d9ebf835b0c3bfc909ba673a75",
@@ -182,11 +182,11 @@
     },
     "skills/phan-tich-ho-so-thue/playbook-3-giai-doan.md": {
       "hash": "1ca7b5611f5f6e8413bd5b4c5169c79d7f22ea98c1dcb66e3a148f885ff0c547",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/playbook-lenh-theo-buoc.md": {
       "hash": "fd1bc231fa128d8a356a9e3a8847567d1a327055324fb58826be5a114d4d0618",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/playbook-tat-ca-skill.md": {
       "hash": "cfed28e437a704e1608d7788a0451f72f48c0fc25856c4b686976cc31fd41671",
@@ -4138,7 +4138,7 @@
     },
     "skills/giai-doan-3-hoan-chinh-ho-so/scripts/lap_kq3.py": {
       "hash": "c31280d485324bd0ee23bd075065502654e6bd0a7b55ab6194d010aef167dda1",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/giai-doan-3-hoan-chinh-ho-so/scripts/ncc_chua_tra.py": {
       "hash": "e0e4184c96472acc1b0b792715379e4987536f6445478c25b1eb3dfbdd4eade9",
@@ -4178,7 +4178,7 @@
     },
     "skills/phan-tich-ho-so-thue/references/boc-tach-tndn-va-ban-gui-nnt.md": {
       "hash": "32302a146e9196201d735b8ea01bef88c5ad1a3151000180c71b0689033c34eb",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/references/dien-giai-kq2.json": {
       "hash": "04fa4cc7a34d7b19ed7675e6a37a1c26ef3f2880426d8d2d320fc62503d87a7b",
@@ -4202,7 +4202,7 @@
     },
     "skills/phan-tich-ho-so-thue/scripts/bo_dung/chay.py": {
       "hash": "3e10a0b5cc77415ede9556cfb59c7f7e920b069f98c608cdad9f10c2851495c0",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/scripts/bo_dung/mo_rong.py": {
       "hash": "ee7e656050c4de32262ddec8aa570715fc12df06000168f11f472fc2d19bccd2",
@@ -4266,5 +4266,5 @@
     }
   },
   "app_version": "0.593.0",
-  "synced_at": "2026-12-14T19:33:27+07:00"
+  "synced_at": "2026-12-16T11:03:31+07:00"
 }

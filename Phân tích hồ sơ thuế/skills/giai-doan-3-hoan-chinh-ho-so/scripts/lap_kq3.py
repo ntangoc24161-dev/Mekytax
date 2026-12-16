@@ -1,8 +1,14 @@
-"""Lệnh 3: KQ3 kết luận (80 quy tắc, 28 tiêu chí), danh sách dấu hiệu, tệp giải trình 10 sheet, cho MỘT hồ sơ theo cấu hình.
+"""Lệnh 3 (phần KQ3 nội bộ): KQ3 kết luận (80 quy tắc, 28 tiêu chí), danh sách dấu hiệu, tệp giải trình 10 sheet.
 
     python lap_kq3.py <cau_hinh_ho_so.json> --ver v1
 
 Không ghi đè. Dấu hiệu là nội dung cần giải trình, không phải kết luận vi phạm. Tệp giải trình có thông tin cảnh báo: không gửi ra ngoài nguyên trạng.
+
+Chat "chạy lệnh 3" còn phải chạy tiếp bản gửi công ty (cùng lệnh, script khác, không gọi từ đây):
+    python skills/phan-tich-ho-so-thue/scripts/bo_dung/chay.py <cau_hinh_ho_so.json> --thu <thư mục thử>
+    python skills/phan-tich-ho-so-thue/scripts/bo_dung/chay.py <cau_hinh_ho_so.json>
+    python skills/phan-tich-ho-so-thue/scripts/kiem_ban_gui.py <KQ3_Gui_NNT_Giai_trinh_*.xlsx>
+Không gọi chay_ho_so.py khi chỉ chạy Lệnh 3.
 """
 import argparse
 import collections

@@ -34,7 +34,7 @@ Chuẩn hóa từ vụ Phát Hoàng Long (MST 3600974507, QĐKT 7592/QĐ-TCS3 ng
 6. **Tờ trình TNCN.** Căn cứ phải có Luật QLT 108/2025/QH15 ngày 10/12/2025 (thay Luật 38/2019/QH14, không dùng nữa) và QĐKT của vụ; viện dẫn CV 3650/TCT-KTNB (15/8/2017) và CV 1229/TCT-KTNB (09/04/2018).
 7. **Công văn cam kết doanh thu, chi phí, người lao động (tiền lương).** BẮT BUỘC có trong mọi bộ xác minh, lập luôn không hỏi lại.
    - Nguồn khối: phôi `templates/MAU CAM KET DOANH THU VA CHI PHI.docx`; hoặc khối trong `TONG HOP.docx` nếu có; hoặc bản vụ Phát Hoàng Long. Dò khối bằng chữ "V/v: Cam kết doanh thu, chi phí và tiền lương" (từ đoạn ngắt trang trước tiêu đề "CÔNG TY ... Số: ........./ĐKCP" đến hết bảng "Nơi nhận / GIÁM ĐỐC CÔNG TY"). Sao chép bằng `copy.deepcopy`.
-   - Đặt ở CUỐI bộ xác minh, sau tờ trình TNCN, không tạo file riêng.
+   - Đặt ĐẦU bộ xác minh, ngay TRƯỚC Biên bản làm việc (chốt 15/12/2026, vụ Thanh Thanh Phương). Thứ tự bộ: công văn cam kết, Biên bản làm việc, công văn NCC, tờ trình NCC, rồi phần TNCN. Không tạo file riêng. Khi dời trong TONG HOP: chèn khối sau đoạn ngắt section trước đó, thêm đoạn ngắt section mang bản sao `sectPr` cấp body sau khối cam kết, bỏ đoạn trống `sectPr` cũ để không sinh trang trắng; đếm trang lại trên bản copy.
    - Thay đúng vụ: tên công ty, MST, địa chỉ, ngành nghề (theo mặt hàng bán ra), giám đốc, kỳ; kính gửi "Thuế cơ sở 3 Thành phố Đồng Nai". Khối có trường trộn Ten_NNT, MST, Dia_chi, Giam_doc: nếu không trộn thì kiểm tay.
 8. **Gộp vào `TONG HOP.docx` (mặc định, không hỏi lại).** Sau khi dựng xong bộ xác minh (kể cả cam kết), CHUYỂN toàn bộ nội dung vào CUỐI `TONG HOP.docx` của vụ, rồi bỏ file `Ho so xac minh.docx` riêng. Cách làm (python-docx):
    - Sao lưu cả hai file ra thư mục tạm (`%TEMP%`), KHÔNG để file sao lưu trong `0. BIEN BAN`.
@@ -83,3 +83,4 @@ Nguồn duy nhất: `Tong_hop_HDDT_BangKe_<MST>_<KY>.xlsx` (skill `tong-hop-hddt
 - Tổng tiền bảng NCC trong biên bản khớp nguồn; số dòng bảng NCC và TNCN khớp danh sách lọc.
 - Tìm lại các dấu hiệu: cột số tiền còn sót trong công văn NCC, năm 2026 còn trong ngày ban hành, thiếu ô check, chữ không đen.
 - Báo user rõ những gì chưa kiểm được (bản in thật).
+- [2026-12-15] Vụ Thanh Thanh Phương: user chốt công văn cam kết doanh thu, chi phí đặt TRƯỚC Biên bản làm việc trong hồ sơ xác minh (trước đây ở cuối). Kiểm bằng Word COM: cam kết trang 42, biên bản làm việc trang 43, tổng 48 trang.

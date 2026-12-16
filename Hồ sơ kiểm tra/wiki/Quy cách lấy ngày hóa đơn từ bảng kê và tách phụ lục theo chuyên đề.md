@@ -24,3 +24,15 @@ Khi có hai BBXN theo phân công (ví dụ thành viên - chi phí bán hàng; 
 
 Khi BBXN có **phụ lục hóa đơn đính kèm ngay sau phần ký**, số trang trong câu "bao gồm N trang" **bao gồm cả trang phụ lục** (thực tế tính đến 14/12/2026) [[conversations/2026-12-14]]. BBXN không có phụ lục thì không cộng trang phụ lục của biên bản khác (thực tế tính đến 14/12/2026) [[conversations/2026-12-14]].
 - Cần xác minh (append _open-questions).
+
+
+## Mâu thuẫn
+- Quan điểm mới ([[conversations/2026-12-15]]): Phụ lục bảng kê hóa đơn không hợp lệ đính kèm Biên bản xác nhận số liệu, không đính kèm Biên bản kiểm tra (thực tế tính đến 15/12/2026) [[conversations/2026-12-15]]. Phụ lục chỉ chia theo chi phí quản lý doanh nghiệp và chi phí bán hàng, đồng thời chia theo năm đối với từng chi phí (thực tế tính đến 15/12/2026) [[conversations/2026-12-15]].
+- Cần xác minh (append _open-questions).
+
+
+## Mâu thuẫn
+- Quan điểm mới ([[conversations/2026-12-15]]): Khi lập phụ lục loại chi phí trên TONG HOP, gộp thành một bảng tên BẢNG KÊ HÓA ĐƠN KHÔNG HỢP LỆ, chỉ giữ dòng có hóa đơn và tên người bán (thực tế tính đến 15/12/2026). [[conversations/2026-12-15]]
+Bảng 8 cột, có dòng cộng theo từng năm và dòng tổng cộng; cuối bảng có khối chữ ký Giám đốc, Kế toán trưởng, Thành viên, Trưởng đoàn giống biên bản kiểm tra (thực tế tính đến 15/12/2026). [[conversations/2026-12-15]]
+Bảng kê chỉ đính Biên bản xác nhận số liệu; Biên bản kiểm tra không đính và không dẫn
+- Cần xác minh (append _open-questions).

@@ -94,3 +94,19 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-12-14) [[Quy cách lấy ngày hóa đơn từ bảng kê và tách phụ lục theo chuyên đề]]: mâu thuẫn với quan điểm mới - status: open
 
 - [ ] (2026-12-14) [[2025]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-15) [[Quy chuẩn lý do loại chi phí không phục vụ hoạt động sản xuất kinh doanh]]: đề xuất bổ sung từ chat 2026-12-15 (dedup) - status: open
+
+- [ ] (2026-12-15) [[Bảng kê loại chi phí không hợp lệ (BANG KE LOAI CP)]]: đề xuất bổ sung từ chat 2026-12-15 (dedup) - status: open
+
+- [ ] (2026-12-15) [[Sheet LOAI CHI PHI liên kết sheet tính phạt trên Bảng tính]]: đề xuất bổ sung từ chat 2026-12-15 (dedup) - status: open
+
+- [ ] (2026-12-15) [[2020]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-15) [[Quy trình hoàn thiện hồ sơ kiểm tra thuế từ Bảng tính]]: đề xuất bổ sung từ chat 2026-12-15 (dedup) - status: open
+
+- [ ] (2026-12-15) [[Quy cách lấy ngày hóa đơn từ bảng kê và tách phụ lục theo chuyên đề]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-15) [[Quy cách lấy ngày hóa đơn từ bảng kê và tách phụ lục theo chuyên đề]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-15) [[Cấu trúc bộ hồ sơ xác minh NCC rủi ro và TNCN nhiều nguồn thu nhập]]: đề xuất bổ sung từ chat 2026-12-15 (dedup) - status: open
