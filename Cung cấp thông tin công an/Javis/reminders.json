@@ -111,7 +111,7 @@
       "id": "r_1cc2d1abeb",
       "text": "Cửa kiểm CV MOI: trống/không mới thì [SILENT]; có file mới thì tự kích việc xử lý.",
       "mode": "script",
-      "due_at": 1797397200.0,
+      "due_at": 1797483600.0,
       "chat_id": "web:mxo2pixj97tob30w",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -124,10 +124,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797301322.3602338,
-      "fired_at": 1797310814.4352286,
-      "result": "CV MOI có 1 file mới:\n- 7072.pdf\nĐã kích việc xử lý r_4571246c9f (phân loại + workflow).\n",
+      "fired_at": 1797397222.4506917,
+      "result": "[SILENT]\n",
       "error": "",
-      "last_slot": 1797310800.0
+      "last_slot": 1797397200.0
     },
     {
       "id": "r_4571246c9f",
@@ -150,7 +150,51 @@
       "result": "Đang quét CV MOI và xử lý `7072.pdf`. Trước hết tôi nạp quy trình, cửa kiểm sổ và vị trí file.\n\nMCP Hub không hiện tool trong phiên này. Tôi đọc skill, vị trí CV MOI và cửa kiểm sổ trên máy.\n\nCron 12h chỉ báo `7072.pdf` mới. Sáng đã xếp nhóm không chắc; tôi đọc file thật, chạy cửa kiểm sổ rồi phân loại.\n\nĐã đọc `7072.pdf`: CV 3567/CSMT-P2 của CQCSĐT Bộ Công an, nội dung ngăn chặn kê khai. Tôi đối chiếu Drive CV MOI và quy tắc tạm ngưng.\n\nDrive CV MOI chỉ còn `7072.pdf`. Tôi kiểm tra các file sáng còn lại đã bị chuyển hay mất.\n\nĐã chốt: `7072.pdf` không vào nhánh A/B. Tôi ghi nhật ký 12h và bộ nhớ, không kích workflow.\n\n**Quét 12h xong: CV MOI còn 1 file `7072.pdf`. Không chắc nhánh A/B, nên không chạy workflow, không ghi sổ.**\n\nFile này là công văn **3567/CSMT-P2** ngày 04/12/2026 của CQCSĐT Bộ Công an (số đến 7072 ngày 08/12). Kính gửi Thuế TP Đồng Nai, về **ngăn chặn kê khai bổ sung** và bảo toàn dữ liệu Cty TNHH TM DV xây dựng Gia Chí, MST **3604086044** (phường Tân Triều), liên quan Cty Gia Phú Tiền Giang 1201616400. Thiếu điều kiện nhánh A (không yêu cầu cung cấp hồ sơ/tài liệu NNT) và nhánh B (không phải bản trả lời đã ký của Thuế).\n\nCover `Công văn tạm ngừng 3567.CSMT-P2.pdf` đã nằm folder Drive `333. CV 3567-CA DONG NAI-CHUA XAC DINH`; folder đó chưa có `7072.pdf`. Cover Thuế TP giao TCS3 báo cáo trước **16/12/2026**.\n\nAnh chốt giúp: đưa 7072 vào luồng tạm ngưng (`3. TAM NGUNG TIEP NHAN HO SO`, ghép folder 333) hay xử lý như công văn cung cấp hồ sơ.",
       "error": "",
       "last_slot": 1797310817.3428926
+    },
+    {
+      "id": "r_005ef84166",
+      "text": "Gửi Zalo phân công cho TOÀN BỘ CV KT2/KT3 chưa có lịch sử gửi Zalo (đã đối chiếu 15/12/2026). Bỏ Ngọc Cường Phát CV 677 (đã gửi).\n\nLàm đúng skill gui-phan-cong-zalo-kt23:\n1) Soạn tin mẫu 3 dòng/DN; copy PDF vào exports/gui-phan-cong-zalo/.\n2) Gửi XEM TRƯỚC qua bot CA @Kiem_soat_dieu_phoi_bot bằng scripts/gui-telegram-bot-ca.py (nháp tin + file + tên đầu mối).\n3) Vì chủ đã chốt trước \"ok hẹn 8h sáng mai gửi hết các cv chưa gửi zalo\" (15/12/2026), sau khi gửi xem trước thành công thì TIẾP TỤC gửi Zalo thật cho đầu mối (không chờ thêm lệnh trong lượt này), trừ khi xem trước lỗi.\n4) Sau gửi Zalo thành công: cập nhật cột O = Đang xử lý bằng ghi-so-bao-cao-an-toan.py + UPLOAD_UPDATE fileId sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph; trước ghi chạy cua-kiem-dong-bao-cao.py.\n5) Báo kết quả về chat này (đã gửi ai, msgId, đã/chưa ghi sổ).\n\nĐầu mối:\n- KT2 CCT- Nga- TT threadId 973578993300096841 threadType 0\n- KT3 CCT- Tieu Diem threadId 5588572486369282885 threadType 0\n\nDanh sách gửi:\n\nKT2:\n- CÔNG TY TNHH ĐẦU TƯ TỔNG HỢP HOÀI VŨ | CV 19607/CSKT-D3 ngày 12/12/2026 | Hạn trước 20/12/2026\n- CÔNG TY TNHH TMDV KD PHÚ LÂM P&L | CV 18986, CSKT D2-TCNH ngày 07/12/2026 | Hạn trước 25/12/2026\n- CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ XÂY DỰNG GIA CHÍ | CV 3520/CSMT-P2 ngày 02/12/2026 | Hạn trước 19/12/2026\n- CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ XÂY DỰNG GIA CHÍ | CV 3567/CSMT-P2 ngày 04/12/2026 | Hạn [CHƯA XÁC ĐỊNH] nếu sổ trống\n- CÔNG TY TNHH TƯ VẤN KIỂM ĐỊNH XÂY DỰNG TÂN ĐÔNG NAM | CV 11583/CSKT-Đ2 ngày 28/10/2026 | Hạn trước 14/12/2026\n\nKT3:\n- CÔNG TY TNHH HÙNG MẠNH TRƯƠNG | CV 137/CSDT-CSHS ngày 04/12/2026 | Hạn trước 15/12/2026\n- CÔNG TY TNHH VTQP VN | CV 19607/CSKT-D3 ngày 12/12/2026 | Hạn trước 20/12/2026\n- CÔNG TY TNHH MTV MẠNH CƯỜNG PHÁT | CV 0349/CSDT-CSHS ngày 04/12/2026 | Hạn trước 15/12/2026\n- CÔNG TY TNHH XÂY DỰNG VẠN THIÊN PHÁT | CV 11583/CSKT-Đ2 ngày 28/10/2026 | Hạn trước 14/12/2026\n- CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ XÂY DỰNG VIỆT KIẾN MINH | CV trên sổ 1902/ANĐT-Đ2 (anh ghi 4807/ANĐT-Đ2 - đối chiếu sổ trước khi gửi) | Hạn theo sổ\n\nKhông gửi lại CV đã có trong lịch sử Zalo. Gộp tin cùng tổ nếu hợp lý; vẫn tách KT2 và KT3.",
+      "mode": "task",
+      "due_at": 1797382800.0,
+      "chat_id": "web:mxo2pixj97tob30w",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "Gửi Zalo CV KT2/KT3 còn thiếu 8h 16/12",
+      "status": "done",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "javis_schedule",
+      "created_at": 1797345840.9289088,
+      "fired_at": 1797383293.924808,
+      "result": "Đây là job 8h đã chốt: gửi Zalo phân công toàn bộ CV KT2/KT3 chưa có lịch sử. Mình sẽ load skill và đối chiếu sổ trước khi soạn tin.\n\nSkill đã nạp. MCP Zalo không có trong phiên này; mình sẽ dùng CLI và đối chiếu sổ, PDF, lịch sử gửi.\n\nĐang đối chiếu sổ, PDF và CLI Zalo để soạn đúng từng CV.\n\nMình sẽ gọi hub MCP, tải sổ sống và tìm CLI Zalo để đối chiếu từng dòng trước khi gửi.\n\nĐang gọi hub lấy sổ sống, kiểm Zalo và copy PDF.\n\nSổ đã khớp: Việt Kiến Minh là `1902/ANĐT-Đ2`, không phải 4807. Đang copy PDF và gửi xem trước Telegram.\n\nXem trước Telegram đã xong. Đang gửi Zalo thật: KT2 chỉ tin chữ, KT3 tin chữ kèm PDF.\n\n**Chưa gửi được Zalo thật.** Xem trước đã tới bot CA; tin Zalo đầu mối lỗi phiên Agent (`zpw_sek` thiếu hoặc không đúng). Sổ chưa ghi thêm.\n\nĐã gửi `@Kiem_soat_dieu_phoi_bot`: 2 tin nháp (KT2 CCT- Nga- TT, KT3 CCT- Tieu Diem) và 11 PDF. Nháp nằm ở `exports/gui-phan-cong-zalo/2026-12-16/`.\n\nĐối chiếu sổ sống: Việt Kiến Minh ghi **1902/ANĐT-Đ2**, không dùng 4807. Bỏ CV 677 Ngọc Cường Phát (đã gửi). Lịch sử Zalo vẫn chưa có 10 DN còn lại.\n\nGửi Zalo thất bại cả hai đầu mối, không có msgId. Đọc thread vẫn được; cookie gửi từ 18/11, lần gửi thành công gần nhất 01/12. Các dòng này trên sổ đã là **Đang xử lý**, nên không UPLOAD_UPDATE.\n\nCần vào trang Kết nối, quét lại QR Zalo Agent (Mễ Kỳ-ngocnguyen), rồi nhắn em gửi lại đúng nháp này.",
+      "error": "",
+      "last_slot": 1797382800.0
+    },
+    {
+      "id": "r_d6999a388a",
+      "text": "Bắt đầu công việc sau khi đã dọn blocked cũ (chốt chủ 15/12/2026).\n\nThứ tự:\n1) Xử lý Nhánh A 15/12 còn kẹt: việc t_e462fe5cf9b6 (8 CV MOI) - đọc block_reason, op=fix nếu còn cứu được; nếu không thì tạo lại việc bóc tách + phân công đúng workflow quản-lý-công-văn-công-an (chỉ 2 bước, dừng sau phân công).\n2) Tạo lại / chạy Nhánh A 13/12: bóc tách + phân công CV 28311/YC-CSKT (Đắk Lắk, Blue Zone).\n3) Tạo lại / chạy Nhánh B 13/12: đóng sổ bản ký 23368 (CV 1625) và 23098 (CV 34799).\n\nKhông đụng lại các việc blocked cũ đã huỷ tối 15/12.\nBáo kết quả về chat này. Cửa kiểm sổ trước khi ghi Bao_cao.",
+      "mode": "task",
+      "due_at": 1797386400.0,
+      "chat_id": "web:mxo2pixj97tob30w",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "Bắt đầu công việc A/B từ 16/12",
+      "status": "done",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "user",
+      "created_at": 1797346512.4331145,
+      "fired_at": 1797386578.8638904,
+      "result": "Bắt đầu theo thứ tự đã chốt: đọc trạng thái việc `t_e462fe5cf9b6`, rồi xử lý Nhánh A 15/12, Nhánh A 13/12 và Nhánh B 13/12.\n\nCông cụ MCP không hiện trong phiên này; mình sẽ tìm cách gọi `javis_task` và đọc workflow, skill, nhật ký 15/12.\n\nMCP Hub không có tool trong phiên này; mình sẽ tìm API Kanban và nhật ký 15/12 để xử lý việc `t_e462fe5cf9b6`.\n\n`t_e462fe5cf9b6` vẫn blocked vì folder/MOVE chưa đủ 8 bộ. Mình lấy schema `javis_task` và cách gọi API để gỡ hoặc tạo lại.\n\nHTTP Javis đã lên. Tiếp theo lấy `chat_id` của hẹn 09:00 và gọi Kanban.\n\n`t_e462fe5cf9b6` kẹt `needs_input` (không phải `acceptance_failed`), nên mình trả lời để cứu B1 rồi xếp lại A 13/12 và B 13/12, chạy lần lượt.\n\nA 15/12 đã vào hàng chạy. Mình ghi nhớ đợt 09:00 rồi báo kết quả.\n\n**Đã bắt đầu A/B lúc 09:00.** Điều phối đang `auto`, dispatcher chạy.\n\n`op=fix` không dùng được với `t_e462fe5cf9b6` vì kẹt `needs_input` (B1 thiếu folder/MOVE), không phải máy tự kiểm. Đã trả lời để cứu B1: bổ sung folder cho 5893/11583 và 7055/28309, chuyển 7076/3041 khỏi folder 321, không ghi lại dòng sổ 949-970. Việc này **đang chạy**.\n\nĐã xếp 2 việc mới, chạy lần lượt sau A 15/12:\n\n- `t_371f2fe2e13c` - Nhánh A 13/12, CV 28311/YC-CSKT Blue Zone (`wf:quản-lý-công-văn-công-an`)\n- `t_b77a35446bfa` - Nhánh B 13/12, đóng sổ bản ký 23368 (CV 1625) và 23098 (CV 34799) (`wf:theo-doi-cv-tra-loi-da-ky`)\n\nKhông đụng 14 việc đã huỷ tối 15/12. Cửa kiểm sổ nằm trong từng việc, trước khi ghi `Bao_cao`.\n\nKết quả từng việc tự về khung chat này. Tiến độ xem trang Nhiệm vụ.",
+      "error": "",
+      "last_slot": 1797386400.0
     }
   ],
-  "updated": 1797310985.8666108
+  "updated": 1797397222.4547632
 }

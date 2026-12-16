@@ -1,6 +1,4 @@
 ## Bài học (tự học)
-- Trong COMPOSIO_MULTI_EXECUTE_TOOL, `account` phải là sibling của `tool_slug` (cùng cấp tools[]), không nhét trong `arguments` nếu không sẽ bị lỗi Multiple googledrive accounts.
-- Một file PDF có thể là bó nhiều công văn (44321 gồm 10 DN). Đếm trang và đọc số từng trang trước khi tính số dòng sổ.
 - `ghi-so-bao-cao-an-toan.py` chỉ ghi chuỗi, không ghi được ô ngày dạng số. Cần đường ghi ngày riêng trước khi ghi cột D, G, Q, R.
 - Ghi ngày vào sổ phải dùng số serial Excel (lệnh set-dates), không ghi chuỗi dd/mm/yyyy; upload Drive qua upload_local_file lấy s3key rồi GOOGLEDRIVE_UPLOAD_UPDATE_FILE, và kiểm md5 Drive trước và sau khi ghi.
 - GOOGLEDRIVE_UPLOAD_UPDATE_FILE cần tham số `file_to_upload` {name, s3key, mimetype} cùng `fileId`; s3key lấy từ upload_local_file trong sandbox. Sau upload luôn tải lại, kiểm md5 và validate.
@@ -14,3 +12,5 @@
 - Trước khi ghi sổ Drive, phải xác nhận alias trong danh sách COMPOSIO_MANAGE_CONNECTIONS (list) ACTIVE. Lời báo "đã kết nối" không thay được kết quả list, và thử đọc metadata qua alias chưa nối chỉ trả "No account found".
 - Với sổ Drive lớn không đưa được file lên sandbox, gửi spec và script vá (vài chục KB) rồi để sandbox tải bản Drive, vá, upload và kiểm md5 là đường đi được; luôn kiểm md5 gốc trước khi ghi.
 - Trước khi ghi đè file nhật ký có sẵn, đọc lại file cũ hoặc sao lưu; công cụ ghi báo "updated" khi đã có file cùng tên.
+- Khi ghi id folder vào nhật ký, tra lại metadata để xác nhận id là folder (mimeType folder), không lấy id file PDF cùng tên.
+- Khi khôi phục hoặc xóa file Drive, hỏi chủ trước; bản trùng đưa vào thùng rác mà không có chỉ thị phải được khôi phục ngay.

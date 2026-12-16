@@ -1,4 +1,5 @@
 ---
+superseded_by: nhanh-a-b1-8-cv-chua-xong-2026-12-16
 type: business
 provenance: source
 origin: javis-learned
@@ -17,3 +18,7 @@ updated: 2026-12-15
 **Không đụng:** `28311YC-CSKT.pdf` (`t_c004161166ab`); 3 nhóm không chắc (7072+3567 Gia Chi; 13734 HKD Linh Ngo; 7056+QLDN 1902).
 
 **Áp dụng:** Không sang B2 khi Cổng 1 chưa đạt; sửa folder/MOVE đủ 8 bộ (kể cả 5893/11583, 7055/28309), làm rõ hoặc sửa 7076/3041 khỏi 321, rồi verify lại.
+
+
+## Lịch sử
+- [2026-12-16] Bị thay thế bởi [[nhanh-a-b1-8-cv-chua-xong-2026-12-16]] (user đổi thông tin).

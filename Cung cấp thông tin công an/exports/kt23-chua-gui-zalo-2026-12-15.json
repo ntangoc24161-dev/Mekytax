@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-15T21:35+07",
+  "source": "Bao_cao_cong_van.xlsx live Drive",
+  "criteria": "TỔ KT in KT2/KT3 AND TÌNH TRẠNG = Mới",
+  "groups": [
+    {
+      "so_cv": "677/PC03-Đ3",
+      "to": "KT3",
+      "status": "Mới",
+      "dns": [
+        {
+          "row": 905,
+          "folder": "314",
+          "so_cv": "677/PC03-Đ3",
+          "ngay_cv": "07/09/2026",
+          "ngay_den": "",
+          "mst": "3603655925",
+          "ten": "CTY TNHH TM Than Ngọc Cường Phát",
+          "to": "KT3",
+          "cb": "",
+          "status": "Mới",
+          "han": "16/09/2026",
+          "ngay_giao": ""
+        }
+      ]
+    }
+  ]
+}

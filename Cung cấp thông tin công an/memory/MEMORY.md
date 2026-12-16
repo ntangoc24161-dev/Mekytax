@@ -165,3 +165,17 @@
 - [Dừng xử lý 18 CV MOI mới đến 12h ngày 15/12/2026](facts/dung-xu-ly-18-cv-moi-den-12h-2026-12-15.md) - Anh chốt dừng việc sớm r_688d8b66c0; hoàn lại đã thấy để cron 12h nhận lại là mới
 - [Nhánh A 15/12 B1 tám CV mới chưa qua kiểm chứng](facts/nhanh-a-b1-8-cv-chua-xong-2026-12-15.md) - B1 đợt 8 CV MOI 15/12 dừng sau 3 lượt Cổng 1: thiếu folder/MOVE 5893 và 7055; 7076 vào folder 321
 - [Quét CV MOI 12h 15/12: chỉ 7072.pdf, không chắc nhánh](facts/quet-cv-moi-12h-chinh-7072-2026-12-15.md) - Cron 12:00 còn 1 file 7072.pdf (CV 3567/CSMT-P2 ngăn chặn kê khai Gia Chí); không kích A/B
+- [Hẹn gửi Zalo CV KT2/KT3 còn thiếu lúc 8h 16/12](facts/hen-gui-zalo-kt2-kt3-thieu-8h-2026-12-16.md) - Anh chốt 08:00 16/12 gửi hết CV KT2/KT3 chưa có lịch sử Zalo.
+- [Lượt 8h 16/12: xem trước xong, Zalo thật lỗi zpw_sek](facts/hen-8h-gui-zalo-kt23-16-12-preview-chua-gui-that.md) - Đã gửi xem trước bot CA; gửi Zalo thất bại vì phiên Agent hết hạn gửi; sổ chưa ghi.
+- [Dọn blocked Kanban cũ và hẹn bắt đầu A/B từ 16/12](facts/don-kanban-blocked-cu-va-hen-bat-dau-ab-2026-12-16.md) - Anh bảo dọn blocked cũ, bắt đầu việc từ ngày mai; đã hủy 14 thẻ và hẹn 09:00.
+- [Danh sách CV KT2/KT3 chưa có lịch sử gửi Zalo (15/12)](facts/cv-kt2-kt3-chua-lich-su-zalo-2026-12-15.md) - Đối chiếu Zalo đầu mối: chỉ Ngọc Cường Phát CV 677 đã gửi; các CV anh dán còn lại chưa.
+- [Hẹn 09:00 16/12 đã gỡ A 15/12 và xếp lại A/B 13/12](facts/nhanh-a-b-bat-dau-lai-09h-2026-12-16.md) - Answer cứu t_e462fe5cf9b6 (đang chạy); tạo t_371f2fe2e13c (28311) và t_b77a35446bfa (23368/23098) có deps.
+- [Nhánh A 15/12 B1 tám CV vẫn chưa qua Cổng 1 ngày 16/12](facts/nhanh-a-b1-8-cv-chua-xong-2026-12-16.md) - B1 8 CV MOI vẫn blocked sau nhiều lượt verify 16/12 vì chưa tạo folder STT mới theo chỉ thị chủ.
+- [Chủ chỉ thị tạo folder STT mới sau max cho 5893 và 7055](facts/chi-thi-tao-folder-stt-moi-5893-7055-2026-12-16.md) - Với mục 5 (5893+11583) và mục 7 (7055+28309), chủ lệnh tạo STT mới sau max rồi MOVE, dùng luôn không hỏi lại.
+- [Chốt để trống hạn CV 3567 và 1902 khi gửi Zalo 16/12](facts/chot-de-trong-han-cv-3567-1902-gui-zalo-2026-12-16.md)
+- [Còn 2 CV KT1 chưa soạn in phân công ngày 16/12](facts/kt1-con-2-cv-chua-in-phan-cong-2026-12-16.md) - Sổ 08:03 16/12 còn 1124 (Nhóm 4) và 4325 (thiếu nhóm); đợt 08/12 và 13202 đã Đang xử lý.
+- [Đã chốt gửi Zalo thì gửi luôn, không hỏi lại](facts/preference-da-chot-gui-zalo-khong-hoi-lai.md) - Sau lệnh chốt gửi KT2/KT3, không hỏi lại hay giải thích quy tắc an toàn generic.
+- [CV 4325 thiếu nhóm vì chưa backfill sau Cách A](facts/cv-4325-chua-backfill-nhom-sau-cach-a.md) - Folder 284 còn trống cột N vì thiếu CBQL kiểu cũ rồi không được gán lại Nhóm 1-4.
+- [CV 3071 đã chia Nhóm 4 và đang xử lý](facts/cv-3071-da-chia-nhom-4-dang-xu-ly.md) - 3071 không còn hàng chờ in; đã gán Nhóm 4 ngày 15/12.
+- [In phân công KT1 phải ghi chú DN KT2/KT3 cùng công văn](facts/yeu-cau-in-kt1-ghi-chu-dn-kt23.md) - Anh muốn phiếu in KT1 liệt kê thêm công ty KT2/KT3 và ghi rõ tổ.
+- [Quét QR Zalo chiều 16/12 chưa lưu phiên đăng nhập](facts/quet-qr-zalo-chua-luu-phien-chieu-16-12.md) - Anh báo đã quét QR nhưng Agent vẫn loggedIn false; cookie còn bản 18/11.

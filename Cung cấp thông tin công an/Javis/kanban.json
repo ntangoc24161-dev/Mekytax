@@ -12,10 +12,10 @@
       "capability": "files",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "transient",
-      "block_reason": "Hết lượt gói thuê bao đang dùng trong cửa sổ 5 giờ. Khoảng 4 giờ 13 phút nữa mới lại dùng được (tầm 01:30 ngày 12/11, nhà cung cấp nói: resets 6:30pm (UTC)). Đang chờ thì đổi tạm sang Claude Code, xAI Grok Build CLI ở trang Models - hội thoại giữ nguyên. Rút gọn câu hỏi KHÔNG giúp gì ở đây - hạn mức này đếm lượt dùng theo giờ, không đếm độ dài. Bước này chạy bằng trợ lý \"khai-thac-du-lieu-ho-so\", nên muốn chạy tiếp ngay thì trỏ riêng trợ lý đó sang model khác ở trang Models.",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "",
       "idempotency_key": "",
@@ -28,7 +28,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1794404301.8535259,
-      "updated_at": 1794406567.0793803,
+      "updated_at": 1797346498.6695163,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -95,6 +95,10 @@
         {
           "ts": "2026-11-11 14:16",
           "msg": "Hết lượt gói thuê bao đang dùng trong cửa sổ 5 giờ. Khoảng 4 giờ 13 phút nữa mới lại dùng được (tầm 01:30 ngày 12/11, nhà cung cấp nói: resets 6:30pm (UTC)). Đang chờ thì đổi tạm sang Claude Code, xAI Grok Build CLI ở trang Models - hội thoại giữ nguyên. Rút gọn câu hỏi KHÔNG giúp gì ở đây - hạn mức này đếm lượt dùng theo giờ, không đếm độ dài. Bước này chạy bằng trợ lý \"khai-thac-du-lieu-ho-so\", nên muốn chạy tiếp ngay thì trỏ riêng trợ lý đó sang model khác ở trang Models."
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -107,10 +111,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "transient",
-      "block_reason": "Bước 1 (khai-thac-du-lieu-ho-so) chưa qua kiểm chứng sau 3 lượt: Báo cáo ghi ĐẠT nhưng còn sai lệch chưa xử lý và chưa có bằng chứng kiểm chứng độc lập. (1) Row 845 có hạn R = 25/09/2026, sớm hơn ngày giao Q = 05/11/2026, nhiều khả năng sai năm hoặc ngày, nhưng báo cáo không cảnh báo. (2) Row 849 cột R được sửa từ None sang 07/11/2026 mà không nêu hạn lấy từ đâu . Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "",
       "idempotency_key": "",
@@ -123,7 +127,7 @@
       "current_run_id": "",
       "result": "\n[[NEEDS_INPUT]] Bước 1 (khai-thac-du-lieu-ho-so) chưa qua kiểm chứng sau 3 lượt: Báo cáo ghi ĐẠT nhưng còn sai lệch chưa xử lý và chưa có bằng chứng kiểm chứng độc lập. (1) Row 845 có hạn R = 25/09/2026, sớm hơn ngày giao Q = 05/11/2026, nhiều khả năng sai năm hoặc ngày, nhưng báo cáo không cảnh báo. (2) Row 849 cột R được sửa từ None sang 07/11/2026 mà không nêu hạn lấy từ đâu . Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1794459761.4546204,
-      "updated_at": 1794461341.0082245,
+      "updated_at": 1797346498.6885252,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -171,6 +175,10 @@
         {
           "ts": "2026-11-12 05:29",
           "msg": "Bước 1 (khai-thac-du-lieu-ho-so) chưa qua kiểm chứng sau 3 lượt: Báo cáo ghi ĐẠT nhưng còn sai lệch chưa xử lý và chưa có bằng chứng kiểm chứng độc lập. (1) Row 845 có hạn R = 25/09/2026, sớm hơn ngày giao Q = 05/11/2026, nhiều khả năng sai năm hoặc ngày, nhưng báo cáo không cảnh báo. (2) Row 849 cột R được sửa từ None sang 07/11/2026 mà không nêu hạn lấy từ đâu . Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -183,10 +191,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "transient",
-      "block_reason": "Bước 1 (khai-thac-du-lieu-ho-so) chưa qua kiểm chứng sau 3 lượt: Failed to authenticate: OAuth session expired and could not be refreshed. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "idempotency_key": "",
@@ -199,7 +207,7 @@
       "current_run_id": "",
       "result": "\n[[NEEDS_INPUT]] Bước 1 (khai-thac-du-lieu-ho-so) chưa qua kiểm chứng sau 3 lượt: Failed to authenticate: OAuth session expired and could not be refreshed. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1795064844.5703144,
-      "updated_at": 1795066106.218243,
+      "updated_at": 1797346498.7065687,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -250,6 +258,10 @@
         {
           "ts": "2026-11-19 05:28",
           "msg": "Bước 1 (khai-thac-du-lieu-ho-so) chưa qua kiểm chứng sau 3 lượt: Failed to authenticate: OAuth session expired and could not be refreshed. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -378,10 +390,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "acceptance_failed",
-      "block_reason": "PDF 1rtcOtPeUehpp1LzwEHB2DutB7mnh1IJ4 vẫn trong CV MOI, chưa chuyển vào folder 294; NHAP_HO_SO không có dòng 895 (hồ sơ nằm ở XL KET LUAN).",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "idempotency_key": "",
@@ -394,7 +406,7 @@
       "current_run_id": "",
       "result": "## Kết quả: CV 410/CSKT-Đ2 đã \"Đã hoàn thành\" trong sổ sống. Không cần ghi gì thêm.\n\nKết luận lần trước (\"sổ thiếu dòng 895, phải phục hồi\") là sai. Lần đó tôi chỉ tìm ở sheet `NHAP_HO_SO` và không quét các sheet khác. Lần này tôi tải lại sổ sống và tìm trên mọi sheet.\n\n**Sổ sống đọc lại trong lượt này**\n- File `Bao_cao_cong_van.xlsx` (`1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph`, tài khoản `googledrive_ralph-urbane`).\n- md5 `9d698d195a4f0b642de079e6d1a47aa6`, khớp md5 của bytes tải về.\n- modifiedTime `2026-11-22T07:09:39Z`, version 580, 927.501 byte.\n- Sổ không đổi so với lần trước, nên không có lần ghi nào mới trong lượt này.\n\n**Kết quả tìm trên mọi sheet**\n- **`NHAP_HO_SO`:** có dữ liệu đến dòng 864 (dòng cuối là folder 296, CV 1141/CSKT-Đ3, \"Mới\"). Dòng 865 đến 954 trống. Không có folder 294, CV 410, MST 0314201652 hay số 22046. Dòng 895 không tồn tại.\n- **`XL KET LUAN`, dòng 64:** có hồ sơ này.\n  - STT 222, folder 294, CV 410/CSKT-Đ2 ngày 11/06/2026, Cơ quan CSĐT Công an tỉnh Đắk Lắk.\n  - Công ty CP Quốc Tế Cuộc Sống Việt, MST 314201652 (ô sổ mất số 0 đầu, bản ký ghi 0314201652), Tổ KT2.\n  - Trạng thái **Đã hoàn thành**, số trả lời **22046/TCS3-KTr2**, ngày ký **17/11/2026**, tờ trình 21785/DON-KTr1.\n  - Ghi chú trong sổ: nhận bản scan từ CV MOI sáng 18/11.\n- **Folder Drive:** `294. CV 410-CA DAK LAK-KT2-R` (`1X6HeIPSLr5_-9VYviCAWzKxWK7pcxaXy`, sửa lần cuối 18/11 03:20 UTC). Hậu tố `-R` đã có.\n- **Các sheet còn lại:** `TAM_NGUNG`, `HET_TAM_NGUNG`, `DANH_SACH_LOC`, `DANH_MUC` và `DASHBOARD` không có dòng nào cho hồ sơ này.\n\n**Đối chiếu với file CV MOI**\n- File `TRA LOI CV 410.CSKT-Đ2 ngày 11.6.2026 Công an tỉnh Đắk Lắk.pdf` là bản ký thật: 7 chữ ký số, người ký Nguyễn Thị Lệ An, 08:06 ngày 17/11/2026 (lấy từ metadata chữ ký).\n- Doanh nghiệp trong bản trả lời (Công ty CP Quốc Tế Cuộc Sống Việt, MST 0314201652, KT2) khớp dòng sổ.\n\n**Về ngày 17/11 và 18/11**\n- Đây không phải mâu thuẫn. 17/11 là ngày ký, trùng giữa metadata chữ ký, bản scan và dòng sổ. 18/11 là ngày tiếp nhận bản scan vào CV MOI.\n\n**Việc không làm và lý do**\n- Không chạy `set-status` hay `UPLOAD_UPDATE`, vì trạng thái đã đúng và ghi lại có thể làm hỏng sổ.\n- Không xuất danh sách tổng hợp, vì không đóng hồ sơ nào trong lượt này.\n- Không có dòng nào để lập danh sách cảnh báo lỗi.\n\n**Còn một điểm để sếp biết**\n- Dòng 64 `XL KET LUAN` ghi thư mục 294 chưa có PDF công văn gốc 410/CSKT-Đ2 ngày 11/06/2026. Tôi chưa kiểm lại điểm này trong lượt này.\n- Ô \"Số\" và \"ngày\" trong lớp chữ của PDF ký vẫn trống. Số 22046 lấy từ dòng sổ và bản scan, không đọc được từ lớp chữ PDF.",
       "created_at": 1795410350.299672,
-      "updated_at": 1795410800.9294546,
+      "updated_at": 1797346498.7239773,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -469,6 +481,10 @@
         {
           "ts": "2026-11-23 05:13",
           "msg": "PDF 1rtcOtPeUehpp1LzwEHB2DutB7mnh1IJ4 vẫn trong CV MOI, chưa chuyển vào folder 294; NHAP_HO_SO không có dòng 895 (hồ sơ nằm ở XL KET LUAN)."
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -481,10 +497,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "transient",
-      "block_reason": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Kết quả tự thừa nhận chưa ghi dòng nào vào sổ NHAP_HO_SO, nên nhiệm vụ gốc (cập nhật Bao_cao_cong_van.xlsx) chưa hoàn thành. Việc chờ task t_a9ac6d92170e và các điểm cần chủ quyết (bó 44321, hạn 2296, KT3 của 6634, tổ cho 45499) là lý do hợp lý để dừng, nhưng không thay thế được kết quả. Chưa tự kiể. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "idempotency_key": "",
@@ -497,7 +513,7 @@
       "current_run_id": "",
       "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Kết quả tự thừa nhận chưa ghi dòng nào vào sổ NHAP_HO_SO, nên nhiệm vụ gốc (cập nhật Bao_cao_cong_van.xlsx) chưa hoàn thành. Việc chờ task t_a9ac6d92170e và các điểm cần chủ quyết (bó 44321, hạn 2296, KT3 của 6634, tổ cho 45499) là lý do hợp lý để dừng, nhưng không thay thế được kết quả. Chưa tự kiể. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1795669610.147249,
-      "updated_at": 1795670259.2640839,
+      "updated_at": 1797346498.737814,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -545,6 +561,10 @@
         {
           "ts": "2026-11-26 05:17",
           "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Kết quả tự thừa nhận chưa ghi dòng nào vào sổ NHAP_HO_SO, nên nhiệm vụ gốc (cập nhật Bao_cao_cong_van.xlsx) chưa hoàn thành. Việc chờ task t_a9ac6d92170e và các điểm cần chủ quyết (bó 44321, hạn 2296, KT3 của 6634, tổ cho 45499) là lý do hợp lý để dừng, nhưng không thay thế được kết quả. Chưa tự kiể. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -557,10 +577,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "transient",
-      "block_reason": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Không kiểm tra lại file thực tế, chỉ dựa vào báo cáo. Ghi sổ lên đúng fileId và md5 khớp, nhưng chính báo cáo thừa nhận Cổng 1 chưa đóng. Còn 3 số CV mờ (C868, C875, C876) và số đến F877 chưa đối chiếu. MST 3603822566 chỉ có trên VietQR, không có trong DB. Dòng 885 đã ghi CBQL LÊ THỊ MAI dù MST chưa. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "idempotency_key": "",
@@ -573,7 +593,7 @@
       "current_run_id": "",
       "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Không kiểm tra lại file thực tế, chỉ dựa vào báo cáo. Ghi sổ lên đúng fileId và md5 khớp, nhưng chính báo cáo thừa nhận Cổng 1 chưa đóng. Còn 3 số CV mờ (C868, C875, C876) và số đến F877 chưa đối chiếu. MST 3603822566 chỉ có trên VietQR, không có trong DB. Dòng 885 đã ghi CBQL LÊ THỊ MAI dù MST chưa. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1795678684.7277608,
-      "updated_at": 1795679985.6091857,
+      "updated_at": 1797346498.7514904,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -627,6 +647,10 @@
         {
           "ts": "2026-11-26 07:59",
           "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Không kiểm tra lại file thực tế, chỉ dựa vào báo cáo. Ghi sổ lên đúng fileId và md5 khớp, nhưng chính báo cáo thừa nhận Cổng 1 chưa đóng. Còn 3 số CV mờ (C868, C875, C876) và số đến F877 chưa đối chiếu. MST 3603822566 chỉ có trên VietQR, không có trong DB. Dòng 885 đã ghi CBQL LÊ THỊ MAI dù MST chưa. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -639,10 +663,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "acceptance_failed",
-      "block_reason": "Thiếu bản bóc .md 22302/22399, 2 file vẫn trong CV MOI chưa chuyển folder 307/292, chưa set-status/UPLOAD_UPDATE nên sổ chưa Đã hoàn thành",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "idempotency_key": "",
@@ -655,7 +679,7 @@
       "current_run_id": "",
       "result": "Tôi chưa ghi sổ và chưa đóng hồ sơ nào trong lượt này. Chỉ có 1 bản ký thật mới xuất hiện, và nó thiếu căn cứ để đóng hồ sơ.\n\n**Bản ký mới: CV 44898/YC-CSHS (folder 307, KT3)**\n- File `…Công văn trả lời CA TP. Đồng Nai (CÔNG TY HƯNG THỊNH).pdf` nằm trong CV MOI, cập nhật lúc 04:51Z. Đây là bản ký thật: PDF có 6 chữ ký số (Lê Hữu Nghĩa ký 19/11/2026 13:36, 5 dấu Thuế cơ sở 3 lúc 14:35).\n- Bản trả lời gửi CQCSĐT Công an TP Đồng Nai, trả lời CV 44898/YC-CSHS ngày 13/11/2026 về Công ty TNHH Giải pháp Nguồn nhân lực Hưng Thịnh (MST 3603444071). Nó cũng nêu 5 công ty không phát sinh hóa đơn mua vào: MST 3603784575, 3603737254, 3603822566, 3603823834 và 3603442412.\n- DN khớp sổ: dòng 877 trong `NHAP_HO_SO` cùng CV, cùng MST, Tổ KT3, đúng 1 dòng cho 1 DN chính.\n\n**Lý do chưa đóng:**\n1. Ô \"Số …/TCS3-KTr3\" và ngày trong PDF đều trống, nên không có số hiệu trả lời để điền vào sổ. Ngày ký 19/11 chỉ lấy được từ metadata chữ ký.\n2. Sổ ghi `Mới`, chưa qua `Đang xử lý`. Cột F ghi \"14555 (cần đối chiếu)\", ngày 25/11, lệch với ngày ký 19/11. Folder 307 chỉ có CV gốc `44898YC-CSHS 14555.pdf`, nên 14555 có vẻ là số đến, không phải số trả lời. Tôi chưa xác nhận được điều này.\n3. Chưa thấy tờ trình đi kèm.\n\n**Các việc đã làm trước đó trong ngày (nhật ký 11/30), vẫn chờ chủ quyết:**\n- CV 34662 (folder 249) là bản ký thật nhưng chỉ phủ 12 MST, trong khi sổ có 22 dòng (649–670). Chưa đóng.\n- CV 6647 (folder 176) là dự thảo chưa ký, và sổ đã `Đã hoàn thành` từ 21/07. Không đụng.\n\n**Cần anh/chị quyết:**\n- Với CV 44898: số trả lời là gì? Có đóng luôn thành `Đã hoàn thành` ngày ký 19/11 khi chưa có số không?\n- Với CV 34662: đóng 12 dòng khớp, hay chờ trả lời nốt phần còn lại?\n\nChưa làm: `set-status`, `UPLOAD_UPDATE`, đồng bộ hậu tố `-R`, bóc tách `.md` và xuất danh sách tổng hợp. Mọi việc này đều đang chờ hai quyết định trên.",
       "created_at": 1796015122.0406713,
-      "updated_at": 1796015495.0615585,
+      "updated_at": 1797346498.7722273,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -729,6 +753,10 @@
         {
           "ts": "2026-11-30 05:11",
           "msg": "Thiếu bản bóc .md 22302/22399, 2 file vẫn trong CV MOI chưa chuyển folder 307/292, chưa set-status/UPLOAD_UPDATE nên sổ chưa Đã hoàn thành"
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -846,7 +874,7 @@
       "capability": "auto",
       "execution_mode": "full",
       "priority": 2,
-      "status": "todo",
+      "status": "cancelled",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -862,7 +890,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1796094398.6178515,
-      "updated_at": 1796094398.6178515,
+      "updated_at": 1797346498.8643339,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -883,6 +911,10 @@
         {
           "ts": "2026-12-01 03:06",
           "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "todo -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -895,7 +927,7 @@
       "capability": "auto",
       "execution_mode": "full",
       "priority": 2,
-      "status": "todo",
+      "status": "cancelled",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -911,7 +943,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1796094398.8325596,
-      "updated_at": 1796094398.8325596,
+      "updated_at": 1797346498.8797956,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -932,6 +964,10 @@
         {
           "ts": "2026-12-01 03:06",
           "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "todo -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -1064,10 +1100,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "acceptance_failed",
-      "block_reason": "Worker tự báo chưa đóng: sổ dòng 833 CV 1155 vẫn Đang xử lý (chưa set-status/UPLOAD_UPDATE), chưa MOVE IMG_3321 vào folder 293 đã có, nhật ký 00-xu-ly chỉ còn phân loại 12h chứ chưa ghi kết quả nhánh B 22857",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "idempotency_key": "",
@@ -1080,7 +1116,7 @@
       "current_run_id": "",
       "result": "Em chưa đóng hồ sơ nào và chưa ghi sổ. Từ lượt 12:10 đến giờ, Drive không có file ký mới và các điểm vướng cũ vẫn chưa ai quyết.\n\n**Hiện trạng Drive sống**\n- Thư mục `CV MOI` vẫn đúng 10 file, không có bản ký mới.\n- Sổ `Bao_cao_cong_van.xlsx` giữ nguyên md5 `b0d6e29a…`, version 658, nên em không ghi hay upload gì.\n\n**4 bản ký nghi ngờ, chưa đóng**\n| CV | Folder / dòng sổ | Lý do chưa đóng |\n|---|---|---|\n| 22857/TCS3-KTr2 (trả lời CV 1155/PC03-Đ3) | 293, dòng 833, KT2, `Đang xử lý` | Ảnh chụp bản giấy, không có chữ ký số. Ngày viết tay là 30/10, nhưng nội dung nói đã nhận CV ngày 12/11. Văn bản chỉ nhắc 1 trong 2 DN của TCS3 (Khoáng sản 623). Trường Phát JP ở dòng 834 sổ ghi `Thuế TP` / `Không xử lý`, mâu thuẫn với CV gốc. |\n| 34662 (CA Đồng Nai) | 249, dòng 649–670 | Bản ký thật, có 7 chữ ký số. Nhưng PDF chỉ có 12 MST, còn sổ có 22 dòng đều `Đang xử lý`. 11 MST của sổ không có trong PDF, và MST 3603574183 trong PDF lại không có trong sổ. |\n| 44898/YC-CSHS (Hưng Thịnh, file 22302/TCS3-KTr3) | 307, dòng 877, KT3 | Bản ký thật, nhưng sổ ghi `Mới`, chưa qua `Đang xử lý`. Ô Số và ngày trong PDF trống, không có tờ trình. Số \"14555\" ở cột F có vẻ là số đến iOffice, không phải số trả lời. |\n| 22399/TCS3-KTr3 (Hưng Long Thịnh, ảnh JPG) | chưa đối chiếu | Ảnh không có chữ ký số. Việc B2 `t_aff3a5bbbc0a` đang giữ file này. |\n\nCV 6647 (folder 176) là dự thảo chưa ký, và sổ đã `Đã hoàn thành` từ 21/07. Em không đụng vào.\n\n**Cần anh/chị quyết**\n1. Ngày đúng của 22857 là 30/10 hay 30/11?\n2. Dòng 834 (Trường Phát JP) có tính là DN phải trả lời không?\n3. CV 34662: đóng 12 dòng khớp rồi để 10 dòng còn lại, hay chờ bản trả lời bổ sung?\n4. CV 44898: có chuyển dòng 877 `Mới` thẳng sang `Đã hoàn thành` không, và số trả lời lấy ở đâu?\n\nEm chưa xuất danh sách tổng hợp vì chưa có hồ sơ nào được đóng. Có quyết định là em chạy `set-status` rồi `UPLOAD_UPDATE` vào fileId sống (`1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph`), đồng bộ hậu tố `-R` và xuất danh sách.",
       "created_at": 1796101681.7425869,
-      "updated_at": 1796101958.454742,
+      "updated_at": 1797346498.8031757,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1154,6 +1190,10 @@
         {
           "ts": "2026-12-01 05:12",
           "msg": "Worker tự báo chưa đóng: sổ dòng 833 CV 1155 vẫn Đang xử lý (chưa set-status/UPLOAD_UPDATE), chưa MOVE IMG_3321 vào folder 293 đã có, nhật ký 00-xu-ly chỉ còn phân loại 12h chứ chưa ghi kết quả nhánh B 22857"
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -1166,10 +1206,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "transient",
-      "block_reason": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Việc đóng dòng 877-882 chưa đạt. (1) Số CV 22302 chỉ lấy từ tên file, ô Số và ô ngày trong PDF để trống. Dấu đến 25/11 muộn hơn ngày ký 19/11. Đây là mâu thuẫn giữa các nguồn, theo quy tắc phải hỏi chủ trước, nhưng sổ đã chuyển 'Đã hoàn thành' và ghi W/X. (2) Không dùng `ghi-so-bao-cao-an-toan.py se. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "idempotency_key": "",
@@ -1182,7 +1222,7 @@
       "current_run_id": "",
       "result": "\n[[NEEDS_INPUT]] Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Việc đóng dòng 877-882 chưa đạt. (1) Số CV 22302 chỉ lấy từ tên file, ô Số và ô ngày trong PDF để trống. Dấu đến 25/11 muộn hơn ngày ký 19/11. Đây là mâu thuẫn giữa các nguồn, theo quy tắc phải hỏi chủ trước, nhưng sổ đã chuyển 'Đã hoàn thành' và ghi W/X. (2) Không dùng `ghi-so-bao-cao-an-toan.py se. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1796188242.4904454,
-      "updated_at": 1796189661.3645878,
+      "updated_at": 1797346498.8209615,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1242,6 +1282,10 @@
         {
           "ts": "2026-12-02 05:34",
           "msg": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Việc đóng dòng 877-882 chưa đạt. (1) Số CV 22302 chỉ lấy từ tên file, ô Số và ô ngày trong PDF để trống. Dấu đến 25/11 muộn hơn ngày ký 19/11. Đây là mâu thuẫn giữa các nguồn, theo quy tắc phải hỏi chủ trước, nhưng sổ đã chuyển 'Đã hoàn thành' và ghi W/X. (2) Không dùng `ghi-so-bao-cao-an-toan.py se. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -1254,10 +1298,10 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "blocked",
+      "status": "cancelled",
       "needs_approval": false,
-      "block_kind": "needs_input",
-      "block_reason": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Kết quả tự nhận B1 chưa xong: chưa ghi dòng NHAP_HO_SO, chưa tạo folder STT, chưa MOVE PDF, chưa cập nhật cột B, chưa làm B2. Nhiệm vụ yêu cầu hoàn tất đủ checklist B1 mới được báo xong và ô chưa chắc vẫn phải ghi dòng với [CHƯA XÁC ĐỊNH]. Việc thiếu kết nối Composio ralph-urbane chỉ là trở ngại, kh. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "block_kind": "",
+      "block_reason": "",
       "created_by": "chat",
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "idempotency_key": "",
@@ -1270,7 +1314,7 @@
       "current_run_id": "",
       "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Kết quả tự nhận B1 chưa xong: chưa ghi dòng NHAP_HO_SO, chưa tạo folder STT, chưa MOVE PDF, chưa cập nhật cột B, chưa làm B2. Nhiệm vụ yêu cầu hoàn tất đủ checklist B1 mới được báo xong và ô chưa chắc vẫn phải ghi dòng với [CHƯA XÁC ĐỊNH]. Việc thiếu kết nối Composio ralph-urbane chỉ là trở ngại, kh. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1796533606.0211809,
-      "updated_at": 1796534047.2107558,
+      "updated_at": 1797346498.83261,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1330,6 +1374,10 @@
         {
           "ts": "2026-12-06 05:14",
           "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Kết quả tự nhận B1 chưa xong: chưa ghi dòng NHAP_HO_SO, chưa tạo folder STT, chưa MOVE PDF, chưa cập nhật cột B, chưa làm B2. Nhiệm vụ yêu cầu hoàn tất đủ checklist B1 mới được báo xong và ô chưa chắc vẫn phải ghi dòng với [CHƯA XÁC ĐỊNH]. Việc thiếu kết nối Composio ralph-urbane chỉ là trở ngại, kh. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-15 14:54",
+          "msg": "blocked -> cancelled: operator cancel (chat): Chủ chốt 15/12: dọn blocked cũ; bắt đầu công việc từ 16/12"
         }
       ]
     },
@@ -1530,7 +1578,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "todo",
+      "status": "cancelled",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -1546,7 +1594,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1797138257.1348107,
-      "updated_at": 1797138257.1348107,
+      "updated_at": 1797346512.378765,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1565,6 +1613,10 @@
         {
           "ts": "2026-12-13 05:04",
           "msg": "created by cron"
+        },
+        {
+          "ts": "2026-12-15 14:55",
+          "msg": "todo -> cancelled: operator cancel (chat): Chủ chốt 15/12 21:53: hoãn sang 16/12 mới bắt đầu công việc"
         }
       ]
     },
@@ -1577,7 +1629,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "todo",
+      "status": "cancelled",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -1593,7 +1645,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1797138257.1383812,
-      "updated_at": 1797138257.1383812,
+      "updated_at": 1797346512.4083092,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1612,6 +1664,10 @@
         {
           "ts": "2026-12-13 05:04",
           "msg": "created by cron"
+        },
+        {
+          "ts": "2026-12-15 14:55",
+          "msg": "todo -> cancelled: operator cancel (chat): Chủ chốt 15/12 21:53: hoãn sang 16/12 mới bắt đầu công việc"
         }
       ]
     },
@@ -1627,7 +1683,7 @@
       "status": "blocked",
       "needs_approval": false,
       "block_kind": "needs_input",
-      "block_reason": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt. (1) Mục 5 (5893 + cover 11583) và mục 7 (7055 + cover 28309) không có thư mục STT hay chuyển PDF trong báo cáo. Chỉ có 6 thư mục 324–329 cho 8 bộ. (2) Bộ 7076 + QLDN 3041 bị chuyển vào thư mục 321, nhỏ hơn STT lớn nhất là 323. Như vậy không theo quy tắc STT tiếp sau folder max và mâu th. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "block_reason": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt theo chính báo cáo. (1) Chủ yêu cầu tạo folder STT mới sau max cho mục 5 (5893+11583) và mục 7 (7055+cover 28309) rồi MOVE, nhưng báo cáo chỉ xác nhận chúng đang nằm ở folder 322 và 323, không tạo folder mới hay chuyển theo yêu cầu. Chủ nói 'nếu đúng thì ghi bằng chứng' không có trong ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_by": "chat",
       "chat_id": "web:mxo2pixj97tob30w",
       "idempotency_key": "",
@@ -1636,11 +1692,11 @@
       "claimed_by": "",
       "claim_expires_at": 0.0,
       "not_before": 0.0,
-      "last_heartbeat_at": 1797302948.5768857,
+      "last_heartbeat_at": 1797387409.2619264,
       "current_run_id": "",
-      "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt. (1) Mục 5 (5893 + cover 11583) và mục 7 (7055 + cover 28309) không có thư mục STT hay chuyển PDF trong báo cáo. Chỉ có 6 thư mục 324–329 cho 8 bộ. (2) Bộ 7076 + QLDN 3041 bị chuyển vào thư mục 321, nhỏ hơn STT lớn nhất là 323. Như vậy không theo quy tắc STT tiếp sau folder max và mâu th. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt theo chính báo cáo. (1) Chủ yêu cầu tạo folder STT mới sau max cho mục 5 (5893+11583) và mục 7 (7055+cover 28309) rồi MOVE, nhưng báo cáo chỉ xác nhận chúng đang nằm ở folder 322 và 323, không tạo folder mới hay chuyển theo yêu cầu. Chủ nói 'nếu đúng thì ghi bằng chứng' không có trong ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1797301693.5932572,
-      "updated_at": 1797302948.5768857,
+      "updated_at": 1797387409.2619264,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1676,7 +1732,15 @@
           {
             "q": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt. (1) Mục 5 (5893 + cover 11583) và mục 7 (7055 + cover 28309) không có thư mục STT hay chuyển PDF trong báo cáo. Chỉ có 6 thư mục 324–329 cho 8 bộ. (2) Bộ 7076 + QLDN 3041 bị chuyển vào thư mục 321, nhỏ hơn STT lớn nhất là 323. Như vậy không theo quy tắc STT tiếp sau folder max và mâu th. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
             "asked_at": 1797302948.5768535,
-            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt. (1) Mục 5 (5893 + cover 11583) và mục 7 (7055 + cover 28309) không có thư mục STT hay chuyển PDF trong báo cáo. Chỉ có 6 thư mục 324–329 cho 8 bộ. (2) Bộ 7076 + QLDN 3041 bị chuyển vào thư mục 321, nhỏ hơn STT lớn nhất là 323. Như vậy không theo quy tắc STT tiếp sau folder max và mâu th. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt. (1) Mục 5 (5893 + cover 11583) và mục 7 (7055 + cover 28309) không có thư mục STT hay chuyển PDF trong báo cáo. Chỉ có 6 thư mục 324–329 cho 8 bộ. (2) Bộ 7076 + QLDN 3041 bị chuyển vào thư mục 321, nhỏ hơn STT lớn nhất là 323. Như vậy không theo quy tắc STT tiếp sau folder max và mâu th. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "a": "Cứu B1, không làm lại từ đầu. Chủ chốt 09:00 16/12: gỡ t_e462fe5cf9b6 rồi chạy tiếp.\n\n0) Cửa kiểm scripts/cua-kiem-dong-bao-cao.py (telegram ok, VPS không tắt Excel Windows, wait 60s) rồi tự tiếp. Không chờ chat.\n\n1) KHÔNG ghi lại các dòng sổ đã có (949-970). KHÔNG đụng 28311YC-CSKT.pdf. KHÔNG đụng 3 nhóm không chắc: 7072+3567 Gia Chi; 13734 HKD Linh Ngo; 7056+QLDN 1902.\n\n2) Tạo folder STT mới tiếp sau folder max hiện có cho 2 bộ còn thiếu, rồi MOVE PDF+cover khỏi CV MOI, gắn cột B:\n   - Mục 5: 5893.pdf id 1Mx29IlIczM2tYg20gEx6uPia2FVWfVDf + cover 11583 id 1d_SxaY7sLlP_Tu2EWjBL79y_Djk1NB1C\n   - Mục 7: 7055.pdf id 1Z2_XfSemDwG2orsMXk5imaYrES05VCEf + cover 28309 id 1AAB0XXEFdoUvJlRRJYzLfHmZTYAs6ObJ\n\n3) Bộ 7076.pdf + cover QLDN 3041 đang nằm nhầm folder 321 (nhỏ hơn STT max 323): tạo folder STT mới sau max, MOVE sang, cập nhật cột B. Không để trong 321.\n\n4) Folder 329 (CV2 của 88b3521a): một PDF hai CV thì PDF nằm folder 328 là được; ghi rõ nhật ký. Gửi ảnh trang Số mờ qua bot CA @Kiem_so",
+            "answered_at": 1797386537.8522408,
+            "by": "owner"
+          },
+          {
+            "q": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt theo chính báo cáo. (1) Chủ yêu cầu tạo folder STT mới sau max cho mục 5 (5893+11583) và mục 7 (7055+cover 28309) rồi MOVE, nhưng báo cáo chỉ xác nhận chúng đang nằm ở folder 322 và 323, không tạo folder mới hay chuyển theo yêu cầu. Chủ nói 'nếu đúng thì ghi bằng chứng' không có trong ch. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1797387409.2619064,
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt theo chính báo cáo. (1) Chủ yêu cầu tạo folder STT mới sau max cho mục 5 (5893+11583) và mục 7 (7055+cover 28309) rồi MOVE, nhưng báo cáo chỉ xác nhận chúng đang nằm ở folder 322 và 323, không tạo folder mới hay chuyển theo yêu cầu. Chủ nói 'nếu đúng thì ghi bằng chứng' không có trong ch. Quy trình dừng ở đây, không chạy tiếp các bước sau."
           }
         ]
       },
@@ -1702,9 +1766,120 @@
         {
           "ts": "2026-12-15 02:49",
           "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt. (1) Mục 5 (5893 + cover 11583) và mục 7 (7055 + cover 28309) không có thư mục STT hay chuyển PDF trong báo cáo. Chỉ có 6 thư mục 324–329 cho 8 bộ. (2) Bộ 7076 + QLDN 3041 bị chuyển vào thư mục 321, nhỏ hơn STT lớn nhất là 323. Như vậy không theo quy tắc STT tiếp sau folder max và mâu th. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        },
+        {
+          "ts": "2026-12-16 02:02",
+          "msg": "Cứu B1, không làm lại từ đầu. Chủ chốt 09:00 16/12: gỡ t_e462fe5cf9b6 rồi chạy tiếp.\n\n0) Cửa kiểm scripts/cua-kiem-dong-bao-cao.py (telegram ok, VPS không tắt Excel Windows, wait 60s) rồi tự tiếp. Không chờ chat.\n\n1) KHÔNG ghi lại các dòng sổ đã có (949-970). KHÔNG đụng 28311YC-CSKT.pdf. KHÔNG đụng 3 nhóm không chắc: 7072+3567 Gia Chi; 13734 HKD Linh Ngo; 7056+QLDN 1902.\n\n2) Tạo folder STT mới tiếp sau folder max hiện có cho 2 bộ còn thiếu, rồi MOVE PDF+cover khỏi CV MOI, gắn cột B:\n   - Mục 5: "
+        },
+        {
+          "ts": "2026-12-16 02:02",
+          "msg": "claimed by worker:37:bbd64c78"
+        },
+        {
+          "ts": "2026-12-16 02:16",
+          "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: B1 chưa đạt theo chính báo cáo. (1) Chủ yêu cầu tạo folder STT mới sau max cho mục 5 (5893+11583) và mục 7 (7055+cover 28309) rồi MOVE, nhưng báo cáo chỉ xác nhận chúng đang nằm ở folder 322 và 323, không tạo folder mới hay chuyển theo yêu cầu. Chủ nói 'nếu đúng thì ghi bằng chứng' không có trong ch. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        }
+      ]
+    },
+    {
+      "id": "t_371f2fe2e13c",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh A 13/12 (tạo lại 16/12): bóc tách + phân công CV 28311/YC-CSKT (Đắk Lắk, Blue Zone)",
+      "intent": "Tạo lại 16/12/2026 (việc cũ t_c004161166ab đã huỷ tối 15/12 để orchestration không nhặt). Chờ xong t_e462fe5cf9b6.\n\nCửa kiểm scripts/cua-kiem-dong-bao-cao.py (telegram ok, VPS không tắt Excel Windows, wait 60s) rồi tự B1, không chờ chat. Account Drive: cungcapthongtin-mac-dinh / googledrive_ralph-urbane. Folder CV MOI id 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6.\n\nXử lý đúng 1 CV Công an mới:\n28311YC-CSKT.pdf id 1-HoKtqefRn9U10ozGo6HI4bxEn5mvMqf size 41984 (đã tải lại sau bản hỏng 67 byte ngày 09/12). OCR: CONG AN TINH DAK LAK / CQCSĐT / số 28311/YC-CSKT(D3); kính gửi Thuế cơ sở 3 TP Đồng Nai; yêu cầu cung cấp hồ sơ thuế DN Cty TNHH Nông nghiệp Blue Zone MST 0318241769; hạn trả lời trước ~15/12/2026; CBĐT Vũ Tiến Khoa. Vault PDF+OCR: ho-so-cv-moi-2026-12/pdf/28311YC-CSKT.pdf và md/28311YC-CSKT-ocr.txt.\n\nChỉ 2 bước workflow quản-lý-công-văn-công-an: B1 bóc tách+ghi sổ (fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, scripts/ghi-so-bao-cao-an-toan.py + UPLOAD_UPDATE, cấm openpyxl.save) + folder STT + MOVE PDF → B2 phân công (KT1 in / KT2-KT3 Zalo, bắt buộc xem trước bot CA @Kiem_soat_dieu_phoi_bot rồi chờ chốt; chưa chốt thì không in/Zalo, không đổi cột O). DỪNG sau phân công - không soạn thảo. Tra CQT trước khi phân Tổ KT. Không đụng các việc blocked cũ đã huỷ tối 15/12. Không đụng 8 CV của t_e462fe5cf9b6.\n\nKết quả về chat web:mxo2pixj97tob30w.",
+      "route": "wf:quản-lý-công-văn-công-an",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "todo",
+      "needs_approval": false,
+      "block_kind": "",
+      "block_reason": "",
+      "created_by": "user",
+      "chat_id": "web:mxo2pixj97tob30w",
+      "idempotency_key": "nhanh-a-28311-tao-lai-2026-12-16",
+      "attempts": 0,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 0.0,
+      "current_run_id": "",
+      "result": "",
+      "created_at": 1797386555.4315403,
+      "updated_at": 1797386555.4315403,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {},
+      "artifacts": [],
+      "deps": [
+        "t_e462fe5cf9b6"
+      ],
+      "log": [
+        {
+          "ts": "2026-12-16 02:02",
+          "msg": "created by user"
+        }
+      ]
+    },
+    {
+      "id": "t_b77a35446bfa",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh B 13/12 (tạo lại 16/12): đóng sổ bản ký 23368 (CV 1625) và 23098 (CV 34799)",
+      "intent": "Tạo lại 16/12/2026 (việc cũ t_8535b6565330 đã huỷ tối 15/12 để orchestration không nhặt). Chờ xong Nhánh A 15/12 (t_e462fe5cf9b6) và Nhánh A 13/12 (CV 28311) vì cùng ghi sổ Bao_cao.\n\nCửa kiểm scripts/cua-kiem-dong-bao-cao.py rồi tự tiếp. Account Drive bắt buộc: cungcapthongtin-mac-dinh / googledrive_ralph-urbane (mail cungcapthongtin.tcs3tdn@gmail.com). Folder CV MOI id 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6.\n\nXử lý đúng 2 file bản ký:\n1) TRA LOI CV 1625_THUE TP DONG NAI_RAINBOW.pdf id 19FfE1HlpOJu436h-_ShnvkNKP6zNdJDN (số ban hành 23368/TCS3-KTr1 ngày 09/12/2026, trả lời CV 1625/YC-ANDT-D2, DN Rainbow MST 3603625737). Vault: ho-so-cv-moi-2026-12/pdf/TRA LOI CV 1625_THUE TP DONG NAI_RAINBOW.pdf\n2) TRA LOI CV 34799_CA DONG NAI.pdf id 1GKL8E0tyraW1q9t_J2diILxVnPCgLPDd (số ban hành 23098/TCS3-KTr1 ngày 03/12/2026, trả lời CV 34799/YC-CSKT). Vault: ho-so-cv-moi-2026-12/pdf/TRA LOI CV 34799_CA DONG NAI.pdf\n\nChecklist B đủ: số hiệu /TCS3-KTr1 + tên TRA LOI + OCR Thuế cơ sở kính gửi / trả lời theo CV. Cập nhật sổ Đang xử lý → Đã hoàn thành bằng ghi-so-bao-cao-an-toan.py + UPLOAD_UPDATE fileId sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph. Không ghi Đã hoàn thành nếu danh sách DN lệch sổ. Không đụng các việc blocked cũ đã huỷ tối 15/12.\n\nKết quả về chat web:mxo2pixj97tob30w.",
+      "route": "wf:theo-doi-cv-tra-loi-da-ky",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "todo",
+      "needs_approval": false,
+      "block_kind": "",
+      "block_reason": "",
+      "created_by": "user",
+      "chat_id": "web:mxo2pixj97tob30w",
+      "idempotency_key": "nhanh-b-23368-23098-tao-lai-2026-12-16",
+      "attempts": 0,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 0.0,
+      "current_run_id": "",
+      "result": "",
+      "created_at": 1797386555.4522846,
+      "updated_at": 1797386555.4522846,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {},
+      "artifacts": [],
+      "deps": [
+        "t_371f2fe2e13c",
+        "t_e462fe5cf9b6"
+      ],
+      "log": [
+        {
+          "ts": "2026-12-16 02:02",
+          "msg": "created by user"
         }
       ]
     }
   ],
-  "updated": 1797302948.6315238
+  "updated": 1797387409.32633
 }
