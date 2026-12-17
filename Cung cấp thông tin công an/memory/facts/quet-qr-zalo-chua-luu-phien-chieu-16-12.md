@@ -1,4 +1,5 @@
 ---
+superseded_by: lenh-gui-zalo-cv45-chua-gui-vi-mat-phien-2026-12-17
 type: business
 provenance: assistant
 origin: javis-learned
@@ -12,3 +13,7 @@ Thêm: kết nối MCP `javis` lỗi `Header 'X-Javis-Vault' has invalid value` 
 Nháp KT2/KT3 vẫn sẵn `exports/gui-phan-cong-zalo/2026-12-16/`; hạn 3567 và 1902 để trống theo chốt sẵn.
 
 **Áp dụng:** Sau khi trang Kết nối báo đã đăng nhập (và hub `javis` hết lỗi header), gửi ngay nháp đó, không hỏi lại. Cột O `Đang xử lý` chỉ sau khi gửi thành công. Liên quan: [[hen-8h-gui-zalo-kt23-16-12-preview-chua-gui-that]], [[preference-da-chot-gui-zalo-khong-hoi-lai]].
+
+
+## Lịch sử
+- [2026-12-17] Bị thay thế bởi [[lenh-gui-zalo-cv45-chua-gui-vi-mat-phien-2026-12-17]] (user đổi thông tin).

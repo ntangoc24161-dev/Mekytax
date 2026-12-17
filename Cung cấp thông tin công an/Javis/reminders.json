@@ -111,7 +111,7 @@
       "id": "r_1cc2d1abeb",
       "text": "Cửa kiểm CV MOI: trống/không mới thì [SILENT]; có file mới thì tự kích việc xử lý.",
       "mode": "script",
-      "due_at": 1797483600.0,
+      "due_at": 1797570000.0,
       "chat_id": "web:mxo2pixj97tob30w",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -124,10 +124,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797301322.3602338,
-      "fired_at": 1797397222.4506917,
-      "result": "[SILENT]\n",
+      "fired_at": 1797483611.2659836,
+      "result": "CV MOI có 5 file mới:\n- 1797394322851_5588572486369282885_5588572486369282885_3f500d71af68b0e30c19b8d8b964fb9e.jpg\n- 2921ANĐT-Đ1.pdf\n- 3089YC-ANĐT.pdf\n- 45PC03-Đ2.pdf\n- Bản quét lúc 08:43:03 ngày 17 thg 12, 2026.pdf\nĐã kích việc xử lý r_34ac2d03ba (phân loại + workflow).\n",
       "error": "",
-      "last_slot": 1797397200.0
+      "last_slot": 1797483600.0
     },
     {
       "id": "r_4571246c9f",
@@ -194,7 +194,29 @@
       "result": "Bắt đầu theo thứ tự đã chốt: đọc trạng thái việc `t_e462fe5cf9b6`, rồi xử lý Nhánh A 15/12, Nhánh A 13/12 và Nhánh B 13/12.\n\nCông cụ MCP không hiện trong phiên này; mình sẽ tìm cách gọi `javis_task` và đọc workflow, skill, nhật ký 15/12.\n\nMCP Hub không có tool trong phiên này; mình sẽ tìm API Kanban và nhật ký 15/12 để xử lý việc `t_e462fe5cf9b6`.\n\n`t_e462fe5cf9b6` vẫn blocked vì folder/MOVE chưa đủ 8 bộ. Mình lấy schema `javis_task` và cách gọi API để gỡ hoặc tạo lại.\n\nHTTP Javis đã lên. Tiếp theo lấy `chat_id` của hẹn 09:00 và gọi Kanban.\n\n`t_e462fe5cf9b6` kẹt `needs_input` (không phải `acceptance_failed`), nên mình trả lời để cứu B1 rồi xếp lại A 13/12 và B 13/12, chạy lần lượt.\n\nA 15/12 đã vào hàng chạy. Mình ghi nhớ đợt 09:00 rồi báo kết quả.\n\n**Đã bắt đầu A/B lúc 09:00.** Điều phối đang `auto`, dispatcher chạy.\n\n`op=fix` không dùng được với `t_e462fe5cf9b6` vì kẹt `needs_input` (B1 thiếu folder/MOVE), không phải máy tự kiểm. Đã trả lời để cứu B1: bổ sung folder cho 5893/11583 và 7055/28309, chuyển 7076/3041 khỏi folder 321, không ghi lại dòng sổ 949-970. Việc này **đang chạy**.\n\nĐã xếp 2 việc mới, chạy lần lượt sau A 15/12:\n\n- `t_371f2fe2e13c` - Nhánh A 13/12, CV 28311/YC-CSKT Blue Zone (`wf:quản-lý-công-văn-công-an`)\n- `t_b77a35446bfa` - Nhánh B 13/12, đóng sổ bản ký 23368 (CV 1625) và 23098 (CV 34799) (`wf:theo-doi-cv-tra-loi-da-ky`)\n\nKhông đụng 14 việc đã huỷ tối 15/12. Cửa kiểm sổ nằm trong từng việc, trước khi ghi `Bao_cao`.\n\nKết quả từng việc tự về khung chat này. Tiến độ xem trang Nhiệm vụ.",
       "error": "",
       "last_slot": 1797386400.0
+    },
+    {
+      "id": "r_34ac2d03ba",
+      "text": "Quét thư mục CV MOI. Phân loại TỪNG file theo checklist cứng rồi mới trigger.\n\nCỬA KIỂM SỔ (BẮT BUỘC trước mọi bóc tách/ghi sổ, chốt 20/11/2026): nếu nghi Bao_cao_cong_van.xlsx đang mở thì chạy `python scripts/cua-kiem-dong-bao-cao.py` - nhắc bot CA @Kiem_soat_dieu_phoi_bot, best-effort đóng Excel trên máy đang chạy Javis, chờ Drive sync ~60s, rồi TỰ chạy tiếp (KHÔNG chờ chủ trả lời chat). VPS Docker thường không tắt được Excel trên máy Windows của chủ. Chỉ ghi đè đúng 1 file sống Drive fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, không tạo bản dated mới.\n\nNHÁNH B (CV trả lời đã ký) nếu có ≥1 dấu hiệu: (a) số hiệu ban hành dạng …/TCS3-KTr1|KTr2|KTr3; (b) tên file có TRA LOI / TRA_LOI / .signed / ky so / đã ký; (c) OCR: cơ quan ban hành là Thuế cơ sở/Thuế TP, kính gửi Công an, có chữ ký+mộc đỏ, trích yếu kiểu báo cáo kết quả xử lý theo CV… → trigger workflow theo-doi-cv-tra-loi-da-ky (Đang xử lý → Đã hoàn thành). Ưu tiên xử lý đúng file vừa thấy trong CV MOI.\n\nNHÁNH A (CV Công an mới) nếu: cơ quan ban hành là Công an/CQCSĐT/CQANĐT/CSKT/ANĐT (hoặc số hiệu …/CSKT-…, …/ANĐT-…, …/YC-… từ CA) VÀ nội dung yêu cầu cung cấp hồ sơ/tài liệu/thông tin NNT → trigger workflow quản-lý-công-văn-công-an chỉ 2 bước bóc tách → phân công (KT1 in / KT2-KT3 Zalo, bắt buộc xem trước rồi chốt; sau bàn giao cập nhật cột O Đang xử lý). DỪNG sau phân công - không tự soạn thảo.\n\nKHÔNG CHẮC nhánh nào → báo chat kèm tên file + lý do, không tự chọn, không ghi Đã hoàn thành.\nCV MOI trống → trả lời đúng [SILENT].\n\nFILE MỚI CẦN XỬ LÝ NGAY (do cửa kiểm script phát hiện):\n- 1797394322851_5588572486369282885_5588572486369282885_3f500d71af68b0e30c19b8d8b964fb9e.jpg\n- 2921ANĐT-Đ1.pdf\n- 3089YC-ANĐT.pdf\n- 45PC03-Đ2.pdf\n- Bản quét lúc 08:43:03 ngày 17 thg 12, 2026.pdf",
+      "mode": "task",
+      "due_at": 1797483614.1596081,
+      "chat_id": "web:mxo2pixj97tob30w",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "Xử lý 5 CV MOI mới",
+      "status": "done",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "quet-cv-moi.py",
+      "created_at": 1797483611.1609058,
+      "fired_at": 1797483966.084948,
+      "result": "Đang quét CV MOI và chạy cửa kiểm sổ trước khi phân loại từng file.\n\nCửa kiểm sổ và quét CV MOI đang chạy song song với việc đọc workflow.\n\nĐang đọc script quét, cách gọi Drive và workflow quản lý công văn.\n\nĐang gọi hub Drive, chạy cửa kiểm sổ và xem cách kích workflow từ các lần quét trước.\n\nĐang liệt kê Drive, chạy cửa kiểm sổ và tải 5 file mới.\n\nDrive đã liệt kê 5 file. Đang tải về và đọc nội dung để phân loại.\n\nPDF không có lớp chữ. Đang OCR trang 1 từng file và nạp skill đọc scan.\n\nĐã phân loại xong: 3 CV Công an (nhánh A) và 2 bản ký Thuế (nhánh B). Đang kích workflow và ghi nhật ký.\n\nQuét 12h: **5 file mới** trong CV MOI. Cửa kiểm sổ READY. Đã phân loại và kích 2 việc, kết quả tự về khung này, tiến độ ở trang Nhiệm vụ.\n\n**Nhánh A (3 CV Công an)** - việc `t_19c7a9786359`, quy trình quản-lý-công-văn-công-an (bóc tách → phân công, dừng chờ chốt, không soạn thảo):\n- `2921/ANĐT-Đ1` Phú Thọ, Cty Kim Vy Phát (3603731608), hạn 23/12\n- `45/PC03-Đ2` CSKT Đồng Nai, 3 DN, hạn 20/12\n- `3089/YC-ANĐT-Đ2` ANĐT Đồng Nai, Cty Đại Tín Minh (3603382481), hạn 21/12\n\n**Nhánh B (2 bản ký)** - việc `t_5217118ad675`, quy trình theo-doi-cv-tra-loi-da-ky:\n- ~28006/TCS3-KTr3 trả lời 677/PC03-Đ3 (Than Ngọc Cường Phát)\n- ~23429/TCS3-KTr2 trả lời 28622/DON-KTr1 (Gia Chí)\n\nHàng chờ cũ còn `t_e462fe5cf9b6` (A 15/12, kẹt) rồi A/B 13/12, nên 2 việc hôm nay xếp sau. Nhật ký: `ho-so-cv-moi-2026-12/00-xu-ly-cv-moi-2026-12-17.md`.",
+      "error": "",
+      "last_slot": 1797483614.1596081
     }
   ],
-  "updated": 1797397222.4547632
+  "updated": 1797483966.0850418
 }

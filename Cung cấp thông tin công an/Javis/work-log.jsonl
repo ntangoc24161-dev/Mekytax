@@ -41,3 +41,5 @@
 {"ts": 1797383293.9, "kind": "reminder", "ref": "r_005ef84166", "title": "Gửi Zalo CV KT2/KT3 còn thiếu 8h 16/12", "status": "ok", "seconds": 465.7, "mode": "task"}
 {"ts": 1797386578.9, "kind": "reminder", "ref": "r_d6999a388a", "title": "Bắt đầu công việc A/B từ 16/12", "status": "ok", "seconds": 174.4, "mode": "task"}
 {"ts": 1797397222.4, "kind": "reminder", "ref": "r_1cc2d1abeb", "title": "Quét CV MOI 12h (tiết kiệm token)", "status": "ok", "seconds": 2.0, "mode": "script"}
+{"ts": 1797483611.3, "kind": "reminder", "ref": "r_1cc2d1abeb", "title": "Quét CV MOI 12h (tiết kiệm token)", "status": "ok", "seconds": 7.1, "mode": "script"}
+{"ts": 1797483966.1, "kind": "reminder", "ref": "r_34ac2d03ba", "title": "Xử lý 5 CV MOI mới", "status": "ok", "seconds": 331.6, "mode": "task"}

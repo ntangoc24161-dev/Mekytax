@@ -179,3 +179,10 @@
 - [CV 3071 đã chia Nhóm 4 và đang xử lý](facts/cv-3071-da-chia-nhom-4-dang-xu-ly.md) - 3071 không còn hàng chờ in; đã gán Nhóm 4 ngày 15/12.
 - [In phân công KT1 phải ghi chú DN KT2/KT3 cùng công văn](facts/yeu-cau-in-kt1-ghi-chu-dn-kt23.md) - Anh muốn phiếu in KT1 liệt kê thêm công ty KT2/KT3 và ghi rõ tổ.
 - [Quét QR Zalo chiều 16/12 chưa lưu phiên đăng nhập](facts/quet-qr-zalo-chua-luu-phien-chieu-16-12.md) - Anh báo đã quét QR nhưng Agent vẫn loggedIn false; cookie còn bản 18/11.
+- [Quét CV MOI 12h 17/12: 3 CV nhánh A + 2 bản ký](facts/quet-cv-moi-12h-2026-12-17.md) - 2921/ANĐT-Đ1, 45/PC03-Đ2, 3089/YC-ANĐT-Đ2; bản ký ~28006/TCS3-KTr3 và ~23429/TCS3-KTr2.
+- [Nhánh B 17/12 bản ký ~28006 và ~23429 chưa đóng sổ](facts/nhanh-b-28006-23429-chua-dong-2026-12-17.md) - Cron 12h 17/12 xử lý 2 bản ký trả lời; sau 3 lượt kiểm chứng vẫn chưa đóng dòng, chưa -R, chưa xuất danh sách.
+- [Chốt số 28306 và gán bản ký 23429 cho dòng 967 + 975](facts/chot-so-28306-va-gan-23429-dong-967-975-2026-12-17.md) - 17/12 anh chốt 28?06 là 28306; 23429 gán cả hai dòng Gia Chí.
+- [Chỉ gửi Zalo CV hôm nay 17/12, bỏ 10 CV cũ](facts/chot-chi-gui-zalo-cv-hom-nay-17-12-bo-10-cv-cu.md) - Chỉ CV 45; thay quyết định gửi đợt 16/12.
+- [Nhánh A 17/12 B2 đã gửi xem trước 3 CV, chưa chốt in/Zalo](facts/nhanh-a-b2-xem-truoc-3-cv-chua-chot-2026-12-17.md) - Xem trước KT1 (3089, 2921) và nháp Zalo CV 45 đã gửi bot CA; chưa in, chưa Zalo, cột O còn Mới.
+- [Nhánh B 17/12 chưa áp chốt 28306 và 23429 lên sổ](facts/nhanh-b-chua-ap-chot-28306-23429-2026-12-17.md) - Việc t_6b5adf8ddcb5 bị chặn; W905 còn 28?06, dòng 967/975 chưa ghi 23429.
+- [Lệnh gửi Zalo CV 45 ngày 17/12 chưa thực hiện vì mất phiên](facts/lenh-gui-zalo-cv45-chua-gui-vi-mat-phien-2026-12-17.md) - Anh lệnh gửi Zalo CV 45; CLI vẫn loggedIn false, cookie bản 18/11.

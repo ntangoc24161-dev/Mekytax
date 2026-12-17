@@ -1,0 +1,26 @@
+NHÁP SẠCH - PHÂN CÔNG KT2/KT3 CV 45/PC03-Đ2 (ngày 14/12/2026), lập 17/12/2026
+Trạng thái: CHƯA GỬI ZALO. Chờ người dùng chốt "gửi" / "chốt gửi" / "OK".
+
+--- Đầu mối KT2: CCT- Nga- TT (threadId 973578993300096841, DM, tin chữ, không đính kèm PDF) ---
+Tin Zalo sẽ gửi (2 DN):
+
+Thiên Sơn Trang
+CV 45/PC03-Đ2 ngày 14/12/2026
+Hạn thực hiện: trước 20/12/2026
+
+Vinh Quang Phát
+CV 45/PC03-Đ2 ngày 14/12/2026
+Hạn thực hiện: trước 20/12/2026
+
+--- Đầu mối KT3: CCT- Tieu Diem (threadId 5588572486369282885, DM, tin chữ kèm PDF CV 45) ---
+Tin Zalo sẽ gửi (1 DN):
+
+HRS Đỗ Trần
+CV 45/PC03-Đ2 ngày 14/12/2026
+Hạn thực hiện: trước 20/12/2026
+
+--- Ghi chú nội bộ (KHÔNG đưa vào tin Zalo) ---
+- Tên DN lấy đúng như cột K sổ NHAP_HO_SO (dòng 979-981). Tên pháp lý đầy đủ chưa đối chiếu được từ VPS (DB NNT.xls nằm trên Drive I:, không truy cập được ở đây). Cần đối chiếu trước khi gửi thật.
+- CV 45 nêu 3 DN tạm ngừng/không hoạt động; DB NNT ghi đang hoạt động. Cần xác minh.
+- MST: Thiên Sơn Trang 3601500108; HRS Đỗ Trần 3603824757; Vinh Quang Phát 3603890252.
+- Tin Zalo không ghi folder, tình trạng, MST, câu gửi scan.
