@@ -2250,7 +2250,98 @@
           "msg": "Chưa áp chốt 14:09: W905 vẫn [CẦN ĐỐI CHIẾU] 28?06 chứ không phải 28306; O967/O975 còn Đang xử lý, chưa ghi 23429; chưa set-status/UPLOAD và chưa dong-bo -R + xuat-danh-sach-ho-so-ca."
         }
       ]
+    },
+    {
+      "id": "t_87cedc7e9786",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh A 18/12: bóc tách + phân công CV 1985 và 21150",
+      "intent": "Cron quét CV MOI 12:00 18/12/2026. Chỉ xử lý 2 file nhánh A vừa phân loại (Drive folder 1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6, account googledrive_ralph-urbane). OCR RapidOCR đã ghi ho-so-cv-moi-2026-12/md/1985ANĐT-ocr.txt và 21150CSKT-Đ4-ocr.txt; PDF local ho-so-cv-moi-2026-12/pdf/. KHÔNG đụng file tồn Bản quét lúc 08:43:03 ngày 17 thg 12, 2026.pdf (nhánh B 17/12, việc t_6b5adf8ddcb5).\n\n(1) 1985ANĐT.pdf id 1bftsLvPYiybPh1QrXpWKyobRwIge4xPN - Công an TP Đồng Nai, CQ ANĐT, số 1985/ANĐT-Đ2 (OCR 1985/ANDT(D2)) ngày 10/12/2026, dấu đến TCS3 17/12/2026. Trích yếu: phối hợp kiểm tra, rà soát, cung cấp thông tin phục vụ điều tra vụ án hình sự mua bán trái phép hóa đơn. Kính gửi Thuế TP Đồng Nai và Thuế CS3. Yêu cầu rà soát 5 DN từ 2020 đến nay, văn bản phúc đáp kèm hồ sơ tài liệu trước 20/12/2026 (ĐT Đặng Thanh Quang 0392.656.633). DN:\n- Cty TNHH Đồng Phát MST 3601050628\n- Cty TNHH MTV Danh Bảo Tín MST 3603360865 (kèm DS hóa đơn trang 3+)\n- Cty TNHH Phúc Trường Hải MST 3602538305\n- Cty TNHH Huy Đăng Vũ MST 3600980028\n- Cty TNHH Thiên Lộc Vũ MST 3602248814\nTrang 3-8 là danh sách hóa đơn kèm theo, không phải CV riêng.\n\n(2) 21150CSKT-Đ4.pdf id 1iwXZShP4c7rImXvImgEKWs4R8u5c2V8W - Công an tỉnh Thanh Hóa, CQCSĐT PC03 Đội 4, số 21150/CSKT-Đ4 (OCR dễ đọc nhầm 2u50; lấy theo tên file) ngày ~12/2026, dấu đến TCS3 17/12/2026. V/v đề nghị phối hợp giải quyết vụ án. Kính gửi Thuế CS3. Yêu cầu thông tin người đại diện pháp luật + toàn bộ hồ sơ kê khai 2023-2024 (tờ khai, BCTC, quyết toán, bảng kê HĐ mua vào/bán ra) Cty TNHH Nguyệt My MST 3600754364, 439 Phùng Hưng, KP Long Đức 3, P. Tam Phước. Hạn phúc đáp trước 22/12/2026, ĐTV Lê Đức Giang 0977179333.\n\nB1 đủ checklist: cửa kiểm scripts/cua-kiem-dong-bao-cao.py (không chờ chat), bóc md, tra DB NNT + cửa kiểm TCS3, ghi sổ sống fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph bằng scripts/ghi-so-bao-cao-an-toan.py rồi Composio ralph-urbane UPLOAD_UPDATE (cấm openpyxl.save cả workbook; không tạo bản dated). Tạo folder STT tiếp sau max hiện có dưới 1. CUNG CAP CONG AN NAM 2026, MOVE 2 PDF khỏi CV MOI, cập nhật cột B. Ô chưa chắc: [CHƯA XÁC ĐỊNH] rồi vẫn ghi dòng. B2 phân công: KT1 in / KT2-KT3 Zalo, xem trước bot CA @Kiem_soat_dieu_phoi_bot rồi chờ chốt; sau bàn giao cột O Đang xử lý. DỪNG sau phân công, không soạn thảo.",
+      "route": "wf:quản-lý-công-văn-công-an",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "blocked",
+      "needs_approval": false,
+      "block_kind": "needs_input",
+      "block_reason": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Báo cáo không có bằng chứng cho nhiều mục bắt buộc của B1 và B2. (1) Không nói đã chạy cua-kiem-dong-bao-cao.py. (2) Không nói đã gửi Telegram bot CA ảnh trang Số cho CV 21150 (số mờ, có thể là 21450). (3) Không nói đã MOVE 2 PDF khỏi CV MOI. Chỉ nhắc tới folder 339 (CV 21150), không nhắc folder của. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_by": "chat",
+      "chat_id": "web:mxo2pixj97tob30w",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1797571780.490219,
+      "current_run_id": "",
+      "result": "\n[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Báo cáo không có bằng chứng cho nhiều mục bắt buộc của B1 và B2. (1) Không nói đã chạy cua-kiem-dong-bao-cao.py. (2) Không nói đã gửi Telegram bot CA ảnh trang Số cho CV 21150 (số mờ, có thể là 21450). (3) Không nói đã MOVE 2 PDF khỏi CV MOI. Chỉ nhắc tới folder 339 (CV 21150), không nhắc folder của. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_at": 1797570274.6347673,
+      "updated_at": 1797571780.490219,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance_fixed": [
+          "Đã chạy cua-kiem-dong-bao-cao.py trước ghi sổ; ghi đè đúng fileId sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, không tạo bản dated",
+          "NHAP_HO_SO có dòng cho CV 1985/ANĐT-Đ2 đủ 5 DN (Đồng Phát 3601050628, Danh Bảo Tín 3603360865, Phúc Trường Hải 3602538305, Huy Đăng Vũ 3600980028, Thiên Lộc Vũ 3602248814) và CV 21150/CSKT-Đ4 (Nguyệt My 3600754364), đã phân Tổ KT theo cửa kiểm TCS3",
+          "Mỗi hồ sơ có folder STT đúng quy tắc; 2 PDF 1985ANĐT.pdf và 21150CSKT-Đ4.pdf đã MOVE khỏi CV MOI; cột B gắn STT",
+          "B2 đã gửi xem trước KT1 in / KT2-KT3 Zalo qua bot CA; chưa in/gửi Zalo thật nếu chưa chốt; cột O chỉ Đang xử lý sau bàn giao thành công",
+          "Không soạn thảo trả lời; không đụng file Bản quét 17/12 nhánh B"
+        ],
+        "acceptance": [
+          "Đã chạy cua-kiem-dong-bao-cao.py trước ghi sổ; ghi đè đúng fileId sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, không tạo bản dated",
+          "NHAP_HO_SO có dòng cho CV 1985/ANĐT-Đ2 đủ 5 DN (Đồng Phát 3601050628, Danh Bảo Tín 3603360865, Phúc Trường Hải 3602538305, Huy Đăng Vũ 3600980028, Thiên Lộc Vũ 3602248814) và CV 21150/CSKT-Đ4 (Nguyệt My 3600754364), đã phân Tổ KT theo cửa kiểm TCS3",
+          "Mỗi hồ sơ có folder STT đúng quy tắc; 2 PDF 1985ANĐT.pdf và 21150CSKT-Đ4.pdf đã MOVE khỏi CV MOI; cột B gắn STT",
+          "B2 đã gửi xem trước KT1 in / KT2-KT3 Zalo qua bot CA; chưa in/gửi Zalo thật nếu chưa chốt; cột O chỉ Đang xử lý sau bàn giao thành công",
+          "Không soạn thảo trả lời; không đụng file Bản quét 17/12 nhánh B"
+        ],
+        "specifier": "ai",
+        "handoff": [
+          "Chủ chốt in KT1 trên bot CA nếu có DN KT1.",
+          "Chủ chốt gửi Zalo KT2/KT3 trên bot CA nếu có DN KT2/KT3.",
+          "Sau khi chốt bàn giao: cập nhật cột O Đang xử lý."
+        ],
+        "qa": [
+          {
+            "q": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Báo cáo không có bằng chứng cho nhiều mục bắt buộc của B1 và B2. (1) Không nói đã chạy cua-kiem-dong-bao-cao.py. (2) Không nói đã gửi Telegram bot CA ảnh trang Số cho CV 21150 (số mờ, có thể là 21450). (3) Không nói đã MOVE 2 PDF khỏi CV MOI. Chỉ nhắc tới folder 339 (CV 21150), không nhắc folder của. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1797571780.4901848,
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Báo cáo không có bằng chứng cho nhiều mục bắt buộc của B1 và B2. (1) Không nói đã chạy cua-kiem-dong-bao-cao.py. (2) Không nói đã gửi Telegram bot CA ảnh trang Số cho CV 21150 (số mờ, có thể là 21450). (3) Không nói đã MOVE 2 PDF khỏi CV MOI. Chỉ nhắc tới folder 339 (CV 21150), không nhắc folder của. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+          }
+        ]
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-18 05:04",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-18 05:04",
+          "msg": "claimed by worker:37:170bf458"
+        },
+        {
+          "ts": "2026-12-18 05:06",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-18 05:06",
+          "msg": "claimed by worker:37:167aff3c"
+        },
+        {
+          "ts": "2026-12-18 05:29",
+          "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Báo cáo không có bằng chứng cho nhiều mục bắt buộc của B1 và B2. (1) Không nói đã chạy cua-kiem-dong-bao-cao.py. (2) Không nói đã gửi Telegram bot CA ảnh trang Số cho CV 21150 (số mờ, có thể là 21450). (3) Không nói đã MOVE 2 PDF khỏi CV MOI. Chỉ nhắc tới folder 339 (CV 21150), không nhắc folder của. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        }
+      ]
     }
   ],
-  "updated": 1797491931.152905
+  "updated": 1797571780.5788805
 }

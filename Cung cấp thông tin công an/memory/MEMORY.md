@@ -186,3 +186,6 @@
 - [Nhánh A 17/12 B2 đã gửi xem trước 3 CV, chưa chốt in/Zalo](facts/nhanh-a-b2-xem-truoc-3-cv-chua-chot-2026-12-17.md) - Xem trước KT1 (3089, 2921) và nháp Zalo CV 45 đã gửi bot CA; chưa in, chưa Zalo, cột O còn Mới.
 - [Nhánh B 17/12 chưa áp chốt 28306 và 23429 lên sổ](facts/nhanh-b-chua-ap-chot-28306-23429-2026-12-17.md) - Việc t_6b5adf8ddcb5 bị chặn; W905 còn 28?06, dòng 967/975 chưa ghi 23429.
 - [Lệnh gửi Zalo CV 45 ngày 17/12 chưa thực hiện vì mất phiên](facts/lenh-gui-zalo-cv45-chua-gui-vi-mat-phien-2026-12-17.md) - Anh lệnh gửi Zalo CV 45; CLI vẫn loggedIn false, cookie bản 18/11.
+- [Quét CV MOI 12h 18/12: 2 CV nhánh A 1985 và 21150](facts/quet-cv-moi-12h-2026-12-18.md) - 1985/ANĐT-Đ2 (5 DN, hạn 20/12) và 21150/CSKT-Đ4 (Nguyệt My, hạn 22/12); việc t_87cedc7e9786.
+- [Nhánh A 18/12 B1 hai CV mới chưa qua kiểm chứng](facts/nhanh-a-b1-2-cv-chua-xong-2026-12-18.md) - B1 CV 1985 và 21150 blocked sau 3 lượt Cổng 1: thiếu bằng chứng cửa kiểm, Telegram số mờ và MOVE PDF.
+- [CV 21150 folder 339 số mờ có thể là 21450](facts/cv-21150-so-mo-co-the-21450-folder-339.md) - Số hiệu CV CSKT-Đ4 Thanh Hóa đọc 21150 nhưng có thể 21450; folder 339; chờ đối chiếu trang Số.
