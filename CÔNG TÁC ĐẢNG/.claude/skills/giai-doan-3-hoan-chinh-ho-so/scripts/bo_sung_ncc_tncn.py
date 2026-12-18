@@ -97,9 +97,7 @@ def hoa_don_bat_thuong(d, tam=False):
     f0, db = d.f0 or {}, d.danh_ba
     nhap = d.trang_thai_tam if tam else {}
     ncc, hd, mat_hang = {}, {}, mat_hang_bang_ke(d)
-    bk = [x for x in d.bang_ke if x["chieu"] == "MUA"]
-    co = {(x["mst"], Q.tv.so_hd(x["so"])) for x in bk}
-    for x in bk + [x for x in d.hddt if x["chieu"] == "MUA" and (x["mst"], x["so"]) not in co]:
+    for x in d.co_so("MUA"):
         m = x["mst"]
         cv = f0.get(m)
         tt = Q.trang_thai(db.get(m)) if db is not None and m else ""

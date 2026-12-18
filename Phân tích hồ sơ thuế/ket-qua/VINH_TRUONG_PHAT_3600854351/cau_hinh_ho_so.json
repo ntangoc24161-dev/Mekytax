@@ -8,20 +8,18 @@
     2025
   ],
   "che_do": "TT133",
-  "thu_muc_ho_so": "G:\\Other computers\\My Laptop\\1. CONG TAC KIEM TRA\\1- KIEM TRA\\1. KIEM TRA TAI TRU SO NNT\\2026\\Dang kiem tra\\KE HOACH\\VINH_TRUONG_PHAT_3600854351-chua so-KHONG LIEN HE DUOC",
+  "thu_muc_ho_so": "\\\\?\\G:\\Other computers\\My Laptop\\1. CONG TAC KIEM TRA\\1- KIEM TRA\\1. KIEM TRA TAI TRU SO NNT\\2026\\Dang kiem tra\\KE HOACH\\VINH_TRUONG_PHAT_3600854351-chua so-KHONG LIEN HE DUOC",
   "thu_muc_ket_qua": ".",
   "nguon": {
     "hddt_mua": "1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu/HDDT.xlsx",
     "hddt_ban": "1. DU LIEU THO NGANH THUE/1.2. Hoa don dien tu/HDDT.xlsx",
     "to_khai_xml": "1. DU LIEU THO NGANH THUE/1.1. To khai XML/*.xml",
-    "bang_ke_cty": [
-      "2. HO SO NNT CUNG CAP/2.5*/20??-BANG KE*.xlsx"
-    ],
     "danh_ba": "3. DU LIEU BO SUNG & TRA CUU QLT/3.2*/Danh ba NNT 2026-10-04.xls",
     "nkc": {
-      "2024": "2. HO SO NNT CUNG CAP/2.1*/2024-SO SACH.xlsx",
-      "2025": "2. HO SO NNT CUNG CAP/2.1*/2025-SO SACH.xlsx"
-    }
+      "2024": "4. KET QUA PHAN TICH/cau-thanh/chuan-hoa-20261216/NKC_2024_chuan_hoa_tu_so_cong_ty.xlsx",
+      "2025": "4. KET QUA PHAN TICH/cau-thanh/chuan-hoa-20261216/NKC_2025_chuan_hoa_tu_so_cong_ty.xlsx"
+    },
+    "bang_ke": "4. KET QUA PHAN TICH/cau-thanh/chuan-hoa-20261216/BangKe_*_chuan_hoa.xlsx"
   },
   "ghi_chu_nguon": "Dựng 15/12/2026. Kỳ suy từ hồ sơ: tờ khai, BCTC, HĐĐT 2022-2025 (HĐĐT 2021 chỉ 2 HĐ mua; bảng kê tổng hợp cũ 2021-2025). BCTC 2022-2024 mẫu B01a-DNN (TT133), BCTC 2025 ghi TT200/2014: chờ cán bộ xác nhận chế độ. Công ty gửi 2024-2025: sổ sách, công nợ, bảng kê, khấu hao, sao kê ảnh/PDF (chưa OCR). Loại hình, chủ sở hữu chưa xác nhận.",
   "loai_hinh": "TNHH (theo tên); chủ sở hữu chưa xác nhận",
@@ -29,5 +27,10 @@
   "nguon_rui_ro": {
     "cvcbrr": "G:\\Other computers\\My Laptop\\1. CONG TAC KIEM TRA\\2- HOA DON\\1. XU LY RUI RO\\00_SO THEO DOI & BAO CAO\\Theo doi CVCBRR\\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx",
     "cong_an": "I:\\My Drive\\HS CONG AN-2025-2026\\HS CUNG CAP CA 2026\\Bao_cao_cong_van.xlsx"
+  },
+  "tep_ket_qua": {
+    "kq1_1": "KQ1.1_Kiem_ke_CQT_3600854351_2022-2025_v1.xlsx",
+    "kq1_2": "KQ1.2_Kiem_ke_ho_so_NNT_3600854351_2022-2025_v1.xlsx",
+    "kq1_3": "KQ1.3_Danh_gia_ho_so_3600854351_2022-2025_v1.xlsx"
   }
 }

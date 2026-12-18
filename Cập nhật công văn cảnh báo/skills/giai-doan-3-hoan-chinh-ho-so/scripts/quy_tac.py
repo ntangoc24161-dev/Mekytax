@@ -129,13 +129,7 @@ def thu_thap(d, ps):
     o["f0_tra"], o["db_tra"] = f0 is not None, db is not None
     o["mua_f0"] = [s for s in ncc if s["cv"]]
     o["ban_f0"] = sorted({x["mst"] for x in d.hddt if x["chieu"] == "BAN" and f0 and x["mst"] in f0})
-    # người bán F0 chỉ có trên bảng kê (không thấy trên cơ sở hóa đơn đang dùng): tính vào HD01
-    bk = {}
-    for x in d.bang_ke:
-        if x["chieu"] == "MUA" and f0 and x["mst"] in f0 and x["mst"] not in g:
-            s = bk.setdefault(x["mst"], dict(mst=x["mst_hien"], khoa=x["mst"], ten=x["ten"], gt=0.0))
-            s["gt"] += x["gt"]
-    o["mua_f0_bk"] = list(bk.values())
+    o["mua_f0_bk"] = []  # hóa đơn chỉ có trên bảng kê đã nằm trong d.co_so("MUA")
     # chứng từ doanh thu - giá vốn
     ct = {}
     dong = [l for l in d.nkc if l["tk"].startswith(("511", "632")) and not l["du"].startswith("911")]

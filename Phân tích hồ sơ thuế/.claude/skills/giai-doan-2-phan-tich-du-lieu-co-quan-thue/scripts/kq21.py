@@ -156,9 +156,7 @@ def ncc(wb, d):
     ghep = tv.ghep_hoa_don([dict(x) for x in d.hddt if x["chieu"] == "MUA"], [dict(x) for x in d.bang_ke if x["chieu"] == "MUA" and x["nam"] in co_hd])
     mot_nguon = collections.Counter(x["mst"] for x in ghep["chi_hddt"] + ghep["chi_bang_ke"])
     nguon_hd = d.co_so("MUA")
-    co_hddt = {x["mst"] for x in nguon_hd}
-    them = [] if d.ten_co_so == "bảng kê" else [x for x in d.bang_ke if x["chieu"] == "MUA" and x["mst"] not in co_hddt]
-    for x in nguon_hd + them:
+    for x in nguon_hd:
         s = g.setdefault(x["mst"] or x["ten"], dict(mst=x["mst_hien"], khoa=x["mst"], ten=x["ten"], n=0, nam=collections.defaultdict(float), thue=0.0, ds=[]))
         s["n"] += 1
         s["nam"][x["nam"]] += x["gt"]
