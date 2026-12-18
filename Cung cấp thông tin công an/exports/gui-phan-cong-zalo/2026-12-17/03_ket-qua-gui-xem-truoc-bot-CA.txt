@@ -1,0 +1,17 @@
+KẾT QUẢ GỬI XEM TRƯỚC QUA BOT CA @Kiem_soat_dieu_phoi_bot (17/12/2026, khoảng 07:15 UTC)
+Script: scripts/gui-telegram-bot-ca.py (chat_id mặc định của chủ)
+
+Lần 1 - CV 45/PC03-Đ2 (nháp KT2/KT3 sạch + PDF):
+  text ok=True err=
+  file "CV 45PC03-D2 ngay 14-12-2026.pdf" ok=True err=
+  rc=0
+  Ghi chú: script không in message_id, nên chưa có mã tin nhắn Telegram để đối chiếu.
+
+Lần 2 - KT1 xem trước CV 3089 (Nhóm 2) và CV 2921 (Nhóm 3):
+  text ok=True err=
+  file "Phan cong xu ly KT1 theo nhom tu dong 977 den dong 978 ngay in 17-12-2026 XEM TRUOC.pdf" ok=True err=
+  rc=0
+
+Chưa làm: không gửi Zalo, không in, không đổi cột O.
+Lưu ý: lượt nền t_67cc1485c189 vẫn ở trạng thái running; có thể đã gửi một bản xem trước trước đó. Không xác minh được từ file.
+Nháp sạch: 00_NHAP_CV45_ban-sach.txt

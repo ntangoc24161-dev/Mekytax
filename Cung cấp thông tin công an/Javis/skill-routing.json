@@ -13,7 +13,7 @@
   },
   "dong-bo-thu-muc-ca": {
    "learned": [],
-   "shown": 11,
+   "shown": 12,
    "used": 0
   },
   "theo-doi-cung-cap-ca": {
@@ -28,7 +28,7 @@
   },
   "tra-cuu-nnt-tu-dong": {
    "learned": [],
-   "shown": 6,
+   "shown": 7,
    "used": 0
   },
   "query-wiki": {
@@ -43,7 +43,7 @@
   },
   "soan-thao-van-ban": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "javis-builder": {
@@ -93,7 +93,7 @@
   },
   "in-phan-cong-kt1": {
    "learned": [],
-   "shown": 3,
+   "shown": 5,
    "used": 0
   },
   "giai-doan-2-phan-tich-du-lieu-co-quan-thue": {
@@ -103,15 +103,40 @@
   },
   "gui-phan-cong-zalo-kt23": {
    "learned": [],
-   "shown": 2,
+   "shown": 8,
    "used": 0
   },
   "giai-doan-1-kiem-ke-danh-gia": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "quy-che-phoi-hop-kiem-tra-thue": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "doi-chieu-cong-van-thue-tp": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "luat-thuong-mai-dien-tu": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "kiem-tra-thue-thuong-mai-dien-tu": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "pdf-sang-md": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "notes": {
    "learned": [],
    "shown": 1,
    "used": 0

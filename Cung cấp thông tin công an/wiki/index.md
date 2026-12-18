@@ -20,6 +20,4 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Tra cứu CV trả lời đã ký trên mọi sheet sổ Bao_cao]] - Khi theo dõi công văn trả lời đã ký, phải tìm hồ sơ trên mọi sheet của sổ `Bao_c
 - [[Đối chiếu và xử lý công văn trùng trên sổ Bao_cao_cong_van]] - Khi đối chiếu lô công văn mới với sổ `NHAP_HO_SO`, tách hai mức: trùng công văn
 - [[Form báo cáo giải trình hóa đơn rủi ro trong công văn trả lời]] - Khi dự thảo trả lời công văn yêu cầu giải trình hóa đơn rủi ro theo danh sách ng
-- [[Ưu tiên tên doanh nghiệp theo DB NNT khi OCR lệch]] - Khi tên DN trên công văn scan (OCR) khác tên trong DB NNT, ghi theo DB NNT và gh
-- [[Ghi sổ từng phần khi chưa xác định đủ mã số thuế]] - Khi công văn có MST chưa tra được cơ quan thuế quản lý, ghi ngay các DN đã xác đ
-- [[Tra cứu mã số thuế qua cổng công khai]] - Các cổng tra cứu MST công khai hiện chặn truy cập tự động: masothue.com và thuvi
+- [[In phân công KT1 ghi chú doanh nghiệp KT2 KT3]] - Khi in phân công Tổ KT1, phiếu cần bổ sung các công ty cùng công văn đã phân cho

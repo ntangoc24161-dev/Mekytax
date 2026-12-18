@@ -1,10 +1,4 @@
 ## Bài học (tự học)
-- Trước khi `set-status`, tải sổ sống từ Drive và tìm đúng dòng/folder theo số CV; nhật ký cũ ghi "đã ghi dòng N" không đảm bảo dòng đó còn trong sổ sống (sổ từng bị khôi phục, mất dòng).
-- PDF ký số có lớp chữ trống ô Số/ngày vẫn có thể là bản ký thật; dùng `pypdf` đọc `/AcroForm` `/Sig` (tên người ký, `/M` ngày ký) để xác nhận thay vì chỉ dựa OCR.
-- Khi không thấy CV trong sheet `NHAP_HO_SO`, phải quét cả sheet `XL KET LUAN` (hồ sơ đã hoàn thành được chuyển sang đó, cột A là STT, cột B là folder) trước khi kết luận sổ thiếu dòng.
-- Dùng Composio workbench với `account='googledrive_ralph-urbane'` để tải sổ sống (`GOOGLEDRIVE_DOWNLOAD_FILE` trả `s3url`), tính md5 và quét mọi sheet bằng openpyxl; không có account thì lỗi "Multiple googledrive accounts".
-- Bản trả lời đã ký của CV nhiều DN có thể chỉ phủ phần DN thuộc Thuế cơ sở 3; đếm MST trong PDF và so với số dòng của folder trong sổ trước khi set-status.
-- Cột F trong `NHAP_HO_SO` có thể là số đến iOffice (vd "14555 (cần đối chiếu)"), không phải số trả lời. Đừng coi nó là số hiệu CV trả lời khi bản ký trống ô Số.
 - Bản ký ở dạng ảnh chụp bản giấy (JPG) không có chữ ký số để kiểm; phải kiểm ngày viết tay có hợp lý so với ngày CV gốc, và so số DN trả lời với số DN TCS3 trong sổ, trước khi đóng.
 - Sổ NHAP_HO_SO có sẵn cột W (số CV trả lời) và X (ngày ban hành); ghi bằng set-cells và set-dates, ô ngày dùng `--style-row` của một dòng đã có ngày dạng mm-dd-yy (vd 823), không lấy dòng có ô ngày để General.
 - File `NNNNNYC-CSHS.pdf` trong folder có thể là gói nhiều CV liên tiếp lấy số đầu làm tên; đối chiếu số CV từng trang với các dòng sổ liền kề trước khi kết luận tên file sai.
@@ -14,3 +8,9 @@
 - Trong sổ, DN thứ 2 trở đi của một CV nằm ở dòng nối tiếp với cột B trống (vd 441 là CV 6647, 442 là FI). Khi tìm theo số CV phải tìm thêm theo MST trong bản ký.
 - Số "26" Đang xử lý là số folder khác nhau (25 folder + 1 dòng mồ côi không có số folder), còn "101" là số dòng; khi đếm theo folder phải mang số folder xuống mọi dòng nối tiếp (kể cả dòng đã hoàn thành), nếu không sẽ gán nhầm dòng.
 - Khi OCR chậm, đọc ảnh/PDF scan trực tiếp bằng Read (PDF lấy ảnh nhúng bằng pypdf `page.images`) rồi viết `.md` tay vào `D:\HSO CONG AN FILE MD\`.
+- Bản trả lời là scan giấy có chữ ký và mộc đỏ vẫn đạt Cổng 4. Chỉ chờ số hiệu đọc chắc để điền W/X, không lấy "thiếu chữ ký số" làm lý do hoàn dòng.
+- Báo cáo trạng thái sổ phải đọc lại từ sổ sống, không lấy từ báo cáo cũ: dòng 967/975 hóa ra là `Đang xử lý`, không phải `Tạm ngưng` như bản trước ghi.
+- Ghi sổ từ VPS lên Drive: tạo bản vá trên local bằng script an toàn, diff theo `<row>`/`<si>` rồi áp lên sổ sống trong workbench Composio, so sha từng member với bản local, giữ nguyên ZipInfo khi `writestr`, upload s3key, `UPLOAD_UPDATE`, tải lại kiểm md5.
+- Đổi tên folder Drive dùng `proxy_execute` PATCH `drive/v3/files/{id}` với body `name` (không có tool rename riêng); chuyển file dùng `GOOGLEDRIVE_MOVE_FILE` với `add_parents`.
+- Tài khoản Drive Composio đổi theo thời gian (`ralph-urbane` không còn, hiện dùng `googledrive_hub-fister`); gọi `COMPOSIO_SEARCH_TOOLS` để lấy danh sách tài khoản trước, rồi `GET_FILE_METADATA` thẳng theo folderId cố định, vì tìm theo tên thư mục có thể trả rỗng.
+- Máy VPS không có openpyxl; để tra sổ NHAP_HO_SO chỉ đọc, đọc XML bằng zipfile và `sharedStrings` (script mẫu đã dùng, tìm theo MST/số CV).

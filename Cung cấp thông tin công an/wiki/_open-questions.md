@@ -29,4 +29,4 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 
 - [ ] (2026-12-08) [[Xem trước phân công qua Telegram trước khi Zalo hoặc in]]: đề xuất bổ sung từ chat 2026-12-08 (dedup) - status: open
 
-- [ ] (2026-12-15) [[Phân loại hồ sơ xử lý kết luận điều tra và tạm ngưng kê khai]]: đề xuất bổ sung từ chat 2026-12-15 (dedup) - status: open
+- [ ] (2026-12-16) [[Quy-trinh-xu-ly-CV-Cong-an]]: đề xuất bổ sung từ chat 2026-12-16 (dedup) - status: open

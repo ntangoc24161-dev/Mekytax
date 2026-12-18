@@ -74,7 +74,7 @@
 - [Kế hoạch đồng bộ trợ lý và workflow xử lý công văn Công an](facts/ke-hoach-dong-bo-tro-ly-va-workflow-cong-an.md) - Đồng thuận xoá conflict remote, chuẩn hoá workflow 4 bước và cập nhật trigger loop cùng frontmatter trợ lý.
 - [Thống nhất kế hoạch điều chỉnh quy trình 4 bước xử lý hồ sơ Công an](facts/thong-nhat-ke-hoach-dieu-chinh-quy-trinh-4-buoc-ho-so-ca.md) - Người dùng duyệt kế hoạch điều chỉnh quy trình 4 bước có kiểm soát chéo từng khâu
 - [Người dùng chọn để Javis app tự quản lý brain local thay vì backup repo code](facts/preference-quan-ly-brain-local-khong-commit-git-repo-code.md) - Dữ liệu brain cá nhân để Javis app quản lý local, không đẩy hay backup vào git repo code chính.
-- [Thiết lập Reminder quét CV MOI lúc 12h00 hàng ngày](facts/thiet-lap-reminder-quet-cv-moi-12h00-hang-ngay.md) - Reminder r_7c63a0c056 chạy 12:00 hàng ngày trigger workflow quét công văn Công an mới với mức quyền full
+- [Thiết lập Reminder quét CV MOI lúc 12h00 hàng ngày](facts/thiet-lap-reminder-quet-cv-moi-12h00-hang-ngay.md) - Cron script r_1cc2d1abeb lúc 12:00: trống/[SILENT]; có mới thì kích task xử lý (đã huỷ cron AI r_7c63a0c056).
 - [Hiện trạng kiểm soát nghiệm thu 4 cổng hồ sơ Công an ngày 08/11/2026](facts/hien-trang-nghiem-thu-4-cong-ho-so-ca-2026-11-08.md) - Kết quả rà soát 4 cổng nghiệm thu hồ sơ Công an: 0 dòng Mới thuộc KT1, lệch folder 12083 và lẫn 2 file ký số tại folder 276.
 - [Quy định cột Q và R trên sheet NHAP_HO_SO file Bao_cao_cong_van.xlsx](facts/quy-dinh-cot-q-r-sheet-nhap-ho-so.md) - Cột Q ghi Ngày giao công văn (ngày cập nhật lên sổ) và Cột R ghi Hạn thực hiện theo yêu cầu
 - [Cấu trúc cột Q (Ngày giao công văn) và cột R (Hạn thực hiện) trên sheet NHAP_HO_SO](facts/cau-truc-cot-q-r-sheet-nhap-ho-so.md) - Cột Q là Ngày giao công văn (ngày cập nhật lên file) và Cột R là Hạn thực hiện yêu cầu cung cấp thông tin.
@@ -160,16 +160,29 @@
 - [Quét CV MOI 12h 09/12: 0 file mới, còn 28311 hỏng](facts/quet-cv-moi-12h-2026-12-09.md)
 - [Quét CV MOI 12h 13/12: 1 CV mới 28311 + 2 bản ký 23368/23098](facts/quet-cv-moi-12h-2026-12-13.md)
 - [Quét CV MOI 12h 14/12: 0 file mới, 2 việc 13/12 vẫn todo](facts/quet-cv-moi-12h-2026-12-14.md)
+- [Quét CV MOI 15/12: 18 file mới, 8 nhánh A đã kích](facts/quet-cv-moi-12h-2026-12-15.md)
 - [Vô sổ công văn theo thứ tự thư mục tăng dần](facts/vo-so-cong-van-theo-thu-tu-thu-muc-tang-dan.md) - Từ 10/12/2026: ghi sổ theo STT folder nhỏ đến lớn.
-- [Bóc tách CV MOI 14/12: 8 CV Công an, chưa ghi sổ](facts/boc-tach-cv-moi-chua-ghi-so-2026-12-14.md) - Ngày 14/12 đã OCR/bóc tách 8 CV trong 0. CV MOI; chưa ghi Bao_cao, chưa tra CQT, chưa lưu .md.
-- [Skill đối chiếu công văn với Thuế thành phố](facts/skill-doi-chieu-cong-van-thue-tp.md) - Skill `doi-chieu-cong-van-thue-tp`: đối chiếu file Thuế TP với sổ TCS3, Excel đôn đốc KT1-KT3 và bảng báo Thuế TP; không ghi sổ sống, không soạn phúc đáp.
-- [C46028 và C46027 là cùng một công văn](facts/cv-c46028-la-c46027.md) - Anh xác nhận C46028/CSKT-Đ7 trùng C46027 (2552/CAP-PCTP) trên sổ
-- [Danh bạ tổng hợp NNT trên Drive](facts/danh-ba-tong-hop-nnt.md) - File gộp danh bạ 2 và 3 nằm ở I:\My Drive\Danh-ba-tong-hop.xlsx
-- [Alias Drive cungcapthongtin-mac-dinh đã nối lại bằng tài khoản cungcapthongtin.tcs3tdn@gmail.com](facts/alias-drive-cungcapthongtin-mac-dinh-noi-lai-2026-12-15.md) - Từ 15/12/2026 alias cungcapthongtin-mac-dinh đọc được Drive qua kết nối mới; ralph-urbane không còn trong connector Composio.
-- [Trạng thái CV 11583 và 28309 ngày 15/12/2026](facts/trang-thai-cv-11583-28309-2026-12-15.md) - 8/11 DN đã ghi sổ, 3 MST để trống, 4 dự thảo đã lưu
-- [Khi MST chưa rõ: ghi phần đã xác định, để trống phần còn lại](facts/quyet-dinh-ghi-luon-khi-mst-chua-ro.md) - Ghi ngay DN đã rõ trong DB, đọc lại ảnh trước khi bỏ qua, không hỏi lại từng bước
-- [CV 28311 (folder 330) ghi ở dòng 948 sổ NHAP_HO_SO](facts/cv-28311-folder-330-dong-948.md) - CV 28311/YC-CSKT(D3) đã có dòng 948; B948 = 330, Q/R còn trống
-- [Đọc sổ trước khi nói công văn chưa được ghi](facts/kiem-tra-so-truoc-khi-noi-chua-ghi.md) - Không khẳng định công văn chưa có trong sổ NHAP_HO_SO khi chưa đọc sổ
-- [Xác nhận trước khi ghi sổ Bao_cao_cong_van dùng chung](facts/xac-nhan-truoc-khi-ghi-so-dung-chung.md) - Mỗi lần ghi sổ phải được người dùng xác nhận, sao lưu trước và kiểm tra lại sau
-- [Nhóm đã in phiếu giữ nguyên, CV chưa in phân tiếp theo vòng nhóm](facts/quyet-dinh-giu-nhom-da-in-cv-con-lai-theo-vong.md) - File in phân công đã phát giữ nhóm ban đầu; CV còn lại phân tiếp theo thứ tự vòng 1-4
-- [CV 7072 ngăn chặn và CV 3567 của Thuế TP triển khai](facts/cv-7072-ngan-chan-va-3567-thue-tp.md) - 7072 là CV ngăn chặn tạm ngưng của Công an; 3567 là CV Thuế TP triển khai, ghi dòng 975
+- [Dừng xử lý 18 CV MOI mới đến 12h ngày 15/12/2026](facts/dung-xu-ly-18-cv-moi-den-12h-2026-12-15.md) - Anh chốt dừng việc sớm r_688d8b66c0; hoàn lại đã thấy để cron 12h nhận lại là mới
+- [Nhánh A 15/12 B1 tám CV mới chưa qua kiểm chứng](facts/nhanh-a-b1-8-cv-chua-xong-2026-12-15.md) - B1 đợt 8 CV MOI 15/12 dừng sau 3 lượt Cổng 1: thiếu folder/MOVE 5893 và 7055; 7076 vào folder 321
+- [Quét CV MOI 12h 15/12: chỉ 7072.pdf, không chắc nhánh](facts/quet-cv-moi-12h-chinh-7072-2026-12-15.md) - Cron 12:00 còn 1 file 7072.pdf (CV 3567/CSMT-P2 ngăn chặn kê khai Gia Chí); không kích A/B
+- [Hẹn gửi Zalo CV KT2/KT3 còn thiếu lúc 8h 16/12](facts/hen-gui-zalo-kt2-kt3-thieu-8h-2026-12-16.md) - Anh chốt 08:00 16/12 gửi hết CV KT2/KT3 chưa có lịch sử Zalo.
+- [Lượt 8h 16/12: xem trước xong, Zalo thật lỗi zpw_sek](facts/hen-8h-gui-zalo-kt23-16-12-preview-chua-gui-that.md) - Đã gửi xem trước bot CA; gửi Zalo thất bại vì phiên Agent hết hạn gửi; sổ chưa ghi.
+- [Dọn blocked Kanban cũ và hẹn bắt đầu A/B từ 16/12](facts/don-kanban-blocked-cu-va-hen-bat-dau-ab-2026-12-16.md) - Anh bảo dọn blocked cũ, bắt đầu việc từ ngày mai; đã hủy 14 thẻ và hẹn 09:00.
+- [Danh sách CV KT2/KT3 chưa có lịch sử gửi Zalo (15/12)](facts/cv-kt2-kt3-chua-lich-su-zalo-2026-12-15.md) - Đối chiếu Zalo đầu mối: chỉ Ngọc Cường Phát CV 677 đã gửi; các CV anh dán còn lại chưa.
+- [Hẹn 09:00 16/12 đã gỡ A 15/12 và xếp lại A/B 13/12](facts/nhanh-a-b-bat-dau-lai-09h-2026-12-16.md) - Answer cứu t_e462fe5cf9b6 (đang chạy); tạo t_371f2fe2e13c (28311) và t_b77a35446bfa (23368/23098) có deps.
+- [Nhánh A 15/12 B1 tám CV vẫn chưa qua Cổng 1 ngày 16/12](facts/nhanh-a-b1-8-cv-chua-xong-2026-12-16.md) - B1 8 CV MOI vẫn blocked sau nhiều lượt verify 16/12 vì chưa tạo folder STT mới theo chỉ thị chủ.
+- [Chủ chỉ thị tạo folder STT mới sau max cho 5893 và 7055](facts/chi-thi-tao-folder-stt-moi-5893-7055-2026-12-16.md) - Với mục 5 (5893+11583) và mục 7 (7055+28309), chủ lệnh tạo STT mới sau max rồi MOVE, dùng luôn không hỏi lại.
+- [Chốt để trống hạn CV 3567 và 1902 khi gửi Zalo 16/12](facts/chot-de-trong-han-cv-3567-1902-gui-zalo-2026-12-16.md)
+- [Còn 2 CV KT1 chưa soạn in phân công ngày 16/12](facts/kt1-con-2-cv-chua-in-phan-cong-2026-12-16.md) - Sổ 08:03 16/12 còn 1124 (Nhóm 4) và 4325 (thiếu nhóm); đợt 08/12 và 13202 đã Đang xử lý.
+- [Đã chốt gửi Zalo thì gửi luôn, không hỏi lại](facts/preference-da-chot-gui-zalo-khong-hoi-lai.md) - Sau lệnh chốt gửi KT2/KT3, không hỏi lại hay giải thích quy tắc an toàn generic.
+- [CV 4325 thiếu nhóm vì chưa backfill sau Cách A](facts/cv-4325-chua-backfill-nhom-sau-cach-a.md) - Folder 284 còn trống cột N vì thiếu CBQL kiểu cũ rồi không được gán lại Nhóm 1-4.
+- [CV 3071 đã chia Nhóm 4 và đang xử lý](facts/cv-3071-da-chia-nhom-4-dang-xu-ly.md) - 3071 không còn hàng chờ in; đã gán Nhóm 4 ngày 15/12.
+- [In phân công KT1 phải ghi chú DN KT2/KT3 cùng công văn](facts/yeu-cau-in-kt1-ghi-chu-dn-kt23.md) - Anh muốn phiếu in KT1 liệt kê thêm công ty KT2/KT3 và ghi rõ tổ.
+- [Quét QR Zalo chiều 16/12 chưa lưu phiên đăng nhập](facts/quet-qr-zalo-chua-luu-phien-chieu-16-12.md) - Anh báo đã quét QR nhưng Agent vẫn loggedIn false; cookie còn bản 18/11.
+- [Quét CV MOI 12h 17/12: 3 CV nhánh A + 2 bản ký](facts/quet-cv-moi-12h-2026-12-17.md) - 2921/ANĐT-Đ1, 45/PC03-Đ2, 3089/YC-ANĐT-Đ2; bản ký ~28006/TCS3-KTr3 và ~23429/TCS3-KTr2.
+- [Nhánh B 17/12 bản ký ~28006 và ~23429 chưa đóng sổ](facts/nhanh-b-28006-23429-chua-dong-2026-12-17.md) - Cron 12h 17/12 xử lý 2 bản ký trả lời; sau 3 lượt kiểm chứng vẫn chưa đóng dòng, chưa -R, chưa xuất danh sách.
+- [Chốt số 28306 và gán bản ký 23429 cho dòng 967 + 975](facts/chot-so-28306-va-gan-23429-dong-967-975-2026-12-17.md) - 17/12 anh chốt 28?06 là 28306; 23429 gán cả hai dòng Gia Chí.
+- [Chỉ gửi Zalo CV hôm nay 17/12, bỏ 10 CV cũ](facts/chot-chi-gui-zalo-cv-hom-nay-17-12-bo-10-cv-cu.md) - Chỉ CV 45; thay quyết định gửi đợt 16/12.
+- [Nhánh A 17/12 B2 đã gửi xem trước 3 CV, chưa chốt in/Zalo](facts/nhanh-a-b2-xem-truoc-3-cv-chua-chot-2026-12-17.md) - Xem trước KT1 (3089, 2921) và nháp Zalo CV 45 đã gửi bot CA; chưa in, chưa Zalo, cột O còn Mới.
+- [Nhánh B 17/12 chưa áp chốt 28306 và 23429 lên sổ](facts/nhanh-b-chua-ap-chot-28306-23429-2026-12-17.md) - Việc t_6b5adf8ddcb5 bị chặn; W905 còn 28?06, dòng 967/975 chưa ghi 23429.
+- [Lệnh gửi Zalo CV 45 ngày 17/12 chưa thực hiện vì mất phiên](facts/lenh-gui-zalo-cv45-chua-gui-vi-mat-phien-2026-12-17.md) - Anh lệnh gửi Zalo CV 45; CLI vẫn loggedIn false, cookie bản 18/11.
