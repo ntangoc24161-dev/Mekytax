@@ -1,0 +1,8 @@
+2024 items 658 open GT 2513684741 in GT 13357454104 out GT 9425200270 close GT 6445938575
+2025 items 1023 open GT 6461358575 in GT 12265866920 out GT 18727225495 close GT 0
+2024 roll-forward mismatches: 0 negatives: 0 items with nonzero closing: 289
+2025 roll-forward mismatches: 0 negatives: 0 items with nonzero closing: 0
+2024 close GT 6445938575
+carry-forward mismatches (code,2024 close,2025 open): 2
+    ('NMAB20T', 0, 14820000)
+    ('CHANNTB', 0, 600000)

@@ -78,9 +78,32 @@ class DuLieu:
                      ten=x["Ten_DoiTac"] or "", gt=x["GT_chua_thue"], thue=x["Thue_GTGT"], tt=x["GT_chua_thue"] + x["Thue_GTGT"]) for x in K1.in02(self.h)]
 
     def co_so(self, chieu):
-        """Cơ sở hóa đơn theo đối tác: HĐĐT; cấu hình `co_so_mua: "bang_ke"` khi HĐĐT không phủ đủ kỳ."""
-        ds = self.bang_ke if self.h.cfg.get("co_so_mua") == "bang_ke" else self.hddt
-        return [x for x in ds if x["chieu"] == chieu]
+        """Cơ sở hóa đơn theo đối tác: HĐĐT; chiều MUA cộng thêm hóa đơn chỉ có trên bảng kê (xét từng hóa đơn).
+        Cấu hình `co_so_mua: "bang_ke"` khi muốn lấy riêng bảng kê."""
+        if self.h.cfg.get("co_so_mua") == "bang_ke":
+            return [x for x in self.bang_ke if x["chieu"] == chieu]
+        ds = [x for x in self.hddt if x["chieu"] == chieu]
+        return ds + self.mua_chi_bang_ke if chieu == "MUA" else ds
+
+    @cached_property
+    def mua_chi_bang_ke(self):
+        """Dòng bảng kê mua vào của hóa đơn không có trên HĐĐT. Bỏ: hóa đơn đã hủy, bị thay thế; hóa đơn đã có trên HĐĐT
+        nhưng bảng kê ghi MST khác (cùng số, ngày, tiền) để không cộng hai lần."""
+        hd = [x for x in self.hddt if x["chieu"] == "MUA"]
+        co = {(x["mst"], x["so"], x["nam"]) for x in hd}
+        tien = {(x["so"], x["ngay"], round(x["gt"])) for x in hd}
+        huy = {(tv.so_hd(x["So_HD"]), self._mst(x["MST_DoiTac_chuan"]), x["Ngay_HD"])
+               for x in K1.in01(self.h) if x["Chieu"] == "MUA" and x["Tinh_vao_tong"] != "Có"}
+        nhom = collections.defaultdict(list)
+        for x in self.bang_ke:
+            if x["chieu"] == "MUA":
+                nhom[(x["mst"], tv.so_hd(x["so"]), x["ngay"])].append(x)
+        ra = []
+        for (mst, so, ngay), dong in nhom.items():
+            if (mst, so, dong[0]["nam"]) in co or (so, mst, ngay) in huy or (so, ngay, round(sum(x["gt"] for x in dong))) in tien:
+                continue
+            ra += [dict(x, so=so) for x in dong]
+        return ra
 
     @cached_property
     def ten_co_so(self):

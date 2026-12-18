@@ -232,3 +232,6 @@
 - [Trí Quyền: đã điền MST/trạng thái một phần file Cty_chua_co_trang_thai](facts/user-tri-quyen-tra-cuu-mst-trang-thai-doi-tac.md) - 27 dòng đã điền cột K-L; phần lớn chưa xác minh trên cổng chính thức GDT.
 - [Đưa giải trình hàng tồn kho cao vào skill phân tích XNT](facts/decision-dua-giai-trinh-htk-cao-vao-skill-xnt-kho.md) - Chốt đưa mục giải trình HTK cao vào skill để lưu ý các DN sau khi giải trình.
 - [Thành Sen: HTK cao 2024-2025 và hai bản BCTC 2025 lệch nhau](facts/thanh-sen-htk-cao-doi-chieu-bctc-2025.md) - HTK/DT 147% (2024) và 58% (2025); BCTC 2025 có hai bản chênh khoảng 2,8 tỷ, chưa xác định bản nộp.
+- [Thành Sen 3603403068: công nợ khớp BCTC, XNT không khớp tồn kho 2024-2025](facts/thanh-sen-doi-chieu-cong-no-va-xnt-2024-2025.md) - 16/12/2026: 131/331 khớp BCTC cả hai năm; XNT lệch BCTC 5,53 tỷ (2024) và 12,27 tỷ (2025, cuối kỳ XNT bằng 0 ở cả 1.023 mặt hàng).
+- [Đã kiểm kê GĐ1 Vĩnh Trường Phát MST 3600854351 kỳ 2022-2025](facts/user-gd1-vinh-truong-phat-3600854351.md) - 16/12/2026 Lệnh 1 mức C; 80 QT 60 chạy / 14 một phần / 6 chặn; HĐĐT 1.255/429; BK+sổ 2024-2025; NNT không F0/F1/CA.
+- [Vĩnh Trường Phát MST 3600854351 đủ Lệnh 2; thiếu kỳ GTGT và TNCN](facts/user-vtp-3600854351-du-lenh-2-thieu-to-khai.md) - 16/12/2026: đủ Lệnh 2 kỳ 2022-2025; GTGT thiếu 2022 và T1-T11/2023; QTT TNCN thiếu 2022; 8 quý 05/KK nằm IN05.

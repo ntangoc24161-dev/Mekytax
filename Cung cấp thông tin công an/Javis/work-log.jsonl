@@ -36,3 +36,5 @@
 {"ts": 1797213642.9, "kind": "reminder", "ref": "r_a76c1b3e47", "title": "Quét CV MOI 12h (chỉ báo)", "status": "ok", "seconds": 0.1, "mode": "script"}
 {"ts": 1797232679.5, "kind": "reminder", "ref": "r_a76c1b3e47", "title": "Quét CV MOI 12h (chỉ báo)", "status": "ok", "seconds": 0.1, "mode": "script"}
 {"ts": 1797318130.0, "kind": "reminder", "ref": "r_a76c1b3e47", "title": "Quét CV MOI 12h (chỉ báo)", "status": "ok", "seconds": 0.1, "mode": "script"}
+{"ts": 1797405256.5, "kind": "reminder", "ref": "r_a76c1b3e47", "title": "Quét CV MOI 12h (chỉ báo)", "status": "fail", "seconds": 0.3, "mode": "script"}
+{"ts": 1797557472.7, "kind": "reminder", "ref": "r_a76c1b3e47", "title": "Quét CV MOI 12h (chỉ báo)", "status": "fail", "seconds": 5.4, "mode": "script"}

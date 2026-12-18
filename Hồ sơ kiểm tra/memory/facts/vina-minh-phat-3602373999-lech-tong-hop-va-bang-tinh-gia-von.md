@@ -1,4 +1,5 @@
 ---
+superseded_by: vina-minh-phat-3602373999-chot-huong-xu-ly-20261216
 type: business
 provenance: assistant
 origin: javis-learned
@@ -12,3 +13,7 @@ updated: 2026-12-14
 - CPTC bản nháp không điều chỉnh (286.000 năm 2024; 4.511.292 năm 2025).
 - Sổ pro **chưa có** số truy thu/phạt/chậm nộp cho Vina (cột tiền trống).
 - Đề xuất giảm 8 triệu (2024) + 30 triệu (2025) trước đó dựa bản nháp → **không đáng tin**; chờ user xác nhận năm của khoản 78,5 triệu và nguồn số lỗ. (cần xác minh)
+
+
+## Lịch sử
+- [2026-12-16] Bị thay thế bởi [[vina-minh-phat-3602373999-chot-huong-xu-ly-20261216]] (user đổi thông tin).
