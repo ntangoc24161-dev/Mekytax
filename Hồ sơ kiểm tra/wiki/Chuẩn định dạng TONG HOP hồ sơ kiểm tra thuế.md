@@ -19,3 +19,10 @@ Chuẩn định dạng và bố cục bộ hồ sơ tổng hợp kiểm tra thu�
 - **Biên bản kiểm tra (BBKT):** Giữ cấu trúc dòng năm và ĐVT cùng một dòng tương tự BBXN. Giữ nguyên khối giải trình có sẵn của phôi, không chèn thêm khối trùng lặp; năm không chênh lệch chỉ ghi `*/ Không chênh lệch.`; giữ đầy đủ mục III và IV [[conversations/2026-10-08]], [[conversations/2026-11-11]].
 - **Căn cứ pháp lý loại trừ chi phí tài chính:** Nêu lý do `không tương ứng doanh thu` thay cho cách ghi cũ, kèm căn cứ Thông tư 96/2015/TT-BTC đối với giai đoạn trước 2025 hoặc Điều 10 Nghị định 320/2025/NĐ-CP đối với giai đoạn từ năm 2025 trở đi [[conversations/2026-10-08]].
 - **Bảo toàn cấu trúc phôi:** Duy trì 7 khung floating (`tblpPr`), không can thiệp ép giãn dòng `line_spacing=1.15` hàng loạt làm vỡ phôi gốc [[conversations/2026-10-08]].
+
+
+## Mâu thuẫn
+- Quan điểm mới ([[conversations/2026-12-18]]): Khi loại chi phí tài chính (lãi vay, lãi chậm trả), câu giải trình ghi "do Công ty hạch toán chi phí lãi không phục vụ hoạt động sản xuất kinh doanh", không dùng "không tương ứng với doanh thu" (thực tế tính đến 18/12/2026, chốt trên vụ Vina Minh Phát) [[conversations/2026-12-18]].
+
+Lương và khấu hao vẫn dùng "không tương ứng với doanh thu"; hóa đơn có thuế GTGT dùng "không phục vụ hoạt động sản xuất kinh doanh" (cần xác minh khi áp vụ khác) [[conversations/2026-12-18]].
+- Cần xác minh (append _open-questions).

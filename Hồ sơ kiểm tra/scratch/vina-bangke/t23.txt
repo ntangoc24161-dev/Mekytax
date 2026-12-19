@@ -1,0 +1,14 @@
+R0C0: 'NGƯỜI NỘP THUẾ HOẶC \nĐẠI DIỆN HỢP PHÁP CỦA \nNGƯỜI NỘP THUẾ'
+R0C1: 'NGƯỜI NỘP THUẾ HOẶC \nĐẠI DIỆN HỢP PHÁP CỦA \nNGƯỜI NỘP THUẾ'
+R0C2: 'ĐẠI DIỆN ĐOÀN KIỂM TRA'
+R0C3: 'ĐẠI DIỆN ĐOÀN KIỂM TRA'
+R1C0: 'Giám đốc'
+R1C1: 'Kế toán'
+R1C2: 'Thành viên'
+R1C3: 'Trưởng đoàn'
+R2C0: '\n\n\nTrần Như Văn'
+R2C1: '\n\n\nNguyễn Văn Hỏe'
+R2C2: '\n\n\nNguyễn Trần Thu Hà'
+R2C3: '\n\n\nNguyễn Thị Ánh Ngọc'
+--- tblPr ---
+<w:tblPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/offi

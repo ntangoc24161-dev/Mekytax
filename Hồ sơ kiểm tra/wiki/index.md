@@ -59,3 +59,5 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Giải trình thuế GTGT đầu vào theo mốc 01/07/2025]] - Khi loại hóa đơn chi phí có thuế GTGT đầu vào được khấu trừ tương ứng, phần giải
 - [[Chuyển lỗ thuế TNDN trong 5 năm]] - Lỗ TNDN chuyển toàn bộ và liên tục tối đa 5 năm FIFO từ năm tiếp theo năm phát sinh lỗ; hết hạn thì mất quyền; tăng TNCT năm lãi mặc định bị FIFO ăn tiếp.
 - [[Không lấy giá vốn để điều chỉnh chi phí quản lý kinh doanh]] - Khi nội dung kiểm tra là chi phí quản lý kinh doanh, không lấy số giảm giá vốn h
+- [[Quy chuẩn tiêu đề Quyết định xử phạt vi phạm hành chính]] - Tiêu đề Quyết định xử phạt trong hồ sơ kiểm tra ghi Xử phạt vi phạm hành chính,
+- [[Xác định số thuế TNDN truy thu khi thuế suất kê khai khác thuế suất áp dụng]] - Khi doanh nghiệp kê khai TNDN theo một thuế suất cao hơn thuế suất thực tế được

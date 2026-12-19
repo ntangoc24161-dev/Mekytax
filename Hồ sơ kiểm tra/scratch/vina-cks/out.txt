@@ -1,0 +1,58 @@
+=== 2024 Soct642 200
+1: CÔNG TY TNHH VINA MINH PHÁT
+2: G247, KP 7, Phường Long Bình, Thành phố Biên Hoà, Tỉnh Đồng Nai, Việt Nam
+3: SỔ CHI TIẾT CÁC TÀI KHOẢN
+4: Từ ngày 01/01/2024 đến ngày 31/12/2024
+5: Tài khoản 642 - Chi phí quản lý kinh doanh
+7: Số chứng từ | Diễn giải | TK Đối Ứng | Tỷ Giá | Phát sinh | Ngày HD | Số HD | Số dư
+8: Ngày | Số | Nợ | Có | Nợ | Có
+9:            Số dư đầu  kỳ 642
+10: 31/01/2024 | KH/01 | Khấu hao tài sản cố định tháng 1  (-  ) | 2141 | 1 | 1262626 | 1262626
+11: 29/02/2024 | KH/02 | Khấu hao tài sản cố định tháng 2  (-  ) | 2141 | 1 | 1262626 | 2525252
+12: 07/03/2024 | PC0001 | Tủ lạnh (CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI DỊCH VỤ PHÚ THỊNH HƯNG- 5219 ) | 1111 | 1 | 12900000 | 07/03/2024 | 5219 | 15425252
+13: 07/03/2024 | PC0002 | Mua CKS (CÔNG TY CỔ PHẦN TRUYỀN THÔNG THC- 68 ) | 1111 | 1 | 1363636 | 07/03/2024 | 68 | 16788888
+14: 31/03/2024 | KH/03 | Khấu hao tài sản cố định tháng 3  (-  ) | 2141 | 1 | 1262626 | 18051514
+15: 30/04/2024 | KH/04 | Khấu hao tài sản cố định tháng 4  (-  ) | 2141 | 1 | 1262626 | 19314140
+16: 27/05/2024 | PC0001 | Phần mềm hóa đơn điện tử (Cty TNHH CN Vĩnh HY- 2587 ) | 1111 | 1 | 500000 | 27/05/2024 | 2587 | 19814140
+17: 31/05/2024 | KH/05 | Khấu hao tài sản cố định tháng 5  (-  ) | 2141 | 1 | 1262626 | 21076766
+18: 30/06/2024 | KH/06 | Khấu hao tài sản cố định tháng 6  (-  ) | 2141 | 1 | 1262626 | 22339392
+19: 31/07/2024 | KH/07 | Khấu hao tài sản cố định tháng 7  (-  ) | 2141 | 1 | 1262626 | 23602018
+20: 23/08/2024 | 20687 | Tủ mát Sanaky VH 168KL (CT TNHH MTV TM DV PHÚ THỊNH HƯNG- 20687 ) | 1111 | 1 | 5627273 | 23/08/2024 | 20687 | 29229291
+21: 31/08/2024 | KH/08 | Khấu hao tài sản cố định tháng 8  (-  ) | 2141 | 1 | 1262626 | 30491917
+22: 30/09/2024 | KH/09 | Khấu hao tài sản cố định tháng 9  (-  ) | 2141 | 1 | 1262626 | 31754543
+23: 31/10/2024 | KH/10 | Khấu hao tài sản cố định tháng 10  (-  ) | 2141 | 1 | 1262626 | 33017169
+24: 30/11/2024 | KH/11 | Khấu hao tài sản cố định tháng 11  (-  ) | 2141 | 1 | 1262626 | 34279795
+25: 31/12/2024 | FKC | Kc thuế (Trần Như Văn-  ) | 33382 | 1 | 3000000 | 37279795
+26: 31/12/2024 | KH/12 | Khấu hao tài sản cố định tháng 12  (-  ) | 2141 | 1 | 1262626 | 38542421
+27: 31/12/2024 | PK14 | KC dthu,cfi (TN001-  ) | 911 | 1 | 38542421
+28:            Cộng phát sinh trong kỳ 642 | 38542421 | 38542421
+29:            Số dư cuối kỳ 642
+30: 31/12/2024 |            Cộng lũy kế từ đầu quý | 38542421 | 38542421
+=== 2025 Soct642 200
+1: CÔNG TY TNHH VINA MINH PHÁT
+2: G247, KP 7, Phường Long Bình, Thành phố Biên Hoà, Tỉnh Đồng Nai, Việt Nam
+3: SỔ CHI TIẾT CÁC TÀI KHOẢN
+4: Từ ngày 01/01/2025 đến ngày 31/12/2025
+5: Tài khoản 642 - Chi phí quản lý kinh doanh
+7: Số chứng từ | Diễn giải | TK Đối Ứng | Tỷ Giá | Phát sinh | Ngày HD | Số HD | Số dư
+8: Ngày | Số | Nợ | Có | Nợ | Có
+9:            Số dư đầu  kỳ 642
+10: 31/01/2025 | KH/01 | Khấu hao tài sản cố định tháng 1  (-  ) | 2141 | 1 | 1262626 | 1262626
+11: 28/02/2025 | KH/02 | Khấu hao tài sản cố định tháng 2  (-  ) | 2141 | 1 | 1262626 | 2525252
+12: 31/03/2025 | KH/03 | Khấu hao tài sản cố định tháng 3  (-  ) | 2141 | 1 | 1262626 | 3787878
+13: 30/04/2025 | KH/04 | Khấu hao tài sản cố định tháng 4  (-  ) | 2141 | 1 | 1262626 | 5050504
+14: 30/05/2025 | 2530 | Phần mềm hóa đơn điện tử, từ ngày 27/05/2025 đến ngày 27/05/2026 (CT TNHH CÔNG NGHỆ VĨNH HY- 2530 ) | 1111 | 1 | 500000 | 30/05/2025 | 2530 | 5550504
+15: 31/05/2025 | KH/05 | Khấu hao tài sản cố định tháng 5  (-  ) | 2141 | 1 | 1262626 | 6813130
+16: 30/06/2025 | KH/06 | Khấu hao tài sản cố định tháng 6  (-  ) | 2141 | 1 | 1262626 | 8075756
+17: 31/07/2025 | KH/07 | Khấu hao tài sản cố định tháng 7  (-  ) | 2141 | 1 | 1262626 | 9338382
+18: 31/08/2025 | KH/08 | Khấu hao tài sản cố định tháng 8  (-  ) | 2141 | 1 | 1262626 | 10601008
+19: 30/09/2025 | KH/09 | Khấu hao tài sản cố định tháng 9  (-  ) | 2141 | 1 | 1262626 | 11863634
+20: 31/10/2025 | KH/10 | Khấu hao tài sản cố định tháng 10  (-  ) | 2141 | 1 | 1262626 | 13126260
+21: 04/11/2025 | 1884157 | vivo Y04 (4-64GB) - Vàng Trắng (CN CT CỔ PHẦN THẾ GIỚI DI ĐỘNG- 1884157 ) | 1111 | 1 | 2722222 | 04/11/2025 | 1884157 | 15848482
+22: 30/11/2025 | KH/11 | Khấu hao tài sản cố định tháng 11  (-  ) | 2141 | 1 | 1262626 | 17111108
+23: 31/12/2025 | KH/12 | Khấu hao tài sản cố định tháng 12  (-  ) | 2141 | 1 | 1262626 | 18373734
+24: 31/12/2025 | PKC1 | KC DTHU CFI (NV001-  ) | 33382 | 1 | 3000000 | 21373734
+25: 31/12/2025 | PKC1 | KC DTHU CFI (NV001-  ) | 911 | 1 | 21373734
+26:            Cộng phát sinh trong kỳ 642 | 21373734 | 21373734
+27:            Số dư cuối kỳ 642
+28: 31/12/2025 |            Cộng lũy kế từ đầu quý | 21373734 | 21373734

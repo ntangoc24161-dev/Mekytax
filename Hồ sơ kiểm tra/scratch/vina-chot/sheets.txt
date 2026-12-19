@@ -1,0 +1,19 @@
+BB                                  dims=B3:P39 max_row=39 max_col=16 state=hidden
+KQKDSXKD                            dims=A1:AO64 max_row=64 max_col=41 state=visible
+KQKD                                dims=A2:P29 max_row=29 max_col=16 state=visible
+CĐKT                                dims=A1:V110 max_row=110 max_col=22 state=hidden
+EBITDA                              dims=A1:J64 max_row=64 max_col=10 state=hidden
+CDKT                                dims=A1:V109 max_row=109 max_col=22 state=visible
+GTGT                                dims=A1:V155 max_row=155 max_col=22 state=visible
+So sánh DThu,                       dims=A1:R64 max_row=64 max_col=18 state=visible
+DTCHEP                              dims=A1:L355 max_row=355 max_col=12 state=visible
+QHNS 970                            dims=A1:O39 max_row=39 max_col=15 state=visible
+QHNS                                dims=A1:N42 max_row=42 max_col=14 state=hidden
+GNT                                 dims=A1:K49 max_row=49 max_col=11 state=visible
+TINH PHAT + CHAM NOP (C T)          dims=A1:R74 max_row=74 max_col=18 state=visible
+LOẠI LƯƠNG                          dims=A1:G87 max_row=87 max_col=7 state=visible
+TNCN                                dims=A1:X55 max_row=55 max_col=24 state=visible
+BANG KE KO HOP LE                   dims=A1:XFA144 max_row=144 max_col=16381 state=hidden
+BANG KE KO HOP LE  (2)              dims=A1:XEX152 max_row=152 max_col=16378 state=hidden
+GNT TNDN                            dims=A1:K23 max_row=23 max_col=11 state=hidden
+TINH PHAT + CHAM NOP (CU)           dims=A1:W63 max_row=63 max_col=23 state=hidden

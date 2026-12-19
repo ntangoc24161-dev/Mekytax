@@ -11,6 +11,7 @@ Nguồn chuẩn mắt: `templates/TONG HOP CHUAN DINH DANG.docx` và fact `chuan
    - Thành viên (CPTC): 1 chỉ tiêu/năm, TT = 1.
    - Trưởng đoàn (QLDN + bán hàng): **2 chỉ tiêu trong 1 bảng/năm**, TT = 1 cho QLDN, TT = 2 cho bán hàng (không tách 2 bảng).
 3. Có chênh: thêm dòng tiêu đề `Giải trình số liệu chênh lệch qua kiểm tra:`, xuống hàng mới `*/` + nội dung giải trình + căn cứ (TT 96/2015 trước 2025; NĐ 320/2025 từ 2025).
+   - Chi phí tài chính (lãi vay): `*/ Chi phí tài chính giảm X đồng, do Công ty hạch toán chi phí lãi không phục vụ hoạt động sản xuất kinh doanh. Căn cứ ...`
    - QLDN có cả lương/KH và khoản còn lại: `*/ Chi phí quản lý doanh nghiệp giảm X đồng, gồm:` rồi hai dòng `+` (lương+KH = không tương ứng với doanh thu; phần còn lại = không phục vụ HĐSXKD + `Chi tiết phụ lục đính kèm`).
    - Có thuế GTGT đầu vào trên DS LOAI CP: thêm `*/ Thuế GTGT đầu vào được khấu trừ giảm tương ứng là ...` ngay dưới dòng hóa đơn (TT 26/2015 trước 01/07/2025; NĐ 181/2025 từ 01/07/2025). GTGT = 0 thì bỏ dòng này.
    - Bán hàng và CPTC mỗi ý một `*/` riêng.

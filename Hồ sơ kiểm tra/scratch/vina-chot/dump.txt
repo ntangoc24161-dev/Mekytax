@@ -1,0 +1,564 @@
+
+
+########## DTCHEP  rows=355
+r1: A1=NĂM 2014
+r2: A2=TT  B2=CHỈ TIÊU  C2=SỐ BÁO CÁO  D2=SỐ KIỂM TRA  E2=CHÊNH LỆCH
+r3: A3=I  B3=THUẾ GTGT
+r4: A4=1  B4=Doanh thu chịu thuế GTGT  D4=[0]{=C4+E4}  E4=0  F4=[0]{=C4-C11}
+r5: A5=2  B5=Thuế GTGT đầu ra  D5=[0]{=C5+E5}  E5=0
+r6: A6=3  B6=Thuế GTGT đầu vào  D6=[0]{=C6+E6}  E6=0
+r7: A7=4  B7=Thuế GTGT kỳ trước chuyển sang  D7=[0]{=C7+E7}  E7=0
+r8: A8=5  B8=Thuế GTGT phải nộp  C8=[0]{=C4*0.03}  D8=[0]{=C8+E8}  E8=0  F8=[0]{=C4*0.03}
+r9: A9=6  B9=Thuế GTGT còn khấu trừ  D9=[0]{=C9+E9}  E9=0
+r10: A10=II  B10=THUẾ TNDN
+r11: A11=1  B11=Doanh thu bán hàng và cung cấp dịch vụ  C11=[0]{=KQKDSXKD!H12}  D11=[0]{=C11+E11}  E11=0
+r12: A12=2  B12=Các khoản giảm trừ  C12=[0]{=KQKDSXKD!H13}  D12=[0]{=C12+E12}  E12=0
+r13: A13=3  B13=Doanh thu tài chính  C13=[0]{=KQKDSXKD!H17}  D13=[0]{=C13+E13}  E13=0
+r14: A14=4  B14=Tổng chi phí sản xuất kinh doanh  C14=[0]{=C15+C16+C17}  D14=[0]{=D15+D16+D17}  E14=[0]{=D14-C14}
+r15: A15=5  B15=Giá vốn hàng bán  C15=[0]{=KQKDSXKD!H15}  D15=[0]{=C15+E15}  E15=[0]{=-'LOẠI LƯƠNG'!D12}
+r16: A16=6  B16=Chi phí bán hàng  C16=0  D16=[0]{=C16+E16}  E16=0
+r17: A17=7  B17=Chi phí quản lý kinh doanh  C17=[0]{=KQKDSXKD!H21}  D17=[0]{=C17+E17}  E17=0
+r18: A18=8  B18=Lợi nhuận thuần từ hoạt động kinh doanh  C18=[0]{=C11-C12+C13-C14}  D18=[0]{=D11-D12+D13-D14}  E18=[0]{=D18-C18}
+r19: A19=9  B19=Chi phí tài chính  C19=0  D19=[0]{=C19+E19}  E19=0
+r20: A20=10  B20=Thu nhập khác  C20=0  D20=[0]{=C20+E20}  E20=0
+r21: A21=11  B21=Chi phí khác  C21=0  D21=[0]{=C21+E21}  E21=0
+r22: A22=12  B22=Lợi nhuận kế toán trước thuế  C22=[0]{=C18-C19+C20-C21}  D22=[0]{=D18-D19+D20-D21}  E22=[0]{=D22-C22}
+r23: A23=13  B23=Điều chỉnh tăng lợi nhuận  C23=0  D23=[0]{=C23+E23}  E23=0
+r24: A24=14  B24=Thu nhập chịu thuế  C24=[0]{=C22+C23}  D24=[0]{=D22+D23}  E24=[0]{=D24-C24}
+r25: A25=15  B25=Chuyển lỗ  E25=[0]{=D25-C25}  F25=[0]{=C24}
+r26: A26=16  B26=Thu nhập tính thuế  C26=[0]{=C24-C25}  D26=[0]{=D24-D25}  E26=[0]{=D26-C26}
+r27: A27=17  B27=Thuế suất thuế TNDN  C27=0.2  D27=0.2
+r28: A28=18  B28=Thuế TNDN phải nộp  C28=[0]{=IF(C26<0,0,C26*C27)}  D28=[0]{=IF(D26<0,0,D26*D27)}  E28=[0]{=D28-C28}
+r29: A29=NĂM 2015
+r30: A30=TT  B30=CHỈ TIÊU  C30=SỐ BÁO CÁO  D30=SỐ KIỂM TRA  E30=CHÊNH LỆCH
+r31: A31=I  B31=THUẾ GTGT
+r32: A32=1  B32=Doanh thu chịu thuế GTGT  D32=[0]{=C32+E32}  E32=0  F32=[0]{=C32-C39}
+r33: A33=2  B33=Thuế GTGT đầu ra  C33=0  D33=[0]{=C33+E33}  E33=0
+r34: A34=3  B34=Thuế GTGT đầu vào  C34=0  D34=[0]{=C34+E34}  E34=0
+r35: A35=4  B35=Thuế GTGT kỳ trước chuyển sang  C35=0  D35=[0]{=C35+E35}  E35=0
+r36: A36=5  B36=Thuế GTGT phải nộp  C36=[0]{=C32*0.03}  D36=[0]{=C36+E36}  E36=0  F36=[0]{=C32*0.03}
+r37: A37=6  B37=Thuế GTGT còn khấu trừ  C37=0  D37=[0]{=C37+E37}  E37=0
+r38: A38=II  B38=THUẾ TNDN
+r39: A39=1  B39=Doanh thu bán hàng và cung cấp dịch vụ  C39=[0]{=KQKDSXKD!I12}  D39=[0]{=C39+E39}  E39=0
+r40: A40=2  B40=Các khoản giảm trừ  C40=[0]{=KQKDSXKD!I13}  D40=[0]{=C40+E40}  E40=0
+r41: A41=3  B41=Doanh thu tài chính  C41=[0]{=KQKDSXKD!I17}  D41=[0]{=C41+E41}  E41=0
+r42: A42=4  B42=Tổng chi phí sản xuất kinh doanh  C42=[0]{=C43+C44+C45}  D42=[0]{=D43+D44+D45}  E42=[0]{=D42-C42}
+r43: A43=5  B43=Giá vốn hàng bán  C43=[0]{=KQKDSXKD!I15}  D43=[0]{=C43+E43}  E43=0
+r44: A44=6  B44=Chi phí bán hàng  C44=0  D44=[0]{=C44+E44}  E44=0
+r45: A45=7  B45=Chi phí quản lý kinh doanh  C45=[0]{=KQKDSXKD!I21}  D45=[0]{=C45+E45}  E45=0
+r46: A46=8  B46=Lợi nhuận thuần từ hoạt động kinh doanh  C46=[0]{=C39-C40+C41-C42}  D46=[0]{=D39-D40+D41-D42}  E46=[0]{=D46-C46}  F46=[#DIV/0!]{=(D39-D42)/D39}
+r47: A47=9  B47=Chi phí tài chính  C47=0  D47=[0]{=C47+E47}  E47=0
+r48: A48=10  B48=Thu nhập khác  C48=0  D48=[0]{=C48+E48}  E48=0
+r49: A49=11  B49=Chi phí khác  C49=[0]{=KQKDSXKD!I24}  D49=[0]{=C49+E49}  E49=0
+r50: A50=12  B50=Lợi nhuận kế toán trước thuế  C50=[0]{=C46-C47+C48-C49}  D50=[0]{=D46-D47+D48-D49}  E50=[0]{=D50-C50}
+r51: A51=13  B51=Điều chỉnh tăng lợi nhuận  C51=0  D51=[0]{=C51+E51}  E51=0
+r52: A52=14  B52=Thu nhập chịu thuế  C52=[0]{=C50+C51}  D52=[0]{=D50+D51}  E52=[0]{=D52-C52}
+r53: A53=15  B53=Chuyển lỗ  E53=0  F53=[0]{=F25+D52}
+r54: A54=16  B54=Thu nhập tính thuế  C54=[0]{=C52-C53}  D54=[0]{=D52-D53}  E54=[0]{=D54-C54}
+r55: A55=17  B55=Thuế suất thuế TNDN  C55=0.2  D55=0.2
+r56: A56=18  B56=Thuế TNDN phải nộp  C56=[0]{=IF(C54<0,0,C54*C55)}  D56=[0]{=IF(D54<0,0,D54*D55)}  E56=[0]{=D56-C56}
+r57: A57=NĂM 2016
+r58: A58=TT  B58=CHỈ TIÊU  C58=SỐ BÁO CÁO  D58=SỐ KIỂM TRA  E58=CHÊNH LỆCH
+r59: A59=I  B59=THUẾ GTGT
+r60: A60=1  B60=Doanh thu chịu thuế GTGT  C60=[0]{=GTGT!E21}  D60=[0]{=C60+E60}  E60=0
+r61: A61=2  B61=Thuế GTGT đầu ra  C61=[0]{=GTGT!I21}  D61=[0]{=C61+E61}  E61=0
+r62: A62=3  B62=Thuế GTGT đầu vào  C62=[0]{=GTGT!L21}  D62=[0]{=C62+E62}  E62=0
+r63: A63=4  B63=Thuế GTGT kỳ trước chuyển sang  C63=0  D63=[0]{=C63+E63}  E63=0
+r64: A64=5  B64=Điều chỉnh giảm  C64=0  D64=[0]{=C64+E64}  E64=0
+r65: A65=6  B65=Thuế GTGT phải nộp  C65=[0]{=GTGT!Q21}  D65=[0]{=C65}  E65=0
+r66: A66=7  B66=Thuế GTGT còn khấu trừ  C66=[0]{=GTGT!R22}  D66=[0]{=C66+E66}  E66=0
+r67: A67=II  B67=THUẾ TNDN
+r68: A68=1  B68=Doanh thu bán hàng và cung cấp dịch vụ  C68=[0]{=KQKDSXKD!J12}  D68=[0]{=C68+E68}  E68=0
+r69: A69=2  B69=Các khoản giảm trừ  C69=[0]{=KQKDSXKD!J13}  D69=[0]{=C69+E69}  E69=0
+r70: A70=3  B70=Doanh thu tài chính  C70=[0]{=KQKDSXKD!J17}  D70=[0]{=C70+E70}  E70=0
+r71: A71=4  B71=Tổng chi phí sản xuất kinh doanh  C71=[0]{=C72+C73+C74}  D71=[0]{=D72+D73+D74}  E71=[0]{=SUM(E72:E74)}
+r72: A72=5  B72=Giá vốn hàng bán  C72=[0]{=KQKDSXKD!J15}  D72=[0]{=C72+E72}  E72=[0]{=-'LOẠI LƯƠNG'!D24}
+r73: A73=6  B73=Chi phí bán hàng  C73=0  D73=[0]{=C73+E73}  E73=0
+r74: A74=7  B74=Chi phí quản lý kinh doanh  C74=[0]{=KQKDSXKD!J21}  D74=[0]{=C74+E74}  E74=0
+r75: A75=8  B75=Lợi nhuận thuần từ hoạt động kinh doanh  C75=[0]{=C68-C69+C70-C71}  D75=[0]{=C75+E75}  E75=[0]{=E68-E69+E70-E71}  F75=[#DIV/0!]{=(D68-D71)/D68}
+r76: A76=9  B76=Chi phí tài chính  C76=0  D76=[0]{=C76+E76}  E76=0
+r77: A77=10  B77=Thu nhập khác  C77=0  D77=[0]{=C77+E77}  E77=0
+r78: A78=11  B78=Chi phí khác  C78=0  D78=[0]{=C78+E78}  E78=0
+r79: A79=12  B79=Lợi nhuận kế toán trước thuế  C79=[0]{=C75-C76+C77-C78}  D79=[0]{=D75-D76+D77-D78}  E79=[0]{=E75-E76+E77-E78}
+r80: A80=13  B80=Điều chỉnh tăng doanh thu  C80=0  D80=[0]{=C80+E80}  E80=0
+r81: A81=14  B81=Thu nhập chịu thuế  C81=[0]{=C79+C80}  D81=[0]{=D79+D80}  E81=[0]{=E79+E80}
+r82: A82=15  B82=Chuyển lỗ  C82=[0]{=D82}  D82=[0]{=-F82}  E82=[0]{=D82-C82}  F82=[0]{=F53}
+r83: A83=16  B83=Thu nhập tính thuế  C83=[0]{=C81-C82}  D83=[0]{=D81-D82}  E83=[0]{=D83-C83}
+r84: A84=17  B84=Thuế suất thuế TNDN  C84=0.2  D84=0.2
+r85: A85=18  B85=Thuế TNDN phải nộp  C85=[0]{=ROUND(IF(C83<0,0,C83*C84),0)}  D85=[0]{=ROUND(IF(D83<0,0,D83*D84),0)}  E85=[0]{=D85-C85}
+r86: A86=NĂM 2017
+r87: A87=TT  B87=CHỈ TIÊU  C87=SỐ BÁO CÁO  D87=SỐ KIỂM TRA  E87=CHÊNH LỆCH
+r88: A88=I  B88=THUẾ GTGT
+r89: A89=1  B89=Doanh thu chịu thuế GTGT  C89=[0]{=GTGT!E35}  D89=[0]{=C89+E89}  E89=0  F89=[0]{=C89-C97-C106}
+r90: A90=2  B90=Thuế GTGT đầu ra  C90=[0]{=GTGT!I35}  D90=[0]{=C90+E90}  E90=0
+r91: A91=3  B91=Thuế GTGT đầu vào  C91=[0]{=GTGT!L35}  D91=[0]{=C91+E91}  E91=0
+r92: A92=4  B92=Thuế GTGT kỳ trước chuyển sang  D92=[0]{=C92+E92}  E92=0
+r93: A93=5  B93=Điều chỉnh tăng  C93=0  D93=[0]{=C93+E93}  E93=0
+r94: A94=6  B94=Thuế GTGT phải nộp  C94=[0]{=GTGT!Q35}  D94=[0]{=C94}  E94=0
+r95: A95=7  B95=Thuế GTGT còn khấu trừ  D95=[0]{=C95+E95}  E95=0
+r96: A96=II  B96=THUẾ TNDN
+r97: A97=1  B97=Doanh thu bán hàng và cung cấp dịch vụ  C97=[0]{=KQKDSXKD!K12}  D97=[0]{=C97+E97}  E97=0
+r98: A98=2  B98=Các khoản giảm trừ  C98=[0]{=KQKDSXKD!K13}  D98=[0]{=C98+E98}  E98=0
+r99: A99=3  B99=Doanh thu tài chính  C99=[0]{=KQKDSXKD!K17}  D99=[0]{=C99+E99}  E99=0
+r100: A100=4  B100=Tổng chi phí sản xuất kinh doanh  C100=[0]{=C101+C102+C103}  D100=[0]{=C100+E100}  E100=[0]{=E101+E102+E103}
+r101: A101=5  B101=Giá vốn hàng bán  C101=[0]{=KQKDSXKD!K15}  D101=[0]{=C101+E101}
+r102: A102=6  B102=Chi phí bán hàng  C102=[0]{=KQKDSXKD!K20}  D102=[0]{=C102+E102}  E102=0
+r103: A103=7  B103=Chi phí quản lý kinh doanh  C103=[0]{=KQKDSXKD!K21}  D103=[0]{=C103+E103}
+r104: A104=8  B104=Lợi nhuận thuần từ hoạt động kinh doanh  C104=[0]{=C97-C98+C99-C100}  D104=[0]{=C104+E104}  E104=[0]{=E97-E98+E99-E100}  F104=[#DIV/0!]{=(D97-SUM(D101:D103))/D97}
+r105: A105=9  B105=Chi phí tài chính  C105=[0]{=KQKDSXKD!K18}  D105=[0]{=C105+E105}  E105=0
+r106: A106=10  B106=Thu nhập khác  D106=[0]{=C106+E106}  E106=0
+r107: A107=11  B107=Chi phí khác  D107=[0]{=C107+E107}  E107=0
+r108: A108=12  B108=Lợi nhuận kế toán trước thuế  C108=[0]{=C104-C105+C106-C107}  D108=[0]{=D104-D105+D106-D107}  E108=[0]{=E104-E105+E106-E107}
+r109: A109=13  B109=Điều chỉnh tăng lợi nhuận  D109=[0]{=C109+E109}  E109=0
+r110: A110=14  B110=Thu nhập chịu thuế  C110=[0]{=C108+C109}  D110=[0]{=D108+D109}  E110=[0]{=D110-C110}
+r111: A111=15  B111=Chuyển lỗ  D111=0  E111=[0]{=D111-C111}
+r112: A112=16  B112=Thu nhập tính thuế  C112=[0]{=C110-C111}  D112=[0]{=D110-D111}  E112=[0]{=D112-C112}
+r113: A113=17  B113=Thuế suất thuế TNDN  C113=0.2  D113=0.2
+r114: A114=18  B114=Thuế TNDN phải nộp  C114=[0]{=ROUND(IF(C112<0,0,C112*C113),0)}  D114=[0]{=ROUND(IF(D112<0,0,D112*D113),0)}  E114=[0]{=D114-C114}
+r115: A115=NĂM 2018
+r116: A116=TT  B116=CHỈ TIÊU  C116=SỐ BÁO CÁO  D116=SỐ KIỂM TRA  E116=CHÊNH LỆCH
+r117: A117=I  B117=THUẾ GTGT
+r118: A118=1  B118=Doanh thu chịu thuế GTGT  C118=[0]{=GTGT!E49}  D118=[0]{=C118+E118}  E118=0  F118=[0]{=C118-C126-C135}
+r119: A119=2  B119=Thuế GTGT đầu ra  C119=[0]{=GTGT!I49}  D119=[0]{=C119+E119}  E119=0
+r120: A120=3  B120=Thuế GTGT đầu vào  C120=[0]{=GTGT!L34}  D120=[0]{=C120+E120}  E120=0
+r121: A121=4  B121=Thuế GTGT kỳ trước chuyển sang  C121=[0]{=GTGT!R21}  D121=[0]{=C121+E121}  E121=0
+r122: A122=5  B122=Điều chỉnh tăng  D122=[0]{=C122+E122}  E122=0
+r123: A123=6  B123=Thuế GTGT phải nộp  C123=[0]{=GTGT!Q49}  D123=[0]{=C123+E123}  E123=0
+r124: A124=7  B124=Thuế GTGT còn khấu trừ  C124=[0]{=GTGT!R35}  D124=[0]{=C124+E124}  E124=0
+r125: A125=II  B125=THUẾ TNDN
+r126: A126=1  B126=Doanh thu bán hàng và cung cấp dịch vụ  C126=[0]{=KQKDSXKD!L12}  D126=[0]{=C126+E126}  E126=0
+r127: A127=2  B127=Các khoản giảm trừ  C127=[0]{=KQKDSXKD!L13}  D127=[0]{=C127+E127}  E127=0
+r128: A128=3  B128=Doanh thu tài chính  C128=[0]{=KQKDSXKD!L17}  D128=[0]{=C128+E128}  E128=0
+r129: A129=4  B129=Tổng chi phí sản xuất kinh doanh  C129=[0]{=C130+C131+C132}  D129=[0]{=C129+E129}  E129=[0]{=E130+E131+E132}
+r130: A130=5  B130=Giá vốn hàng bán  C130=[0]{=KQKDSXKD!L15}  D130=[0]{=C130+E130}  E130=0
+r131: A131=6  B131=Chi phí bán hàng  C131=[0]{=KQKDSXKD!L20}  D131=[0]{=C131+E131}  E131=0
+r132: A132=7  B132=Chi phí quản lý kinh doanh  C132=[0]{=KQKDSXKD!L21}  D132=[0]{=C132+E132}  E132=0
+r133: A133=8  B133=Lợi nhuận thuần từ hoạt động kinh doanh  C133=[0]{=C126-C127+C128-C129}  D133=[0]{=C133+E133}  E133=0
+r134: A134=9  B134=Chi phí tài chính  C134=[0]{=KQKDSXKD!L18}  D134=[0]{=C134+E134}  E134=0
+r135: A135=10  B135=Thu nhập khác  C135=[0]{=KQKDSXKD!L23}  D135=[0]{=C135+E135}  E135=0
+r136: A136=11  B136=Chi phí khác  C136=[0]{=KQKDSXKD!L24}  D136=[0]{=C136+E136}  E136=0
+r137: A137=12  B137=Lợi nhuận kế toán trước thuế  C137=[0]{=C133-C134+C135-C136}  D137=[0]{=D133-D134+D135-D136}  E137=[0]{=E133-E134+E135-E136}
+r138: A138=13  B138=Điều chỉnh tăng lợi nhuận  C138=[0]{=KQKDSXKD!L30}  D138=[0]{=C138+E138}  E138=0
+r139: A139=14  B139=Thu nhập chịu thuế  C139=[0]{=C137+C138}  D139=[0]{=D137+D138}  E139=[0]{=D139-C139}
+r140: A140=15  B140=Chuyển lỗ  D140=0  E140=[0]{=D140-C140}
+r141: A141=16  B141=Thu nhập tính thuế  C141=[0]{=C139-C140}  D141=[0]{=D139-D140}  E141=[0]{=D141-C141}
+r142: A142=17  B142=Thuế suất thuế TNDN  C142=0.2  D142=0.2
+r143: A143=18  B143=Thuế TNDN phải nộp  C143=[0]{=ROUND(IF(C141<0,0,C141*C142),0)}  D143=[0]{=ROUND(IF(D141<0,0,D141*D142),0)}  E143=[0]{=D143-C143}
+r144: A144=NĂM 2019
+r145: A145=TT  B145=CHỈ TIÊU  C145=SỐ BÁO CÁO  D145=SỐ KIỂM TRA  E145=CHÊNH LỆCH
+r146: A146=I  B146=THUẾ GTGT
+r147: A147=1  B147=Doanh thu chịu thuế GTGT  C147=[0]{=GTGT!E63}  D147=[0]{=C147+E147}  E147=0  F147=[0]{=C147-C155-C164}
+r148: A148=2  B148=Thuế GTGT đầu ra  C148=[0]{=GTGT!I63}  D148=[0]{=C148+E148}  E148=0
+r149: A149=3  B149=Thuế GTGT đầu vào  C149=[0]{=GTGT!L63}  D149=[0]{=C149+E149}  E149=0
+r150: A150=4  B150=Thuế GTGT kỳ trước chuyển sang  C150=[0]{=GTGT!R50}  D150=[0]{=C150+E150}  E150=0
+r151: A151=5  B151=Điều chỉnh tăng  D151=[0]{=C151+E151}  E151=0
+r152: A152=6  B152=Thuế GTGT phải nộp  C152=[0]{=GTGT!Q63}  D152=[0]{=C152+E152}  E152=0
+r153: A153=7  B153=Thuế GTGT còn khấu trừ  C153=[0]{=GTGT!R64}  D153=[0]{=C153+E153}  E153=0
+r154: A154=II  B154=THUẾ TNDN
+r155: A155=1  B155=Doanh thu bán hàng và cung cấp dịch vụ  C155=[0]{=KQKDSXKD!M12}  D155=[0]{=C155+E155}  E155=0
+r156: A156=2  B156=Các khoản giảm trừ  C156=[0]{=KQKDSXKD!M13}  D156=[0]{=C156+E156}  E156=0
+r157: A157=3  B157=Doanh thu tài chính  C157=[0]{=KQKDSXKD!M17}  D157=[0]{=C157+E157}  E157=0
+r158: A158=4  B158=Tổng chi phí sản xuất kinh doanh  C158=[0]{=C159+C160+C161}  D158=[0]{=C158+E158}  E158=[0]{=E159+E160+E161}
+r159: A159=5  B159=Giá vốn hàng bán  C159=[0]{=KQKDSXKD!M15}  D159=[0]{=C159+E159}
+r160: A160=6  B160=Chi phí bán hàng  C160=[0]{=KQKDSXKD!M20}  D160=[0]{=C160+E160}  E160=0
+r161: A161=7  B161=Chi phí quản lý kinh doanh  C161=[0]{=KQKDSXKD!M21}  D161=[0]{=C161+E161}  E161=0
+r162: A162=8  B162=Lợi nhuận thuần từ hoạt động kinh doanh  C162=[0]{=C155-C156+C157-C158}  D162=[0]{=C162+E162}  E162=[0]{=E155-E156+E157-E158}
+r163: A163=9  B163=Chi phí tài chính  C163=[0]{=KQKDSXKD!H18}  D163=[0]{=C163+E163}
+r164: A164=10  B164=Thu nhập khác  C164=[0]{=KQKDSXKD!H23}  D164=[0]{=C164+E164}  E164=0
+r165: A165=11  B165=Chi phí khác  D165=[0]{=C165+E165}  E165=0
+r166: A166=12  B166=Lợi nhuận kế toán trước thuế  C166=[0]{=C162-C163+C164-C165}  D166=[0]{=D162-D163+D164-D165}  E166=[0]{=E162-E163+E164-E165}
+r167: A167=13  B167=Điều chỉnh tăng lợi nhuận  D167=[0]{=C167+E167}  E167=0
+r168: A168=14  B168=Thu nhập chịu thuế  C168=[0]{=C166+C167}  D168=[0]{=D166+D167}  E168=[0]{=D168-C168}
+r169: A169=15  B169=Chuyển lỗ  D169=0  E169=[0]{=D169-C169}
+r170: A170=16  B170=Thu nhập tính thuế  C170=[0]{=C168-C169}  D170=[0]{=D168-D169}  E170=[0]{=D170-C170}
+r171: A171=17  B171=Thuế suất thuế TNDN  C171=0.2  D171=0.2
+r172: A172=18  B172=Thuế TNDN phải nộp  C172=[0]{=ROUND(IF(C170<0,0,C170*C171),0)}  D172=[0]{=ROUND(IF(D170<0,0,D170*D171),0)}  E172=[0]{=D172-C172}
+r173: A173=NĂM 2020
+r174: A174=TT  B174=CHỈ TIÊU  C174=SỐ BÁO CÁO  D174=SỐ KIỂM TRA  E174=CHÊNH LỆCH
+r175: A175=I  B175=THUẾ GTGT
+r176: A176=1  B176=Doanh thu chịu thuế GTGT  C176=[0]{=GTGT!F77}
+r177: A177=2  B177=Thuế GTGT đầu ra  C177=[0]{=GTGT!J77}  D177=[0]{=D176*0.1}
+r178: A178=3  B178=Thuế GTGT đầu vào  C178=[0]{=GTGT!L77}  D178=[0]{=C178+E178}
+r179: A179=4  B179=Thuế GTGT kỳ trước chuyển sang  C179=[0]{=C153}  D179=[0]{=C179+E179}
+r180: A180=5  B180=Điều chỉnh tăng  D180=[0]{=C180+E180}  E180=0
+r181: A181=6  B181=Thuế GTGT phải nộp  C181=[0]{=GTGT!Q77}  D181=[0]{=C181+E181}  E181=[0]{=-E178}
+r182: A182=7  B182=Thuế GTGT còn khấu trừ
+r183: A183=II  B183=THUẾ TNDN
+r184: A184=1  B184=Doanh thu bán hàng và cung cấp dịch vụ  D184=[0]{=C184+E184}  E184=0
+r185: A185=2  B185=Các khoản giảm trừ  C185=[0]{=KQKDSXKD!N13}  D185=[0]{=C185+E185}  E185=0
+r186: A186=3  B186=Doanh thu tài chính  C186=[0]{=KQKDSXKD!N17}  D186=[0]{=C186+E186}  E186=0
+r187: A187=4  B187=Tổng chi phí sản xuất kinh doanh  C187=[0]{=C188+C189+C190}  D187=[0]{=C187+E187}  E187=[0]{=E188+E189+E190}
+r188: A188=5  B188=Giá vốn hàng bán  D188=[0]{=C188+E188}
+r189: A189=6  B189=Chi phí bán hàng  C189=[0]{=KQKDSXKD!N20}  D189=[0]{=C189+E189}  E189=0
+r190: A190=7  B190=Chi phí quản lý kinh doanh  D190=[0]{=C190+E190}
+r191: A191=8  B191=Lợi nhuận thuần từ hoạt động kinh doanh  C191=[0]{=C184-C185+C186-C187}  D191=[0]{=C191+E191}  E191=[0]{=E184-E185+E186-E187}
+r192: A192=9  B192=Chi phí tài chính  C192=[0]{=KQKDSXKD!N18}  D192=[0]{=C192+E192}  E192=0
+r193: A193=10  B193=Thu nhập khác  C193=[0]{=KQKDSXKD!M23}  D193=[0]{=C193+E193}  E193=0
+r194: A194=11  B194=Chi phí khác  C194=[0]{=KQKDSXKD!M24}  D194=[0]{=C194+E194}  E194=0
+r195: A195=12  B195=Lợi nhuận kế toán trước thuế  C195=[0]{=C191-C192+C193-C194}  D195=[0]{=D191-D192+D193-D194}  E195=[0]{=E191-E192+E193-E194}
+r196: A196=13  B196=Điều chỉnh tăng lợi nhuận  D196=[0]{=C196+E196}  E196=0
+r197: A197=14  B197=Thu nhập chịu thuế  C197=[0]{=C195+C196}  D197=[0]{=D195+D196}  E197=[0]{=D197-C197}  F197=41272928
+r198: A198=15  B198=Chuyển lỗ  D198=0  E198=[0]{=D198-C198}  F198=[-41272928]{=C197-F197}
+r199: A199=16  B199=Thu nhập tính thuế  C199=[0]{=C197-C198}  D199=[0]{=D197-D198}  E199=[0]{=D199-C199}
+r200: A200=17  B200=Thuế suất thuế TNDN  C200=0.2  D200=0.2
+r201: A201=18  B201=Thuế TNDN từ hoạt động SXKD  C201=[0]{=ROUND(IF(C199<0,0,C199*C200),0)}  D201=[0]{=ROUND(IF(D199<0,0,D199*D200),0)}  E201=[0]{=D201-C201}
+r202: A202=19  B202=Thuế TNDN được miễn, giảm  C202=[0]{=C201*0.3}  D202=[0]{=D201*0.3}
+r203: A203=20  B203=Thuế TNDN còn phải nộp  C203=[0]{=C201-C202}  D203=[0]{=D201-D202}  E203=[0]{=D203-C203}
+r204: A204=NĂM 2021
+r205: A205=TT  B205=CHỈ TIÊU  C205=SỐ BÁO CÁO  D205=SỐ KIỂM TRA  E205=CHÊNH LỆCH
+r206: A206=I  B206=THUẾ GTGT
+r207: A207=1  B207=Doanh thu chịu thuế GTGT  C207=[0]{=GTGT!E91}  E207=[0]{=D207-C207}
+r208: A208=2  B208=Thuế GTGT đầu ra  C208=[0]{=GTGT!J91}  D208=[0]{=D207*0.1}  E208=[0]{=D208-C208}
+r209: A209=3  B209=Thuế GTGT đầu vào  C209=[0]{=GTGT!L91}  D209=[0]{=C209+E209}
+r210: A210=4  B210=Thuế GTGT kỳ trước chuyển sang  C210=[0]{=-C182}  D210=[0]{=C210+E210}
+r211: A211=5  B211=Điều chỉnh tăng  D211=[0]{=C211+E211}  E211=0
+r212: A212=6  B212=Điều chỉnh giảm  D212=[0]{=C212+E212}  E212=0
+r213: A213=7  B213=Thuế GTGT phải nộp  E213=0
+r214: A214=8  B214=Thuế GTGT còn khấu trừ  C214=[0]{=GTGT!R91}  D214=[0]{=C214+E214}  E214=[0]{=E209}
+r215: A215=II  B215=THUẾ TNDN
+r216: A216=1  B216=Doanh thu bán hàng và cung cấp dịch vụ  C216=[0]{=KQKDSXKD!N44}  D216=[0]{=C216+E216}  E216=0
+r217: A217=2  B217=Các khoản giảm trừ  D217=[0]{=C217+E217}  E217=0
+r218: A218=3  B218=Doanh thu tài chính  C218=[#DIV/0!]{=KQKDSXKD!N49}  D218=[#DIV/0!]{=C218+E218}  E218=0
+r219: A219=4  B219=Tổng chi phí sản xuất kinh doanh  C219=[0]{=C220+C221+C222}  D219=[0]{=C219+E219}  E219=[0]{=E220+E221+E222}
+r220: A220=5  B220=Giá vốn hàng bán  D220=[0]{=C220+E220}
+r221: A221=6  B221=Chi phí bán hàng  C221=[0]{=KQKDSXKD!N52}  D221=[0]{=C221+E221}  E221=0
+r222: A222=7  B222=Chi phí quản lý kinh doanh  C222=[0]{=KQKDSXKD!N53}  D222=[0]{=C222+E222}
+r223: A223=8  B223=Lợi nhuận thuần từ hoạt động kinh doanh  C223=[#DIV/0!]{=C216-C217+C218-C219}  D223=[#DIV/0!]{=C223+E223}  E223=[0]{=E216-E217+E218-E219}
+r224: A224=9  B224=Chi phí tài chính  C224=[0]{=KQKDSXKD!N50}  D224=[0]{=C224+E224}  E224=0
+r225: A225=10  B225=Thu nhập khác  C225=[0]{=KQKDSXKD!M55}  D225=[0]{=C225+E225}  E225=0
+r226: A226=11  B226=Chi phí khác  D226=[0]{=C226+E226}  E226=0
+r227: A227=12  B227=Lợi nhuận kế toán trước thuế  C227=[#DIV/0!]{=C223-C224+C225-C226}  D227=[#DIV/0!]{=D223-D224+D225-D226}  E227=[0]{=E223-E224+E225-E226}
+r228: A228=13  B228=Điều chỉnh tăng lợi nhuận  D228=[0]{=C228+E228}  E228=0
+r229: A229=14  B229=Thu nhập chịu thuế  C229=[#DIV/0!]{=C227+C228}  D229=[#DIV/0!]{=D227+D228}  E229=[#DIV/0!]{=D229-C229}
+r230: A230=15  B230=Chuyển lỗ  D230=0  E230=[0]{=D230-C230}
+r231: A231=16  B231=Thu nhập tính thuế  C231=[#DIV/0!]{=C229-C230}  D231=[#DIV/0!]{=D229-D230}  E231=[#DIV/0!]{=D231-C231}
+r232: A232=17  B232=Thuế suất thuế TNDN  C232=0.2  D232=0.2
+r233: A233=18  B233=Thuế TNDN từ hoạt động SXKD  C233=[#DIV/0!]{=ROUND(IF(C231<0,0,C231*C232),0)}  D233=[#DIV/0!]{=ROUND(IF(D231<0,0,D231*D232),0)}  E233=[#DIV/0!]{=D233-C233}
+r234: A234=19  B234=Thuế TNDN được miễn, giảm  C234=[#DIV/0!]{=C233*0.3}  D234=[#DIV/0!]{=D233*0.3}
+r235: A235=20  B235=Thuế TNDN còn phải nộp  C235=[#DIV/0!]{=C233-C234}  D235=[#DIV/0!]{=D233-D234}  E235=[#DIV/0!]{=D235-C235}
+r236: A236=NĂM 2022
+r237: A237=TT  B237=CHỈ TIÊU  C237=SỐ BÁO CÁO  D237=SỐ KIỂM TRA  E237=CHÊNH LỆCH
+r238: A238=I  B238=THUẾ GTGT
+r239: A239=1  B239=Doanh thu chịu thuế GTGT  C239=[15522416073]{=GTGT!E105}  D239=[15522416073]{=C239+E239}  E239=0
+r240: A240=2  B240=Thuế GTGT đầu ra  C240=[1541069489]{=GTGT!J105}  D240=[1541069489]{=C240+E240}  E240=0
+r241: A241=3  B241=Thuế GTGT đầu vào  C241=1699295856  D241=[1699295856]{=C241+E241}  E241=[0]{=-'BANG KE KO HOP LE '!H77}
+r242: A242=4  B242=Thuế GTGT kỳ trước chuyển sang  C242=[154836153]{=GTGT!R92}  D242=[154836153]{=C242+E242}  E242=0
+r243: A243=5  B243=Điều chỉnh tăng  D243=[0]{=C243+E243}  E243=0
+r244: B244=Điều chỉnh giảm  C244=[321176]{=GTGT!M96}  D244=[321176]{=C244}
+r245: A245=6  B245=Thuế GTGT phải nộp  D245=[0]{=C245+E245}  E245=[0]{=-E241}
+r246: A246=7  B246=Thuế GTGT còn khấu trừ  C246=[312741344]{=C242+C241-C240+C243-C244+C245}  D246=[312741344]{=D242+D241-D240+D243-D244+D245}  E246=0
+r247: A247=II  B247=THUẾ TNDN
+r248: A248=1  B248=Doanh thu bán hàng và cung cấp dịch vụ  C248=[0]{=KQKDSXKD!O12}  D248=[0]{=C248+E248}  E248=0
+r249: A249=2  B249=Các khoản giảm trừ  C249=[0]{=KQKDSXKD!O13}  D249=[0]{=C249+E249}  E249=0
+r250: A250=3  B250=Doanh thu tài chính  C250=[0]{=KQKDSXKD!O17}  D250=[0]{=C250+E250}  E250=0
+r251: A251=4  B251=Tổng chi phí sản xuất kinh doanh  C251=[0]{=C252+C253+C254}  D251=[0]{=D252+D253+D254}  E251=[0]{=E252+E253+E254}
+r252: A252=5  B252=Giá vốn hàng bán  C252=[0]{=KQKDSXKD!O15}  D252=[0]{=C252+E252}  E252=[0]{=-'BANG KE KO HOP LE '!G59-F220}
+r253: A253=6  B253=Chi phí bán hàng  C253=[0]{=KQKDSXKD!O20}  D253=[0]{=C253+E253}  E253=0
+r254: A254=7  B254=Chi phí quản lý kinh doanh  C254=[0]{=KQKDSXKD!O21}  D254=[0]{=C254+E254}
+r255: A255=8  B255=Lợi nhuận thuần từ hoạt động kinh doanh  C255=[0]{=C248-C249+C250-C251}  D255=[0]{=D248-D249+D250-D251}  E255=[0]{=E248-E249+E250-E251}
+r256: A256=9  B256=Chi phí tài chính  C256=[0]{=KQKDSXKD!O18}  D256=[0]{=C256+E256}
+r257: A257=10  B257=Thu nhập khác  C257=[0]{=KQKDSXKD!O23}  D257=[0]{=C257+E257}  E257=0
+r258: A258=11  B258=Chi phí khác  C258=[0]{=KQKDSXKD!O24}  D258=[0]{=C258+E258}  E258=0
+r259: A259=12  B259=Lợi nhuận kế toán trước thuế  C259=[0]{=C255-C256+C257-C258}  D259=[0]{=D255-D256+D257-D258}  E259=[0]{=E255-E256+E257-E258}
+r260: A260=13  B260=Điều chỉnh tăng lợi nhuận  D260=[0]{=C260+E260}  E260=0
+r261: A261=14  B261=Thu nhập chịu thuế  C261=[0]{=C259+C260}  D261=[0]{=D259+D260}  E261=[0]{=D261-C261}
+r262: A262=15  B262=Chuyển lỗ  E262=[0]{=D262-C262}
+r263: A263=16  B263=Thu nhập tính thuế  C263=[0]{=C261+C262}  D263=[0]{=D261+D262}  E263=[0]{=D263-C263}
+r264: A264=17  B264=Thuế suất thuế TNDN  C264=0.2  D264=0.2
+r265: A265=18  B265=Thuế TNDN từ hoạt động SXKD  C265=[0]{=ROUND(IF(C263<0,0,C263*C264),0)}  D265=[0]{=ROUND(IF(D263<0,0,D263*D264),0)}  E265=[0]{=D265-C265}
+r266: A266=NĂM 2023
+r267: A267=TT  B267=CHỈ TIÊU  C267=SỐ BÁO CÁO  D267=SỐ KIỂM TRA  E267=CHÊNH LỆCH
+r268: A268=I  B268=THUẾ GTGT
+r269: A269=1  B269=Doanh thu chịu thuế GTGT  C269=[12351006478]{=GTGT!E119}  D269=[12351006478]{=C269+E269}  E269=0
+r270: A270=2  B270=Thuế GTGT đầu ra  C270=[1235100648]{=GTGT!I119}  D270=[1235100648]{=C270+E270}  E270=0
+r271: A271=3  B271=Thuế GTGT đầu vào  C271=[1121504109]{=GTGT!L119}  D271=[1121504109]{=C271+E271}
+r272: A272=4  B272=Thuế GTGT kỳ trước chuyển sang  C272=[312741344]{=D272}  D272=[312741344]{=D246}
+r273: A273=5  B273=Điều chỉnh tăng  C273=[0]{=GTGT!N119}  D273=[0]{=C273+E273}  E273=0
+r274: B274=Điều chỉnh giảm  C274=[342220500]{=GTGT!M119}  D274=[342220500]{=C274+E274}  E274=0
+r275: A275=6  B275=Thuế GTGT phải nộp  C275=[143075695]{=GTGT!Q119}  D275=[143075695]{=GTGT!Q119}  E275=0
+r276: A276=7  B276=Thuế GTGT còn khấu trừ  C276=[0]{=C272+C271-C270+C273-C274+C275}  D276=[0]{=D272+D271-D270+D273-D274+D275}  E276=[0]{=D276-C276}
+r277: A277=II  B277=THUẾ TNDN
+r278: A278=1  B278=Doanh thu bán hàng và cung cấp dịch vụ  C278=[34140339736]{=KQKDSXKD!P12}  D278=[34140339736]{=C278+E278}  E278=0
+r279: A279=2  B279=Các khoản giảm trừ  C279=[0]{=KQKDSXKD!P13}  D279=[0]{=C279+E279}  E279=0
+r280: A280=3  B280=Doanh thu tài chính  C280=[263146]{=KQKDSXKD!P17}  D280=[263146]{=C280+E280}  E280=0
+r281: A281=4  B281=Tổng chi phí sản xuất kinh doanh  C281=[34066833125]{=C282+C283+C284}  D281=[34066833125]{=C281+E281}  E281=[0]{=E282+E283+E284}
+r282: A282=5  B282=Giá vốn hàng bán  C282=[33904943513]{=KQKDSXKD!P15}  D282=[33904943513]{=C282+E282}  E282=0
+r283: A283=6  B283=Chi phí bán hàng  C283=[0]{=KQKDSXKD!P20}  D283=[0]{=C283+E283}
+r284: A284=7  B284=Chi phí quản lý kinh doanh  C284=[161889612]{=KQKDSXKD!P21}  D284=[161889612]{=C284+E284}  F284=TSLN
+r285: A285=8  B285=Lợi nhuận thuần từ hoạt động kinh doanh  C285=[73769757]{=C278-C279+C280-C281}  D285=[73769757]{=C285+E285}  E285=[0]{=E278-E279+E280-E281}  F285=[0.0012539746851542432]{=(D308-D312-D314)/D308}  G285=[187404473]{=C286+C284}
+r286: A286=9  B286=Chi phí tài chính  C286=[25514861]{=KQKDSXKD!P18}  D286=[25514861]{=C286+E286}
+r287: A287=10  B287=Thu nhập khác  C287=[0]{=KQKDSXKD!P23}  D287=[0]{=C287+E287}  E287=0
+r288: A288=11  B288=Chi phí khác  C288=[0]{=KQKDSXKD!P24}  D288=[0]{=C288+E288}  E288=0
+r289: A289=12  B289=Lợi nhuận kế toán trước thuế  C289=[48254896]{=C285-C286+C287-C288}  D289=[48254896]{=D285-D286+D287-D288}  E289=[0]{=E285-E286+E287-E288}
+r290: A290=13  B290=Điều chỉnh tăng lợi nhuận  D290=[0]{=C290+E290}  E290=0
+r291: A291=14  B291=Thu nhập chịu thuế  C291=[48254896]{=C289+C290}  D291=[48254896]{=D289+D290}  E291=[0]{=D291-C291}
+r292: A292=15  B292=Chuyển lỗ  C292=0  D292=0  E292=[0]{=D292-C292}
+r293: A293=16  B293=Thu nhập tính thuế  C293=[48254896]{=C291-C292}  D293=[48254896]{=D291-D292}  E293=[0]{=D293-C293}
+r294: A294=17  B294=Thuế suất thuế TNDN  C294=0.2  D294=0.2
+r295: A295=18  B295=Thuế TNDN còn phải nộp  C295=[9650979]{=ROUND(IF(C293<0,0,C293*C294),0)}  D295=[9650979]{=ROUND(IF(D293<0,0,D293*D294),0)}  E295=[0]{=D295-C295}
+r296: A296=NĂM 2024  E296=[0]{=ROUND(E173*30%,0)}
+r297: A297=TT  B297=CHỈ TIÊU  C297=SỐ BÁO CÁO  D297=SỐ KIỂM TRA  E297=CHÊNH LỆCH
+r298: A298=I  B298=THUẾ GTGT
+r299: A299=1  B299=Doanh thu chịu thuế GTGT  C299=[10078693815]{=GTGT!F133}  D299=[10078693815]{=C299+E299}
+r300: A300=2  B300=Thuế GTGT đầu ra  C300=[1007869382]{=GTGT!J133}  D300=[1007869382]{=C300+E300}
+r301: A301=3  B301=Thuế GTGT đầu vào  C301=[1169748587]{=GTGT!L133}  D301=[1169748587]{=C301+E301}
+r302: A302=4  B302=Thuế GTGT kỳ trước chuyển sang  C302=199544804  E302=[-199544804]{=D302-C302}
+r303: A303=5  B303=Điều chỉnh tăng  C303=[0]{=GTGT!N133}  E303=[0]{=D303-C303}
+r304: A304=6  B304=Điều chỉnh giảm  C304=[0]{=GTGT!M123}  D304=[0]{=GTGT!M123}  E304=[0]{=D304-C304}
+r305: A305=7  B305=Thuế GTGT phải nộp  C305=[0]{=GTGT!Q133}  D305=[1852727]{=C305+E305}  E305=1852727
+r306: A306=8  B306=Thuế GTGT còn khấu trừ  C306=[361424009]{=C302+C301-C300+C303-C304+C305}  D306=[161879205]{=GTGT!R124}  E306=[-199544804]{=D306-C306}
+r307: A307=II  B307=THUẾ TNDN
+r308: A308=1  B308=Doanh thu bán hàng và cung cấp dịch vụ  C308=[33593843240]{=KQKDSXKD!Q12}  D308=[33593843240]{=C308+E308}  E308=0  F308=[23515149425]{=C308-C299}
+r309: A309=2  B309=Các khoản giảm trừ  C309=[0]{=KQKDSXKD!Q13}  D309=[0]{=C309+E309}  E309=0
+r310: A310=3  B310=Doanh thu tài chính  C310=[71386]{=KQKDSXKD!Q17}  D310=[71386]{=C310+E310}  E310=0
+r311: A311=4  B311=Tổng chi phí sản xuất kinh doanh  C311=[33570244684]{=C312+C313+C314}  D311=[33551717411]{=C311+E311}  E311=[-18527273]{=E312+E313+E314}
+r312: A312=5  B312=Giá vốn hàng bán  C312=[33531702263]{=KQKDSXKD!Q15}  D312=[33531702263]{=C312+E312}  E312=0
+r313: A313=6  B313=Chi phí bán hàng  C313=[0]{=KQKDSXKD!Q20}  D313=[0]{=C313+E313}  E313=0
+r314: A314=7  B314=Chi phí quản lý kinh doanh  C314=[38542421]{=KQKDSXKD!Q21}  D314=[20015148]{=C314+E314}  E314=-18527273
+r315: A315=8  B315=Lợi nhuận thuần từ hoạt động kinh doanh  C315=[23669942]{=C308+C310-C311}  D315=[42197215]{=C315+E315}  E315=[18527273]{=E308-E309+E310-E311}  F315=[3705454.6]{=E315*0.2}
+r316: A316=9  B316=Chi phí tài chính  C316=[286000]{=KQKDSXKD!Q18}  D316=[0]{=C316+E316}  E316=-286000
+r317: A317=10  B317=Thu nhập khác  C317=[0]{=KQKDSXKD!Q23}  D317=[0]{=C317}  E317=0
+r318: A318=11  B318=Chi phí khác  C318=[0]{=KQKDSXKD!Q24}  D318=[0]{=C318+E318}
+r319: A319=12  B319=Lợi nhuận kế toán trước thuế  C319=[23383942]{=C315-C316+C317-C318}  D319=[42197215]{=D315-D316+D317-D318}  E319=[18813273]{=D319-C319}
+r320: A320=13  B320=Điều chỉnh tăng lợi nhuận  C320=[0]{=KQKDSXKD!Q30}  D320=[0]{=C320}  E320=0
+r321: A321=14  B321=Thu nhập chịu thuế  C321=[23383942]{=C319+C320}  D321=[42197215]{=D319+D320}  E321=[18813273]{=D321-C321}
+r322: A322=15  B322=Chuyển lỗ  C322=0  D322=0  E322=[0]{=D322-C322}
+r323: A323=16  B323=Thu nhập tính thuế  C323=[23383942]{=C321-C322}  D323=[42197215]{=D321-D322}  E323=[18813273]{=D323-C323}
+r324: A324=17  B324=Thuế suất thuế TNDN  C324=0.2  D324=0.2
+r325: A325=18  B325=Thuế TNDN từ hoạt động SXKD  C325=[4676788]{=ROUND(IF(C323<0,0,C323*C324),0)}  D325=[8439443]{=ROUND(IF(D323<0,0,D323*D324),0)}  E325=[3762655]{=D325-C325}  F325=[3762654.6]{=E323*D324}
+r326: A326=NĂM 2025  D326=[0]{=C326/0.2}
+r327: A327=TT  B327=CHỈ TIÊU  C327=SỐ BÁO CÁO  D327=SỐ KIỂM TRA  E327=CHÊNH LỆCH
+r328: A328=I  B328=THUẾ GTGT
+r329: A329=1  B329=Doanh thu chịu thuế GTGT  C329=[12629575640]{=GTGT!E147}  D329=[12629575640]{=C329+E329}  E329=0
+r330: A330=2  B330=Thuế GTGT đầu ra  C330=[1262957564]{=GTGT!J147}  D330=[1262957564]{=C330+E330}  E330=0
+r331: A331=3  B331=Thuế GTGT đầu vào  C331=[962752216]{=GTGT!L147}  D331=[962752216]{=C331+E331}  E331=[0]{=-'BANG KE KO HOP LE '!H133}
+r332: A332=4  B332=Thuế GTGT kỳ trước chuyển sang  C332=0  E332=0
+r333: A333=5  B333=Điều chỉnh tăng  C333=[0]{=GTGT!N147}  D333=[0]{=C333+E333}  E333=0
+r334: A334=6  B334=Điều chỉnh giảm  C334=[0]{=GTGT!M147}  D334=[0]{=C334+E334}
+r335: A335=7  B335=Thuế GTGT phải nộp  C335=[138326143]{=GTGT!Q147}  D335=[138543921]{=C335+E335}  E335=217778
+r336: A336=8  B336=Thuế GTGT còn khấu trừ  C336=[-161879205]{=C332+C331-C330+C333-C334+C335}  D336=[-161879205]{=C336}  E336=0
+r337: A337=II  B337=THUẾ TNDN
+r338: A338=1  B338=Doanh thu bán hàng và cung cấp dịch vụ  C338=[46252562550]{=KQKDSXKD!R12}  D338=[46252562550]{=C338+E338}  E338=0  F338=[33622986910]{=C338-C329}
+r339: A339=2  B339=Các khoản giảm trừ  C339=[0]{=KQKDSXKD!R13}  D339=[0]{=C339+E339}  E339=0
+r340: A340=3  B340=Doanh thu tài chính  C340=[250160]{=KQKDSXKD!R17}  D340=[250160]{=C340+E340}  E340=0
+r341: A341=4  B341=Tổng chi phí sản xuất kinh doanh  C341=[46228566649]{=C342+C343+C344}  D341=[46225844427]{=C341+E341}  E341=[-2722222]{=E342+E343+E344}
+r342: A342=5  B342=Giá vốn hàng bán  C342=[46207192915]{=KQKDSXKD!R15}  D342=[46207192915]{=C342+E342}
+r343: A343=6  B343=Chi phí bán hàng  C343=[0]{=KQKDSXKD!R20}  D343=[0]{=C343+E343}
+r344: A344=7  B344=Chi phí quản lý kinh doanh  C344=[21373734]{=KQKDSXKD!R21}  D344=[18651512]{=C344+E344}  E344=-2722222
+r345: A345=8  B345=Lợi nhuận thuần từ hoạt động kinh doanh  C345=[24246061]{=C338-C339+C340-C341}  D345=[26968283]{=C345+E345}  E345=[2722222]{=E338-E339+E340-E341}
+r346: A346=9  B346=Chi phí tài chính  C346=[4511292]{=KQKDSXKD!R18}  D346=[0]{=C346+E346}  E346=-4511292
+r347: A347=10  B347=Thu nhập khác  C347=[0]{=KQKDSXKD!R23}  D347=[0]{=C347+E347}
+r348: A348=11  B348=Chi phí khác  C348=[0]{=KQKDSXKD!R24}  D348=[0]{=C348+E348}
+r349: A349=12  B349=Lợi nhuận kế toán trước thuế  C349=[19734769]{=C345-C346+C347-C348}  D349=[26968283]{=D345-D346+D347-D348}  E349=[7233514]{=D349-C349}
+r350: A350=13  B350=Điều chỉnh tăng lợi nhuận  C350=[0]{=KQKDSXKD!R30}  D350=[0]{=C350+E350}
+r351: A351=14  B351=Thu nhập chịu thuế  C351=[19734769]{=C349+C350}  D351=[26968283]{=D349+D350}  E351=[7233514]{=D351-C351}
+r352: A352=15  B352=Chuyển lỗ  C352=0  E352=0
+r353: A353=16  B353=Thu nhập tính thuế  C353=[19734769]{=C351-C352}  D353=[26968283]{=D351-D352}  E353=[7233514]{=D353-C353}  F353=[1229697.3800000001]{=E353*0.17}
+r354: A354=17  B354=Thuế suất thuế TNDN  C354=0.17  D354=0.17
+r355: A355=18  B355=Thuế TNDN từ hoạt động SXKD  C355=[3354911]{=ROUND(IF(C353<0,0,C353*C354),0)}  D355=[4584608]{=ROUND(IF(D353<0,0,D353*D354),0)}  E355=[1229697]{=D355-C355}
+
+
+########## BANG KE KO HOP LE   rows=144
+r1: A1=CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+r2: A2=Độc Lập - Tự Do - Hạnh Phúc 
+r4: A4=BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ KHÔNG PHỤC VỤ SẢN XUẤT KINH DOANH 
+(GIÁ VỐN HÀNG BÁN)
+r6: A6=[Người nộp thuế: ]{=KQKDSXKD!D7}  B6=[#REF!]{=KQKDSXKD!#REF!}
+r7: A7=[Mã số thuế: ]{=KQKDSXKD!D6}  B7=[#REF!]{=KQKDSXKD!#REF!}
+r10: A10=STT  B10=Hóa đơn (Chứng từ)  D10=Tên Công ty  E10=MST người bán  F10=Mặt hàng  G10=Tiền hàng  H10=Thuế GTGT  I10=Ghi chú
+r11: B11=Số  C11=Ngày
+r12: A12=Năm 2022  G12=[0]{=SUM(G13:G16)}  H12=[0]{=SUM(H13:H16)}
+r17: A17=Năm 2023  G17=[0]{=SUM(G18:G22)}  H17=[0]{=SUM(H18:H22)}
+r23: A23=Năm 2019
+r24: A24=I  B24=Qúy 1  G24=[2179534909]{=SUM(G43:G51)}  H24=[0]{=SUM(H25:H30)}
+r25: G25=[2169170909]{=SUM(G44:G51)}
+r26: G26=[1878590909]{=SUM(G45:G51)}
+r27: G27=[1425500000]{=SUM(G46:G52)}
+r28: G28=[1261500000]{=SUM(G47:G53)}
+r29: G29=[1114500000]{=SUM(G48:G54)}  M29=Truong18$
+r30: G30=[841610000]{=SUM(G49:G55)}
+r31: A31=II  B31=Qúy 2  G31=[759610000]{=SUM(G50:G55)}  H31=[0]{=SUM(H32:H40)}
+r32: G32=[636610000]{=SUM(G51:G57)}
+r33: G33=[0]{=SUM(G52:G58)}
+r34: G34=[0]{=SUM(G52:G59)}
+r35: G35=[0]{=SUM(G52:G60)}
+r36: G36=[0]{=SUM(G52:G61)}
+r37: G37=[0]{=SUM(G53:G62)}
+r38: G38=[0]{=SUM(G54:G63)}  J38=5379500  K38=537950
+r39: G39=[0]{=SUM(G55:G64)}
+r40: G40=[0]{=SUM(G57:G65)}
+r41: A41=III  B41=Qúy 3  G41=[0]{=SUM(G57:G66)}  H41=[30015000]{=SUM(H42:H42)}
+r42: A42=1  B42=54320  C42=2019-12-31 00:00:00  D42=Cty TNHH MTV Minh Khanh Phát  E42=3603444593  F42=Vận chuyển đất  G42=300150000  H42=30015000
+r43: A43=2  B43=19  C43=2019-12-19 00:00:00  D43=Cty TNHH MTV TM-DV Hà Huy Đạt  E43=3702435504  F43=Lốp xe  G43=10364000  H43=1036400
+r44: A44=3  B44=5774  C44=2019-11-15 00:00:00  D44=Cty TNHH MTV Minh Khanh Phát  E44=3603444593  F44=Vận chuyển đất  G44=290580000  H44=29058000
+r45: A45=4  B45=5759  C45=2019-10-29 00:00:00  D45=Cty TNHH MTV Minh Khanh Phát  E45=3603444593  F45=Vận chuyển đất  G45=453090909  H45=45309091
+r46: A46=5  B46=30832  C46=2019-09-29 00:00:00  D46=Cty TNHH MTV Minh Khanh Phát  E46=3603444593  F46=Đá 1*2  G46=164000000  H46=16400000
+r47: A47=6  B47=42696  C47=2019-08-28 00:00:00  D47=Cty TNHH MTV Minh Khanh Phát  E47=3603444593  F47=Đá 1*2  G47=147000000  H47=14700000
+r48: A48=7  B48=42665  C48=2019-06-30 00:00:00  D48=Cty TNHH MTV Minh Khanh Phát  E48=3603444593  F48=Vận chuyển đất  G48=272890000  H48=27289000
+r49: A49=8  B49=42651  C49=2019-06-17 00:00:00  D49=Cty TNHH MTV Minh Khanh Phát  E49=3603444593  F49=Đá 1*2  G49=82000000  H49=8200000
+r50: A50=9  B50=33134  C50=2019-05-08 00:00:00  D50=Cty TNHH MTV Minh Khanh Phát  E50=3603444593  F50=Đá 1*2  G50=123000000  H50=12300000
+r51: A51=10  B51=53493  C51=2019-01-31 00:00:00  D51=Cty TNHH MTV Minh Khanh Phát  E51=3603444593  F51=Vận chuyển đất  G51=636610000  H51=63661000
+r52: A52=Năm 2020  G52=[0]{=SUM(G53:G57)}  H52=[0]{=SUM(H53:H63)}
+r56: L56=1317435  M56=1317435
+r59: A59=Năm 2021  G59=[0]{=SUM(G60:G70)}  H59=[0]{=SUM(H60:H70)}
+r61: L61=5873882  M61=587388
+r63: A63=16  I63=Chi phí không hợp lệ
+r64: A64=17  I64=Chi phí không hợp lệ
+r65: A65=18  I65=Chi phí không hợp lệ
+r66: A66=19  I66=Chi phí không hợp lệ
+r67: A67=20  I67=Chi phí không hợp lệ
+r68: A68=21  I68=Chi phí không hợp lệ
+r69: A69=22  I69=Chi phí không hợp lệ
+r70: A70=23  I70=Chi phí không hợp lệ
+r71: A71=24  I71=Chi phí không hợp lệ
+r72: A72=25  I72=Chi phí không hợp lệ
+r73: A73=26  I73=Chi phí không hợp lệ
+r74: A74=27  I74=Chi phí không hợp lệ
+r75: A75=28  I75=Chi phí không hợp lệ
+r76: A76=TỔNG CỘNG
+r77: A77=Năm 2022  G77=[0]{=SUM(G78:G88)}  H77=[0]{=SUM(H78:H88)}
+r78: B78=16  C78=2022-08-31 00:00:00  D78=Cty TNHH VLXD Ngọc Liêm  E78=3603073814  F78=V/c cát
+r81: A81=16  I81=Chi phí không hợp lệ
+r82: A82=17  I82=Chi phí không hợp lệ
+r83: A83=18  I83=Chi phí không hợp lệ
+r84: A84=19  I84=Chi phí không hợp lệ
+r85: A85=20  I85=Chi phí không hợp lệ
+r86: A86=21  I86=Chi phí không hợp lệ
+r87: A87=22  I87=Chi phí không hợp lệ
+r88: A88=23  I88=Chi phí không hợp lệ
+r89: A89=24  I89=Chi phí không hợp lệ
+r90: A90=25  I90=Chi phí không hợp lệ
+r91: A91=26  I91=Chi phí không hợp lệ
+r92: A92=27  I92=Chi phí không hợp lệ
+r93: A93=28  I93=Chi phí không hợp lệ
+r94: A94=TỔNG CỘNG
+r95: A95=Năm 2023  G95=[0]{=SUM(G96:G130)}  H95=[0]{=SUM(H96:H130)}
+r132: A132=TỔNG CỘNG  G132=[0]{=G12+G17+G23+G52+B95+G95}  H132=[0]{=H12+H17+H23+H52+C95+H95}
+r134: A134=GIÁM ĐỐC   E134=Đoàn Kiểm Tra
+r135: A135=Giám đốc  E135=Thành viên                                 G135=Trưởng đoàn
+
+
+########## BANG KE KO HOP LE  (2)  rows=152
+r1: A1=CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+r2: A2=Độc Lập - Tự Do - Hạnh Phúc 
+r4: A4=BẢNG KÊ HÓA ĐƠN, CHỨNG TỪ KHÔNG PHỤC VỤ SẢN XUẤT KINH DOANH  (CHI PHÍ QUẢN LÝ KINH DOANH)
+
+r6: A6=[Người nộp thuế: ]{=KQKDSXKD!D7}  B6=[#REF!]{=KQKDSXKD!#REF!}
+r7: A7=[Mã số thuế: ]{=KQKDSXKD!D6}  B7=[#REF!]{=KQKDSXKD!#REF!}
+r10: A10=STT  B10=Hóa đơn (Chứng từ)  D10=Tên Công ty  E10=MST người bán  F10=Mặt hàng  G10=Tiền hàng  H10=Thuế GTGT  I10=Ghi chú
+r11: B11=Số  C11=Ngày
+r12: A12=Năm 2022  G12=[0]{=SUM(G13:G16)}  H12=[0]{=SUM(H13:H16)}
+r17: A17=Năm 2023  G17=[0]{=SUM(G18:G22)}  H17=[0]{=SUM(H18:H22)}
+r23: A23=Năm 2019  G23=[0]{=SUM(G42:G51)}  H23=[0]{=SUM(H42:H51)}
+r24: A24=I  B24=Qúy 1  G24=[0]{=SUM(G43:G52)}  H24=[0]{=SUM(H25:H30)}
+r25: G25=[0]{=SUM(G44:G53)}
+r26: G26=[0]{=SUM(G45:G54)}
+r27: G27=[0]{=SUM(G46:G55)}
+r28: G28=[0]{=SUM(G47:G56)}
+r29: G29=[0]{=SUM(G48:G57)}
+r30: G30=[0]{=SUM(G49:G57)}
+r31: A31=II  B31=Qúy 2  G31=[0]{=SUM(G50:G57)}  H31=[0]{=SUM(H32:H40)}
+r32: G32=[0]{=SUM(G51:G57)}
+r33: G33=[0]{=SUM(G52:G57)}
+r34: G34=[0]{=SUM(G53:G58)}
+r35: G35=[0]{=SUM(G54:G59)}
+r36: G36=[0]{=SUM(G55:G60)}
+r37: G37=[0]{=SUM(G56:G60)}
+r38: G38=[0]{=SUM(G57:G60)}  J38=5379500  K38=537950
+r39: G39=[0]{=SUM(G58:G60)}
+r40: G40=[0]{=SUM(G58:G61)}
+r41: A41=III  B41=Qúy 3  G41=[0]{=SUM(G58:G61)}  H41=[0]{=SUM(H42:H42)}
+r55: A55=Năm 2020  G55=[0]{=SUM(G56:G57)}  H55=[0]{=SUM(H56:H57)}
+r58: A58=Năm 2021  G58=[0]{=SUM(G59:G83)}  H58=[0]{=SUM(H59:H83)}
+r84: A84=Năm 2022  G84=[0]{=SUM(G85:G95)}  H84=[0]{=SUM(H85:H95)}
+r88: A88=16  I88=Chi phí không hợp lệ
+r89: A89=17  I89=Chi phí không hợp lệ
+r90: A90=18  I90=Chi phí không hợp lệ
+r91: A91=19  I91=Chi phí không hợp lệ
+r92: A92=20  I92=Chi phí không hợp lệ
+r93: A93=21  I93=Chi phí không hợp lệ
+r94: A94=22  I94=Chi phí không hợp lệ
+r95: A95=23  I95=Chi phí không hợp lệ
+r96: A96=24  I96=Chi phí không hợp lệ
+r97: A97=25  I97=Chi phí không hợp lệ
+r98: A98=26  I98=Chi phí không hợp lệ
+r99: A99=27  I99=Chi phí không hợp lệ
+r100: A100=28  I100=Chi phí không hợp lệ
+r101: A101=TỔNG CỘNG
+r102: A102=Năm 2023  G102=[0]{=SUM(G103:G103)}  H102=[0]{=SUM(H103:H103)}
+r104: A104=TỔNG CỘNG  G104=[0]{=G55+G58+G102}  H104=[0]{=H55+H58+H102}
+r106: A106=[#REF!]{=B6}  E106=Đoàn Kiểm Tra
+r107: A107=Giám đốc  E107=Thành viên                                 G107=Trưởng đoàn
+
+
+########## TINH PHAT + CHAM NOP (C T)  rows=74
+r1: A1=BẢNG TÍNH TIỀN PHẠT VÀ TRUY THU THUẾ
+r2: A2=[Mã số thuế: ]{=KQKDSXKD!D6}  B2=[3602373999]{=KQKDSXKD!F6}
+r3: A3=[Người nộp thuế: ]{=KQKDSXKD!D7}  B3=[Công ty TNHH Vina Minh Phát]{=KQKDSXKD!F7}
+r5: A5=Năm  B5=Thuế TNDN  C5=Thuế GTGT  D5=Ngày lập biên bản kiểm tra  E5=Ngày bắt đầu tính chậm nộp thuế GTGT  F5=Ngày bắt đầu tính chậm nộp thuế TNDN  G5=Tiền phạt chậm nộp thuế GTGT (4931)  J5=Tiền phạt chậm nộp thuế TNDN (4918)  M5=Tổng số tiền phạt nộp chậm  N5=Tổng số tiền phạt khai sai (20% tiền khai sai)
+4254  O5=Tổng cộng số tiền phạt  P5=Tổng cộng truy thu  Q5=Tổng cộng phạt và truy thu
+r6: G6=Số ngày tính chậm nộp (phạt 0,03%)  H6=Số tiền phạt 0,03%  I6=Tổng tiền phạt  J6=Số ngày tính chậm nộp (phạt 0,03%)  K6=Số tiền phạt 0,03%  L6=Tổng tiền phạt
+r7: A7=2014  C7=[0]{=SUM(C8:C11)}  D7=2026-12-23 00:00:00  F7=2015-04-01 00:00:00  H7=[0]{=SUM(H8:H11)}  K7=[0]{=B7*J7*0.03%}  M7=[0]{=H7+K7}  O7=[0]{=M7+N7}  P7=[0]{=B7+C7}  Q7=[0]{=O7+P7}
+r8: A8=Q1  D8=[2026-12-23 00:00:00]{=D7}  E8=2014-05-01 00:00:00  G8=[4619]{=D8-E8}  H8=[0]{=C8*G8*0.03%}  K8=[0]{=B8*J8*0.03%}  M8=[0]{=H8+K8}  N8=[0]{=(B8+C8)*20%}  O8=[0]{=M8+N8}  P8=[0]{=B8+C8}  Q8=[0]{=O8+P8}
+r9: A9=Q2  C9=[0]{='BANG KE KO HOP LE  (2)'!H27}  D9=[2026-12-23 00:00:00]{=D7}  E9=2014-08-07 00:00:00  G9=[4521]{=D9-E9}  H9=[0]{=C9*G9*0.03%}  K9=[0]{=B9*J9*0.03%}  M9=[0]{=H9+K9}  N9=[0]{=(B9+C9)*20%}  O9=[0]{=M9+N9}  P9=[0]{=B9+C9}  Q9=[0]{=O9+P9}
+r10: A10=Q3  D10=[2026-12-23 00:00:00]{=D8}  E10=2014-11-05 00:00:00  G10=[4431]{=D10-E10}  H10=[0]{=C10*G10*0.03%}  K10=[0]{=B10*J10*0.03%}  M10=[0]{=H10+K10}  N10=[0]{=(B10+C10)*20%}  O10=[0]{=M10+N10}  P10=[0]{=B10+C10}  Q10=[0]{=O10+P10}
+r11: A11=Q4  C11=[0]{='BANG KE KO HOP LE  (2)'!H26+'BANG KE KO HOP LE '!H22}  D11=[2026-12-23 00:00:00]{=D9}  E11=2015-02-03 00:00:00  G11=[4341]{=D11-E11}  H11=[0]{=C11*G11*0.03%}  K11=[0]{=B11*J11*0.03%}  M11=[0]{=H11+K11}  N11=[0]{=(B11+C11)*20%}  O11=[0]{=M11+N11}  P11=[0]{=B11+C11}  Q11=[0]{=O11+P11}
+r12: A12=2015  B12=[0]{=DTCHEP!E56}  C12=[0]{=SUM(C13:C16)}  D12=[2026-12-23 00:00:00]{=D11}  F12=2016-04-01 00:00:00  H12=[0]{=SUM(H13:H16)}  K12=[0]{=B12*J12*0.03%}  M12=[0]{=H12+K12}  O12=[0]{=M12+N12}  P12=[0]{=B12+C12}  Q12=[0]{=O12+P12}
+r13: A13=Q1  D13=[2026-12-23 00:00:00]{=D12}  E13=2015-05-04 00:00:00  G13=[4251]{=D13-E13}  H13=[0]{=C13*G13*0.03%}  K13=[0]{=B13*J13*0.03%}  M13=[0]{=H13+K13}  N13=[0]{=(B13+C13)*20%}  O13=[0]{=M13+N13}  P13=[0]{=B13+C13}  Q13=[0]{=O13+P13}
+r14: A14=Q2  D14=[2026-12-23 00:00:00]{=D12}  E14=2015-08-02 00:00:00  G14=[4161]{=D14-E14}  H14=[0]{=C14*G14*0.03%}  K14=[0]{=B14*J14*0.03%}  M14=[0]{=H14+K14}  N14=[0]{=(B14+C14)*20%}  O14=[0]{=M14+N14}  P14=[0]{=B14+C14}  Q14=[0]{=O14+P14}
+r15: A15=Q3  D15=[2026-12-23 00:00:00]{=D13}  E15=2015-10-31 00:00:00  G15=[4071]{=D15-E15}  H15=[0]{=C15*G15*0.03%}  K15=[0]{=B15*J15*0.03%}  M15=[0]{=H15+K15}  N15=[0]{=(B15+C15)*20%}  O15=[0]{=M15+N15}  P15=[0]{=B15+C15}  Q15=[0]{=O15+P15}
+r16: A16=Q4  D16=[2026-12-23 00:00:00]{=D14}  E16=2016-02-02 00:00:00  G16=[3977]{=D16-E16}  H16=[0]{=C16*G16*0.03%}  K16=[0]{=B16*J16*0.03%}  M16=[0]{=H16+K16}  N16=[0]{=(B16+C16)*20%}  O16=[0]{=M16+N16}  P16=[0]{=B16+C16}  Q16=[0]{=O16+P16}
+r17: A17=2016  C17=[0]{=SUM(C18:C21)}  D17=[2026-12-23 00:00:00]{=D16}  F17=2017-04-01 00:00:00  H17=[0]{=SUM(H18:H21)}  J17=[3553]{=D17-F17}  K17=[0]{=B17*J17*0.03%}  M17=[0]{=H17+K17}  O17=[0]{=M17+N17}  P17=[0]{=B17+C17}  Q17=[0]{=O17+P17}
+r18: A18=Q1  D18=[2026-12-23 00:00:00]{=D17}  E18=2016-05-05 00:00:00  G18=[3884]{=D18-E18}  H18=[0]{=C18*G18*0.03%}  K18=[0]{=B18*J18*0.03%}  M18=[0]{=H18+K18}  N18=[0]{=(B18+C18)*20%}  O18=[0]{=M18+N18}  P18=[0]{=B18+C18}  Q18=[0]{=O18+P18}
+r19: A19=Q2  D19=[2026-12-23 00:00:00]{=D17}  E19=2016-08-02 00:00:00  G19=[3795]{=D19-E19}  H19=[0]{=C19*G19*0.03%}  K19=[0]{=B19*J19*0.03%}  M19=[0]{=H19+K19}  N19=[0]{=(B19+C19)*20%}  O19=[0]{=M19+N19}  P19=[0]{=B19+C19}  Q19=[0]{=O19+P19}
+r20: A20=Q3  D20=[2026-12-23 00:00:00]{=D18}  E20=2016-11-01 00:00:00  G20=[3704]{=D20-E20}  H20=[0]{=C20*G20*0.03%}  K20=[0]{=B20*J20*0.03%}  M20=[0]{=H20+K20}  N20=[0]{=(B20+C20)*20%}  O20=[0]{=M20+N20}  P20=[0]{=B20+C20}  Q20=[0]{=O20+P20}
+r21: A21=Q4  D21=[2026-12-23 00:00:00]{=D19}  E21=2017-02-03 00:00:00  G21=[3610]{=D21-E21}  H21=[0]{=C21*G21*0.03%}  K21=[0]{=B21*J21*0.03%}  M21=[0]{=H21+K21}  N21=[0]{=(B21+C21)*20%}  O21=[0]{=M21+N21}  P21=[0]{=B21+C21}  Q21=[0]{=O21+P21}
+r22: A22=2017  B22=[0]{=DTCHEP!E114}  C22=[0]{=SUM(C23:C26)}  D22=2026-12-23 00:00:00  F22=2018-04-01 00:00:00  H22=[0]{=SUM(H23:H26)}  J22=[3188]{=D22-F22}  K22=[0]{=B22*J22*0.03/100}  M22=[0]{=H22+K22}  O22=[0]{=M22+N22}  P22=[0]{=B22+C22}  Q22=[0]{=O22+P22}
+r23: A23=Q1  D23=[2026-12-23 00:00:00]{=D22}  E23=2017-05-04 00:00:00  G23=[3520]{=D23-E23}  H23=[0]{=C23*G23*0.03%}  K23=[0]{=B23*J23*0.03%}  M23=[0]{=H23+K23}  N23=[0]{=(B23+C23)*20%}  O23=[0]{=M23+N23}  P23=[0]{=B23+C23}  Q23=[0]{=O23+P23}
+r24: A24=Q2  D24=[2026-12-23 00:00:00]{=D22}  E24=2017-08-01 00:00:00  G24=[3431]{=D24-E24}  H24=[0]{=C24*G24*0.03%}  K24=[0]{=B24*J24*0.03%}  M24=[0]{=H24+K24}  N24=[0]{=(B24+C24)*20%}  O24=[0]{=M24+N24}  P24=[0]{=B24+C24}  Q24=[0]{=O24+P24}
+r25: A25=Q3  D25=[2026-12-23 00:00:00]{=D23}  E25=2017-10-31 00:00:00  G25=[3340]{=D25-E25}  H25=[0]{=C25*G25*0.03%}  K25=[0]{=B25*J25*0.03%}  M25=[0]{=H25+K25}  N25=[0]{=(B25+C25)*20%}  O25=[0]{=M25+N25}  P25=[0]{=B25+C25}  Q25=[0]{=O25+P25}
+r26: A26=Q4  D26=[2026-12-23 00:00:00]{=D24}  E26=2018-01-31 00:00:00  G26=[3248]{=D26-E26}  H26=[0]{=C26*G26*0.03%}  K26=[0]{=B26*J26*0.03%}  M26=[0]{=H26+K26}  N26=[0]{=(B26+C26)*20%}  O26=[0]{=M26+N26}  P26=[0]{=B26+C26}  Q26=[0]{=O26+P26}
+r27: A27=2018  B27=[0]{=DTCHEP!E143}  C27=[0]{=SUM(C28:C31)}  D27=[2026-12-23 00:00:00]{=D25}  F27=2019-04-01 00:00:00  H27=[0]{=SUM(H28:H31)}  J27=[2823]{=D27-F27}  K27=[0]{=J27*0.03/100*B27}  M27=[0]{=H27+K27}  O27=[0]{=M27+N27}  P27=[0]{=B27+C27}  Q27=[0]{=O27+P27}
+r28: A28=Q1  D28=[2026-12-23 00:00:00]{=D26}  E28=2018-05-03 00:00:00  G28=[3156]{=D28-E28}  H28=[0]{=C28*G28*0.03%}  K28=[0]{=B28*J28*0.03%}  M28=[0]{=H28+K28}  N28=[0]{=(B28+C28)*20%}  O28=[0]{=M28+N28}  P28=[0]{=B28+C28}  Q28=[0]{=O28+P28}
+r29: A29=Q2  D29=[2026-12-23 00:00:00]{=D27}  E29=2018-07-31 00:00:00  G29=[3067]{=D29-E29}  H29=[0]{=C29*G29*0.03%}  K29=[0]{=B29*J29*0.03%}  M29=[0]{=H29+K29}  N29=[0]{=(B29+C29)*20%}  O29=[0]{=M29+N29}  P29=[0]{=B29+C29}  Q29=[0]{=O29+P29}
+r30: A30=Q3  D30=[2026-12-23 00:00:00]{=D28}  E30=2018-10-31 00:00:00  G30=[2975]{=D30-E30}  H30=[0]{=C30*G30*0.03%}  K30=[0]{=B30*J30*0.03%}  M30=[0]{=H30+K30}  N30=[0]{=(B30+C30)*20%}  O30=[0]{=M30+N30}  P30=[0]{=B30+C30}  Q30=[0]{=O30+P30}
+r31: A31=Q4  D31=[2026-12-23 00:00:00]{=D29}  E31=2019-01-31 00:00:00  G31=[2883]{=D31-E31}  H31=[0]{=C31*G31*0.03%}  K31=[0]{=B31*J31*0.03%}  M31=[0]{=H31+K31}  N31=[0]{=(B31+C31)*20%}  O31=[0]{=M31+N31}  P31=[0]{=B31+C31}  Q31=[0]{=O31+P31}
+r32: A32=2019  B32=[0]{=DTCHEP!E172}  C32=[0]{=SUM(C33:C36)}  D32=[2026-12-23 00:00:00]{=D31}  F32=2020-04-01 00:00:00  H32=[0]{=SUM(H33:H36)}  J32=[2457]{=D32-F32}  K32=[0]{=B32*J32*0.03%}  M32=[0]{=H32+K32}  O32=[0]{=M32+N32}  P32=[0]{=B32+C32}  Q32=[0]{=O32+P32}
+r33: A33=Q1  D33=[2026-12-23 00:00:00]{=D32}  E33=2019-05-03 00:00:00  G33=[2791]{=D33-E33}  H33=[0]{=C33*G33*0.03%}  K33=[0]{=B33*J33*0.03%}  M33=[0]{=H33+K33}  N33=[0]{=(B33+C33)*20%}  O33=[0]{=M33+N33}  P33=[0]{=B33+C33}  Q33=[0]{=O33+P33}
+r34: A34=Q2  D34=[2026-12-23 00:00:00]{=D32}  E34=2019-07-31 00:00:00  G34=[2702]{=D34-E34}  H34=[0]{=C34*G34*0.03%}  K34=[0]{=B34*J34*0.03%}  M34=[0]{=H34+K34}  O34=[0]{=M34+N34}  P34=[0]{=B34+C34}  Q34=[0]{=O34+P34}
+r35: A35=Q3  D35=[2026-12-23 00:00:00]{=D33}  E35=2019-10-31 00:00:00  G35=[2610]{=D35-E35}  H35=[0]{=C35*G35*0.03%}  K35=[0]{=B35*J35*0.03%}  M35=[0]{=H35+K35}  O35=[0]{=M35+N35}  P35=[0]{=B35+C35}  Q35=[0]{=O35+P35}
+r36: A36=Q4  D36=[2026-12-23 00:00:00]{=D34}  E36=2020-01-31 00:00:00  G36=[2518]{=D36-E36}  H36=[0]{=C36*G36*0.03%}  K36=[0]{=B36*J36*0.03%}  M36=[0]{=H36+K36}  O36=[0]{=M36+N36}  P36=[0]{=B36+C36}  Q36=[0]{=O36+P36}
+r37: A37=2020  B37=[0]{=DTCHEP!E203}  C37=[0]{=SUM(C38:C41)}  D37=2026-12-23 00:00:00  F37=2021-04-01 00:00:00  H37=[0]{=SUM(H38:H41)}  J37=[2092]{=D37-F37}  K37=[0]{=B37*J37*0.03%}  M37=[0]{=H37+K37}  N37=[0]{=(B37+C37)*20%}  O37=[0]{=M37+N37}  P37=[0]{=B37+C37}  Q37=[0]{=O37+P37}
+r38: A38=Q1  D38=[2026-12-23 00:00:00]{=D37}  E38=2020-05-05 00:00:00  G38=[2423]{=D38-E38}  H38=[0]{=C38*G38*0.03%}  K38=[0]{=B38*J38*0.03%}  M38=[0]{=H38+K38}  N38=[0]{=(B38+C38)*20%}  O38=[0]{=M38+N38}  P38=[0]{=B38+C38}  Q38=[0]{=O38+P38}
+r39: A39=Q2  C39=[0]{='BANG KE KO HOP LE  (2)'!H57}  D39=[2026-12-23 00:00:00]{=D37}  E39=2020-08-01 00:00:00  G39=[2335]{=D39-E39}  H39=[0]{=C39*G39*0.03%}  K39=[0]{=B39*J39*0.03%}  M39=[0]{=H39+K39}  N39=[0]{=(B39+C39)*20%}  O39=[0]{=M39+N39}  P39=[0]{=B39+C39}  Q39=[0]{=O39+P39}
+r40: A40=Q3  D40=[2026-12-23 00:00:00]{=D38}  E40=2020-11-03 00:00:00  G40=[2241]{=D40-E40}  H40=[0]{=C40*G40*0.03%}  K40=[0]{=B40*J40*0.03%}  M40=[0]{=H40+K40}  N40=[0]{=(B40+C40)*20%}  O40=[0]{=M40+N40}  P40=[0]{=B40+C40}  Q40=[0]{=O40+P40}
+r41: A41=Q4  C41=[0]{='BANG KE KO HOP LE  (2)'!H56+'BANG KE KO HOP LE '!H52}  D41=[2026-12-23 00:00:00]{=D39}  E41=2021-02-02 00:00:00  G41=[2150]{=D41-E41}  H41=[0]{=C41*G41*0.03%}  K41=[0]{=B41*J41*0.03%}  M41=[0]{=H41+K41}  N41=[0]{=(B41+C41)*20%}  O41=[0]{=M41+N41}  P41=[0]{=B41+C41}  Q41=[0]{=O41+P41}
+r42: A42=2021  C42=[0]{=SUM(C43:C46)}  D42=[2026-12-23 00:00:00]{=D41}  F42=2022-04-01 00:00:00  H42=[0]{=SUM(H43:H46)}  J42=[1727]{=D42-F42}  K42=[0]{=B42*J42*0.03%}  M42=[0]{=H42+K42}  N42=[0]{=(B42+C42)*20%}  O42=[0]{=M42+N42}  P42=[0]{=B42+C42}  Q42=[0]{=O42+P42}
+r43: A43=Q1  D43=[2026-12-23 00:00:00]{=D42}  E43=2021-05-05 00:00:00  G43=[2058]{=D43-E43}  H43=[0]{=C43*G43*0.03%}  K43=[0]{=B43*J43*0.03%}  M43=[0]{=H43+K43}  N43=[0]{=(B43+C43)*20%}  O43=[0]{=M43+N43}  P43=[0]{=B43+C43}  Q43=[0]{=O43+P43}
+r44: A44=Q2  D44=[2026-12-23 00:00:00]{=D42}  E44=2021-08-03 00:00:00  G44=[1968]{=D44-E44}  H44=[0]{=C44*G44*0.03%}  K44=[0]{=B44*J44*0.03%}  M44=[0]{=H44+K44}  N44=[0]{=(B44+C44)*20%}  O44=[0]{=M44+N44}  P44=[0]{=B44+C44}  Q44=[0]{=O44+P44}
+r45: A45=Q3  D45=[2026-12-23 00:00:00]{=D43}  E45=2021-11-02 00:00:00  G45=[1877]{=D45-E45}  H45=[0]{=C45*G45*0.03%}  K45=[0]{=B45*J45*0.03%}  M45=[0]{=H45+K45}  N45=[0]{=(B45+C45)*20%}  O45=[0]{=M45+N45}  P45=[0]{=B45+C45}  Q45=[0]{=O45+P45}
+r46: A46=Q4  D46=[2026-12-23 00:00:00]{=D44}  E46=2022-02-08 00:00:00  G46=[1779]{=D46-E46}  H46=[0]{=C46*G46*0.03%}  K46=[0]{=B46*J46*0.03%}  M46=[0]{=H46+K46}  N46=[0]{=(B46+C46)*20%}  O46=[0]{=M46+N46}  P46=[0]{=B46+C46}  Q46=[0]{=O46+P46}
+r47: A47=2022  B47=[0]{=DTCHEP!E265}  C47=[0]{=SUM(C48:C51)}  D47=2026-12-23 00:00:00  F47=2023-04-01 00:00:00  H47=[0]{=SUM(H48:H51)}  J47=[1362]{=D47-F47}  K47=[0]{=B47*J47*0.03%}  M47=[0]{=H47+K47}  N47=[0]{=(B47+C47)*20%}  O47=[0]{=M47+N47}  P47=[0]{=B47+C47}  Q47=[0]{=O47+P47}
+r48: A48=Q1  D48=[2026-12-23 00:00:00]{=D47}  E48=2022-05-05 00:00:00  G48=[1693]{=D48-E48}  H48=[0]{=C48*G48*0.03%}  K48=[0]{=B48*J48*0.03%}  M48=[0]{=H48+K48}  N48=[0]{=(B48+C48)*20%}  O48=[0]{=M48+N48}  P48=[0]{=B48+C48}  Q48=[0]{=O48+P48}
+r49: A49=Q2  D49=[2026-12-23 00:00:00]{=D47}  E49=2022-08-02 00:00:00  G49=[1604]{=D49-E49}  H49=[0]{=C49*G49*0.03%}  K49=[0]{=B49*J49*0.03%}  M49=[0]{=H49+K49}  N49=[0]{=(B49+C49)*20%}  O49=[0]{=M49+N49}  P49=[0]{=B49+C49}  Q49=[0]{=O49+P49}
+r50: A50=Q3  D50=[2026-12-23 00:00:00]{=D48}  E50=2022-11-01 00:00:00  G50=[1513]{=D50-E50}  H50=[0]{=C50*G50*0.03%}  K50=[0]{=B50*J50*0.03%}  M50=[0]{=H50+K50}  N50=[0]{=(B50+C50)*20%}  O50=[0]{=M50+N50}  P50=[0]{=B50+C50}  Q50=[0]{=O50+P50}
+r51: A51=Q4  D51=[2026-12-23 00:00:00]{=D49}  E51=2023-02-01 00:00:00  G51=[1421]{=D51-E51}  H51=[0]{=C51*G51*0.03%}  K51=[0]{=B51*J51*0.03%}  M51=[0]{=H51+K51}  N51=[0]{=(B51+C51)*20%}  O51=[0]{=M51+N51}  P51=[0]{=B51+C51}  Q51=[0]{=O51+P51}
+r52: A52=2023  B52=[0]{=DTCHEP!E295}  C52=[0]{=SUM(C53:C56)}  D52=[2026-12-23 00:00:00]{=D51}  F52=2024-04-01 00:00:00  H52=[0]{=SUM(H53:H56)}  J52=[996]{=D52-F52}  K52=[0]{=IF('QHNS 970'!G37<0,0,B52*J52*0.03/100)}  M52=[0]{=H52+K52}  N52=[0]{=(B52+C52)*20%}  O52=[0]{=M52+N52}  P52=[0]{=B52+C52}  Q52=[0]{=O52+P52}
+r53: A53=Q1  D53=[2026-12-23 00:00:00]{=D52}  E53=2023-05-05 00:00:00  G53=[1328]{=D53-E53}  H53=[0]{=C53*G53*0.03%}  K53=[0]{=B53*J53*0.03%}  M53=[0]{=H53+K53}  N53=[0]{=(B53+C53)*20%}  O53=[0]{=M53+N53}  P53=[0]{=B53+C53}  Q53=[0]{=O53+P53}
+r54: A54=Q2  D54=[2026-12-23 00:00:00]{=D52}  E54=2023-08-01 00:00:00  G54=[1240]{=D54-E54}  H54=[0]{=C54*G54*0.03%}  K54=[0]{=B54*J54*0.03%}  M54=[0]{=H54+K54}  N54=[0]{=(B54+C54)*20%}  O54=[0]{=M54+N54}  P54=[0]{=B54+C54}  Q54=[0]{=O54+P54}
+r55: A55=Q3  D55=[2026-12-23 00:00:00]{=D53}  E55=2023-11-01 00:00:00  G55=[1148]{=D55-E55}  H55=[0]{=C55*G55*0.03%}  K55=[0]{=B55*J55*0.03%}  M55=[0]{=H55+K55}  N55=[0]{=(B55+C55)*20%}  O55=[0]{=M55+N55}  P55=[0]{=B55+C55}  Q55=[0]{=O55+P55}
+r56: A56=Q4  D56=[2026-12-23 00:00:00]{=D54}  E56=2024-02-03 00:00:00  G56=[1054]{=D56-E56}  H56=[0]{=C56*G56*0.03%}  K56=[0]{=B56*J56*0.03%}  M56=[0]{=H56+K56}  N56=[0]{=(B56+C56)*20%}  O56=[0]{=M56+N56}  P56=[0]{=B56+C56}  Q56=[0]{=O56+P56}
+r57: A57=2024  B57=[3762655]{=DTCHEP!E325}  C57=[1852727]{=SUM(C58:C61)}  D57=[2026-12-23 00:00:00]{=D56}  F57=2025-04-01 00:00:00  H57=[505083.75419999997]{=SUM(H58:H61)}  J57=[631]{=D57-F57}  K57=[712270.5915]{=IF('QHNS 970'!G38<0,0,J57*0.03/100*B57)}  M57=[1217354.3457]{=H57+K57}  N57=[1123076.4000000001]{=(B57+C57)*20%}  O57=[2340430.7457]{=M57+N57}  P57=[5615382]{=B57+C57}  Q57=[7955812.7457]{=O57+P57}
+r58: A58=Q1  C58=1290000  D58=[2026-12-23 00:00:00]{=D57}  E58=2024-05-03 00:00:00  G58=[964]{=D58-E58}  H58=[373067.99999999994]{=C58*G58*0.03%}  K58=[0]{=B58*J58*0.03%}  M58=[373067.99999999994]{=H58+K58}  N58=[258000]{=(B58+C58)*20%}  O58=[631068]{=M58+N58}  P58=[1290000]{=B58+C58}  Q58=[1921068]{=O58+P58}
+r59: A59=Q2  D59=[2026-12-23 00:00:00]{=D57}  E59=2024-08-01 00:00:00  G59=[874]{=D59-E59}  H59=[0]{=C59*G59*0.03%}  K59=[0]{=B59*J59*0.03%}  M59=[0]{=H59+K59}  N59=[0]{=(B59+C59)*20%}  O59=[0]{=M59+N59}  P59=[0]{=B59+C59}  Q59=[0]{=O59+P59}
+r60: A60=Q3  C60=562727  D60=[2026-12-23 00:00:00]{=D58}  E60=2024-11-01 00:00:00  G60=[782]{=D60-E60}  H60=[132015.7542]{=C60*G60*0.03%}  K60=[0]{=B60*J60*0.03%}  M60=[132015.7542]{=H60+K60}  N60=[112545.40000000001]{=(B60+C60)*20%}  O60=[244561.1542]{=M60+N60}  P60=[562727]{=B60+C60}  Q60=[807288.1542]{=O60+P60}
+r61: A61=Q4  D61=[2026-12-23 00:00:00]{=D59}  E61=2025-02-04 00:00:00  G61=[687]{=D61-E61}  H61=[0]{=C61*G61*0.03%}  K61=[0]{=B61*J61*0.03%}  M61=[0]{=H61+K61}  N61=[0]{=(B61+C61)*20%}  O61=[0]{=M61+N61}  P61=[0]{=B61+C61}  Q61=[0]{=O61+P61}
+r62: A62=2025  B62=[1229697]{=DTCHEP!E355}  C62=[217778]{=SUM(C63:C66)}  D62=[2026-12-23 00:00:00]{=D60}  F62=2026-04-01 00:00:00  H62=[21102.688199999997]{=SUM(H63:H66)}  J62=[266]{=D62-F62}  K62=[98129.82059999999]{=IF('QHNS 970'!G39<0,0,J62*0.03/100*B62)}  M62=[119232.50879999998]{=H62+K62}  N62=[289495]{=(B62+C62)*20%}  O62=[408727.50879999995]{=M62+N62}  P62=[1447475]{=B62+C62}  Q62=[1856202.5088]{=O62+P62}
+r63: A63=Q1  D63=[2026-12-23 00:00:00]{=D61}  E63=2025-05-06 00:00:00  G63=[596]{=D63-E63}  H63=[0]{=C63*G63*0.03%}  K63=[0]{=B63*J63*0.03%}  M63=[0]{=H63+K63}  N63=[0]{=(B63+C63)*20%}  O63=[0]{=M63+N63}  P63=[0]{=B63+C63}  Q63=[0]{=O63+P63}
+r64: A64=Q2  D64=[2026-12-23 00:00:00]{=D62}  E64=2025-08-01 00:00:00  G64=[509]{=D64-E64}  H64=[0]{=C64*G64*0.03%}  K64=[0]{=B64*J64*0.03%}  M64=[0]{=H64+K64}  N64=[0]{=(B64+C64)*20%}  O64=[0]{=M64+N64}  P64=[0]{=B64+C64}  Q64=[0]{=O64+P64}
+r65: A65=Q3  D65=[2026-12-23 00:00:00]{=D63}  E65=2025-11-01 00:00:00  G65=[417]{=D65-E65}  H65=[0]{=C65*G65*0.03%}  K65=[0]{=B65*J65*0.03%}  M65=[0]{=H65+K65}  N65=[0]{=(B65+C65)*20%}  O65=[0]{=M65+N65}  P65=[0]{=B65+C65}  Q65=[0]{=O65+P65}
+r66: A66=Q4  C66=217778  D66=[2026-12-23 00:00:00]{=D64}  E66=2026-02-03 00:00:00  G66=[323]{=D66-E66}  H66=[21102.688199999997]{=C66*G66*0.03%}  K66=[0]{=B66*J66*0.03%}  M66=[21102.688199999997]{=H66+K66}  N66=[43555.600000000006]{=(B66+C66)*20%}  O66=[64658.2882]{=M66+N66}  P66=[217778]{=B66+C66}  Q66=[282436.2882]{=O66+P66}
+r67: A67=Tổng cộng  B67=[4992352]{=B47+B52+B57+B42+B37+B32+B7+B12+B17+B22+B27+B62}  C67=[1852727]{=C47+C52+C57+C42+C37+C32+C7+C12+C17+C22+C27}  G67=[0]{=G47+G52+G57+G42+G37+G32+G7+G12+G17+G22+G27}  H67=[505083.75419999997]{=H47+H52+H57+H42+H37+H32+H7+H12+H17+H22+H27}  I67=[0]{=I47+I52+I57+I42+I37+I32+I7+I12+I17+I22+I27}  K67=[810400.4121]{=K47+K52+K57+K42+K37+K32+K7+K12+K17+K22+K27+K62}  L67=[0]{=L47+L52+L57+L42+L37+L32+L7+L12+L17+L22+L27}  M67=[1336586.8545]{=M47+M52+M57+M42+M37+M32+M7+M12+M17+M22+M27+M62}  N67=[1412571.4000000001]{=N47+N52+N57+N42+N37+N32+N7+N12+N17+N22+N27+N62}  O67=[2749158.2545]{=O47+O52+O57+O42+O37+O32+O7+O12+O17+O22+O27+O62}  P67=[7062857]{=P47+P52+P57+P42+P37+P32+P7+P12+P17+P22+P27+P62}  Q67=[9812015.2545]{=Q47+Q52+Q57+Q42+Q37+Q32+Q7+Q12+Q17+Q22+Q27+Q62}
+r69: O69=Trưởng đoàn
+r70: N70= 
+r74: O74=Nguyễn Thị Ánh Ngọc

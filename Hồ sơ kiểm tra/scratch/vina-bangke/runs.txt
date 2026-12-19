@@ -1,0 +1,9 @@
+P255 runs=1
+  r0 '*/ Chi phí quản lý doanh nghiệp giảm 18.527.273 đồng, do Công ty hạch toán chi phí không phục vụ hoạt động sản xuất kinh doanh, có phụ lục đính kèm. Căn cứ Điều 4 Thông tư 96/2015/TT-BTC ngày 22/06/2015 của Bộ Tài chính.' b=None i=None sz=None
+P259 runs=1
+  r0 '*/ Chi phí quản lý doanh nghiệp giảm 2.722.222 đồng, do Công ty hạch toán chi phí không phục vụ hoạt động sản xuất kinh doanh, có phụ lục đính kèm. Căn cứ Điều 10 Nghị định số 320/2025/NĐ-CP ngày 15/12/2025 và Thông tư số 20/2026/TT-BTC ngày 12/03/2026.' b=None i=None sz=None
+P304 runs=1
+  r0 '*/ Chi phí quản lý doanh nghiệp giảm 18.527.273 đồng, do Công ty hạch toán chi phí không phục vụ hoạt động sản xuất kinh doanh, có phụ lục đính kèm. Căn cứ Điều 4 Thông tư 96/2015/TT-BTC ngày 22/06/2015 của Bộ Tài chính.' b=None i=None sz=None
+P312 runs=2
+  r0 '*/ Chi phí quản lý doanh nghiệp giảm 2.722.222 đồng, do Công ty hạch toán chi phí không phục vụ hoạt động sản xuất kinh doanh, có phụ lục đính kèm. ' b=None i=None sz=None
+  r1 'Căn cứ Điều 10 Nghị định số 320/2025/NĐ-CP ngày 15/12/2025 và Thông tư số 20/2026/TT-BTC ngày 12/03/2026.' b=None i=None sz=None

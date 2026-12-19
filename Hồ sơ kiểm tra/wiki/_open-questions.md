@@ -110,3 +110,25 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-12-15) [[Quy cách lấy ngày hóa đơn từ bảng kê và tách phụ lục theo chuyên đề]]: mâu thuẫn với quan điểm mới - status: open
 
 - [ ] (2026-12-15) [[Cấu trúc bộ hồ sơ xác minh NCC rủi ro và TNCN nhiều nguồn thu nhập]]: đề xuất bổ sung từ chat 2026-12-15 (dedup) - status: open
+
+- [2026-12-18] Vina Minh Phát (MST 3602373999): ô `DTCHEP!E316` (chi phí tài chính 2024: -286.000 đồng) và `DTCHEP!E346` (chi phí tài chính 2025: -4.511.292 đồng) là số gõ cứng, không có công thức và không có sheet bảng kê chi tiết (nguồn là sổ chi tiết TK 635, không có hóa đơn). Hồ sơ đã điền số đầy đủ; đoàn kiểm tra lưu ý chuẩn bị chứng từ chứng minh khi làm việc.
+- [2026-12-18] Vina Minh Phát: sheet `QHNS 970` mới nhận cột (5) từ DTCHEP, chưa có số kỳ trước chuyển sang và số đã nộp, trong khi bảng Mục III NSNN trên TONG HOP đã điền đủ (nộp thừa 83.059.239 đầu 2024, đã nộp 50.000.000 mỗi năm theo sheet GNT). Chờ chốt có đồng bộ QHNS theo Word không.
+- [2026-12-18] Vina Minh Phát: bảng Mục III cho thấy TNDN nộp thừa cuối cả hai năm, trong khi công thức `TINH PHAT` lại tính chậm nộp TNDN 810.401 đồng (điều kiện `QHNS 970!G39` đang dương). Chờ chốt có tính chậm nộp TNDN hay không.
+
+## [2026-12-18] ĐÃ CHỐT - Vina Minh Phát (MST 3602373999), 4 điểm treo ngày 18/12/2026
+- Chậm nộp TNDN 810.401 đồng: GIỮ.
+- Sheet `QHNS 970`: GIỮ NGUYÊN, không đồng bộ theo bảng Mục III trên Word.
+- Ngày bắt đầu = ngày công bố 17/12/2026; ngày báo cáo = ngày ký BBKT + 1 = 24/12/2026.
+- Kế toán trưởng: Nguyễn Văn Hòe.
+
+- [ ] (2026-12-18) [[Quy chuẩn ngày tháng các văn bản trong bộ hồ sơ kiểm tra thuế]]: đề xuất bổ sung từ chat 2026-12-18 (dedup) - status: open
+
+- [ ] (2026-12-18) [[Kỹ thuật chống tràn trang và định dạng khung mẫu biểu hồ sơ thuế]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-18) [[Chuẩn định dạng TONG HOP hồ sơ kiểm tra thuế]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-18) [[Kỹ thuật chống tràn trang và định dạng khung mẫu biểu hồ sơ thuế]]: đề xuất bổ sung từ chat 2026-12-18 (dedup) - status: open
+
+- [ ] (2026-12-18) [[Hạn chế kỹ thuật và giải pháp tối ưu quy trình Mail Merge hồ sơ kiểm tra thuế]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-18) [[Kỹ thuật kết nối trực tiếp Mail Merge từ sheet theo dõi qua dòng 1 ẩn]]: đề xuất bổ sung từ chat 2026-12-18 (dedup) - status: open

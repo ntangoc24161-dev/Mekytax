@@ -313,3 +313,13 @@ Liên quan: [[Chuẩn định dạng TONG HOP hồ sơ kiểm tra thuế]], [[K�
 
 Đã tạo:
 - [[Không lấy giá vốn để điều chỉnh chi phí quản lý kinh doanh]]
+
+## [2026-12-18] ingest | tự học từ chat
+
+Đã tạo:
+- [[Quy chuẩn tiêu đề Quyết định xử phạt vi phạm hành chính]]
+
+## [2026-12-18] ingest | tự học từ chat
+
+Đã tạo:
+- [[Xác định số thuế TNDN truy thu khi thuế suất kê khai khác thuế suất áp dụng]]
