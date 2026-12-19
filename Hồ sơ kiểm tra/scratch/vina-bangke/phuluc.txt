@@ -1,0 +1,6 @@
+P255 da sua: */ Chi phí quản lý doanh nghiệp giảm 18.527.273 đồng, do Công ty hạch toán chi phí không phục vụ hoạt động sản xuất kinh
+P259 da sua: */ Chi phí quản lý doanh nghiệp giảm 2.722.222 đồng, do Công ty hạch toán chi phí không phục vụ hoạt động sản xuất kinh 
+P304 da sua: */ Chi phí quản lý doanh nghiệp giảm 18.527.273 đồng, do Công ty hạch toán chi phí không phục vụ hoạt động sản xuất kinh
+P312 da sua: */ Chi phí quản lý doanh nghiệp giảm 2.722.222 đồng, do Công ty hạch toán chi phí không phục vụ hoạt động sản xuất kinh 
+Da chen bang ke 8 cot va khoi chu ky sau bang T18 (BBXN truong doan)
+Da luu.

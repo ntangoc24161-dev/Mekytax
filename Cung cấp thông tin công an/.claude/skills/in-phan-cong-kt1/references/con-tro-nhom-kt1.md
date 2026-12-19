@@ -1,8 +1,10 @@
 ---
-updated: 2026-12-10
+updated: 2026-12-17
 ---
-Nhóm vừa giao (công văn KT1 mới gần nhất): 1
+Nhóm vừa giao (công văn KT1 mới gần nhất): 3
 
-Công văn: 13202/CSKT-Đ2 (folder 320, số đến 6983; 68 đơn vị KT1, giao ngày 10/12)
+Công văn: 2921/ANĐT-Đ1 (folder 336, số đến 17/12/2026, sổ dòng 978; Kim Vy Phát, MST 3603731608)
 
-Nhóm kế tiếp: 2
+Công văn trước đó cùng ngày: 3089/YC-ANĐT-Đ2 (folder 335, sổ dòng 977, Đại Tín Minh, MST 3603382481) giao Nhóm 2.
+
+Nhóm kế tiếp: 4

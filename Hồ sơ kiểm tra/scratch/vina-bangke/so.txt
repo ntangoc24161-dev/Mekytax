@@ -1,0 +1,25 @@
+AN (cot 40) [KẾT QUẢ TÀI CHÍNH & NGHĨA VỤ THUẾ] = 4992352  fmt=#.##0
+AO (cot 41) [None] = 2070505  fmt=#.##0
+AP (cot 42) [None] = '=IF(OR(AN22<>"",AO22<>""),AN22+AO22,"")'  fmt=#.##0
+AQ (cot 43) [None] = 526187  fmt=#.##0
+AR (cot 44) [None] = 810401  fmt=#.##0
+AS (cot 45) [None] = '=IF(OR(AQ22<>"",AR22<>""),AQ22+AR22,"")'  fmt=#.##0
+AT (cot 46) [None] = 1412571  fmt=#.##0
+AU (cot 47) [None] = None  fmt=#.##0
+AV (cot 48) [None] = '=IF(OR(AT22<>"",AU22<>""),AT22+AU22,"")'  fmt=#.##0
+AW (cot 49) [None] = '=IF(OR(AP22<>"",AS22<>"",AV22<>""),IF(AP22="",0,AP22)+IF(AS22="",0,AS22)+IF(AV22="",0,AV22),"")'  fmt=#.##0
+AX (cot 50) [None] = None  fmt=#.##0
+AY (cot 51) [None] = None  fmt=#.##0
+AZ (cot 52) [CẢNH BÁO] = '=IF(D22="","",IF(AND(AE22<>"",AF22="",TODAY()>WORKDAY(AE22,10)),"QUÁ HẠN CÔNG BỐ QĐ",IF(AND(AI22<>"",AJ22="",TODAY()>WORKDAY(AI22,5)),"QUÁ HẠN KÝ BBKT",IF(AND(AJ22<>"",AL22="",TODAY()>WORKDAY(AJ22,7)),"QUÁ HẠN BAN HÀNH QĐXPHC",IF(AND(AG22<>"",AG22>20),"VƯỢT QUÁ 20 NGÀY KT","Trong hạn")))))'  fmt=General
+BA (cot 53) [NGHĨA VỤ TÀI CHÍNH (BẰNG CHỮ)] = '=DocSo(AP22)'  fmt=General
+BB (cot 54) [None] = '=DocSo(AS22)'  fmt=General
+BC (cot 55) [None] = '=DocSo(AV22)'  fmt=General
+BD (cot 56) [None] = '=DocSo(AW22)'  fmt=General
+BE (cot 57) [None] = '=DocSo(AX22)'  fmt=General
+BF (cot 58) [None] = '=DocSo(AY22)'  fmt=General
+BG (cot 59) [=IF(ISNUMBER(AK4),TEXT(AK4,"dd"),"")] = '=IF(ISNUMBER(AK22),TEXT(AK22,"dd"),"")'  fmt=General
+BH (cot 60) [=IF(ISNUMBER(AK4),TEXT(AK4,"MM"),"")] = '=IF(ISNUMBER(AK22),TEXT(AK22,"MM"),"")'  fmt=General
+BI (cot 61) [=IF(ISNUMBER(AK4),TEXT(AK4,"yyyy"),"")] = '=IF(ISNUMBER(AK22),TEXT(AK22,"yyyy"),"")'  fmt=General
+BJ (cot 62) [=IF(ISNUMBER(AE4),TEXT(AE4,"dd"),"")] = '=IF(ISNUMBER(AE22),TEXT(AE22,"dd"),"")'  fmt=General
+BK (cot 63) [=IF(ISNUMBER(AE4),TEXT(AE4,"MM"),"")] = '=IF(ISNUMBER(AE22),TEXT(AE22,"MM"),"")'  fmt=General
+BL (cot 64) [=IF(ISNUMBER(AE4),TEXT(AE4,"yyyy"),"")] = '=IF(ISNUMBER(AE22),TEXT(AE22,"yyyy"),"")'  fmt=General

@@ -1,0 +1,629 @@
+### T0 rows=1 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P1|TỜ TRÌNH LÃNH ĐẠO THUẾ CƠ SỞ
+P2|V/v: Ban hành quyết định kiểm tra thuế;
+P3|Quyết định giám sát hoạt động của Đoàn kiểm tra
+P5|- Nội dung công việc:
+P6|Kiểm tra việc chấp hành pháp luật về thuế và giám sát hoạt động của Đoàn kiểm tra tại CÔNG
+P7|- Căn cứ pháp lý để giải quyết:
+P8|Căn cứ Quyết định số 1614/QĐ-TCT ngày 13/10/2022 của Tổng cục trưởng Tổng cục Thuế về việc
+P9|Căn cứ Quyết định số 1412/QĐ-DON ngày 06/05/2026 của Trưởng Thuế tỉnh Đồng Nai về việc phê
+P10|Căn cứ Luật Quản lý thuế số 108/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội;
+P11|Căn cứ Quyết định số 4342/QĐ-DON ngày 19/11/2026 của Trưởng Thuế tỉnh Đồng Nai về việc điề
+P12|- Ý kiến tham gia của các đơn vị liên quan: Không.
+P13|- Đề xuất của cán bộ giải quyết:
+P14|Kiến nghị BLĐ Thuế Cơ sở 3 Thành phố Đồng Nai ký duyệt quyết định kiểm tra, quyết định giá
+P15|Trấn Biên, ngày ….. tháng ….. năm
+P16|CÁN BỘ ĐỀ XUẤT
+P20|Nguyễn Thị Ánh Ngọc
+P21|Ý kiến của lãnh đạo Đội thuế:
+P22|Kính đề nghị Lãnh đạo Tổ kiểm tra ký duyệt theo đề xuất.
+P23|Trấn Biên, ngày ….. tháng ….. năm
+P24|TỔ TRƯỞNG
+P28|Nguyễn Trường Giang
+P29|Ý kiến phê duyệt của Lãnh đạo Thuế Cơ sở 3:
+P30|- Nhất trí với ý kiến đề xuất của bộ phận giải quyết ☐
+P31|- Ý kiến khác: ..............................................................
+P32|Trấn Biên, ngày ….. tháng ….. năm
+P33|KT. TRƯỞNG THUẾ CƠ SỞ
+P34|PHÓ TRƯỞNG THUẾ CƠ SỞ
+P38|Nguyễn Thị Lệ An
+### T1 rows=2 cols=2 | first=THUẾ THÀNH PHỐ ĐỒN / CỘNG HÒA XÃ HỘI CH
+P41|QUYẾT ĐỊNH
+P42|Về việc kiểm tra thuế tại
+P43|CÔNG TY TNHH VINA MINH PHÁT
+P44|TRƯỞNG THUẾ CƠ SỞ  3 THÀNH PHỐ ĐỒNG NAI
+P45|Căn cứ Luật Quản lý thuế số 108/2025/QH15 ngày 10 tháng 12 năm 2025 và các văn bản hướng d
+P46|Căn cứ các Luật thuế và các văn bản hướng dẫn thi hành;
+P47|Căn cứ Quyết định số 1377/QĐ-CT ngày 30/06/2025 của Cục trưởng Cục Thuế quy định chức năng
+P48|Căn cứ Quyết định số 3737/QĐ-CT ngày 31/12/2025 của Cục trưởng Cục Thuế quy định mô hình t
+P49|Căn cứ Quyết định số 4342/QĐ-DON ngày 19/11/2026 của Trưởng Thuế tỉnh Đồng Nai về việc điề
+P50|Căn cứ Quyết định số 7939/QĐ-TCS3 ngày 01/12/2026 của Trưởng Thuế Cơ sở 3 Thành phố Đồng N
+P51|Theo đề nghị của Tổ trưởng Tổ Kiểm tra số 1.
+P52|QUYẾT ĐỊNH:
+P53|Điều 1. Kiểm tra chấp hành pháp luật thuế tại CÔNG TY TNHH VINA MINH PHÁT, mã số thuế: 360
+P54|- Chi phí quản lý kinh doanh;
+P55|- Chi phí tài chính.
+P56|Thời kỳ kiểm tra: Từ năm 2024 đến năm 2025.
+P57|Thời hạn kiểm tra là  ngày làm việc, kể từ ngày công bố Quyết định kiểm tra.
+P58|Điều 2. Thành lập Đoàn kiểm tra để thực hiện nhiệm vụ ghi tại Điều 1 gồm có:
+P59|- Ông (Bà)	: Nguyễn Thị Ánh Ngọc	- Chức vụ: Chuyên viên	- Trưởng đoàn;
+P60|- Ông (Bà)	: Nguyễn Trần Thu Hà	- Chức vụ: Kiểm tra viên thuế	- Thành viên.
+P61|Đoàn kiểm tra có nhiệm vụ, quyền hạn quy định tại Điều 22 của Luật Quản lý thuế.
+P62|Điều 3. Quyết định này có hiệu lực kể từ ngày ký. Công ty được kiểm tra có tên tại Điều 1 
+### T2 rows=1 cols=2 | first=Nơi nhận:			       / KT. TRƯỞNG THUẾ CƠ
+### T3 rows=2 cols=2 | first=THUẾ THÀNH PHỐ ĐỒN / CỘNG HÒA XÃ HỘI CH
+P66|QUYẾT ĐỊNH
+P67|Về việc giám sát hoạt động của Đoàn kiểm tra tại
+P68|CÔNG TY TNHH VINA MINH PHÁT
+P69|TRƯỞNG THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI
+P70|Căn cứ Luật Quản lý thuế số 108/2025/QH15 ngày 10 tháng 12 năm 2025 và các văn bản hướng d
+P71|Căn cứ Luật Thanh tra ngày 14 tháng 11 năm 2022 và các văn bản hướng dẫn thi hành;
+P72|Căn cứ Quyết định số 1614/QĐ-TCT ngày 13/10/2022 của Tổng cục trưởng Tổng cục Thuế về việc
+P73|Căn cứ Quyết định số 1377/QĐ-CT ngày 30/06/2025 của Cục trưởng Cục Thuế quy định chức năng
+P74|Căn cứ Quyết định số 4342/QĐ-DON ngày 19/11/2026 của Trưởng Thuế tỉnh Đồng Nai về việc điề
+P75|Căn cứ Quyết định kiểm tra số .............../QĐ-TCS3 ngày ...../...../2026 của Thuế Cơ sở
+P76|Theo đề nghị của Tổ trưởng Tổ Kiểm tra số 1.
+P77|QUYẾT ĐỊNH:
+P78|Điều 1. Thực hiện giám sát đối với hoạt động kiểm tra của Đoàn kiểm tra được thành lập the
+P79|Thời hạn giám sát được tính kể từ ngày công bố quyết định kiểm tra đến thời điểm kết thúc 
+P80|Điều 2. Giao Ông Nguyễn Trường Giang – Chức vụ: Tổ trưởng Tổ Kiểm tra thuế 1 giám sát hoạt
+P81|Điều 3. Ông Nguyễn Trường Giang có nhiệm vụ giám sát hoạt động của Đoàn kiểm tra theo quy 
+P82|Điều 4. Ông Nguyễn Trường Giang, Đoàn Kiểm tra, CÔNG TY TNHH VINA MINH PHÁT và các tổ chức
+### T4 rows=1 cols=2 | first=Nơi nhận:			 
+- Nh / KT. TRƯỞNG THUẾ CƠ
+### T5 rows=1 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P86|PHÂN TÍCH THÔNG TIN, XÁC ĐỊNH NỘI DUNG CUỘC KIỂM TRA
+P88|I. THÔNG TIN CHUNG:
+P89|1. Đoàn kiểm tra (Nhóm phân tích):
+P90|a) Trưởng đoàn: Nguyễn Thị Ánh Ngọc. Chức vụ: Chuyên viên. Bộ phận kiểm tra: Tổ Kiểm tra s
+P91|b) Thành viên: Nguyễn Trần Thu Hà. Chức vụ: Kiểm tra viên thuế. Bộ phận kiểm tra: Tổ Kiểm 
+P92|2. Đối tượng được kiểm tra:
+P93|a) Tên người nộp thuế: CÔNG TY TNHH VINA MINH PHÁT;
+P94|b) Mã số thuế: 3602373999.
+P95|c) Địa chỉ: G247, KP 7, Phường Long Bình, Thành phố Đồng Nai.
+P96|d) Số chi nhánh, cơ sở phụ thuộc: .
+P97|đ) Niên độ kế toán: Từ ngày 01 tháng 01 đến ngày 31 tháng 12.
+P98|e) Ngành nghề kinh doanh: Bán buôn kim loại và quặng kim loại…
+P99|II. TÌNH HÌNH CHẤP HÀNH PHÁP LUẬT THUẾ:
+P100|1. Tình hình chấp hành và các vi phạm trong các năm gần nhất:
+P101|a) Tình hình nộp các tờ khai thuế:
+P102|b) Tình hình nộp báo cáo quyết toán thuế:
+P103|c) Quyết định xử lý vi phạm hành chính:
+P104|d) Vi phạm về chế độ hóa đơn:
+P105|e) Nộp thuế quá hạn:
+P106|f) Lỗ liên tục từ 2 năm trở lên: Không
+P107|g) Có hoàn thuế GTGT: Không
+P108|2. Tình hình kiểm tra, thanh tra của cơ quan thuế:
+P109|3. Thông tin thu thập được ngoài cơ quan thuế:
+P110|III. PHÂN TÍCH, ĐÁNH GIÁ THÔNG TIN:
+P111|1. Đối với các trường hợp theo kế hoạch, chuyên đề (trừ hoàn thuế):
+P112|a) Phân tích các chỉ tiêu rủi ro trên báo cáo tài chính.:
+P113|+/ Báo cáo kết quả hoạt động kinh doanh:
+P114|- Doanh nghiệp kê khai lãi từ năm 2022, 2024- 2025; kê khai lỗ năm 2023.
+P115|- Tỷ lệ chi phí quản lý kinh doanh trên doanh thu năm 2022 là 9,96%, năm 2023 là 0,4742%, 
+P116|- Tỷ lệ chi phí tài chính trên doanh thu năm 2023 là 0,0747%, năm 2024 là 0,0009%, năm 202
+P117|- Tỷ lệ chi phí quản lý kinh doanh và chi phí tài chính biến động chưa tương ứng với trên 
+P118|+/ Bảng cân đối kế toán:
+P119|b) Phân tích các chỉ tiêu rủi ro trên tờ khai thuế:
+P120|2. Đối với các trường hợp hoàn thuế: thực hiện phân tích thông tin theo nội dung đề nghị h
+P121|3. Các trường hợp khác:
+P122|a) Phân tích mức độ tuân thủ nộp thuế (nếu có):
+P123|b) Phân tích các yếu tố về sự thay đổi chính sách thuế làm ảnh hưởng đến số thuế phải nộp 
+P124|IV. ĐỀ XUẤT NỘI DUNG KIỂM TRA:
+P125|- Chi phí quản lý kinh doanh Từ năm 2024 đến năm 2025.
+P126|- Chi phí tài chính Từ năm 2024 đến năm 2025.
+P128|Trấn Biên, ngày ….. tháng …. năm
+P129|NGƯỜI PHÂN TÍCH	TRƯỞNG ĐOÀN KIỂM TRA hoặc
+P130|TRƯỞNG NHÓM PHÂN TÍCH
+P135|Nguyễn Thị Ánh Ngọc
+### T6 rows=2 cols=2 | first=THUẾ THÀNH PHỐ ĐỒN / CỘNG HÒA XÃ HỘI CH
+P138|THƯ TRAO ĐỔI THÔNG TIN
+P140|Kính gửi: CÔNG TY TNHH VINA MINH PHÁT
+P142|Thuế Cơ sở 3 Thành phố Đồng Nai xin gửi lời chào trân trọng và cảm ơn sự hợp tác của Quý D
+P143|Với mục tiêu xây dựng cơ quan thuế Văn hóa – Hiện đại, đội ngũ cán bộ công chức Thuế chuyê
+P144|Thuế Cơ sở 3 Thành phố Đồng Nai cam kết luôn lắng nghe, nắm bắt các khó khăn, vướng mắc tr
+P145|Chúng tôi mong muốn Người nộp thuế luôn thực hiện tốt chính sách pháp luật thuế, đặc biệt 
+P146|Thuế Cơ sở 3 Thành phố Đồng Nai đề nghị Người nộp thuế: Trong quá trình thực hiện các thủ 
+P147|Mọi thông tin phản ánh của Người nộp thuế xin gửi về hòm thư điện tử và số điện thoại của 
+P148|- Phó Trưởng Thuế cơ sở: Bà Nguyễn Thị Lệ An. Số điện thoại: 0913.327.749. Email: ntlan13@
+P149|- Tổ trưởng Tổ Kiểm tra thuế 1 (giám sát đoàn kiểm tra): Ông Nguyễn Trường Giang. Số điện 
+P150|Thuế Cơ sở 3 Thành phố Đồng Nai trân trọng cảm ơn sự hợp tác của Quý Doanh nghiệp, Người n
+### T7 rows=1 cols=2 | first=Nơi nhận:			       / KT. TRƯỞNG THUẾ CƠ
+### T8 rows=1 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P155|BIÊN BẢN
+P156|Công bố quyết định kiểm tra
+P158|Căn cứ Luật Quản lý thuế ngày 13/6/2019 và các văn bản hướng dẫn thi hành;
+P159|Căn cứ Quyết định số  ngày  của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại 
+P160|Hôm nay, hồi 8 giờ 00 ngày ……  tháng …… năm 2026;
+P161|Tại: văn phòng CÔNG TY TNHH VINA MINH PHÁT;
+P162|Chúng tôi gồm:
+P163|I. Đoàn kiểm tra thuế:
+P164|- Ông/Bà: Nguyễn Thị Ánh Ngọc	- Chức vụ : Chuyên viên	-  Trưởng đoàn;
+P165|- Ông/Bà: Nguyễn Trần Thu Hà	- Chức vụ : Kiểm tra viên thuế	-  Thành viên;
+P166|II. Người nộp thuế (hoặc đại diện hợp pháp của người nộp thuế):
+P167|Ông/Bà: Trần Như Văn
+P168|CMND/CCCD/hộ chiếu số:
+P169|Chức vụ: Giám đốc; đại diện cho CÔNG TY TNHH VINA MINH PHÁT.
+P170|Ông/Bà: Nguyễn Văn Hỏe
+P171|CMND/CCCD/hộ chiếu số:
+P172|Chức vụ: Kế toán.
+P173|Người nộp thuế đã được nghe Đoàn kiểm tra công bố nội dung Quyết định số  ngày  của Thuế C
+P174|Biên bản này gồm có 01 trang, được lập thành 02 bản có nội dung và giá trị pháp lý như nha
+P175|Sau khi đọc lại biên bản, những người có mặt đồng ý về nội dung biên bản, không có ý kiến 
+P176|…………………………………………………………………………………. ………………………………………………………………………………………………………………………………………………………
+### T9 rows=2 cols=2 | first=NGƯỜI NỘP THUẾ hoặ / ĐẠI DIỆN 
+ĐOÀN KIỂ
+P178|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+P179|Độc lập - Tự do - Hạnh phúc
+P181|Trấn Biên, ngày         tháng     năm
+P183|GIẤY XÁC NHẬN
+P184|Giao Quyết Định số ……../QĐ-TCS3 ngày …../…../2026
+P186|1. Chúng tôi đại diện cơ quan quản lý thuế, gồm:
+P187|- Họ và tên: Nguyễn Thị Ánh Ngọc;
+P188|- Chức vụ: Chuyên viên;
+P189|- Đơn vị công tác: Tổ Kiểm tra số 1, Thuế Cơ sở 3 Thành phố Đồng Nai.
+P190|2. Chúng tôi đại diện bên nhận văn bản/quyết định gồm:
+P191|- Họ và tên: Trần Như Văn;
+P192|- Số CMND:  cấp ngày:  tại Cục Cảnh sát Quản lý hành chính về trật tự xã hội
+P193|- Giấy ủy quyền số …………….. ngày ……………..
+P194|- Chức vụ: Giám đốc.
+P195|Đã nhận Quyết Định số: ……../QĐ-TCS3 ngày …../…../2026 do người đại diện cơ quan thuế nói t
+P196|Ý kiến của người nhận quyết định hoặc lý do không nhận (nếu có): ………… ……………………………………………………
+P197|Giấy xác nhận được lập thành 02 bản giống nhau, mỗi bên giao và nhận giữ 01 bản.
+### T10 rows=1 cols=2 | first=Người được phân cô / Người nhận văn bản
+### T11 rows=1 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P201|BIÊN BẢN
+P202|Xác nhận số liệu kiểm tra
+P203|tại CÔNG TY TNHH VINA MINH PHÁT
+P205|Căn cứ Quyết định số  ngày  của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại 
+P206|Hôm nay, vào lúc 15 giờ 00 phút ngày  tại văn phòng CÔNG TY TNHH VINA MINH PHÁT, tại địa c
+P207|Thành viên đoàn kiểm tra:
+P208|- Ông/Bà: Nguyễn Trần Thu Hà	- Thành viên.
+P209|Đại diện Người nộp thuế được kiểm tra:
+P210|- Ông/Bà	: Trần Như Văn	- Chức vụ: Giám đốc.
+P211|- Ông/Bà	: Nguyễn Văn Hỏe			- Chức vụ: Kế toán.
+P212|Căn cứ sổ sách kế toán, chứng từ tài liệu do CÔNG TY TNHH VINA MINH PHÁT xuất trình, hai b
+P213|I. Nội dung kiểm tra:
+P214|Chi phí tài chính
+P215|II. Kết quả kiểm tra:
+P216|+ NĂM 2024:	Đơn vị tính: Đồng
+### T12 rows=2 cols=5 | first=TT / CHỈ TIÊU / SỐ BÁO CÁO / SỐ KIỂM TRA / CHÊNH LỆCH
+P217|Giải trình số liệu chênh lệch qua kiểm tra:
+P218|*/ Chi phí tài chính giảm 286.000 đồng, do Công ty hạch toán chi phí không tương ứng với d
+P219|+ NĂM 2025:	Đơn vị tính: Đồng
+### T13 rows=2 cols=5 | first=TT / CHỈ TIÊU / SỐ BÁO CÁO / SỐ KIỂM TRA / CHÊNH LỆCH
+P220|Giải trình số liệu chênh lệch qua kiểm tra:
+P221|*/ Chi phí tài chính giảm 4.511.292 đồng, do Công ty hạch toán chi phí không tương ứng với
+P222|Biên bản này được lập được lập thành 03 bản, bao gồm 02 trang  01 bản có nội dung và giá t
+P223|Sau khi đọc lại biên bản, những người có mặt đồng ý về nội dung biên bản, không có ý kiến 
+P229|Ý kiến bổ sung khác (nếu có):
+P233|./.
+### T14 rows=3 cols=4 | first=NGƯỜI NỘP THUẾ hoặ / THÀNH VIÊN ĐOÀN KI / THÀNH VIÊN ĐOÀN KI
+### T15 rows=1 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P238|BIÊN BẢN
+P239|Xác nhận số liệu kiểm tra
+P240|tại CÔNG TY TNHH VINA MINH PHÁT
+P242|Căn cứ Quyết định số  ngày  của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại 
+P243|Hôm nay, vào lúc 16 giờ 00 phút ngày  tại văn phòng CÔNG TY TNHH VINA MINH PHÁT, tại địa c
+P244|Thành viên đoàn kiểm tra:
+P245|- Ông/Bà	: Nguyễn Thị Ánh Ngọc	- Trưởng đoàn.
+P246|Đại diện Người nộp thuế được kiểm tra:
+P247|- Ông/Bà	: Trần Như Văn		- Chức vụ: Giám đốc.
+P248|- Ông/Bà	: Nguyễn Văn Hỏe				- Chức vụ: Kế toán.
+P249|Căn cứ sổ sách kế toán, chứng từ tài liệu do CÔNG TY TNHH VINA MINH PHÁT xuất trình, hai b
+P250|I. Nội dung kiểm tra:
+P251|Chi phí quản lý doanh nghiệp.
+P252|II. Kết quả kiểm tra:
+P253|Năm 2024	Đơn vị tính: Đồng
+### T16 rows=2 cols=5 | first=TT / CHỈ TIÊU / SỐ BÁO CÁO / SỐ KIỂM TRA / CHÊNH LỆCH
+P254|Giải trình số liệu chênh lệch qua kiểm tra:
+P255|*/ Chi phí quản lý doanh nghiệp giảm 18.527.273 đồng, do Công ty hạch toán chi phí không p
+P256|*/ Thuế giá trị gia tăng phải nộp tăng tương ứng là 1.852.727 đồng, do Công ty hạch toán c
+P257|Năm 2025	Đơn vị tính: Đồng
+### T17 rows=2 cols=5 | first=TT / CHỈ TIÊU / SỐ BÁO CÁO / SỐ KIỂM TRA / CHÊNH LỆCH
+P258|Giải trình số liệu chênh lệch qua kiểm tra:
+P259|*/ Chi phí quản lý doanh nghiệp giảm 2.722.222 đồng, do Công ty hạch toán chi phí không ph
+P260|*/ Thuế giá trị gia tăng phải nộp tăng tương ứng là 217.778 đồng, do Công ty hạch toán các
+P261|Biên bản này được lập được lập thành 03 bản, bao gồm 02 trang  01 bản có nội dung và giá t
+P262|Sau khi đọc lại biên bản, những người có mặt đồng ý về nội dung biên bản, không có ý kiến 
+P267|Ý kiến bổ sung khác (nếu có):
+P269|../.
+### T18 rows=3 cols=4 | first=NGƯỜI NỘP THUẾ hoặ / THÀNH VIÊN ĐOÀN KI / THÀNH VIÊN ĐOÀN KI
+P270|BẢNG KÊ HÓA ĐƠN KHÔNG HỢP LỆ
+P271|Chi phí quản lý doanh nghiệp, kèm thuế GTGT đầu vào tương ứng
+P272|(Kèm theo Biên bản xác nhận số liệu ngày  tại )
+P273|Đơn vị tính: Đồng
+### T19 rows=9 cols=8 | first=STT / Số HĐ / Ngày HĐ / Tên người bán / MST / Mặt hàng / Giá trị chưa thuế / Thuế GTGT
+### T20 rows=3 cols=4 | first=NGƯỜI NỘP THUẾ HOẶ / NGƯỜI NỘP THUẾ HOẶ / ĐẠI DIỆN ĐOÀN KIỂM / ĐẠI DIỆN ĐOÀN KIỂM
+### T21 rows=1 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P279|BIÊN BẢN KIỂM TRA
+P281|Căn cứ Quyết định số  ngày  của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại 
+P282|Đoàn kiểm tra đã tiến hành kiểm tra thuế tại CÔNG TY TNHH VINA MINH PHÁT.
+P283|Thời kỳ kiểm tra: Từ năm 2024 đến năm 2025.
+P284|Hôm nay, vào lúc 10 giờ 00 ngày  tại CÔNG TY TNHH VINA MINH PHÁT,
+P285|Chúng tôi gồm:
+P286|1. Đoàn kiểm tra:
+P287|- Ông/Bà: Nguyễn Thị Ánh Ngọc	- Trưởng đoàn.
+P288|- Ông/Bà: Nguyễn Trần Thu Hà	- Thành viên.
+P289|2. Người nộp thuế:
+P290|- Ông/Bà: Trần Như Văn			- Chức vụ: Giám đốc.
+P291|- Ông/Bà: Nguyễn Văn Hỏe			- Chức vụ: Kế toán
+P292|Tiến hành lập biên bản xác nhận kết quả kiểm tra như sau:
+P293|I. ĐẶC ĐIỂM, TÌNH HÌNH CHUNG CỦA DOANH NGHIỆP:
+P294|- Giấy chứng nhận đăng ký kinh doanh số 3602373999 ngày 06/09/2010 do Sở Kế hoạch và Đầu t
+P295|- Ngành nghề kinh doanh chủ yếu: Bán buôn kim loại và quặng kim loại...
+P296|- Hình thức hạch toán kế toán: hạch toán độc lập.
+P297|- Niên độ kế toán: Từ ngày 01 tháng 01 đến ngày 31 tháng 12.
+P298|- Đăng ký kê khai nộp thuế tại: Thuế Cơ sở 3 Thành phố Đồng Nai.
+P299|- Hình thức kê khai nộp thuế Giá trị gia tăng: khấu trừ.
+P300|- Mục lục Ngân sách: Cấp 3 Chương 855 Loại ...... Khoản .....
+P301|- Tài khoản số:
+P302|TK số 0481000619303 tại Vietcombank chi nhánh số 48
+P303|- Các đơn vị thành viên (nếu có):
+P304|+
+P305|II. NỘI DUNG KIỂM TRA TẠI TRỤ SỞ CỦA NGƯỜI NỘP THUẾ:
+P306|* NĂM 2024	Đơn vị tính: Đồng
+### T22 rows=6 cols=5 | first=STT / Chỉ tiêu / Số báo cáo của ngư / Số kiểm tra / Chênh lệch
+P307|Giải trình số liệu chênh lệch qua kiểm tra:
+P308|Công ty báo cáo thu nhập chịu thuế 23.383.942 đồng, Đoàn kiểm tra xác định thu nhập chịu t
+P309|*/ Chi phí quản lý doanh nghiệp giảm 18.527.273 đồng, do Công ty hạch toán chi phí không p
+P310|*/ Thuế giá trị gia tăng phải nộp tăng tương ứng là 1.852.727 đồng, do Công ty hạch toán c
+P311|*/ Chi phí tài chính giảm 286.000 đồng, do Công ty hạch toán chi phí không tương ứng với d
+P312|=>Thuế TNDN truy thu qua kiểm tra: 3.762.655 đồng.
+P313|Thuế GTGT truy thu qua kiểm tra: 1.852.727 đồng.
+P314|* NĂM 2025	Đơn vị tính: Đồng
+### T23 rows=6 cols=5 | first=STT / Chỉ tiêu / Số báo cáo của ngư / Số kiểm tra / Chênh lệch
+P315|Giải trình số liệu chênh lệch qua kiểm tra:
+P316|Công ty báo cáo thu nhập chịu thuế 19.734.769 đồng, Đoàn kiểm tra xác định thu nhập chịu t
+P317|*/ Chi phí quản lý doanh nghiệp giảm 2.722.222 đồng, do Công ty hạch toán chi phí không ph
+P318|*/ Thuế giá trị gia tăng phải nộp tăng tương ứng là 217.778 đồng, do Công ty hạch toán các
+P319|*/ Chi phí tài chính giảm 4.511.292 đồng, do Công ty hạch toán chi phí không tương ứng với
+P320|=>Thuế TNDN truy thu qua kiểm tra: 1.229.697 đồng.
+P321|Thuế GTGT truy thu qua kiểm tra: 217.778 đồng.
+P322|III. TÌNH HÌNH THỰC HIỆN NGHĨA VỤ VỚI NGÂN SÁCH NHÀ NƯỚC:
+### T24 rows=6 cols=7 | first=STT / CHỈ TIÊU / Số kỳ trước chuyển / Số phát sinh trong / Số phát sinh trong / Số đã nộp / Số còn phải nộp
+P323|(Tính đến ngày )
+P324|IV. KẾT LUẬN, KIẾN NGHỊ VÀ YÊU CẦU:
+P325|1/ Kết luận:
+P326|1.1. Về việc mở, ghi chép, hạch toán trên sổ sách kế toán và hoá đơn chứng từ:
+P327|Công ty đã thực hiện mở sổ sách kế toán, lưu trữ đầy đủ chứng từ, sổ sách kế toán.
+P328|1.2. Về việc kê khai thuế, nộp thuế:
+P329|Công ty thực hiện kê khai thuế đúng thời hạn quy định, nộp thuế kịp thời và đầy đủ theo kê
+P330|1.3. Về xử phạt vi phạm hành chính (nếu có):
+P331|-  Hành vi vi phạm hành chính về: thuế TNDN theo quy định khoản 1 Điều 16 Mục 1 Chương II 
+P332|- Hình thức xử phạt: Phạt tiền theo quy định tại Điều 138 của Luật quản lý thuế.
+P333|2. Kiến nghị và yêu cầu:
+P334|2.1. Kiến nghị Thuế Cơ sở 3 Thành phố Đồng Nai tiến hành xử lý vi phạm về thuế đã được phá
+P335|a) Hình thức xử phạt hành chính:
+P336|- Phạt tiền với số tiền:  đồng (Bằng chữ ), trong đó:
+P337|+ Phạt về hành vi vi phạm thủ tục thuế:  đồng;
+P338|+ Phạt về hành vi khai sai dẫn đến thiếu số tiền thuế phải nộp (theo tỷ lệ 20% trên số thu
+P339|b)  Biện pháp khắc phục hậu quả:
+P340|-  Số tiền thuế truy thu:  đồng (Bằng chữ: ), trong đó:
+P341|+ Thuế TNDN (TM 1052), số tiền:  đồng.
+P342|+ Thuế GTGT (TM 1701), số tiền:  đồng;
+P343|- Tiền chậm nộp tiền thuế: Xử phạt 0,03% mỗi ngày tính trên số tiền thuế chậm nộp được quy
+P344|Giảm lỗ:  đồng;
+P345|Giảm khấu trừ:  đồng;
+P346|- Biện pháp khắc phục hậu quả khác (nếu có): không.
+P347|CÔNG TY TNHH VINA MINH PHÁT có trách nhiệm tự tính và nộp số tiền chậm nộp tiền thuế kể từ
+P348|2.2. Yêu cầu người nộp thuế nộp đầy đủ, kịp thời vào tài khoản của cơ quan thuế khi có quy
+P349|- Nếu còn nợ đọng thuế phải yêu cầu người nộp thuế nộp ngay vào Ngân sách Nhà nước.
+P350|- Đối với các vi phạm về chế độ mở, ghi chép, hạch toán trên sổ sách kế toán và hoá đơn ch
+P351|- Về số liệu kiểm tra: Số liệu kiểm tra theo biên bản này, Đoàn kiểm tra căn cứ số liệu tr
+P352|- Đoàn kiểm tra không kiểm tra về giao dịch liên kết, nếu sau này phát hiện có sự chênh lệ
+P353|V. Ý KIẾN CỦA NGƯỜI NỘP THUẾ (nếu có):
+P354|..........................................................................................
+P355|VI. QUYỀN VÀ THỜI HẠN GIẢI TRÌNH CỦA NGƯỜI NỘP THUẾ:
+P356|Trong thời hạn không quá 02 ngày làm việc, kể từ ngày lập biên bản này, CÔNG TY TNHH VINA 
+P357|Biên bản được thông qua vào hồi 10 giờ 30 cùng ngày, gồm 05 trang được lập thành 05 bản có
+### T25 rows=3 cols=4 | first=NGƯỜI NỘP THUẾ HOẶ / NGƯỜI NỘP THUẾ HOẶ / ĐẠI DIỆN ĐOÀN KIỂM / ĐẠI DIỆN ĐOÀN KIỂM
+### T26 rows=1 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P361|BIÊN BẢN
+P362|Công khai và bàn giao dự thảo biên bản kiểm tra
+P364|Căn cứ Quyết định số  ngày  của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại 
+P365|Đoàn kiểm tra đã tiến hành kiểm tra thuế tại CÔNG TY TNHH VINA MINH PHÁT và kết thúc kiểm 
+P366|Hôm nay, hồi 16 giờ 30 ngày ,
+P367|Tại: văn phòng Tổ Kiểm tra số 1, Thuế Cơ sở 3 Thành phố Đồng Nai,
+P368|Chúng tôi gồm:
+P369|I. Đoàn kiểm tra thuế:
+P370|- Ông/Bà: Nguyễn Thị Ánh Ngọc	- Chức vụ: Chuyên viên	- Trưởng đoàn.
+P371|- Ông/Bà: Nguyễn Trần Thu Hà	- Chức vụ: Kiểm tra viên thuế	- Thành viên.
+P372|II. Người nộp thuế:
+P373|- Ông/Bà: Trần Như Văn
+P374|- Chức vụ: Giám đốc, đại diện cho CÔNG TY TNHH VINA MINH PHÁT
+P375|- Ông/Bà: Nguyễn Văn Hỏe	- Chức vụ: Kế toán.
+P376|Nội dung
+P377|Đoàn kiểm tra tiến hành công khai và bàn giao dự thảo Biên bản kiểm tra giữa Đoàn kiểm tra
+P378|Đại diện CÔNG TY TNHH VINA MINH PHÁT và Đoàn kiểm tra đã được nghe toàn bộ dự thảo Biên bả
+P379|CÔNG TY TNHH VINA MINH PHÁT có trách nhiệm rà soát dự thảo Biên bản, có ý kiến giải trình 
+P380|Biên bản này gồm có 01 trang, được lập thành 02 bản có nội dung và giá trị pháp lý như nha
+P381|Sau khi đọc lại biên bản, những người có mặt đồng ý về nội dung biên bản, không có ý kiến 
+### T27 rows=2 cols=2 | first=ĐẠI DIỆN HỢP PHÁP  / TRƯỞNG ĐOÀN KIỂM T
+### T28 rows=1 cols=1 | first=Mẫu số: 12/QTKT-TC
+### T29 rows=2 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P385|BÁO CÁO
+P386|Kết quả kiểm tra tại CÔNG TY TNHH VINA MINH PHÁT
+P388|Thực hiện Quyết định kiểm tra số  ngày  của Thuế Cơ sở 3 Thành phố Đồng Nai. Từ ngày  đến 
+P389|Đoàn kiểm tra báo cáo kết quả kiểm tra:
+P390|I. Đặc điểm tình hình chung:
+P391|- Tên đối tượng được kiểm tra: CÔNG TY TNHH VINA MINH PHÁT.
+P392|- Mã số thuế: 3602373999
+P393|- Địa chỉ: G247, KP 7, Phường Long Bình, Thành phố Đồng Nai.
+P394|- Mục lục Ngân sách: Chương 855
+P395|- Loại hình doanh nghiệp: Công ty TNHH.
+P396|- Hình thức hạch toán: Nhật ký chung.
+P397|- Ngành nghề HĐKD chủ yếu: Bán buôn kim loại và quặng kim loại
+P398|- Thời kỳ kiểm tra: Từ năm 2024 đến năm 2025.
+P399|- Thời gian tiến hành kiểm tra:  ngày
+P400|+ Công bố Quyết định kiểm tra: Ngày .
+P401|+ Thời gian bắt đầu: Ngày ;
+P402|+ Thời gian kết thúc: Ngày ;
+P403|II. Nội dung kiểm tra
+P404|Chi phí quản lý kinh doanh; Chi phí tài chính.
+P405|III. Đánh giá với kết quả phân tích
+P406|Căn cứ vào kết quả phân tích đánh giá rủi ro trước kiểm, Đoàn kiểm tra có đánh giá các nội
+P407|Đơn vị hạch toán kế toán theo hình thức nhật ký chung, hóa đơn chứng từ đầy đủ, sổ sách kế
+P408|III. Kiến nghị xử lý:
+P409|Doanh nghiệp còn kê khai một số chi phí không hợp lý hợp lệ, đã vi phạm quy định của Luật 
+P410|- Kiến nghị xử lý truy thu: 					 đồng, trong đó:
+P411|+ Thuế TNDN:  	 đồng.
+P412|+ Thuế GTGT: 	 đồng.
+P413|và số tiền phạt đối với hành vi kê khai sai và phạt chậm nộp.
+P414|- Kiến nghị xử phạt: Tổng cộng số tiền phạt:  đồng, trong đó:
+P415|+ Tiền chậm nộp: Xử phạt 0,03% mỗi ngày tính trên số tiền thuế chậm nộp được quy định tại 
+P416|+ Phạt 20% đối với hành vi khai sai được quy định tại Khoản 1 Điều 16 Chương 1 Nghị Định 1
+P417|+ Phạt vi phạm hành chính về hành vi khai sai tại Khoản 3 Điều 12 Mục 1 Chương II Nghị địn
+P418|Trên đây là báo cáo kết quả kiểm tra tại CÔNG TY TNHH VINA MINH PHÁT, Đoàn kiểm tra báo cá
+P420|TRƯỞNG ĐOÀN KIỂM TRA
+P421|(Ký và ghi rõ họ tên)
+P425|Nguyễn Thị Ánh Ngọc
+### T30 rows=2 cols=2 | first=THUẾ THÀNH PHỐ ĐỒN / CỘNG HÒA XÃ HỘI CH
+P429|KẾ HOẠCH GIÁM SÁT HOẠT ĐỘNG
+P430|CỦA ĐOÀN KIỂM TRA THUẾ
+P432|Thực hiện Quyết định số  ngày  của Thuế Cơ sở 3 Thành phố Đồng Nai về việc giám sát đoàn k
+P433|I. Mục đích, yêu cầu
+P434|Căn chứ theo Quyết định số 1614/QĐ-TCT ngày 13/10/2022 của Tổng cục trưởng Tổng cục Thuế v
+P435|II. Nội dung giám sát
+P436|1. Giám sát việc chấp hành pháp luật của người được giám sát bao gồm các nội dung sau:
+P437|a. Việc thực hiện các quy định của pháp luật về trình tự, thủ tục, thời hạn tiến hành một 
+P438|b. Việc thực hiện các quyền trong hoạt động kiểm tra thuế đối với người được giám sát, bao
+P439|c. Việc thực hiện các quy định của pháp luật đối với người được giám sát, bao gồm: quy địn
+P440|2. Giám sát việc thực hiện nhiệm vụ và triển khai hoạt động kiểm tra thuế của Đoàn kiểm tr
+P441|a. Tiến độ và kết quả đã đạt được so với yêu cầu theo quyết định kiểm tra thuế, kế hoạch t
+P442|b. Khó khăn, vướng mắc phát sinh trong hoạt động kiểm tra thuế và tác động đối với việc ho
+P443|c. Việc thực hiện nhiệm vụ, triển khai hoạt động kiểm tra thuế của người được giám sát;
+P444|d. Việc xử lý ý kiến khác nhau giữa Trưởng đoàn và thành viên Đoàn kiểm tra về những vấn đ
+P445|e. Các nội dung tại Khoản 6, điều 7 Quy chế này;
+P446|f. Các nội dung khác có liên quan đến việc thực hiện nhiệm vụ, triển khai hoạt động kiểm t
+P447|3. Các nội dung giám sát hoạt động của Đoàn kiểm tra thuế được thực hiện theo mẫu 05-TTr b
+P448|III. Hình thức giám sát
+P449|- Theo điều 14 của QĐ 1614 (tùy trường hợp)
+P450|IV. Tổ chức thực hiện
+P451|- Tiến độ thực hiện:
+P452|+ Chậm nhất 05 ngày làm việc sau khi quyết định giám sát hoạt động của Đoàn kiểm tra thuế 
+P453|+ Yêu cầu Đoàn kiểm tra thực hiện theo khoản 1 Điều 7 của QĐ 1614
+P454|- Chế độ thông tin báo cáo: Người được giám sát thực hiện tại khoản 2 Điều 16 của QĐ 1562 
+P455|- Điều kiện vật chất đảm bảo hoạt động giám sát.
+P456|- Những vấn đề khác (nếu có).
+### T31 rows=2 cols=5 | first=Phê duyệt của Lãnh / Phê duyệt của Lãnh / Tổ trưởng Tổ giám  / Tổ trưởng Tổ giám 
+### T32 rows=2 cols=2 | first=THUẾ THÀNH PHỐ ĐỒN / CỘNG HÒA XÃ HỘI CH
+P463|BÁO CÁO
+P464|Nội dung và Kết quả giám sát hoạt động của Đoàn kiểm tra
+P465|CÔNG TY TNHH VINA MINH PHÁT
+P467|Thực hiện Quyết định số  ngày  của Thuế Cơ sở 3 Thành phố Đồng Nai về việc giám sát hoạt đ
+P468|Quá trình giám sát, ông Nguyễn Trường Giang đã làm việc với Đoàn kiểm tra và tiến hành xem
+P469|Sau đây là nội dung và kết quả giám sát:
+P470|I. VỀ THỦ TỤC THỰC HIỆN KIỂM TRA TẠI TRỤ SỞ NGƯỜI NỘP THUẾ:
+P471|1. Việc công bố Quyết định kiểm tra có đúng thời hạn theo quy định (theo biên bản công bố 
+P472|Công bố đúng thời hạn ☑			                   Công bố không đúng thời hạn ☐
+P473|Báo cáo người giám sát đúng thời hạn ☑
+P474|Báo cáo người giám sát không đúng thời hạn ☐
+P475|2. Giao và giải thích tài liệu những điều người nộp thuế cần biết trong kiểm tra thuế và t
+P476|Có ☑						Không ☐
+P477|3. Thời hạn tiến hành cuộc kiểm tra tại doanh nghiệp (từ khi công bố quyết định kiểm tra đ
+P478|Đúng ☑	Không đúng ☐
+P479|4. Về thái độ ứng xử, tác phong làm việc của Đoàn (theo phản ánh của NNT tới người giám sá
+P480|Tốt ☑	Không tốt ☐
+P481|5. Đoàn kiểm tra vi phạm yêu cầu cung cấp thông tin, tài liệu không liên quan đến nội dung
+P482|Không có phản ánh ☑
+P483|Không vi phạm ☐
+P484|Có vi phạm ☐
+P485|6. Về việc thực hiện theo quy chế giải quyết trước khi ký biên bản kiểm tra thuế tại trụ s
+P486|Không phát sinh ☑
+P487|Có thực hiện khi phát sinh ☐
+P488|Không thực hiện khi phát sinh ☐
+P489|7. Đoàn kiểm tra có thực hiện kiểm tra theo các tiêu chí rủi ro để Xây dựng kế hoạch kiểm 
+P490|Có ☑					Không ☐
+P491|8. Đoàn kiểm tra có thực hiện kiểm tra theo các tiêu chí lựa chọn phân tích rủi ro trước k
+P492|Có ☑ 					Không ☐
+P493|9. Đoàn kiểm tra có thực hiện kiểm tra theo các thông tin thụ thập từ các nguồn bên ngoài 
+P494|Có thực hiện kiểm tra ☐		Không thực hiện kiểm tra ☑
+P495|Không có thông tin thu thập từ bên ngoài ☑
+P496|II. NHỮNG NỘI DUNG KHÁC PHÁT SINH TRONG QUÁ TRÌNH GIÁM SÁT (nếu có):
+P497|..........................................................................................
+P498|III. Ý KIẾN ĐÁNH GIÁ VÀ ĐỀ XUẤT CỦA NGƯỜI SÁT ĐỐI VỚI KẾT QUẢ kiểm TRA VÀ ĐỀ XUẤT XỬ LÝ CỦ
+P499|..........................................................................................
+P500|Trên đây là Báo cáo kết quả giám sát hoạt động của Đoàn kiểm tra về CÔNG TY TNHH VINA MINH
+P502|Tổ trưởng Tổ giám sát hoặc công chức
+P503|(Ký, ghi rõ họ tên)
+P504|Nơi nhận:
+P505|Lãnh đạo Cục;
+P506|Đoàn kiểm tra;
+P507|- Lưu: KTr1.
+P509|Nguyễn Trường Giang
+### T33 rows=2 cols=2 | first=THUẾ THÀNH PHỐ ĐỒN / CỘNG HÒA XÃ HỘI CH
+P511|BIÊN BẢN LÀM VIỆC
+P513|Vào hồi 14 giờ 00 ngày  tại Văn phòng Thuế Cơ sở 3 Thành phố Đồng Nai, ông Nguyễn Trường G
+P514|1. Đại diện Đoàn giám sát:
+P515|- Ông:	Nguyễn Trường Giang	- Chức vụ: Tổ trưởng Tổ kiểm tra số 1.
+P516|2. Đại diện Đoàn kiểm tra :
+P517|- Ông/Bà:Nguyễn Thị Ánh Ngọc		- Chức vụ: Trưởng đoàn
+P518|- Ông/Bà:Nguyễn Trần Thu Hà		- Chức vụ: Thành viên
+P519|3. Nội dung làm việc
+P520|Đánh giá về thực hiện nhiệm vụ của đoàn kiểm tra: Đoàn kiểm tra đã thực hiện đúng quy trìn
+P521|Người giám sát đã thực hiện theo đúng quy trình giám sát tại quyết định số 1614/QĐ-TCT ngà
+P522|Các nội dung tại biên bản này được thống nhất giữa các bên tham dự.
+P523|Biên bản kết thúc vào hồi 14 giờ 30 ngày .
+P524|Biên bản đã được đọc lại cho những người có tên nêu trên nghe và ký xác nhận; biên bản đượ
+### T34 rows=1 cols=2 | first=Người giám sát
+(Ký / Đoàn kiểm tra
+(Ký,
+P527|THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI
+P528|TỔ KIỂM TRA SỐ 1
+P530|NHẬT KÝ THANH TRA KIỂM TRA
+P532|I. THÔNG TIN CHUNG:
+P533|1. Đoàn kiểm tra:
+P534|- Ông/Bà	: Nguyễn Thị Ánh Ngọc	- Chức vụ: Trưởng đoàn
+P535|- Ông/Bà	: Nguyễn Trần Thu Hà	- Chức vụ: Thành Viên
+P536|2. Đối tượng được kiểm tra:
+P537|- Tên doanh nghiệp: CÔNG TY TNHH VINA MINH PHÁT;
+P538|- Mã số thuế: 3602373999;
+P539|- Địa chỉ: G247, KP 7, Phường Long Bình, Đồng Nai;
+P540|- Ngành nghề KD hiện tại: Bán buôn kim loại và quặng kim loại
+P541|II. NHẬT KÝ THANH TRA KIỂM TRA:
+P542|1/ Công việc chính:
+### T35 rows=9 cols=5 | first=Số TT / Nội dung công việc / Số hiệu văn bản / Ngày tháng thực hi / Ghi chú
+P543|2/ Phân công nhiệm vụ kiểm tra:
+### T36 rows=3 cols=5 | first=Số TT / Tên cán bộ thực hi / Nội dung công việc / Ngày tháng thực hi / Kết quả & ý kiến đ
+P544|3/ Nội dung khác nếu có: Không
+P546|Người lập	Trưởng đoàn	Thành viên
+P551|Nguyễn Thị Ánh Ngọc	Nguyễn Trần Thu Hà
+### T37 rows=1 cols=3 | first=THUẾ CƠ SỞ 3 THÀNH /  / CỘNG HÒA XÃ HỘI CH
+P557|BIÊN BẢN
+P558|PHÂN CÔNG CÔNG VIỆC
+P559|Tại CÔNG TY TNHH VINA MINH PHÁT
+P561|Căn cứ Quyết định số  ngày  của Thuế Cơ sở 3 Thành phố Đồng Nai về việc kiểm tra thuế tại 
+P562|Căn cứ nội dung phân tích chuyên sâu về người nộp thuế.
+P563|Hôm nay, ngày  tại Văn phòng CÔNG TY TNHH VINA MINH PHÁT; địa chỉ: G247, KP 7, Phường Long
+P564|Trưởng đoàn kiểm tra phân công công việc cho các thành viên trong đoàn như sau:
+P565|Trưởng đoàn kiểm tra: Nguyễn Thị Ánh Ngọc
+P566|Nội dung công việc thực hiện:
+P567|- Chi phí quản lý kinh doanh.
+P568|2. Thành viên đoàn kiểm tra: Nguyễn Trần Thu Hà
+P569|Nội dung công việc thực hiện:
+P570|Chi phí tài chính.
+P571|Biên bản này được lập thành 02 (hai) bản và đọc cho các thành viên đoàn kiểm tra nghe và t
+P572|Trong trường hợp cần thiết, trưởng đoàn kiểm tra căn cứ vào thực tế công việc kiểm tra tại
+P573|THÀNH VIÊN	TRƯỞNG ĐOÀN KIỂM TRA
+P578|Nguyễn Trần Thu Hà	Nguyễn Thị Ánh Ngọc
+### T38 rows=2 cols=2 | first=THUẾ THÀNH PHỐ ĐỒN / CỘNG HÒA XÃ HỘI CH
+P581|QUYẾT ĐỊNH
+P582|Xử phạt vi phạm hành chính về thuế
+P584|TRƯỞNG THUẾ CƠ SỞ 3 THÀNH PHỐ ĐỒNG NAI
+P586|Căn cứ Luật Quản lý thuế 108/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc Hội;
+P587|Căn cứ Điều 57, Điều 68, Điều 70, Điều 78 và Điều 85 Luật Xử lý vi phạm hành chính (sửa đổ
+P588|Căn cứ Nghị định số 125/2020/NĐ-CP ngày 19/10/2020 của Chính phủ quy định về xử phạt vi ph
+P589|Căn cứ Nghị định 118/2021/NĐ-CP ngày 23/12/2021 của Chính phủ quy định chi tiết một số điề
+P590|Căn cứ Nghị định 310/2025/NĐ-CP ngày 02/12/2025 của Chính phủ quy định sửa đổi, bổ sung mộ
+P591|Căn cứ Quyết định số 1377/QĐ-CT ngày 30/06/2025 của Cục trưởng Cục Thuế quy định chức năng
+P592|Căn cứ Quyết định số 3737/QĐ-CT ngày 31/12/2025 của Cục thuế quyết định quy định mô hình t
+P593|Căn cứ Quyết định số 7935/QĐ-TCS3 ngày 01/12/2026 của Trưởng Thuế cơ sở Thuế Cơ sở 3 Thành
+P594|Căn cứ Biên bản kiểm tra quyết toán ký ngày  tại trụ sở người nộp thuế của Đoàn kiểm tra T
+P595|Theo đề nghị của Tổ trưởng Tổ Kiểm tra số 1.
+P596|QUYẾT ĐỊNH:
+P597|Điều 1. Xử phạt vi phạm hành chính về thuế đối với ông (bà) tổ chức có tên sau đây:
+P598|1. Tên tổ chức vi phạm: CÔNG TY TNHH VINA MINH PHÁT;
+P599|Địa chỉ trụ sở chính: G247, KP 7, Phường Long Bình, Thành phố Đồng Nai.
+P600|Mã số doanh nghiệp: 3602373999.
+P601|Giấy chứng nhận đăng ký doanh nghiệp số: 3602373999 Ngày cấp:  06/09/2010 Nơi cấp Sở Tài c
+P602|Lĩnh vực hoạt động: Bán buôn kim loại và quặng kim loại...
+P603|Người đại diện theo pháp luật: Trần Như Văn.
+P604|Chức danh: Giám đốc.
+P605|Thời kỳ kiểm tra: Từ năm 2024 đến năm 2025
+P606|2. Đã thực hiện hành vi vi phạm hành chính: Khai sai dẫn đến thiếu tiền thuế phải nộp.
+P607|3. Hành vi vi phạm hành chính quy định tại: khoản 1 Điều 16 Mục 1 Chương II Nghị định số 1
+P608|4. Các tình tiết tăng nặng, giảm nhẹ (nếu có): Không.
+P609|5. Các tình tiết liên quan đến việc giải quyết vi phạm (nếu có): Không.
+P610|6. Bị áp dụng hình thức xử phạt, biện pháp khắc phục hậu quả như sau:
+P611|a) Hình thức xử phạt hành chính: phạt tiền, mức phạt:	  đồng.
+P612|Cụ thể:
+P613|+ Phạt kê khai sai (TM 4254):	  đồng.
+P614|+ Phạt về hành vi vi phạm thủ tục thuế (TM 4254):  đồng;
+P615|b) Hình thức xử phạt bổ sung: Không.
+P616|c) Biện pháp khắc phục hậu quả (nếu có): Buộc nộp đủ số tiền thuế truy thu và tiền chậm nộ
+P617|- Số tiền thuế truy thu:
+P618|+ Thuế TNDN (TM 1052), số tiền:  	 đồng;
+P619|+ Thuế GTGT (TM 1701), số tiền:   	đồng;
+P620|- Số tiền chậm nộp:
+P621|+ Tiền chậm nộp thuế TNDN (TM 4918), số tiền:   đồng;
+P622|+ Tiền chậm nộp thuế GTGT (TM 4931), số tiền:  đồng;
+P623|Tổng số tiền truy thu, phạt:  đồng (bằng chữ: ).
+P624|Số tiền chậm nộp tiền thuế nêu trên được tính đến hết ngày , Doanh nghiệp có trách nhiệm t
+P625|Giảm lỗ:  đồng;
+P626|Giảm khấu trừ:  đồng;
+P627|Mọi chi phí tổ chức thi hành biện pháp khắc phục hậu quả do tổ chức vi phạm có tên trong Đ
+P628|- Biện pháp khắc phục hậu quả khác (nếu có): Không
+P629|Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký;
+P630|Điều 3. Quyết định này được:
+P631|1.	Giao cho ông/bà Trần Như Văn là người đại diện của CÔNG TY TNHH VINA MINH PHÁT để chấp 
+P632|CÔNG TY TNHH VINA MINH PHÁT có tên trong Điều 1 phải nghiêm chỉnh chấp hành quyết định xử 
+P633|a) CÔNG TY TNHH VINA MINH PHÁT bị xử phạt phải nộp tiền phạt và tiền khắc phục hậu quả vào
+P634|b) CÔNG TY TNHH VINA MINH PHÁT có quyền khiếu nại hoặc khởi kiện hành chính đối vơ
+P635|2. Gửi cho Kho bạc Nhà nước khu vực XVII để thu tiền phạt.
+P636|3. Gửi cho Tổ Kiểm tra số 1, Tổ quản lý, hỗ trợ doanh nghiệp số 1 để tổ chức thực hiện và
+### T39 rows=1 cols=2 | first=Nơi nhận:
+- Như Đi / KT. TRƯỞNG THUẾ CƠ
+P638|Quyết định đã giao trực tiếp cho CÔNG TY TNHH VINA MINH PHÁT  bị xử phạt vào hồi .... giờ 
+### T40 rows=1 cols=2 | first= / NGƯỜI NHẬN QUYẾT Đ
+### T41 rows=1 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P641|TỜ TRÌNH LÃNH ĐẠO THUẾ CƠ SỞ 3
+P642|Về việc: ban hành Quyết Định xử phạt vi phạm trong lĩnh vực thuế.
+P644|Nội dung công việc: Ban hành Quyết định xử phạt vi phạm hành chính trong lĩnh vực thuế đối
+P645|Căn cứ pháp lý để giải quyết: Căn cứ khoản 1 Điều 16 Mục 1 Chương II Nghị định số 125/2022
+P646|Ý kiến tham gia của các đơn vị liên quan:…………………………………………...  …….…………………………………………………………………
+P647|Đề xuất của cán bộ giải quyết: Đề nghị Lãnh đạo Thuế Cơ sở 3 Thành phố Đồng Nai ban hành q
+P648|Trấn Biên, ngày ..... tháng ..... năm 2026
+P649|CÁN BỘ ĐỀ XUẤT
+P653|Nguyễn Thị Ánh Ngọc
+P654|Ý kiến của lãnh đạo Đội thuế:  Kính đề nghị Lãnh đạo Thuế Cơ sở 3 Thành phố Đồng Nai ban h
+P655|Trấn Biên, ngày ..... tháng ..... năm 2026
+P656|TỔ TRƯỞNG
+P660|Nguyễn Trường Giang
+P661|Ý kiến phê duyệt của Lãnh đạo Thuế Cơ sở 3 Thành phố Đồng Nai:
+P662|- Nhất trí với ý kiến đề xuất của bộ phận giải quyết ☐
+P663|- Ý kiến khác: ..............................................................
+P664|Trấn Biên, ngày ..... tháng ..... năm 2026
+P665|KT. TRƯỞNG THUẾ CƠ SỞ
+P666|PHÓ TRƯỞNG THUẾ CƠ SỞ
+P672|Nguyễn Thị Lệ An
+### T42 rows=2 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P676|VĂN BẢN ĐỀ NGHỊ THAM GIA Ý KIẾN PHÁP LÝ
+P677|Kính gửi: Tổ Nghiệp vụ - Dự toán – Pháp chế.
+P678|Tổ Kiểm tra số 1 đề nghị Tổ Nghiệp vụ - Dự toán – Pháp chế nghiên cứu và tham gia ý kiế
+P679|Hồ sơ đề nghị tham gia ý kiến pháp lý gồm:
+### T43 rows=10 cols=5 | first=STT / Trích yếu văn ba / Số văn bản, tài / Ngày ban hành / Bút lục
+P681|Tổ Trưởng
+P686|Nguyễn Trường Giang
+### T44 rows=1 cols=2 | first=THUẾ CƠ SỞ 3 THÀNH / CỘNG HÒA XÃ HỘI CH
+P690|BIÊN BẢN
+P691|Giao, nhận hồ sơ, tài liệu cuộc kiểm tra theo Quyết định
+P692|số  ngày
+P694|Hôm nay, vào lúc ..... giờ ..... ngày ..... tháng ..... năm 2026 tại văn phòng Tổ Kiểm tra
+P695|Chúng tôi gồm có:
+P696|+ Đại diện Bên bàn giao (Đoàn kiểm tra):
+P697|Ông/Bà: Nguyễn Thị Ánh Ngọc 	- Chức vụ: Chuyên viên
+P698|+ Đại diện Bên nhận bàn giao:
+P699|Ông/Bà: Nguyễn Thị Ánh Ngọc	- Chức vụ: Kiểm tra viên
+P700|Đã tiến hành giao, nhận hồ sơ, tài liệu cuộc kiểm tra theo Quyết định số  ngày  của Trưởng
+P701|Hồ sơ gồm các tài liệu sau:
+P702|1/ Hồ sơ về người nộp thuế được kiểm tra:
+P703|- Bản sao giấy phép kinh doanh;
+P704|2/ Hồ sơ. tài liệu do Đoàn kiểm tra thu thập được:
+P705|- Không.
+P706|3/ Hồ sơ. tài liệu liên quan thủ tục hành chính tại cơ quan thuế:
+P707|- Bản nhận xét phân tích hồ sơ ;
+P708|- Quyết định kiểm tra;
+P709|- Công bố quyết định kiểm tra
+P710|- Phiếu phân công
+P711|- Báo cáo kết quả cuộc kiểm tra;
+P712|- Biên bản xác nhận số liệu kiểm tra;
+P713|- Biên bản kiểm tra;
+P714|- Quyết định xử phạt vi phạm hành chính
+P715|(tất cả các tài liệu có liên quan đến việc xử lý sau kiểm tra)
+P716|Việc giao nhận hoàn thành vào lúc ... giờ ... ngày ...../...../2026.
+P717|Biên bản giao, nhận hồ sơ, tài liệu đã được đọc lại cho những người có tên nêu trên nghe v
+P719|ĐẠI DIỆN BÊN NHẬN	ĐẠI DIỆN BÊN GIAO
+P720|(Ký và ghi rõ họ tên)	(Ký và ghi rõ họ tên)
+P724|Nguyễn Thị Ánh Ngọc 88	Nguyễn Thị Ánh Ngọc 	90
+=== sectPr

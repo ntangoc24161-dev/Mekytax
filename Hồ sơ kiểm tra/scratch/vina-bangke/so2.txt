@@ -1,0 +1,58 @@
+c1 | STT | None
+c2 | Trạng thái | '1. Đã ban hành'
+c3 | Loại hình | 'KH'
+c4 | Mã số thuế (MST) | 3602373999
+c5 | Tên Người nộp thuế | 'Công ty TNHH Vina Minh Phát'
+c6 | Địa chỉ trụ sở | 'G247, KP 7, Phường Long Bình'
+c7 | Địa bàn Phường/Xã | 'Phường Long Bình - Thuế cơ sở 3 Thành phố Đồng Nai'
+c8 | Mã CQT | None
+c9 | Thời kỳ kiểm tra | 'Từ năm 2024 đến năm 2025'
+c10 | Ngành nghề KD | 'Bán buôn kim loại và quặng kim loại'
+c11 | Giám đốc (GĐ) | 'Trần Như Văn'
+c12 | Giới tính | 'Nam'
+c13 | Số CCCD | 38082027086
+c14 | Ngày cấp CCCD | datetime.datetime(2022, 7, 21, 0, 0)
+c15 | Nơi cấp CCCD | 'Cục Cảnh sát Quản lý hành chính về trật tự xã hội'
+c16 | Kế toán trưởng | 'Nguyễn Văn Hòe'
+c17 | CCCD Kế toán | None
+c18 | Số GCN ĐKKD | 3602373999
+c19 | Ngày cấp ĐKKD | datetime.datetime(2010, 9, 6, 0, 0)
+c20 | Chi nhánh | '+ CHI NHÁNH CÔNG TY TNHH VINA MINH PHÁT, MST 3602373999-001 tại Tỉnh lộ 767, ấp Sông Mây, Huyện Trảng Bom(Hết HL), TP. Đồng Nai;\n+ ĐỊA ĐIỂM KINH DOANH 01 - CÔNG TY TNHH VINA MINH PHÁT tại Thửa đất số 803, tờ bản đồ số 40, Tổ 6, Khu phố 7, Phường Uyên Hưng(Hết hiệu lực), TP. Hồ Chí Minh'
+c21 | Tài khoản ngân hàng | 'TK số 0481000619303 tại Vietcombank chi nhánh số 48'
+c22 | Trưởng đoàn (TĐ) | 'Nguyễn Thị Ánh Ngọc'
+c23 | Chức vụ TĐ | 'Chuyên viên'
+c24 | Thành viên (TV) | 'Nguyễn Trần Thu Hà'
+c25 | Chức vụ TV | 'Kiểm tra viên thuế'
+c26 | Nội dung kiểm tra | 'Chi phí quản lý kinh doanh; Chi phí tài chính'
+c27 | Phân công trưởng đoàn | 'Chi phí quản lý kinh doanh'
+c28 | Phân công thành viên | 'Chi phí tài chính'
+c29 | Số QĐKT | '8229/QĐ-TCS3'
+c30 | Số QĐGS | '\t8235/QĐ-TCS3'
+c31 | Ngày ban hành QĐ | datetime.datetime(2026, 12, 11, 0, 0)
+c32 | Ngày công bố thực tế | datetime.datetime(2026, 12, 17, 0, 0)
+c33 | Thời hạn KT (ngày) | 10
+c34 | Ngày bắt đầu | None
+c35 | Ngày kết thúc | datetime.datetime(2026, 12, 22, 0, 0)
+c36 | Ngày ký BBKT | datetime.datetime(2026, 12, 23, 0, 0)
+c37 | Ngày báo cáo | None
+c38 | Số QĐXPHC | None
+c39 | Ngày ban hành QĐXPHC | None
+c40 | Truy thu Thuế TNDN | 4992352
+c41 | Truy thu Thuế GTGT | 2070505
+c42 | Tổng cộng truy thu | None
+c43 | Tiền chậm nộp GTGT (0.03%) | 526187
+c44 | Tiền chậm nộp TNDN (0.03%) | 810401
+c45 | Tổng tiền chậm nộp | None
+c46 | Phạt khai sai 20% | 1412571
+c47 | Phạt thủ tục VPHC | None
+c48 | Tổng tiền phạt | None
+c49 | Tổng cộng phát sinh | None
+c50 | Giảm lỗ | None
+c51 | Giảm khấu trừ | None
+c52 | Thông báo quá hạn | None
+c53 | Tong_truy_thu_chu | None
+c54 | Tong_cham_nop_chu | None
+c55 | Tong_tien_phat_chu | None
+c56 | Tong_phat_sinh_chu | None
+c57 | Giam_lo_chu | None
+c58 | Giam_khau_tru_chu | None
