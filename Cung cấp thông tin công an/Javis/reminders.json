@@ -111,7 +111,7 @@
       "id": "r_1cc2d1abeb",
       "text": "Cửa kiểm CV MOI: trống/không mới thì [SILENT]; có file mới thì tự kích việc xử lý.",
       "mode": "script",
-      "due_at": 1797829200.0,
+      "due_at": 1797915600.0,
       "chat_id": "web:mxo2pixj97tob30w",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -124,10 +124,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797301322.3602338,
-      "fired_at": 1797742828.9447527,
-      "result": "CV MOI có 3 file mới:\n- Bản quét lúc 16:12:39 ngày 19 thg 12, 2026.pdf\n- CTY HOAI VU CABN 19607 12-12-2026.zip\n- CTY TNHH TAN DONG NAM.zip\nĐã kích việc xử lý r_8f4c948f9b (phân loại + workflow).\n",
+      "fired_at": 1797829221.127539,
+      "result": "[SILENT]\n",
       "error": "",
-      "last_slot": 1797742800.0
+      "last_slot": 1797829200.0
     },
     {
       "id": "r_4571246c9f",
@@ -262,5 +262,5 @@
       "last_slot": 1797742831.7769983
     }
   ],
-  "updated": 1797743142.036494
+  "updated": 1797829221.1327586
 }
