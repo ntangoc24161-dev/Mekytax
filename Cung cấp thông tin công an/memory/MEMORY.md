@@ -189,3 +189,5 @@
 - [Quét CV MOI 12h 18/12: 2 CV nhánh A 1985 và 21150](facts/quet-cv-moi-12h-2026-12-18.md) - 1985/ANĐT-Đ2 (5 DN, hạn 20/12) và 21150/CSKT-Đ4 (Nguyệt My, hạn 22/12); việc t_87cedc7e9786.
 - [Nhánh A 18/12 B1 hai CV mới chưa qua kiểm chứng](facts/nhanh-a-b1-2-cv-chua-xong-2026-12-18.md) - B1 CV 1985 và 21150 blocked sau 3 lượt Cổng 1: thiếu bằng chứng cửa kiểm, Telegram số mờ và MOVE PDF.
 - [CV 21150 folder 339 số mờ có thể là 21450](facts/cv-21150-so-mo-co-the-21450-folder-339.md) - Số hiệu CV CSKT-Đ4 Thanh Hóa đọc 21150 nhưng có thể 21450; folder 339; chờ đối chiếu trang Số.
+- [Quét CV MOI 12h 20/12: 1 bản ký 1813, 2 ZIP không chắc](facts/quet-cv-moi-12h-2026-12-20.md) - Bản quét 19/12 ~28068/TCS3-KTr2 trả lời CV 1813 (Tam Hòa); ZIP Hoài Vũ 19607 và Tân Đông Nam là hồ sơ kèm, không kích A/B.
+- [Nhánh B 20/12 bản ký ~28068 (CV 1813 Tam Hòa) chưa đóng sổ](facts/nhanh-b-28068-cv-1813-chua-dong-2026-12-20.md) - Cron 12h 20/12 nhận đúng 1 bản ký ~28068/TCS3-KTr2 trả lời CV 1813; workflow dừng vì Claude OAuth hết hạn sau 3 lượt.

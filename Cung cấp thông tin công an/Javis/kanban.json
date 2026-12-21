@@ -1945,7 +1945,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "cancelled",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "cancelled",
       "block_reason": "worker cancelled (chat): Chỉ đạo dừng ở B1; B2 (phân công) chưa được chốt. Chuyển sang xử lý thủ công, có xác nhận từng bước.",
@@ -1961,7 +1961,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1797483946.288764,
-      "updated_at": 1797484745.4418871,
+      "updated_at": 1797743948.626849,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -2014,6 +2014,10 @@
         {
           "ts": "2026-12-17 05:19",
           "msg": "worker cancelled (chat): Chỉ đạo dừng ở B1; B2 (phân công) chưa được chốt. Chuyển sang xử lý thủ công, có xác nhận từng bước."
+        },
+        {
+          "ts": "2026-12-20 05:19",
+          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -2118,7 +2122,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -2134,7 +2138,7 @@
       "current_run_id": "",
       "result": "Đã làm lại B2 xem trước theo phản hồi. Bản xem trước KT1 và nháp Zalo CV 45 đã gửi về bot CA, mỗi lần đều trả `ok=True`. Chưa gửi Zalo thật, chưa in, cột O vẫn là \"Mới\". Vì chưa có chốt của anh nên chưa coi là bàn giao.\n\n**Đã sửa theo phản hồi**\n1. **Nháp Zalo CV 45 lưu thành file:** `exports/gui-phan-cong-zalo/2026-12-17/00_NHAP_CV45_ban-sach.txt`. Nháp cũ có dòng ghi chú \"(tên đầy đủ đối chiếu DB NNT...)\" lẫn vào tin, nên tôi viết lại. Ghi chú nội bộ được tách riêng khỏi nội dung tin.\n2. **Gửi lại qua bot CA:** `scripts/gui-telegram-bot-ca.py`, hai lần, kết quả ghi ở `03_ket-qua-gui-xem-truoc-bot-CA.txt`:\n   - Lần 1: nháp KT2/KT3 + PDF CV 45. `text ok=True`, `file ok=True`, rc=0.\n   - Lần 2: PDF xem trước KT1 (CV 3089 Nhóm 2, CV 2921 Nhóm 3). `text ok=True`, `file ok=True`, rc=0.\n   - Script không in message_id, nên tôi không có mã tin nhắn Telegram để đối chiếu. Anh xác nhận bằng cách mở bot.\n3. **Kiểm trùng với `t_67cc1485c189`:** Vẫn ở trạng thái `running`, claim hết hạn lúc 07:11 UTC, nhưng file đầu ra dừng ở 07:13. Lượt này không tạo artifact hay kết quả nào. Tôi không xác minh được nó có đã gửi bản xem trước trước đó hay không. Nếu đã gửi, anh sẽ thấy hai bản trên bot. Bản xem trước không gửi cho đầu mối nên rủi ro thấp.\n4. **Không đổi sổ:** cột O giữ \"Mới\" ở dòng 977-981. Các mục `[CHƯA XÁC ĐỊNH]` giữ nguyên.\n\n**Nội dung nháp Zalo (chưa gửi)**\n- KT2, CCT- Nga- TT (threadId 973578993300096841): *Thiên Sơn Trang* và *Vinh Quang Phát*, cùng dòng \"CV 45/PC03-Đ2 ngày 14/12/2026 / Hạn thực hiện: trước 20/12/2026\".\n- KT3, CCT- Tieu Diem (threadId 5588572486369282885): *HRS Đỗ Trần*, cùng dòng trên, kèm PDF CV 45.\n- Tên DN lấy đúng như cột K của sổ. Tôi không thêm \"CÔNG TY TNHH\" vì chưa có tên pháp lý đối chiếu được trên VPS.\n\n**Điểm cần anh quyết**\n1. `t_67cc1485c189`: giữ hay hủy. Tôi chưa hủy vì anh chưa bảo.\n2. Chốt in KT1 cho CV 3089 và CV 2921 (\"chốt in\"), hoặc để nguyên.\n3. Chốt gửi Zalo KT2/KT3 cho CV 45 (\"chốt gửi\"). Trước đó nên xác minh: 3 DN CV ghi tạm ngừng nhưng DB NNT ghi đang hoạt động; tên pháp lý đầy đủ chưa đối chiếu; Zalo phiên hiện mất đăng nhập.\n4. MST 0314265254 (Minh Hoàng, trang 3 CV 3089) vẫn `[CHƯA XÁC ĐỊNH]`.\n5. Chi nhánh 3603731608-001 của Kim Vy Phát: cần đối chiếu.\n6. Bản sao `3089.15-12-2026.pdf` trong folder 335: giữ hay xoá. Chưa xoá.\n\nCột O chỉ đổi sang \"Đang xử lý\" sau khi in hoặc Zalo bàn giao thành công. Workflow dừng ở đây.",
       "created_at": 1797491238.9704094,
-      "updated_at": 1797491847.82597,
+      "updated_at": 1797751050.676179,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -2202,6 +2206,10 @@
         {
           "ts": "2026-12-17 07:17",
           "msg": "done"
+        },
+        {
+          "ts": "2026-12-20 07:17",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -2397,7 +2405,99 @@
           "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Báo cáo không có bằng chứng cho nhiều mục bắt buộc của B1 và B2. (1) Không nói đã chạy cua-kiem-dong-bao-cao.py. (2) Không nói đã gửi Telegram bot CA ảnh trang Số cho CV 21150 (số mờ, có thể là 21450). (3) Không nói đã MOVE 2 PDF khỏi CV MOI. Chỉ nhắc tới folder 339 (CV 21150), không nhắc folder của. Quy trình dừng ở đây, không chạy tiếp các bước sau."
         }
       ]
+    },
+    {
+      "id": "t_443823b37c8c",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh B 12h 20/12: bản ký ~28068/TCS3-KTr2 (CV 1813 Tam Hòa)",
+      "intent": "Cron 12h 20/12: xử lý ĐÚNG 1 bản ký trả lời vừa thấy trong CV MOI. Checklist nhánh B đã đủ (số /TCS3-KTr2 + kính gửi Công an + chữ ký/mộc đỏ Lê Thị Lan). Nhật ký: ho-so-cv-moi-2026-12/00-xu-ly-cv-moi-2026-12-20.md. OCR: ho-so-cv-moi-2026-12/md/28068-TCS3-KTr2-ocr.txt.\n\nFile: Bản quét lúc 16:12:39 ngày 19 thg 12, 2026.pdf id=1SafGT3SvzAq4slpUCSnEJuoiwW_tjixR size=3229736. Thuế CS3 số handwritten ~28068/TCS3-KTr2 ngày 03/12/2026, V/v cung cấp thông tin, tài liệu theo CV 1813/YC-ANĐT-Đ2. Kính gửi Công an TP Đồng Nai. DN: Trường Tiểu học Tam Hòa MST 3601449719, Phường Tam Hiệp. Hồ sơ gốc folder 291 (291. CV 1813-CA DONG NAI-KT2), dòng sổ 862, Tổ KT2. Drive account: cungcapthongtin-mac-dinh / googledrive_ralph-urbane. Sổ sống fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph. Cửa kiểm cua-kiem-dong-bao-cao.py đã READY 12:01 20/12 (telegram ok, VPS không đóng Excel Windows).\n\nKhớp sổ NHAP_HO_SO, bóc .md, xác nhận DN khớp, cập nhật Đang xử lý → Đã hoàn thành bằng ghi-so-bao-cao-an-toan.py set-status rồi UPLOAD_UPDATE. Đối chiếu số handwritten ~28068 trước khi đóng sổ. Hậu tố -R folder 291 nếu đủ điều kiện (skill dong-bo-thu-muc-ca).\n\nKHÔNG đụng: (1) Bản quét lúc 08:43:03 ngày 17 thg 12, 2026.pdf (nhánh B 17/12, việc t_5217118ad675 / t_6b5adf8ddcb5 còn kẹt); (2) CTY HOAI VU CABN 19607 12-12-2026.zip; (3) CTY TNHH TAN DONG NAM.zip. Hai ZIP là hồ sơ kèm/dữ liệu trả lời, không phải bản ký để đóng sổ.",
+      "route": "wf:theo-doi-cv-tra-loi-da-ky",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "blocked",
+      "needs_approval": false,
+      "block_kind": "needs_input",
+      "block_reason": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_by": "chat",
+      "chat_id": "web:mxo2pixj97tob30w",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1797743176.5766354,
+      "current_run_id": "",
+      "result": "\n[[NEEDS_INPUT]] Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_at": 1797743127.3571787,
+      "updated_at": 1797743176.5766354,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance_fixed": [
+          "Đã xử lý đúng 1 file bản ký trong CV MOI (PDF quét ~28068/TCS3-KTr2, CV 1813 Tam Hòa)",
+          "Số hiệu handwritten đã đối chiếu hoặc gắn marker cần đối chiếu; dòng sổ khớp MST 3601449719 thì Đang xử lý → Đã hoàn thành",
+          "UPLOAD_UPDATE đúng fileId sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, validate ok",
+          "Không đụng bản ký 17/12 và 2 file ZIP không chắc"
+        ],
+        "acceptance": [
+          "Đã xử lý đúng 1 file bản ký trong CV MOI (PDF quét ~28068/TCS3-KTr2, CV 1813 Tam Hòa)",
+          "Số hiệu handwritten đã đối chiếu hoặc gắn marker cần đối chiếu; dòng sổ khớp MST 3601449719 thì Đang xử lý → Đã hoàn thành",
+          "UPLOAD_UPDATE đúng fileId sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, validate ok",
+          "Không đụng bản ký 17/12 và 2 file ZIP không chắc"
+        ],
+        "specifier": "ai",
+        "handoff": [
+          "Chủ chốt số handwritten nếu OCR không đọc chắc 28068 (khi đó chưa đóng sổ)"
+        ],
+        "agent": {
+          "slug": "theo-doi-cv-tra-loi-da-ky",
+          "name": "Theo dõi CV trả lời đã ký",
+          "key": ""
+        },
+        "qa": [
+          {
+            "q": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1797743176.5766268,
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+          }
+        ]
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-20 05:05",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-20 05:05",
+          "msg": "claimed by worker:37:e975a2f2"
+        },
+        {
+          "ts": "2026-12-20 05:06",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-20 05:06",
+          "msg": "claimed by worker:37:5d9b78b2"
+        },
+        {
+          "ts": "2026-12-20 05:06",
+          "msg": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        }
+      ]
     }
   ],
-  "updated": 1797605714.6147218
+  "updated": 1797751050.7114453
 }
