@@ -48,7 +48,7 @@
       "id": "r_a76c1b3e47",
       "text": "Quét thư mục CV MOI lúc 12h, chỉ báo file mới",
       "mode": "script",
-      "due_at": 1797829200.0,
+      "due_at": 1797915600.0,
       "chat_id": "web:mwlp8ddhcfj9yn08",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -61,11 +61,11 @@
       "call": false,
       "created_by": "user",
       "created_at": 1796964234.3875763,
-      "fired_at": 1797748017.836319,
+      "fired_at": 1797856313.5824664,
       "result": "",
       "error": "Lỗi cửa kiểm CV MOI: Không thấy hub token tại /data/state/.hub_token",
-      "last_slot": 1797742800.0
+      "last_slot": 1797829200.0
     }
   ],
-  "updated": 1797748017.836319
+  "updated": 1797856313.5824664
 }
