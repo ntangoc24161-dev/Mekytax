@@ -3,7 +3,7 @@
  "skills": {
   "tra-loi-cong-van": {
    "learned": [],
-   "shown": 8,
+   "shown": 9,
    "used": 0
   },
   "xuat-danh-sach-ho-so-ca": {
@@ -13,7 +13,7 @@
   },
   "dong-bo-thu-muc-ca": {
    "learned": [],
-   "shown": 12,
+   "shown": 13,
    "used": 0
   },
   "theo-doi-cung-cap-ca": {
@@ -23,7 +23,7 @@
   },
   "doc-ocr": {
    "learned": [],
-   "shown": 3,
+   "shown": 7,
    "used": 0
   },
   "tra-cuu-nnt-tu-dong": {
@@ -43,7 +43,7 @@
   },
   "soan-thao-van-ban": {
    "learned": [],
-   "shown": 2,
+   "shown": 4,
    "used": 0
   },
   "javis-builder": {
@@ -118,7 +118,7 @@
   },
   "doi-chieu-cong-van-thue-tp": {
    "learned": [],
-   "shown": 2,
+   "shown": 4,
    "used": 0
   },
   "luat-thuong-mai-dien-tu": {
@@ -137,6 +137,11 @@
    "used": 0
   },
   "notes": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "paddleocr": {
    "learned": [],
    "shown": 1,
    "used": 0
