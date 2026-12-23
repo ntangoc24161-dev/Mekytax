@@ -191,3 +191,4 @@
 - [CV 21150 folder 339 số mờ có thể là 21450](facts/cv-21150-so-mo-co-the-21450-folder-339.md) - Số hiệu CV CSKT-Đ4 Thanh Hóa đọc 21150 nhưng có thể 21450; folder 339; chờ đối chiếu trang Số.
 - [Quét CV MOI 12h 20/12: 1 bản ký 1813, 2 ZIP không chắc](facts/quet-cv-moi-12h-2026-12-20.md) - Bản quét 19/12 ~28068/TCS3-KTr2 trả lời CV 1813 (Tam Hòa); ZIP Hoài Vũ 19607 và Tân Đông Nam là hồ sơ kèm, không kích A/B.
 - [Nhánh B 20/12 bản ký ~28068 (CV 1813 Tam Hòa) chưa đóng sổ](facts/nhanh-b-28068-cv-1813-chua-dong-2026-12-20.md) - Cron 12h 20/12 nhận đúng 1 bản ký ~28068/TCS3-KTr2 trả lời CV 1813; workflow dừng vì Claude OAuth hết hạn sau 3 lượt.
+- [Dự thảo trả lời CV 21143 lưu folder 283 HKD4](facts/du-thao-cv-21143-folder-283-hkd4-2026-12-22.md) - Ngày 22/12/2026 user chốt lập dự thảo CV 21143 theo 100% ảnh và lưu vào folder 283 HKD4 trên Drive.
