@@ -52,3 +52,20 @@
 - [File Excel nhu cầu mua màn hình HDMI combo 2026](facts/file-excel-nhu-cau-mua-man-hinh-hdmi-combo-2026.md) - exports/...2026-12-15.xlsx đang theo 18 người cấp laptop, số lượng trống.
 - [Để trống khi chưa chốt; tách combo có dây / không dây](facts/preference-de-trong-va-tach-combo-day-khi-lap-ds-mua.md) - Lập danh sách mua phụ kiện: chưa chốt thì để trống; combo chia có dây và không dây.
 - [Chốt lập danh sách mua màn hình theo 18 người cấp laptop](facts/quyet-dinh-lap-ds-mua-man-hinh-theo-18-nguoi-cap-laptop.md) - User chọn sửa file mua màn hình theo danh sách cấp thiết bị 18 người, không giữ 7 tên cũ.
+- [Chuẩn danh sách Ngọc 90 TT03/06 = 441 DN KT1](facts/chuan-ds-ngoc90-tt03-06-kt1-441.md) - User chốt nguồn chuẩn 441 DN từ KT1; file 1 = đợt 1, file 3 = đợt 2.
+- [Quy tắc mail merge TB mời giải trình TT03/06 Ngọc 90](facts/quy-tac-mail-merge-tb-moi-tt03-06-ngoc90.md) - Lần 2 = một trong hai nguồn đã mời; lọc DN đã hoàn thành thủ tục; NĐD/CCCD/SĐT chỉ từ danh bạ.
+- [Ghi đè file gốc, không tạo bản sao lưu tên mới](facts/preference-ghi-de-khong-tao-ban-sao-luu-excel.md) - Khi cập nhật Excel/Word đợt 03-06: xóa bak/_updated và ghi đè file cũ.
+- [Phôi MOI DONG LOAT: ký Lệ An, căn cứ 1161/QĐ-CT](facts/phoi-moi-dong-loat-ky-le-an-can-cu-1161.md) - Chuẩn hóa phôi đồng loạt: Nguyễn Thị Lệ An thay Phạm Đồng Xuân; 1161/QĐ-CT thay 746/QĐ-TCT.
+- [Quy tắc công văn phát hành đồng loạt TT03/06](facts/quy-tac-cong-van-phat-hanh-dong-loat-03-06.md) - Ngày đỏ = ngày ban hành TB do user chỉ định; bỏ trạng thái; lần chỉ ở ngoặc cuối câu.
+- [Nguồn email cho mail merge TB 03/06](facts/nguon-email-mail-merge-tt03-06.md) - Email NNT: Danh ba 03,06 rồi file tài khoản NNT 06.08.2025; thiếu để trống.
+- [Bộ phát hành TB mời 03/06 Ngọc 90 sau lọc](facts/bo-phat-hanh-tb-moi-03-06-ngoc90-sau-loc.md) - Sau lọc còn 431 DN mời; 4 nhóm TT×lần trong MOI DONG LOAT\Bo_phat_hanh.
+- [DN loại khỏi mời và điều chỉnh TT đợt 03/06 Ngọc 90](facts/dn-loai-va-dieu-chinh-tt-moi-03-06-ngoc90.md) - User chỉ định loại KIEM TRA TAI BAN + Đường Hải Thủy; Vĩ Đại Nhất 06→03; Sao Biển/Vít Bát sang Phần 2.
+- [Sửa mẫu thống nhất ở PHOI_GOC không sửa Bo_phat_hanh](facts/sua-mau-thong-nhat-o-phoi-goc-moi-dong-loat.md) - Muốn đổi mẫu đồng loạt thì sửa PHOI_GOC rồi tạo lại bộ phát hành.
+- [Danh sách KT1 phải ra TB mời trước 25/12/2026](facts/nguon-ds-kt1-ra-tb-moi-truoc-25-12.md) - Nguồn đối chiếu cột ĐÃ MỜI ĐỒNG LOẠT cho Ngọc 90 trước hạn 25/12.
+- [Snapshot Ngọc 90 CHƯA MỜI đồng loạt (22/12/2026)](facts/snapshot-ngoc90-chua-moi-dong-loat-2026-12-22.md) - Trên sheet KT1, Ngọc 90 còn 30 DN CHƯA MỜI trước đợt 24/12.
+- [Lệch sheet KT1 và bộ phát hành đợt 24/12 (chờ chốt)](facts/lech-kt1-vs-bo-phat-hanh-cho-chot-2026-12-22.md) - 12 DN lệch giữa cột ĐÃ MỜI ĐỒNG LOẠT và danh sách mail merge; chưa sửa bộ phát hành.
+- [Chốt lập lại bộ phát hành theo danh sách CHƯA MỜI cập nhật](facts/quyet-dinh-lap-lai-bo-theo-ds-chua-moi-kt1.md) - User yêu cầu dựng lại hồ sơ mời lần 1/2 theo sheet mới hôm nay
+- [Phần 2 sau đồng bộ KT1 đợt 24/12](facts/phan2-da-doi-tt-sau-dong-bo-kt1-2026-12-22.md) - Phần 2 có 20 DN; 10 DN ĐÃ MỜI ĐỒNG LOẠT đã chuyển khỏi đợt mời
+- [Giữ nguyên khối TT06 khi đồng bộ theo sheet KT1](facts/giu-tt06-khi-dong-bo-theo-sheet-kt1-chua-moi.md) - Sheet KT1 mới gần như không cắt TT06; bộ vẫn giữ 393 DN TT06
+- [Địa chỉ TB mời giải trình thêm Thành phố Đồng Nai](facts/preference-dia-chi-tb-moi-them-thanh-pho-dong-nai.md) - Dòng địa chỉ trên thông báo mời 03/06 phải có hậu tố Thành phố Đồng Nai.
+- [Ký nháy Lệ An và A Giang sau ./ trên TB mời 03/06](facts/preference-ky-nhay-le-an-a-giang-tb-moi-03-06.md) - Phôi và thông báo 4 của hai lần mời 03/06 cần hai chữ ký nháy sau dấu ./..

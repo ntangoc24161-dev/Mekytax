@@ -323,3 +323,18 @@ Liên quan: [[Chuẩn định dạng TONG HOP hồ sơ kiểm tra thuế]], [[K�
 
 Đã tạo:
 - [[Xác định số thuế TNDN truy thu khi thuế suất kê khai khác thuế suất áp dụng]]
+
+## [2026-12-21] ingest | tự học từ chat
+
+Đã tạo:
+- [[Tách chi phí bán hàng và chi phí quản lý doanh nghiệp khi PTDN chỉ có mã 24 gộp]]
+
+## [2026-12-21] ingest | tự học từ chat
+
+Đã tạo:
+- [[Cỡ chữ bảng số liệu biên bản trên phôi hồ sơ kiểm tra]]
+
+## [2026-12-22] ingest | tự học từ chat
+
+Đã tạo:
+- [[Quy chuẩn tờ trình ban hành Quyết định kiểm tra thuế theo kế hoạch]]

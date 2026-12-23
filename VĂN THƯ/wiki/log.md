@@ -55,3 +55,13 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Sổ Master Quản Lý Công Tác Kiểm Tra]]
+
+## [2026-12-22] ingest | tự học từ chat
+
+Đã tạo:
+- [[PHOI_GOC và Bo_phat_hanh phát hành đồng loạt]]
+
+## [2026-12-22] ingest | tự học từ chat
+
+Đã tạo:
+- [[Công văn phát hành đồng loạt thông báo mời]]

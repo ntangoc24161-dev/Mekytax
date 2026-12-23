@@ -1,4 +1,5 @@
 ---
+superseded_by: quy-tac-co-chu-mautong-hop
 type: preference
 provenance: user
 origin: javis-learned
@@ -13,3 +14,7 @@ Chưa chốt phương án sửa từng nhóm A/B/C sau khi đã xem danh sách.
 
 **Vì sao:** cùng văn bản đang lẫn 13 và 14, nhưng nhiều văn bản cả trang đang 13pt để gọn 1 A4.
 **Áp dụng:** khi chuẩn hóa cỡ chữ trên phôi hoặc TONG HOP; QĐKT/QĐGS vẫn ưu tiên gọn 1 trang A4.
+
+
+## Lịch sử
+- [2026-12-21] Bị thay thế bởi [[quy-tac-co-chu-mautong-hop]] (user đổi thông tin).

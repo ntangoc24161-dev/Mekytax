@@ -17,3 +17,5 @@ Catalog nội dung wiki (cập nhật mỗi lần INGEST). Đọc file này trư
 - [[Quy Trình Xử Lý Thông Báo Mời Giải Trình NNT]] - Quy trình tiếp nhận và xử lý người nộp thuế theo thông báo mời giải trình tại cơ
 - [[Sổ Master Quản Lý Công Tác Kiểm Tra]] - Sổ Master Quản lý công tác kiểm tra là mô hình cơ sở dữ liệu bảng tính tập trung
 - [[Map loại việc công tác kiểm tra]] - Map loại việc → thư mục đích và sổ theo dõi (bản nháp 02/12/2026)
+- [[PHOI_GOC và Bo_phat_hanh phát hành đồng loạt]] - Khi phát hành đồng loạt thông báo mời giải trình, tách **phôi gốc** và **bộ phát
+- [[Công văn phát hành đồng loạt thông báo mời]] - Công văn thông báo các tổ về đợt phát hành đồng loạt giữ khung mẫu gốc và chỉ bi

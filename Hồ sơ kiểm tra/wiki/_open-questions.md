@@ -132,3 +132,11 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-12-18) [[Hạn chế kỹ thuật và giải pháp tối ưu quy trình Mail Merge hồ sơ kiểm tra thuế]]: mâu thuẫn với quan điểm mới - status: open
 
 - [ ] (2026-12-18) [[Kỹ thuật kết nối trực tiếp Mail Merge từ sheet theo dõi qua dòng 1 ẩn]]: đề xuất bổ sung từ chat 2026-12-18 (dedup) - status: open
+
+- [ ] (2026-12-21) [[Kỹ thuật chống tràn trang và định dạng khung mẫu biểu hồ sơ thuế]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-21) [[Kỹ thuật chống tràn trang và định dạng khung mẫu biểu hồ sơ thuế]]: đề xuất bổ sung từ chat 2026-12-21 (dedup) - status: open
+
+- [ ] (2026-12-21) [[Quy chuẩn tiêu đề Quyết định xử phạt vi phạm hành chính]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-22) [[Kỹ thuật chống tràn trang và định dạng khung mẫu biểu hồ sơ thuế]]: mâu thuẫn với quan điểm mới - status: open
