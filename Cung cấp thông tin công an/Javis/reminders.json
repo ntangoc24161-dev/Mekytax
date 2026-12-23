@@ -111,7 +111,7 @@
       "id": "r_1cc2d1abeb",
       "text": "Cửa kiểm CV MOI: trống/không mới thì [SILENT]; có file mới thì tự kích việc xử lý.",
       "mode": "script",
-      "due_at": 1798002000.0,
+      "due_at": 1798088400.0,
       "chat_id": "web:mxo2pixj97tob30w",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -124,10 +124,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797301322.3602338,
-      "fired_at": 1797915624.460779,
-      "result": "[SILENT]\n",
+      "fired_at": 1798002023.0967398,
+      "result": "CV MOI có 2 file mới:\n- Bản quét lúc 14:20:37 ngày 22 thg 12, 2026.pdf\n- TRA LOI CV 14291_CA BAC NINH.pdf\nĐã kích việc xử lý r_534cc93877 (phân loại + workflow).\n",
       "error": "",
-      "last_slot": 1797915600.0
+      "last_slot": 1798002000.0
     },
     {
       "id": "r_4571246c9f",
@@ -260,7 +260,29 @@
       "result": "Quét CV MOI lúc 12:01 và phân loại 3 file mới. Bắt đầu từ cửa kiểm sổ, skill và thư mục CV MOI.\n\nMCP Hub không hiện tool. Đọc skill, script cửa kiểm và cách các lần quét 12h trước trigger workflow.\n\nĐang đọc script quét, lần xử lý gần nhất và cách kích workflow.\n\nBa file mới cần phân loại. Gọi hub Drive, tải file, rồi đối chiếu cách kích workflow trước đó.\n\nViết script gọi hub: liệt kê CV MOI, tải 3 file mới, rồi OCR/giải nén để phân loại.\n\nDrive có 4 file, 3 file mới. Tải 3 file mới và xem việc Kanban đang kẹt.\n\nĐã tải 3 file. Đang bóc PDF, giải nén ZIP và OCR nếu không có lớp chữ.\n\nHai ZIP là hồ sơ TCS3/dữ liệu, không phải CV Công an mới. OCR bản quét 19/12 để chốt nhánh.\n\nBản quét 19/12 là nhánh B: **28068/TCS3-KTr2**, trả lời CV **1813/YC-ANĐT-Đ2**, có chữ ký và mộc. Hai ZIP không khớp A/B. Đang đối chiếu sổ, chạy cửa kiểm rồi kích workflow.\n\nBản quét khớp folder 291 (CV 1813, Tam Hòa). Hai ZIP là hồ sơ kèm CV 19607 và 5893, không kích nhánh mới. Đang ghi nhật ký, chạy cửa kiểm và kích nhánh B.\n\n**Quét 12h xong: 3 file mới, 1 nhánh B đã chạy, 0 nhánh A.**\n\nCửa kiểm sổ: Telegram đã nhắc, VPS không tắt được Excel Windows, chờ sync 60s, READY.\n\n**Nhánh B** - đã kích `t_443823b37c8c` route `wf:theo-doi-cv-tra-loi-da-ky`, việc đang chạy.\n\n- `Bản quét lúc 16:12:39 ngày 19 thg 12, 2026.pdf`: Thuế CS3, số handwritten **~28068/TCS3-KTr2** ngày 03/12, trả lời CV **1813/YC-ANĐT-Đ2**. Trường Tiểu học Tam Hòa MST **3601449719**, folder **291**, dòng 862, KT2. Chữ ký + mộc Lê Thị Lan. Kết quả đóng sổ tự về khung này.\n\n**Không chắc** - không tự chọn nhánh, không ghi Đã hoàn thành:\n\n- `CTY HOAI VU CABN 19607 12-12-2026.zip`: hồ sơ kèm CV **19607/CSKT** (Hoài Vũ 3604075733, folder 325). Bên trong là CBRR/TB/dự thảo chuyển tin, không phải CV Công an mới hay bản trả lời để đóng sổ.\n- `CTY TNHH TAN DONG NAM.zip`: dữ liệu trả lời Tân Đông Nam MST **3603792110** (HĐ, chứng từ, phiếu chuyển KT2), gắn CV **5893**. Không phải CV mới, không phải bản ký đã phát hành.\n\nKhông kích lại bản quét 17/12. Không có CV Công an mới nên không chạy nhánh A.\n\nNhật ký: `ho-so-cv-moi-2026-12/00-xu-ly-cv-moi-2026-12-20.md`.",
       "error": "",
       "last_slot": 1797742831.7769983
+    },
+    {
+      "id": "r_534cc93877",
+      "text": "Quét thư mục CV MOI. Phân loại TỪNG file theo checklist cứng rồi mới trigger.\n\nCỬA KIỂM SỔ (BẮT BUỘC trước mọi bóc tách/ghi sổ, chốt 20/11/2026): nếu nghi Bao_cao_cong_van.xlsx đang mở thì chạy `python scripts/cua-kiem-dong-bao-cao.py` - nhắc bot CA @Kiem_soat_dieu_phoi_bot, best-effort đóng Excel trên máy đang chạy Javis, chờ Drive sync ~60s, rồi TỰ chạy tiếp (KHÔNG chờ chủ trả lời chat). VPS Docker thường không tắt được Excel trên máy Windows của chủ. Chỉ ghi đè đúng 1 file sống Drive fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, không tạo bản dated mới.\n\nNHÁNH B (CV trả lời đã ký) nếu có ≥1 dấu hiệu: (a) số hiệu ban hành dạng …/TCS3-KTr1|KTr2|KTr3; (b) tên file có TRA LOI / TRA_LOI / .signed / ky so / đã ký; (c) OCR: cơ quan ban hành là Thuế cơ sở/Thuế TP, kính gửi Công an, có chữ ký+mộc đỏ, trích yếu kiểu báo cáo kết quả xử lý theo CV… → trigger workflow theo-doi-cv-tra-loi-da-ky (Đang xử lý → Đã hoàn thành). Ưu tiên xử lý đúng file vừa thấy trong CV MOI.\n\nNHÁNH A (CV Công an mới) nếu: cơ quan ban hành là Công an/CQCSĐT/CQANĐT/CSKT/ANĐT (hoặc số hiệu …/CSKT-…, …/ANĐT-…, …/YC-… từ CA) VÀ nội dung yêu cầu cung cấp hồ sơ/tài liệu/thông tin NNT → trigger workflow quản-lý-công-văn-công-an chỉ 2 bước bóc tách → phân công (KT1 in / KT2-KT3 Zalo, bắt buộc xem trước rồi chốt; sau bàn giao cập nhật cột O Đang xử lý). DỪNG sau phân công - không tự soạn thảo.\n\nKHÔNG CHẮC nhánh nào → báo chat kèm tên file + lý do, không tự chọn, không ghi Đã hoàn thành.\nCV MOI trống → trả lời đúng [SILENT].\n\nFILE MỚI CẦN XỬ LÝ NGAY (do cửa kiểm script phát hiện):\n- Bản quét lúc 14:20:37 ngày 22 thg 12, 2026.pdf\n- TRA LOI CV 14291_CA BAC NINH.pdf",
+      "mode": "task",
+      "due_at": 1798002025.7522936,
+      "chat_id": "web:mxo2pixj97tob30w",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "Xử lý 2 CV MOI mới",
+      "status": "done",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "quet-cv-moi.py",
+      "created_at": 1798002022.7547615,
+      "fired_at": 1798002387.0951529,
+      "result": "Đang quét CV MOI và phân loại hai file mới theo checklist, bắt đầu từ skill, workflow và cửa kiểm sổ.\n\nMCP hub không có tool trong phiên này. Đang tìm workflow, thư mục CV MOI và cách kích chạy.\n\nHai file mới đã được cửa kiểm ghi nhận. Đang chạy cửa kiểm sổ, lấy file Drive và cách kích workflow.\n\nĐang chạy cửa kiểm sổ song song với liệt kê và tải 2 file CV MOI.\n\nCửa kiểm sổ xong. Đang tải 2 PDF mới và bóc chữ.\n\nTRA LOI 14291 đã ký số. Đang OCR bản quét 22/12 và đọc ảnh.\n\nCả hai file đều nhánh B. Đang lưu OCR vào vault, ghi nhật ký rồi kích workflow đóng sổ.\n\nQuét 12h xong: **2 file mới, cả hai nhánh B**. Đã kích `t_743521ba99cb` (`wf:theo-doi-cv-tra-loi-da-ky`), việc đang chạy. Không có CV Công an mới.\n\n**24367/TCS3-KTr1** ngày 22/12 (`TRA LOI CV 14291_CA BAC NINH.pdf`) - trả lời 14291/PC03 (Đ2) CA Bắc Ninh. 2 DN TCS3: Diệp Ngọc 3603773421 (KT1), Quốc Hằng 3603050535 (KT2). Folder 258, đã ký số Nguyễn Thị Lệ An.\n\n**~24032/TCS3-KTr2** ngày 22/12 (bản quét 14:20) - trả lời 1985/ANĐT-Đ2, 5 DN folder 338, chữ ký + mộc Lê Thị Lan. Số viết tay cần đối chiếu khi đóng sổ.\n\nCửa kiểm sổ đã READY. Kết quả đóng sổ tự về khung chat này; tiến độ ở trang Nhiệm vụ. Không đụng 4 file cũ còn trong CV MOI.\n\nNhật ký: `ho-so-cv-moi-2026-12/00-xu-ly-cv-moi-2026-12-23.md`",
+      "error": "",
+      "last_slot": 1798002025.7522936
     }
   ],
-  "updated": 1797915624.4720306
+  "updated": 1798002387.0951695
 }

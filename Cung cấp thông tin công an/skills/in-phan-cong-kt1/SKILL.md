@@ -1,6 +1,6 @@
 ---
 name: in-phan-cong-kt1
-description: In phân công KT1: đóng NHÓM n (tên ngắn), công ty, ngày giao lên bản sao CV gốc; phiếu nội bộ tờ riêng; xem trước rồi chốt Đang xử lý.
+description: In phân công KT1: đóng NHÓM n (tên ngắn), công ty KT1, ngày giao lên bản sao CV; ghi chú ngắn nếu CV còn DN KT2/KT3; phiếu nội bộ tờ riêng; xem trước rồi chốt Đang xử lý.
 group: Năng suất
 ---
 
@@ -38,11 +38,12 @@ group: Năng suất
 2. **Bản in cho nhóm = bản sao công văn gốc, đóng chữ phân công lên trang 1:**
    - Lấy PDF gốc trong thư mục folder (ví dụ `C46027-CSKT.pdf`). **Không ghi đè file gốc.**
    - Đóng lên mép trên trang 1, chữ đậm, thanh trắng gọn: **tên nhóm kèm tên ngắn** (`NHÓM 1 (Quân, Hương, Miên, Tuấn)`), **MST + tên công ty KT1**, **ngày giao cần cung cấp** (cột Q).
-   - Tên ngắn lấy `references/nhom-kt1.md`. Chỉ DN Tổ = `KT1`. Không đóng họ tên đầy đủ, số máy, hay DN KT2/KT3/HKD/CQT khác.
+   - Tên ngắn lấy `references/nhom-kt1.md`. Chỉ liệt kê DN Tổ = `KT1`. Không đóng họ tên đầy đủ hay số máy.
+   - **Ghi chú ngắn KT2/KT3 (chốt 23/12/2026, phương án 4):** nếu cùng số công văn còn DN Tổ `KT2`/`KT3`, thêm **một dòng** dưới danh sách DN KT1, ví dụ `Ghi chú: CV còn 2 DN KT2, 1 DN KT3 (không giao nhóm này).` Không liệt kê tên/MST DN KT2/KT3 trên overlay. Không đổi phiếu nội bộ.
    - Trang lẻ thì thêm trang trắng cuối (in hai mặt).
 3. **Phiếu bàn giao nội bộ (tờ riêng):**
    - Gom theo cột N (nhóm). Trong mỗi nhóm, tách **từng số công văn**.
-   - Tờ riêng: `NHÓM n (tên ngắn)` + số máy (nếu có) + họ tên đầy đủ thành viên; từng CV: số CV, ngày giao, MST, tên công ty.
+   - Tờ riêng: `NHÓM n (tên ngắn)` + số máy (nếu có) + họ tên đầy đủ thành viên; từng CV: số CV, ngày giao, MST, tên công ty (**chỉ DN KT1**).
    - Xuất `exports/in-phan-cong-kt1/Nhom_<n>.pdf`. Không dùng phiếu này làm bản in đưa nhóm.
 4. **Ghép và xuất file in tổng hợp:**
    - File in cho nhóm: ghép các bản sao CV đã đóng chữ.
@@ -66,6 +67,7 @@ group: Năng suất
        5. Tải lại Drive → `validate` lần nữa.
    - Cấm: `openpyxl.save` cả workbook; viết ZipInfo Linux mới; serialize sheet bằng ElementTree; ghi khi Excel đang mở.
    - Không đổi trạng thái trước khi người dùng chốt.
+   - Chỉ đổi cột O cho **dòng KT1** trong gói in. DN KT2/KT3 trên ghi chú overlay không đổi trạng thái qua bước này (bàn giao thật vẫn qua `gui-phan-cong-zalo-kt23`).
 
 ## Các lệnh thực thi
 - `python scripts/in_phieu_nhom_kt1.py` : xuất bản in đã đóng chữ + phiếu nội bộ.
@@ -75,7 +77,8 @@ group: Năng suất
 
 ## Bẫy
 - **Ghi đè file gốc trong thư mục CV:** overlay chỉ trên bản sao in; file gốc (ví dụ `C46027-CSKT.pdf` folder 311) phải nguyên.
-- **Đóng họ tên đầy đủ lên CV:** chỉ `NHÓM n (tên ngắn)`, MST/tên công ty KT1, ngày giao. Tên ngắn: Nhóm 1 Quân-Hương-Miên-Tuấn; 2 Tùng-Ngoan-Hiền-Nguyệt; 3 Hà-Thu Hà-Trâm-Thông; 4 Lân-Như-Trinh-Sơn.
+- **Đóng họ tên đầy đủ lên CV:** chỉ `NHÓM n (tên ngắn)`, MST/tên công ty KT1, ngày giao (+ dòng ghi chú đếm KT2/KT3 nếu có). Tên ngắn: Nhóm 1 Quân-Hương-Miên-Tuấn; 2 Tùng-Ngoan-Hiền-Nguyệt; 3 Hà-Thu Hà-Trâm-Thông; 4 Lân-Như-Trinh-Sơn.
+- **Liệt kê tên DN KT2/KT3 trên overlay hoặc phiếu:** phương án đã chốt chỉ **đếm số DN** trên 1 dòng ghi chú; không đổi bảng phiếu nội bộ.
 - **Dùng phiếu `Nhom_n.pdf` làm bản in đưa nhóm:** phiếu là tờ nội bộ; bản in nhóm là CV đã đóng chữ.
 - **Thiếu nhóm trên cột N:** không suy ra từ `KTR1`, không chia thành viên trong nhóm lúc in.
 - **Tiến trình Excel giữ lock file:** đóng Excel / chờ Drive sync trước khi ghi cột O.
@@ -95,3 +98,4 @@ group: Năng suất
 - [2026-12-08 17:24] Lệnh tạm: không gán tên nhóm lên công văn. Đã đảo lúc 17:26.
 - [2026-12-08 17:26] Anh chốt ghi đè tên nhóm, thông tin công ty và ngày giao cần cung cấp lên công văn gốc khi in cho nhóm. Overlay trên bản sao; file gốc trong thư mục CV giữ nguyên.
 - [2026-12-08 20:16] Anh chốt bổ sung tên ngắn gọn sau phần nhóm, trong ngoặc đơn. Ví dụ `NHÓM 1 (Quân, Hương, Miên, Tuấn)`.
+- [2026-12-23] Anh chọn phương án 4: trên bản đóng chữ CV thêm **một dòng ghi chú ngắn** nếu cùng CV còn DN KT2/KT3 (`Ghi chú: CV còn N DN KT2, M DN KT3 (không giao nhóm này).`); không đổi phiếu nội bộ; không liệt kê tên DN KT2/KT3; chốt in chỉ cập nhật dòng KT1.
