@@ -89,7 +89,7 @@ Không dùng nhầm `Ngay_ky_BBKT` cho Mẫu 15/KTT (Biên bản công khai và 
 
 **Nội dung và định dạng khi đổ số:**
 - Phân tích Mục III DI-01 và bảng biên bản chỉ theo **nội dung kiểm tra được phân công** (vd chỉ chi phí và chi phí tài chính, bỏ giá vốn nếu không kiểm tra). Chi phí quản lý (QLDN hoặc QLKD) = chi phí bán hàng + chi phí quản lý doanh nghiệp, ghi thành **một dòng**, không đưa dòng chi phí bán hàng riêng khi user dặn. Tên chỉ tiêu theo đúng **chốt của vụ** (vụ T&T giữ `Chi phí quản lý kinh doanh`, vụ khác `quản lý doanh nghiệp`): hỏi hoặc đọc memory của vụ, không tự đổi.
-- Mục "Báo cáo kết quả hoạt động kinh doanh" (PHÂN TÍCH THÔNG TIN, mục III.1.a): chỉ bóc tách tỷ lệ các chi phí thuộc nội dung kiểm tra (vd CPQLKD, CPTC), không nêu tỷ lệ giá vốn hay chi phí khác (chốt 2026-12-09, vụ Vina Minh Phát).
+- Mục "Báo cáo kết quả hoạt động kinh doanh" (PHÂN TÍCH THÔNG TIN, mục III.1.a): chỉ bóc tách tỷ lệ các chi phí thuộc nội dung kiểm tra trên sổ (vd CPQLKD, CPTC, Chi phí khác mã 32 nếu được phân công). Không nêu tỷ lệ chỉ tiêu không phân công (vd giá vốn). Chốt 2026-12-09 vụ Vina Minh Phát nói "các chi phí khác như giá vốn nếu không phân công"; không hiểu thành cấm tỷ lệ chỉ tiêu `Chi phí khác` khi sổ đã giao nội dung đó.
 - Điều 1 của Quyết định kiểm tra: mỗi nội dung kiểm tra một dòng, đầu dòng `- `, không gộp bằng dấu chấm phẩy trên một dòng (chốt 2026-12-09). Phôi trộn từ trường `Noi_dung_KT` của sổ nên vẫn ra một dòng; cần cách tách trước khi trộn (chưa chốt).
 - Công thức DTCHEP chỉ lấy dòng QLDN (KQKDSXKD dòng 21) chưa cộng bán hàng: nếu bán hàng > 0 phải sửa công thức hoặc cộng tay, báo user.
 - Năm chênh lệch: đọc **DTCHEP cột chênh lệch** (E) chứ không chỉ KQKDSXKD; vd CPTC bị loại 100% thì số kiểm tra = 0, chênh lệch = -số báo cáo, giải trình đúng mẫu `*/ ... Căn cứ ...` (BBXN không ghi thuế truy thu).
@@ -131,6 +131,7 @@ Không dùng nhầm `Ngay_ky_BBKT` cho Mẫu 15/KTT (Biên bản công khai và 
 - Khoảng cách chữ ký 5 dòng cố định kéo dài ô làm rớt tên người ký sang trang mới (phải giảm xuống 4 dòng theo NĐ 30).
 - Trộn thư trực tiếp từ sheet `01_DA_BAN_HANH` mà không có Dòng 1 ẩn mã trường chuẩn không dấu hoặc thiếu 6 cột tiền bằng chữ `=DocSo(...)`.
 - Nghĩ rằng Mail Merge Tầng 1 đã điền xong toàn bộ mà bỏ qua Tầng 2: Mail Merge chỉ điền số tổng và thông tin chung 1-1, các bảng chi tiết ma trận nhiều năm trong BBXN, BBKT và Mục III NSNN vẫn giữ số liệu mẫu nếu không chạy `dien-bien-ban-tu-bang-tinh`.
+- Đọc chốt 2026-12-09 thành "không nêu tỷ lệ Chi phí khác": vụ Nhất Vinh (21/12/2026) đã phân công Chi phí khác (mã 32) cho thành viên nhưng Mục III chỉ ghi số tuyệt đối 2023/2024, thiếu dòng tỷ lệ trên doanh thu.
 
 ## Kiểm chứng
 
@@ -169,3 +170,26 @@ Không dùng nhầm `Ngay_ky_BBKT` cho Mẫu 15/KTT (Biên bản công khai và 
 - Tiêu đề quyết định xử phạt ghi "Về việc xử phạt vi phạm hành chính" (không có "về thuế").
 - Mọi trường trộn trong TONG HOP (kể cả phần xác minh, cam kết nối thêm) phải trùng tên cột sheet `01_DA_BAN_HANH`. Tên lạ (`TĐ`, `TV`, `GĐ`, `QĐKT`, `Tên_công_ty`, `Địa_chỉ`, `Thời_kỳ_kiểm_tra`, `Ngày_QĐ`, `NNKD`) làm Word bật hộp hỏi giá trị: đổi sang `Truong_doan`, `Thanh_vien`, `Giam_doc`, `So_QDKT` + `Ngay_QDKT`, `Ten_NNT`, `Dia_chi`; trường rỗng thì bỏ.
 - Sau khi nối thêm khối từ phôi khác, quét lại tên trường trước khi báo xong.
+
+## Chốt 22/12/2026: tờ trình ban hành QĐ kiểm tra (DI-02)
+- Phôi `templates/MAUTONG HOP.docx` bản 21/12/2026 có **8 căn cứ**; chi tiết và thứ tự xem `references/mau-ho-so-di-ke-hoach.md` mục 1. Vụ lập trước ngày đó chỉ có 4 căn cứ, phải bổ sung đủ khi rà lại.
+- Căn cứ QĐ 4342/QĐ-DON (điều chỉnh, bổ sung kế hoạch) đặt ngay sau QĐ 1412/QĐ-DON, không để lẫn xuống dưới Luật Quản lý thuế.
+- Thân tờ trình chuẩn 13pt Times New Roman; đổi "Ý kiến của lãnh đạo Đội thuế" thành "Ý kiến của lãnh đạo Tổ Kiểm tra"; khối Cán bộ đề xuất 4 dòng trống; ngắt trang trước khối Tổ Kiểm tra để không còn chữ ký mồ côi.
+- Đo phân trang bằng Word COM trên file có mail merge sẽ **treo** vì Word bật hộp thoại SQL ẩn: phải tạo bản sao đã gỡ `<w:mailMerge>` và `word/_rels/settings.xml.rels` rồi mới mở để đo (script `scratch/vina-totrinh/strip_mm.py`). Word đếm paragraph lệch +5 so với python-docx do tính cả paragraph trong header bảng.
+- Sau khi sửa phải kiểm lại: còn `mailMerge`, đúng `activeRecord`, số bảng và số MERGEFIELD không đổi.
+
+## Chốt 22/12/2026: tờ trình ban hành QĐ xử phạt VPHC
+- Trích yếu: "Về việc: ban hành Quyết định xử phạt vi phạm hành chính." (bỏ "trong lĩnh vực thuế", chữ "định" không viết hoa).
+- Nội dung công việc: "Ban hành Quyết định xử phạt vi phạm hành chính đối với «Ten_NNT», MST: «MST» theo kiến nghị tại Biên bản kiểm tra ngày «Ngay_ky_BBKT» của Đoàn kiểm tra theo quyết định số «So_QDKT» ngày «Ngay_QDKT»."
+- Căn cứ pháp lý để giải quyết: tách thành **tiêu đề + 7 căn cứ riêng dòng** (Luật XLVPHC 15/2012/QH13 sửa đổi bởi 67/2020/QH14 các Điều 57, 68, 70, 78, 85; Luật QLT 108/2025/QH15; NĐ 125/2020/NĐ-CP ngày 19/10/2020 và NĐ 310/2025/NĐ-CP ngày 02/12/2025; NĐ 118/2021/NĐ-CP; QĐ 1377/QĐ-CT ngày 30/06/2025; QĐ 7935/QĐ-TCS3 ngày 01/12/2026 giao quyền xử phạt; Biên bản kiểm tra thuế đã ký). **Không gộp 1 đoạn** và không ghi sai thành "125/2022/NĐ-CP ngày 19/10/2022".
+- "Ý kiến tham gia của các đơn vị liên quan: Không." (không để dòng chấm).
+- Đề xuất của cán bộ giải quyết phải có **tổng số tiền kiến nghị** qua trường «Tong_phat_sinh»: "... ban hành Quyết định xử phạt vi phạm hành chính đối với «Ten_NNT». Tổng số tiền kiến nghị (truy thu, phạt và chậm nộp): «Tong_phat_sinh» đồng (chi tiết tại dự thảo Quyết định kèm theo)."
+- Ba dòng địa danh của tờ trình ghi "Trấn Biên, ngày ..... tháng ..... năm" (bỏ năm 2026 cố định). Riêng ô ngày tháng của Văn bản đề nghị tham gia ý kiến pháp lý giữ "năm 2026" đúng như phôi.
+- Thân tờ trình 13pt Times New Roman. Bố cục đạt: trang 1 từ tiêu đề đến hết khối Tổ trưởng, trang 2 trọn khối Ý kiến phê duyệt, không có chữ ký mồ côi.
+
+## Bài học 22/12/2026: sửa đoạn có MERGEFIELD trong TONG HOP
+- **Không** dùng kiểu "ghi đè run đầu, xóa các run còn lại" cho đoạn có trường trộn: cách đó phá cấu trúc field, số MERGEFIELD tụt (lần này mất 6 trường ở 2 đoạn) và văn bản hết tự cập nhật theo sổ.
+- Cách đúng: **deepcopy nguyên đoạn từ phôi** (đoạn còn đủ field), chèn vào rồi **ghi lại phần kết quả cache** của từng field theo giá trị thật, lấy từ sổ `01_DA_BAN_HANH` (script `scratch/vina-totrinh/restore_fields.py`).
+- Luôn so số MERGEFIELD trước/sau khi sửa. Tăng là do thêm trường mới (ví dụ thêm «Tong_phat_sinh» vào đề xuất), giảm là dấu hiệu hỏng field.
+- Tìm đoạn trong docx bằng chuỗi tiếng Việt có thể trượt do khác chuẩn hóa Unicode (NFC/NFD): nên tìm bằng mẩu chữ ASCII (ví dụ `MST: 3602373999`, `THAM GIA`).
+

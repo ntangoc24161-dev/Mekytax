@@ -3,12 +3,12 @@ type: business
 provenance: source
 origin: javis-learned
 created: 2026-11-09
-updated: 2026-11-09
-source: chat 2026-11-09 (5001691f)
+updated: 2026-12-21
+source: chat 2026-12-21
 ---
-Công ty TNHH Thiết bị Công nghiệp Huy Khang (MST 3603755214) tại `Ke hoach nam\Bo sung\HUY_KHANG_3603755214\0. BIEN BAN\Bang tinh.xlsx`, nhân từ `1. TD\BIEN BAN\Bang tinh.xlsx` (19 sheet).
+Công ty TNHH Thiết bị Công nghiệp Huy Khang (MST 3603755214). Ngày 21/12/2026 đã chuyển `01_DA_BAN_HANH` dòng 27, trạng thái `1. Đã ban hành`, loại KH; thư mục `2026\1. TD\21. HUY KHANG_3603755214`. Thời kỳ Từ năm 2020 đến năm 2025; thời hạn 10 ngày; TĐ Nguyễn Thị Ánh Ngọc, TV Lê Thị Mai; chức vụ TĐ và TV để trống theo lệnh 21/12/2026; PC TĐ Chi phí quản lý doanh nghiệp, PC TV chi phí bán hàng; nội dung hai dòng QLDN + bán hàng. TONG HOP.docx Tầng 1 đã tạo, bản ghi 26 = dòng 27. 21/12/2026 21:46 dựng lại từ phôi `templates/MAUTONG HOP.docx` mới (tờ trình Tổ Kiểm tra, 7935/7939, Lê An, cỡ chữ nhóm A/B/C); backup `TONG HOP.bak-truoc-phoi-moi-20261221-2146.docx`. 21/12/2026 21:53 đổi căn cứ kế hoạch trên tờ trình, QĐKT và QĐGS từ 1412/QĐ-DON (kế hoạch năm) sang 4342/QĐ-DON ngày 19/11/2026 (điều chỉnh bổ sung), cùng câu chữ Quyết định Vina Minh Phát; backup `TONG HOP.bak-truoc-4342-20261221-2153.docx`. Số QĐKT/QĐGS và CCCD còn trống. DTCHEP còn phôi, chưa chạy Tầng 2.
 
-Header `CDKT!F5:F8`: kỳ **Từ năm 2021 đến năm 2025**, MST 3603755214, CQT Thành phố Biên Hòa - Thuế cơ sở 3 thành phố Đồng Nai. `KQKDSXKD` lấy F5/F6/F7 bằng công thức. Sổ chưa có MST. PTDN02 ghi kỳ 2020-2025; phôi không có cột 2020 nên F5 bắt đầu 2021, không ghi cột 2026.
+Header `KQKDSXKD!F5` live 21/12/2026: **Từ năm 2020 đến năm 2025**.
 
 KQKDSXKD: 2021-2024 từ `PTDN02_20261106152405.xlsx`; năm 2025 PTDN toàn 0 nên bù BCTC `NamNay` (`3603755214000-200_BCTC-01012025_31122025_VND-L00.xml`). Backup `Bang tinh_backup_before_nhap_20261109_034607.xlsx`.
 - 2021: doanh thu thuần 2.047.711.754; LNTT 26.382.778.

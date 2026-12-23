@@ -61,3 +61,6 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Không lấy giá vốn để điều chỉnh chi phí quản lý kinh doanh]] - Khi nội dung kiểm tra là chi phí quản lý kinh doanh, không lấy số giảm giá vốn h
 - [[Quy chuẩn tiêu đề Quyết định xử phạt vi phạm hành chính]] - Tiêu đề Quyết định xử phạt trong hồ sơ kiểm tra ghi Xử phạt vi phạm hành chính,
 - [[Xác định số thuế TNDN truy thu khi thuế suất kê khai khác thuế suất áp dụng]] - Khi doanh nghiệp kê khai TNDN theo một thuế suất cao hơn thuế suất thực tế được
+- [[Tách chi phí bán hàng và chi phí quản lý doanh nghiệp khi PTDN chỉ có mã 24 gộp]] - Khi PTDN02 chỉ có một dòng mã 24 Chi phí quản lý kinh doanh (gộp) và không có th
+- [[Cỡ chữ bảng số liệu biên bản trên phôi hồ sơ kiểm tra]] - Bảng số liệu trong Biên bản xác nhận số liệu, Biên bản kiểm tra và bảng denser (
+- [[Quy chuẩn tờ trình ban hành Quyết định kiểm tra thuế theo kế hoạch]] - Tờ trình ban hành Quyết định kiểm tra trên phôi kế hoạch sau cập nhật tối 21/12/
