@@ -20,3 +20,8 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Đánh Giá Xếp Loại Công Chức Thuế Theo Quy Chế 1416]]
+
+## [2026-12-24] ingest | tự học từ chat
+
+Đã tạo:
+- [[Bảng Theo Dõi Thông Tin Người Sử Dụng CNTT]]

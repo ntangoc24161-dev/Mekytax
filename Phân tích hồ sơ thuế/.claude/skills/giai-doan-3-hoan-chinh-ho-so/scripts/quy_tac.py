@@ -10,6 +10,7 @@ import math
 from kq2_chung import N, so, tag, tv
 from kq21 import la_bat_thuong, ngay_doi, trang_thai
 from kq22 import cach_ghep, khoa_hoa_don
+import sao_ke
 import ton_kho_lau
 
 RUN, NODATA, HOLD, NOIMPL, NA_ = "ĐÃ_CHẠY", "KHÔNG_ĐỦ_DỮ_LIỆU", "TREO", "CHƯA_TRIỂN_KHAI", "KHÔNG_ÁP_DỤNG"
@@ -20,6 +21,14 @@ def quy_co_bang_ke(bk, chieu):
     co = {(x["nam"], (x["ngay"].month - 1) // 3 + 1) for x in bk if x["chieu"] == chieu}
     nhieu = {y for y, _ in co if sum(1 for z, _ in co if z == y) >= 2}
     return {(y, q) for y, q in co if y in nhieu}
+
+
+def _sk_ghi_chu(sk):
+    pv = sk["pv"]
+    a, b = min(x[0] for x in pv.values()), max(x[1] for x in pv.values())
+    kh = sk["khop"]
+    return (f"{len(sk['tk'])} tài khoản, sao kê từ {a:%d/%m/%Y} đến {b:%d/%m/%Y}; hóa đơn ngoài kỳ sao kê {len(kh['ngoai'])}, sát cuối kỳ {len(kh['cuoi_ky'])}, "
+            f"tháng sao kê chưa đủ {len(kh['thang_thieu'])} (không xét)")
 
 
 def vn(v):
@@ -183,6 +192,11 @@ def thu_thap(d, ps):
             gop[(x["ngay"], x["mst"])].append(x)
     hoa_don = [dict(x) for ds in gop.values() for x in tv.gop_theo_hoa_don([dict(v) for v in ds])]
     o["cum"] = N.cum_cung_ngay(hoa_don, d.h.tc)
+    try:
+        o["sk"] = sao_ke.phan_tich(d, hoa_don, d.nkc, d.h.tc, d.h.cfg.get("ten", ""))
+    except (ValueError, N.SaiHoSo) as e:
+        o["sk"] = None
+        d.ghi_chu.append(f"Không phân tích được sao kê ngân hàng: {e}")
     o["ten_mst"] = {x["mst"]: (x["mst_hien"], x["ten"]) for x in d.bang_ke}
     try:
         o["ton"] = ton_kho_lau.phan_tich(d.h)
@@ -247,7 +261,7 @@ def danh_gia(d, o):
     p01, p02 = P["P01"], P["P02"]
 
     # ---- chất lượng dữ liệu
-    add("DQ01", RUN, True, level="Thông tin", label="Chắc", A="Nguồn còn thiếu", Av="Sao kê ngân hàng, sổ chi tiết mua hàng, tờ khai TNCN quý, bảng lương, IN06, IN12", src="KQ1.3, sheet KQ1_Kiem_ke")
+    add("DQ01", RUN, True, level="Thông tin", label="Chắc", A="Nguồn còn thiếu", Av=", ".join(x for x in (None if o.get("sk") else "Sao kê ngân hàng", "sổ chi tiết mua hàng", "tờ khai TNCN quý", "bảng lương", "IN06", "IN12") if x), src="KQ1.3, sheet KQ1_Kiem_ke")
     add("DQ02", RUN, False, A="Dòng tổng cộng lẫn trong bảng kê", Av=0, src="Bảng kê: đã loại dòng cộng và khớp dòng tổng của chính tệp")
     sai = [x for x in bk if len(x["mst"]) not in (10, 13)]
     add("DQ03", RUN, bool(sai), label="Chắc", A="Dòng bảng kê MST trống hoặc không đủ 10, 13 số", Av=len(sai), V=sum(abs(x["gt"]) for x in sai),
@@ -353,7 +367,17 @@ def danh_gia(d, o):
         lien = lien + 1 if so(tk[k]["ct43"]) > 0 else 0
     add("GT15", RUN, lien >= P["P22"] or any(so(tk[k]["ct42"]) > 0 for k in Q), label="Chắc", A="Số quý liên tiếp còn khấu trừ", Av=lien, thr=f"P22 = {P['P22']}",
         tax="GTGT", V=c43.get(cuoi, c43.get(yb[-1] if yb else None)), src="Tờ khai GTGT [43]", docs="Sổ 133, tồn kho", q="Giải trình thuế đầu vào còn được khấu trừ kéo dài.")
-    add("GT16", HOLD, missing="Chưa có sao kê ngân hàng, ủy nhiệm chi")
+    sk = o.get("sk")
+    if sk is None:
+        add("GT16", HOLD, missing="Chưa có sao kê ngân hàng, ủy nhiệm chi")
+    else:
+        kh = sk["khop"]
+        chua = kh["doi_tuong"] + kh["khong_thay"]
+        add("GT16", RUN, bool(chua), label="Sơ bộ", A="Hóa đơn mua đạt ngưỡng không có giao dịch chi ngân hàng cùng số tiền",
+            Av=f"{len(chua)} / {kh['tong']}", B="Đã khớp số tiền", Bv=len(kh["khop"]), tax="GTGT", V=sum(x.get("thue", 0) for x in chua),
+            src="Sao kê ngân hàng; bảng kê mua vào", docs="Ủy nhiệm chi, giấy báo nợ, hợp đồng, biên bản bù trừ công nợ",
+            q="Cung cấp chứng từ thanh toán không dùng tiền mặt của các hóa đơn đạt ngưỡng chưa thấy trên sao kê.",
+            note=_sk_ghi_chu(sk) + "; số tiền là thuế GTGT đầu vào của các hóa đơn chưa khớp. Chưa phải căn cứ loại thuế: có thể trả bằng tài khoản khác, bù trừ công nợ hoặc tiền mặt.")
 
     # ---- TNDN, BCTC (chỉ năm có BCTC; năm thiếu không điền 0)
     dt01 = {y: L[y]["01"] for y in yb}
@@ -474,7 +498,14 @@ def danh_gia(d, o):
     add("TT01", RUN, bool(o["cum"]), label="Sơ bộ", A="Cụm từ 2 hóa đơn cùng ngày, cùng người bán đạt ngưỡng", Av=len(o["cum"]), V=tong_cum, thr="P10, P11", tax="GTGT",
         src="KQ2.2, mục 3b", docs="Ủy nhiệm chi, giấy báo nợ từng cụm", q="Xuất trình chứng từ thanh toán không dùng tiền mặt cho các cụm hóa đơn cùng ngày.",
         note="Chưa phải vi phạm: chỉ là danh sách phải kiểm chứng từ thanh toán")
-    add("TT02", HOLD, missing="Chưa có sao kê ngân hàng")
+    if sk is None:
+        add("TT02", HOLD, missing="Chưa có sao kê ngân hàng")
+    else:
+        kt = sk["khop"]["khong_thay"]
+        add("TT02", RUN, bool(kt), label="Sơ bộ", A="Hóa đơn mua đạt ngưỡng, không thấy giao dịch ngân hàng nào khớp (cả số tiền và tên người bán)",
+            Av=f"{len(kt)} / {sk['khop']['tong']}", B="Có giao dịch nhắc tên người bán nhưng khác số tiền", Bv=len(sk["khop"]["doi_tuong"]), tax="GTGT",
+            V=sum(x["gt"] for x in kt), src="Sao kê ngân hàng; bảng kê mua vào", docs="Ủy nhiệm chi, giấy báo nợ, sổ quỹ tiền mặt, hợp đồng",
+            q="Giải trình cách thanh toán các hóa đơn đạt ngưỡng không thấy trên sao kê.", note=_sk_ghi_chu(sk))
     tong_chi = sum(p["tong"] for p in o["chi_lon"])
     if not yn:
         add("TT03", NODATA, missing="Sổ nhật ký chung hoặc sổ quỹ tiền mặt")
@@ -483,7 +514,16 @@ def danh_gia(d, o):
         M="; ".join(f"{p['ct']} {p['ngay']:%d/%m/%Y}: {vn(p['tong'])} ({', '.join(p['du'])})" for p in o["chi_lon"])[:600], src="Nhật ký chung TK 111",
         B="Theo tài khoản đối ứng", Bv="; ".join(f"{k}: {vn(v)}" for k, v in sorted(_theo_tk(o["chi_lon"]).items(), key=lambda x: -x[1])[:5]),
         docs="Phiếu chi, chứng từ người nhận, hợp đồng vay, bảng lương, biên bản kiểm quỹ", q="Giải trình các khoản chi tiền mặt giá trị lớn: người nhận, nguồn tiền, chứng từ theo từng khoản.")
-    add("TT04", NODATA, missing="Chưa có sao kê ngân hàng để theo dòng tiền")
+    if sk is None:
+        add("TT04", NODATA, missing="Chưa có sao kê ngân hàng để theo dòng tiền")
+    else:
+        hai, hoan = sk["hai_chieu"], sk["hoan"]
+        add("TT04", RUN, bool(hai or hoan), label="Sơ bộ", A="Đối tác vừa chuyển tiền vào vừa nhận tiền ra từ 100 triệu mỗi chiều", Av=len(hai),
+            B="Khoản chi đúng bằng khoản đã nhận của cùng đối tác trong 45 ngày", Bv=len(hoan), tax="TNDN", src="Sao kê ngân hàng",
+            M="; ".join(f"{h['ten'][:30]}: vào {vn(h['vao'])}, ra {vn(h['ra'])}" for h in hai[:4])
+            + ("; " if hai and hoan else "") + "; ".join(f"{h['ten'][:20]} {vn(h['so'])} nhận {h['vao']:%d/%m/%Y} trả {h['ra']:%d/%m/%Y}" for h in hoan[:4]),
+            docs="Hợp đồng vay, tạm ứng, biên bản hoàn trả, hợp đồng bán hàng với đối tác", q="Giải trình quan hệ tiền vào, ra với đối tác hai chiều và các khoản hoàn trả.",
+            note="Chưa phải vi phạm: có thể là vay, tạm ứng, hoàn trả thanh toán thừa. " + _sk_ghi_chu(sk))
     du = {(t, y): (sum(x["so"][4] for x in o["cn"][(t, y)][0]), sum(x["so"][5] for x in o["cn"][(t, y)][0])) for t, y in o["cn"] if o["cn"][(t, y)]}
     am131 = du.get(("131", cuoi), (0, 0))[1]
     am331 = du.get(("331", cuoi), (0, 0))[0]
@@ -492,8 +532,17 @@ def danh_gia(d, o):
     else:
       add("TT05", RUN, am131 > 0 or am331 > 0, label="Sơ bộ", A=f"Dư Có TK 131 cuối {cuoi}", Av=am131, B=f"Dư Nợ TK 331 cuối {cuoi}", Bv=am331, V=am131 + am331,
         src="Tổng hợp công nợ; KQ2.2", docs="Đối chiếu công nợ từng đối tượng")
-    add("TT06", RUN, True, level="Trung bình", label="Chắc", A="Sao kê ngân hàng", Av="Chưa cung cấp", src="KQ1.3", docs="Sao kê tất cả tài khoản, cả kỳ, có xác nhận",
-        q="Cung cấp sao kê tất cả tài khoản ngân hàng cả kỳ.")
+    if sk is None:
+        add("TT06", RUN, True, level="Trung bình", label="Chắc", A="Sao kê ngân hàng", Av="Chưa cung cấp", src="KQ1.3", docs="Sao kê tất cả tài khoản, cả kỳ, có xác nhận",
+            q="Cung cấp sao kê tất cả tài khoản ngân hàng cả kỳ.")
+    else:
+        thieu = ", ".join(map(str, sk["thieu_nam"]))
+        add("TT06", RUN, bool(sk["lech"] or sk["chuyen"] or sk["thieu_nam"]), level="Trung bình", label="Sơ bộ", A="Sao kê ngân hàng đã cung cấp", Av=_sk_ghi_chu(sk),
+            B="Tháng sổ TK 112 lệch sao kê trên 1 triệu đồng", Bv=("; ".join(f"T{x['m']}/{x['y']}: thu {vn(x['lech_thu'])}, chi {vn(x['lech_chi'])}" for x in sk["lech"][:8]) or "không có"),
+            M=(f"Giao dịch chuyển sang tài khoản khác: {len(sk['chuyen'])}" if sk["chuyen"] else None), src="Sao kê ngân hàng; nhật ký chung TK 112",
+            docs="Sao kê tất cả tài khoản, cả kỳ, có xác nhận; danh sách tài khoản đã khai",
+            q="Cung cấp sao kê các tài khoản còn thiếu và giải trình các tháng sổ không khớp sao kê." + (f" Chưa có sao kê năm {thieu}." if thieu else ""),
+            note="Lệch giữa sổ và sao kê có thể do sao kê thiếu giao dịch hoặc còn tài khoản khác; cần xác minh với công ty")
 
     # ---- kho
     if o["ton"] is None:

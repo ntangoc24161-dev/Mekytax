@@ -85,7 +85,12 @@ def main(argv=None):
     if p.exists():
         luu = thu / "sao-luu"
         luu.mkdir(exist_ok=True)
-        shutil.copy2(p, luu / f"{p.stem}_{dt.datetime.now():%Y%m%d_%H%M%S}.xlsx")
+        # tên ngắn: đường dẫn hồ sơ trên ổ G dài, vượt 260 ký tự của Windows thì không ghi được
+        dich = luu / f"NCC_{d.h.mst}_{dt.datetime.now():%y%m%d_%H%M}.xlsx"
+        try:
+            shutil.copy2(p, dich)
+        except OSError:  # ổ Google Drive ảo đôi khi từ chối CopyFile2: đọc rồi ghi
+            dich.write_bytes(p.read_bytes())
     wb.save(p)
     print(f"{p.name}: thiếu {thieu}/{len(ncc)} người bán | có giá trị tạm {len(tam)}")
 

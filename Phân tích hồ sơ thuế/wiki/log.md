@@ -346,3 +346,8 @@ Bổ sung DNTN vào cùng điều luật với chủ TNHH MTV; skill `loai-luong
 
 Đã tạo:
 - [[Đọc thuế TNDN cả năm từ XML tờ khai bổ sung]]
+
+## [2026-12-23] ingest | tự học từ chat
+
+Đã tạo:
+- [[Đánh giá ngành nghề từ mặt hàng bảng kê công ty]]

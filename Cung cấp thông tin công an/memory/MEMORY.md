@@ -192,3 +192,5 @@
 - [Quét CV MOI 12h 20/12: 1 bản ký 1813, 2 ZIP không chắc](facts/quet-cv-moi-12h-2026-12-20.md) - Bản quét 19/12 ~28068/TCS3-KTr2 trả lời CV 1813 (Tam Hòa); ZIP Hoài Vũ 19607 và Tân Đông Nam là hồ sơ kèm, không kích A/B.
 - [Nhánh B 20/12 bản ký ~28068 (CV 1813 Tam Hòa) chưa đóng sổ](facts/nhanh-b-28068-cv-1813-chua-dong-2026-12-20.md) - Cron 12h 20/12 nhận đúng 1 bản ký ~28068/TCS3-KTr2 trả lời CV 1813; workflow dừng vì Claude OAuth hết hạn sau 3 lượt.
 - [Dự thảo trả lời CV 21143 lưu folder 283 HKD4](facts/du-thao-cv-21143-folder-283-hkd4-2026-12-22.md) - Ngày 22/12/2026 user chốt lập dự thảo CV 21143 theo 100% ảnh và lưu vào folder 283 HKD4 trên Drive.
+- [Sửa Dashboard và đối chiếu 6 tệp CV MOI ngày 23/12/2026](facts/sua-dashboard-va-doi-chieu-cv-moi-2026-12-23.md) - Mở rộng công thức Dashboard tới $1500, khôi phục TAM_NGUNG, cập nhật trạng thái từ 6 tệp CV MOI; backup 1545.
+- [Phạm vi công thức Dashboard và cột phụ NHAP_HO_SO mở rộng tới dòng 1500](facts/pham-vi-cong-thuc-dashboard-nhap-ho-so-1500.md) - Từ 23/12/2026 công thức KPI và cột phụ sổ Bao_cao được kéo tới $1500 thay cho khóa cứng ~946–982.

@@ -81,3 +81,8 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[In phân công KT1 ghi chú doanh nghiệp KT2 KT3]]
+
+## [2026-12-23] ingest | tự học từ chat
+
+Đã tạo:
+- [[Khóa cứng phạm vi công thức Dashboard và cột phụ NHAP_HO_SO]]

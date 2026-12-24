@@ -235,3 +235,7 @@
 - [Thành Sen 3603403068: công nợ khớp BCTC, XNT không khớp tồn kho 2024-2025](facts/thanh-sen-doi-chieu-cong-no-va-xnt-2024-2025.md) - 16/12/2026: 131/331 khớp BCTC cả hai năm; XNT lệch BCTC 5,53 tỷ (2024) và 12,27 tỷ (2025, cuối kỳ XNT bằng 0 ở cả 1.023 mặt hàng).
 - [Đã kiểm kê GĐ1 Vĩnh Trường Phát MST 3600854351 kỳ 2022-2025](facts/user-gd1-vinh-truong-phat-3600854351.md) - 16/12/2026 Lệnh 1 mức C; 80 QT 60 chạy / 14 một phần / 6 chặn; HĐĐT 1.255/429; BK+sổ 2024-2025; NNT không F0/F1/CA.
 - [Vĩnh Trường Phát MST 3600854351 đủ Lệnh 2; thiếu kỳ GTGT và TNCN](facts/user-vtp-3600854351-du-lenh-2-thieu-to-khai.md) - 16/12/2026: đủ Lệnh 2 kỳ 2022-2025; GTGT thiếu 2022 và T1-T11/2023; QTT TNCN thiếu 2022; 8 quý 05/KK nằm IN05.
+- [Vĩnh Trường Phát chốt kỳ 2024-2025 và bổ sung tờ khai](facts/user-vtp-3600854351-chot-ky-2024-2025-va-bo-sung-to-khai.md) - 23/12/2026: cán bộ chốt kỳ 2024-2025; đã nạp tờ khai còn thiếu.
+- [Đã chạy lại v5 Vĩnh Trường Phát MST 3600854351 kỳ 2024-2025](facts/user-phan-tich-v5-vinh-truong-phat-3600854351.md) - 23/12/2026: KQ1-KQ3 v5; mức C; rủi ro Cao; cổng kiểm GIAO KÈM LƯU Ý.
+- [Vĩnh Trường Phát: đính chính BCTC 2025 TT200 và TN18 sai bản chất](facts/user-vtp-3600854351-dinh-chinh-bctc-2025-tt200-va-tn18.md) - Công cụ áp TT133 cho 2025 gây dương tính giả; hoàn vốn 38,2 tỷ không phải chi phí.
+- [Ngành nghề và mặt hàng Đại Huy Hoàng từ bảng kê công ty 2021-2025](facts/user-bang-ke-cty-dhh-mat-hang-nganh-nghe.md) - DHH chế biến gỗ tràm + thuê xưởng; từ 2023 gần như dừng SX gỗ, DT còn thuê xưởng và điện

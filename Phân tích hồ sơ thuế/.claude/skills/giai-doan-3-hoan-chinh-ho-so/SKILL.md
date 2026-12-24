@@ -204,6 +204,19 @@ Lệnh chạy chung đã gồm bước này. Chạy riêng: `python skills/giai-
 - Bảng kê của công ty có thể nằm lẫn trong thư mục sổ: xem dòng báo của `do_nguon.py`.
 - Một số chứng từ gồm nhiều hóa đơn (tiền điện nhiều tháng): tính đủ theo dòng sổ.
 
+## Sao kê ngân hàng (thêm 23/12/2026)
+
+Khai `nguon.sao_ke` trong cấu hình là mẫu đường dẫn, có thể chứa `{nam}`, ví dụ `2. HO SO NNT CUNG CAP/2.3*/*/LichSuTaiKhoan_{nam}.Q*.xlsx`. Có nguồn này thì `scripts/sao_ke.py` chạy bốn quy tắc: GT16 (thuế đầu vào của hóa đơn đạt ngưỡng chưa thấy chi cùng số tiền), TT02 (hóa đơn không thấy giao dịch nào khớp, cả số tiền và tên người bán), TT04 (đối tác vừa thu vừa chi từ 100 triệu mỗi chiều, khoản hoàn đúng số tiền trong 45 ngày), TT06 (tháng sổ TK 112 lệch sao kê trên 1 triệu, chuyển sang tài khoản khác, năm thiếu sao kê).
+- Hóa đơn ngoài kỳ sao kê, sát cuối kỳ (30 ngày), hoặc rơi vào tháng sao kê chưa phủ đủ KHÔNG bị tính là chưa khớp; số lượng được ghi ở cột ghi chú.
+- Ghép theo số tiền (hóa đơn, hoặc tổng hóa đơn cùng người bán cùng ngày) trong cửa sổ 30 ngày trước đến 120 ngày sau ngày hóa đơn; mỗi giao dịch chỉ dùng một lần.
+- Chỉ là điểm cần xem: thanh toán qua tài khoản khác, bù trừ công nợ hay tiền mặt đều không thấy được trên một sao kê. Phải hỏi công ty đủ tài khoản trước khi kết luận.
+- Bố cục sao kê nhận theo tên cột (STT, ngày giờ giao dịch, phát sinh nợ, phát sinh có, số dư, diễn giải). Bố cục khác thì thêm nhánh vào `sao_ke.doc`, kèm test trong `test_sao_ke.py`.
+
+## Bổ sung thủ công vào KQ3 và bản gửi (thêm 23/12/2026)
+
+- Câu hỏi cán bộ soạn kèm bảng số liệu: `scripts/bo_sung_cau_hoi_tay.py <cấu hình> --file <cau_hoi_bo_sung.json> --ver t9`, rồi `gop_sheet_ban_gui.py --ver v9` và `doi_chieu_cau_hoi.py`. Chạy lại cả quy trình thì bản gửi dựng lại không có các câu này, phải chạy lại ba bước trên.
+- Vật tư xuất vượt định mức tính ra giá trị, đưa vào bóc tách chi phí loại TNDN: `scripts/bo_sung_vuot_dinh_muc.py <cấu hình> --file <vuot_dinh_muc.json> --ver v9`, rồi mở Excel tính lại và chạy `kiem_doc_lap.py`. Script không tự đọc tệp định mức (mỗi công ty một bố cục): cán bộ nhập định mức và số xuất kho vào JSON. Mức "Cần giải trình", phần vào chi phí theo tỷ lệ kết chuyển TK 154. Bảng định mức phải kiểm trước: nguyên vật liệu mỗi bộ không được nhỏ hơn khối lượng thành phẩm mỗi bộ, và khối lượng thành phẩm lớn hơn khối lượng một loại thép là bình thường vì thành phẩm còn thép tấm, thép góc, thép vằn.
+
 ## Công ty vận tải, cho thuê xe
 Bản gửi công ty phải có bảng tính đơn giá theo từng xe: khai `"kinh_doanh_van_tai": true` trong cấu hình hồ sơ, hoặc chạy `scripts/them_bang_don_gia_xe.py` (xem mục "Lệnh 3: bóc tách chi phí và bản gửi công ty" của skill `phan-tich-ho-so-thue`).
 

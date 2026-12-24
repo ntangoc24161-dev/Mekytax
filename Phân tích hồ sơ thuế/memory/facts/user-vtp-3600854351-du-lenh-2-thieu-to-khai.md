@@ -1,4 +1,5 @@
 ---
+superseded_by: user-vtp-3600854351-chot-ky-2024-2025-va-bo-sung-to-khai
 type: user
 provenance: assistant
 origin: javis-learned
@@ -15,3 +16,7 @@ Tờ khai theo XML hiện có:
 - 05/KK quý: có 8 kỳ (Q4/2023, Q1-Q4/2024, Q1-Q3/2025); thiếu cả năm 2022, Q1-Q3/2023, Q4/2025. Quý trống có thể do không phát sinh khấu trừ, chưa kết luận là không nộp.
 
 KQ1.3 ghi IN06 "chưa nhận" là sai vì XML 05/KK nằm trong IN05; Lệnh 2 phải nạp từ IN05 để đối chiếu quý với quyết toán. LK01/LK02 chặn vì không có phụ lục GDLK. Danh bạ không chứa MST công ty.
+
+
+## Lịch sử
+- [2026-12-23] Bị thay thế bởi [[user-vtp-3600854351-chot-ky-2024-2025-va-bo-sung-to-khai]] (user đổi thông tin).
