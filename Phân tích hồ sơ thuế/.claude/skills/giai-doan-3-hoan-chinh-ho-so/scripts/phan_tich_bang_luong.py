@@ -143,7 +143,7 @@ def doc_mau_chung(p):
                     continue
                 ds.append(dict(ma=str(lay(r, c["ma"]) or ""), ten=" ".join(ten.split()), cv=str(lay(r, c["cv"]) or ""), muc=n(lay(r, c["muc"])),
                                cong=n(lay(r, c["cong"])), luong=tong, gio=0.0, ot=0.0, tong=tong, bh=sum(n(lay(r, j)) for j in c_bh), npt=0.0,
-                               mien=0.0, thue=n(lay(r, c["thue"])), linh=n(lay(r, c["linh"]))))
+                               mien=0.0, an_ca=0.0, thue=n(lay(r, c["thue"])), linh=n(lay(r, c["linh"]))))
             if ds:
                 ra.append((ky[0], ky[1], ds, {}, None))
     finally:

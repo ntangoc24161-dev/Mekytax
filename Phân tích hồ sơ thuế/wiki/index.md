@@ -61,3 +61,4 @@ Tỷ suất lợi nhuận ngành là bộ chỉ số định mức tham
 - [[Cách tính chỉ tiêu giảm lỗ khi kiểm tra quyết toán thuế TNDN]] - Chỉ tiêu giảm lỗ trên danh sách theo dõi kiểm tra quyết toán bằng tổng lỗ của nă
 - [[Tách bảng kê hóa đơn loại theo chi phí bán hàng và chi phí QLDN]] - Khi lập Bang tinh, danh sách hóa đơn loại được tách thành hai sheet theo loại ch
 - [[Đọc thuế TNDN cả năm từ XML tờ khai bổ sung]] - - Ô ct06 hoặc ct3 của PL 01-1 / PL01_KHBS ở tờ khai bổ sung là phần chênh lệch s
+- [[Đánh giá ngành nghề từ mặt hàng bảng kê công ty]] - Khi HĐĐT portal không đủ tên hàng và hồ sơ không có AT-NXT/sổ kho TK 156, lấy mặ

@@ -1,0 +1,327 @@
+[
+ {
+  "nhom": "Giá vốn, chi phí và tồn kho",
+  "tieu_de": "Phương pháp phân bổ chi phí chung vào giá thành",
+  "noi_dung": "Giải trình phương pháp phân bổ chi phí nhân công, nguyên vật liệu gián tiếp, khấu hao và chi phí mua ngoài vào giá thành từng thành phẩm: bảng tính giá thành các năm 2023, 2024 cho thấy mọi thành phẩm cùng một tỷ lệ so với nguyên vật liệu trực tiếp (không theo giờ công, sản lượng hay công đoạn). Nêu tiêu thức phân bổ, căn cứ chọn, vì sao tỷ lệ năm 2024 khác năm 2023, và cung cấp bảng phân bổ chi tiết từng khoản.",
+  "so_tien": "Xem chi tiết",
+  "cach_hieu": "So tỷ lệ phân bổ, không phải số tiền",
+  "chung_tu": "Quy chế, bảng phân bổ chi phí, bảng chấm công, báo cáo sản lượng theo công đoạn",
+  "cot": [
+   "Năm",
+   "Thành phẩm",
+   "Nguyên vật liệu trực tiếp",
+   "NVL gián tiếp / NVL trực tiếp",
+   "Nhân công / NVL trực tiếp",
+   "Khấu hao / NVL trực tiếp",
+   "Mua ngoài, khác / NVL trực tiếp"
+  ],
+  "dong": [
+   [
+    2023,
+    "Neo đá D25, 3m",
+    219464640,
+    "12,55%",
+    "20,84%",
+    "6,31%",
+    "1,28%"
+   ],
+   [
+    2023,
+    "Neo đá D25, 4m",
+    65254518,
+    "12,55%",
+    "20,84%",
+    "6,31%",
+    "1,28%"
+   ],
+   [
+    2023,
+    "Neo đá D25, 6m",
+    411435266,
+    "12,55%",
+    "20,84%",
+    "6,31%",
+    "1,28%"
+   ],
+   [
+    2023,
+    "Vì thép H150*150*7*10",
+    248806701,
+    "12,55%",
+    "20,84%",
+    "6,31%",
+    "1,28%"
+   ],
+   [
+    2023,
+    "Vì thép H200*200*8*12",
+    1693126187,
+    "12,55%",
+    "20,84%",
+    "6,31%",
+    "1,28%"
+   ],
+   [
+    2024,
+    "Neo đá D25, 3m",
+    984912621,
+    "5,77%",
+    "25,15%",
+    "2,14%",
+    "1,99%"
+   ],
+   [
+    2024,
+    "Neo đá D25, 4m",
+    601400375,
+    "5,77%",
+    "25,15%",
+    "2,14%",
+    "1,99%"
+   ],
+   [
+    2024,
+    "Neo đá D25, 6m",
+    1516654241,
+    "5,77%",
+    "25,15%",
+    "2,14%",
+    "1,99%"
+   ],
+   [
+    2024,
+    "Vì thép H125 x 125 x 6,5 x 9",
+    1901119358,
+    "5,77%",
+    "25,15%",
+    "2,14%",
+    "1,99%"
+   ],
+   [
+    2024,
+    "Vì thép H150*150*7*10",
+    1704238301,
+    "5,82%",
+    "25,11%",
+    "2,17%",
+    "1,99%"
+   ],
+   [
+    2024,
+    "Vì thép H200*200*8*12",
+    6172325277,
+    "5,77%",
+    "25,15%",
+    "2,14%",
+    "1,99%"
+   ],
+   [
+    2024,
+    "Neo tạo ô D88.3/78.3mm, L=6m",
+    884246349,
+    "5,77%",
+    "25,15%",
+    "2,14%",
+    "1,99%"
+   ]
+  ]
+ },
+ {
+  "nhom": "Giá vốn, chi phí và tồn kho",
+  "tieu_de": "Chi phí sản xuất trên sổ và bảng tính giá thành",
+  "noi_dung": "Giải trình chênh lệch giữa chi phí sản xuất tập hợp trên sổ kế toán (TK 621, 622, 627) và tổng giá thành trên bảng tính giá thành năm 2024: nhân công trực tiếp ghi sổ lớn hơn bảng giá thành khoảng 1,92 tỷ đồng, chi phí sản xuất chung lớn hơn khoảng 0,27 tỷ đồng. Cho biết khoản chênh được hạch toán vào đâu (giá vốn, chi phí dở dang, chi phí quản lý hay loại khỏi giá thành), kèm bút toán và bảng kê.",
+  "so_tien": 2202967235,
+  "cach_hieu": "Tổng chênh năm 2024: chi phí tập hợp trên sổ (Nợ TK 154) trừ tổng giá thành theo bảng tính",
+  "chung_tu": "Sổ chi tiết TK 154, 621, 622, 627; bảng tính giá thành; bút toán kết chuyển cuối kỳ",
+  "cot": [
+   "Năm",
+   "Khoản mục",
+   "Trên sổ kế toán",
+   "Trên bảng tính giá thành",
+   "Chênh lệch"
+  ],
+  "dong": [
+   [
+    2023,
+    "Nguyên vật liệu trực tiếp (TK 621)",
+    2651526578,
+    2638087312,
+    13439266
+   ],
+   [
+    2023,
+    "Nhân công trực tiếp (TK 622)",
+    552457175,
+    549657045,
+    2800130
+   ],
+   [
+    2023,
+    "Chi phí sản xuất chung (TK 627)",
+    533961814,
+    531255428,
+    2706386
+   ],
+   [
+    2024,
+    "Nguyên vật liệu trực tiếp (TK 621)",
+    13771707256,
+    13764896522,
+    6810734
+   ],
+   [
+    2024,
+    "Nhân công trực tiếp (TK 622)",
+    5385718023,
+    3460841333,
+    1924876690
+   ],
+   [
+    2024,
+    "Chi phí sản xuất chung (TK 627)",
+    1634353347,
+    1363073536,
+    271279811
+   ]
+  ]
+ },
+ {
+  "nhom": "Giá vốn, chi phí và tồn kho",
+  "tieu_de": "Vật tư xuất vượt định mức tiêu hao",
+  "noi_dung": "Giải trình phần vật tư thép xuất sản xuất vượt định mức tiêu hao của công ty (bảng dưới): khối lượng xuất kho từng năm so với khối lượng theo bảng định mức (1. Định mức thép.xlsx), giá trị tính theo đơn giá bình quân xuất kho. Nêu nguyên nhân vượt (hao hụt, phế liệu, sản phẩm lỗi, sản xuất dở dang, xuất cho mục đích khác), cách hạch toán phần phế liệu thu hồi, và cung cấp quyết toán vật tư từng lô. Riêng thép H125: bảng định mức ghi nguyên vật liệu 790,14 kg/bộ nhỏ hơn khối lượng thành phẩm 922,8 kg/bộ, đề nghị nộp lại định mức đã ban hành; số liệu dòng H125 tạm lấy khối lượng vì thép H125 nhập kho. Thép D25 năm 2024 xuất kho ít hơn định mức: đề nghị cho biết nguồn thép D25 còn lại.",
+  "so_tien": 205028843,
+  "cach_hieu": "Giá trị vật tư vượt định mức theo đơn giá bình quân xuất kho (chưa gồm thuế GTGT)",
+  "chung_tu": "Định mức vật tư đã ban hành, phiếu xuất kho, phiếu nhập kho thành phẩm, quyết toán vật tư từng lô, biên bản hao hụt, hóa đơn bán phế liệu",
+  "cot": [
+   "Năm",
+   "Vật tư",
+   "Xuất kho (kg)",
+   "Định mức của công ty (kg)",
+   "Vượt định mức (kg)",
+   "Giá trị vượt (đồng)"
+  ],
+  "dong": [
+   [
+    2023,
+    "Thép H200",
+    83261,
+    80871,
+    2390,
+    46945646
+   ],
+   [
+    2023,
+    "Thép H150",
+    13230,
+    10981,
+    2249,
+    43341864
+   ],
+   [
+    2023,
+    "Thép D25 (thanh neo)",
+    46527,
+    45927,
+    600,
+    8971141
+   ],
+   [
+    2024,
+    "Thép H200",
+    276137,
+    275244,
+    893,
+    17734438
+   ],
+   [
+    2024,
+    "Thép H150",
+    78036,
+    75233,
+    2803,
+    56658175
+   ],
+   [
+    2024,
+    "Thép H125",
+    83395,
+    81808,
+    1587,
+    31377579
+   ],
+   [
+    2024,
+    "Thép D25 (thanh neo)",
+    177374,
+    215005,
+    0,
+    0
+   ]
+  ]
+ },
+ {
+  "nhom": "Giá vốn, chi phí và tồn kho",
+  "tieu_de": "Màng chống thấm PVC và vải địa kỹ thuật",
+  "noi_dung": "Giải trình mục đích sử dụng, hợp đồng, công trình đã dùng màng chống thấm PVC và vải địa kỹ thuật: mua và nhập kho năm 2024, không xuất trong năm 2024, xuất hết vào chi phí nguyên vật liệu năm 2025 (1.804.642.341 đồng, bằng toàn bộ phát sinh TK 621 năm 2025). Giải thích vì sao tồn cuối năm 2024, quá trình thi công, quy cách, khối lượng thực tế đã dùng, và biên bản nghiệm thu.",
+  "so_tien": 1804642341,
+  "cach_hieu": "Giá trị xuất kho năm 2025 của hai vật tư",
+  "chung_tu": "Hợp đồng và hóa đơn mua, phiếu nhập xuất kho, hợp đồng bán hoặc thi công liên quan, biên bản nghiệm thu, nhật ký thi công",
+  "cot": [
+   "Vật tư",
+   "Đơn vị",
+   "Số lượng",
+   "Giá trị",
+   "Nhập kho năm",
+   "Xuất kho năm"
+  ],
+  "dong": [
+   [
+    "Màng chống thấm bằng PVC",
+    "m2",
+    9385,
+    1501309008,
+    2024,
+    2025
+   ],
+   [
+    "Vải địa kỹ thuật ART 504CM",
+    "m2",
+    9600,
+    303333333,
+    2024,
+    2025
+   ]
+  ]
+ },
+ {
+  "nhom": "Giá vốn, chi phí và tồn kho",
+  "tieu_de": "Bảng tính giá thành năm 2022 và 2025",
+  "noi_dung": "Cung cấp bảng tính giá thành năm 2022 và năm 2025 và giải trình cách kết chuyển: năm 2025 tập hợp chi phí sản xuất 4.775.603.555 đồng vào TK 154 nhưng không nhập kho thành phẩm, giá vốn 6.385.579.926 đồng ghi trực tiếp; năm 2022 có chi phí sản xuất chung nhưng không có tập hợp giá thành. Công ty cung cấp bảng tính giá thành các năm này hoặc giải trình vì sao không lập.",
+  "so_tien": 4775603555,
+  "cach_hieu": "Chi phí tập hợp Nợ TK 154 năm 2025",
+  "chung_tu": "Bảng tính giá thành 2022 và 2025, sổ chi tiết TK 154, 155, 632, bút toán kết chuyển",
+  "cot": [
+   "Năm",
+   "Chi phí tập hợp (Nợ TK 154)",
+   "Nhập kho thành phẩm (Nợ TK 155)",
+   "Giá vốn (Nợ TK 632)",
+   "Bảng tính giá thành"
+  ],
+  "dong": [
+   [
+    2022,
+    0,
+    0,
+    0,
+    "Chưa cung cấp (TK 627 phát sinh 208.132.414)"
+   ],
+   [
+    2025,
+    4775603555,
+    0,
+    6385579926,
+    "Chưa cung cấp"
+   ]
+  ]
+ }
+]

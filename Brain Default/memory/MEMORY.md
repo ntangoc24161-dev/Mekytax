@@ -33,3 +33,6 @@
 - [Cả 10 brain trong hệ thống đều trang bị 3 skill OCR PaddleOCR](facts/dong-bo-3-skill-ocr-cho-tat-ca-10-brain.md) - Cả 10 brain (bao gồm CÔNG TÁC ĐẢNG) đều đã được đồng bộ đầy đủ 3 skill paddleocr, pdf-sang-md và tram-tai-lieu.
 - [Token Antigravity CLI hết hạn từ 5/11/2026](facts/trang-thai-antigravity-cli-token-het-han-05-11.md) - Token lưu trữ tại `/data/home/.gemini/antigravity-cli/antigravity-oauth-token` không hoạt động, CLI vẫn báo 'Please sign in'
 - [Thư mục lưu trữ truyện đọc cá nhân](facts/preference-thu-muc-luu-truyen-doc.md) - Lưu truyện tải từ web thành file Word tại D:\06. Ca nhan\Truyen
+- [Đích chuyển hồ sơ kiểm tra 2026 sang D:\01. Cong tac kiem tra\WORK](facts/quyet-dinh-chuyen-ho-so-kiem-tra-2026-sang-d-work.md) - Hồ sơ năm 2026 từ G:\...\2026 chuyển thẳng vào thư mục WORK trên ổ D.
+- [Lọc giữ file trên G:\ sau chuyển hồ sơ: theo từ khóa; thư mục không phải công ty vẫn giữ](facts/preference-loc-giu-file-tren-g-sau-chuyen-ho-so-kiem-tra.md) - Sau chuyển sang D:\, trên G:\ chỉ giữ bang tinh/tong hop/quyet dinh; thư mục không phải công ty không xóa.
+- [Làm sạch dấu vết sau chuyển hồ sơ kiểm tra: ghi đè vùng trống và kiểm tra khả năng khôi phục](facts/preference-lam-sach-dau-vet-sau-chuyen-ho-so-kiem-tra.md) - User yêu cầu chạy luôn bước làm sạch sâu trên máy sau khi chuyển hồ sơ xong.

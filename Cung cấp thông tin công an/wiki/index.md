@@ -21,3 +21,4 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Đối chiếu và xử lý công văn trùng trên sổ Bao_cao_cong_van]] - Khi đối chiếu lô công văn mới với sổ `NHAP_HO_SO`, tách hai mức: trùng công văn
 - [[Form báo cáo giải trình hóa đơn rủi ro trong công văn trả lời]] - Khi dự thảo trả lời công văn yêu cầu giải trình hóa đơn rủi ro theo danh sách ng
 - [[In phân công KT1 ghi chú doanh nghiệp KT2 KT3]] - Khi in phân công Tổ KT1, phiếu cần bổ sung các công ty cùng công văn đã phân cho
+- [[Khóa cứng phạm vi công thức Dashboard và cột phụ NHAP_HO_SO]] - Khi sheet tổng hợp (`DASHBOARD`) và cột phụ trên sheet nhập liệu (`NHAP_HO_SO`)

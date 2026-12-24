@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, nhan-su, kt1]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-24
 source: "[[tong-hop-nhan-su-kt1-2026-11-30]]"
 aliases: [Danh sách KT1, Roster Tổ kiểm tra 1, CBCC Tổ 1]
 ---
@@ -28,7 +28,7 @@ Thứ tự: tổ trưởng, 4 tổ phó, rồi theo sheet 04.25 (Minh thay bằn
 | 6 | Nguyễn Thị Ánh Ngọc | Nữ | Kiểm tra viên | 25/11/1988 | 0934762460 | ntangoc02@gdt.gov.vn | ntangoc02 | 075188003069 |
 | 7 | Hồ Hoàng Sơn | Nam | Kiểm tra viên | 28/12/1989 | 0902929969 | hhsonbho@gdt.gov.vn | hhsonbho | 075089023222 |
 | 8 | Nguyễn Thị Nguyệt | Nữ | Kiểm tra viên | 10/01/1971 | 0913130213 | ntnguyet10@gdt.gov.vn | ntnguyet10 | 030171009287 |
-| 9 | Nguyễn Thị Hoa Miên | Nữ | Chuyên viên | (bổ sung sau) | (bổ sung sau) | (bổ sung sau) | (bổ sung sau) | (bổ sung sau) |
+| 9 | Nguyễn Thị Hoa Miên | Nữ | Chuyên viên | (bổ sung sau) | (bổ sung sau) | (bổ sung sau) | (bổ sung sau) | 045186000836 |
 | 10 | Nguyễn Thị Ngoan | Nữ | Chuyên viên | 14/11/1981 | 0907527682 | ntngoan@gdt.gov.vn | ntngoan | 034181012295 |
 | 11 | Nguyễn Vũ Quỳnh Như | Nữ | Kiểm tra viên | 22/12/1988 | 0902743405 | nvqnhu@gdt.gov.vn | nvqnhu | 075188005851 |
 | 12 | Lê Thị Mai | Nữ | Kiểm tra viên | 15/01/1992 | 0986880345 | ltmai@gdt.gov.vn | ltmai | 038192017292 |

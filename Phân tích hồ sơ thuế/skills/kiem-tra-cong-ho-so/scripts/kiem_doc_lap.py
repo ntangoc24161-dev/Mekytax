@@ -194,7 +194,8 @@ class DocLap:
         cc = [i for i, v in enumerate(hd) if str(v or "").startswith("Vào CP ")]
         tG, tC = [0.0] * n, [0.0] * n
         for r in ct.iter_rows(values_only=True):
-            if str(r[0] or "").startswith("TỔNG "):
+            # XDCB dở dang (chưa vào chi phí) không có dòng ở bảng B, C của sheet bóc tách: không cộng vào phép so
+            if str(r[0] or "").startswith("TỔNG ") and not str(r[0]).startswith("TỔNG XDCB"):
                 tG = [x + (r[i] or 0) for x, i in zip(tG, cg)]
                 tC = [x + (r[i] or 0) for x, i in zip(tC, cc)]
         ra = []

@@ -1,0 +1,67 @@
+{
+ "nhom": "Vật tư xuất vượt định mức tiêu hao",
+ "muc": "Giá vốn hàng bán",
+ "tk": "621",
+ "muc_do": "Cần giải trình",
+ "ho_so_can": "bảng định mức, quyết toán vật tư từng lô, biên bản hao hụt, phế liệu thu hồi",
+ "dong": [
+  {
+   "nam": 2023,
+   "vat_tu": "Thép H200",
+   "xuat": 83261,
+   "gia_tri_xuat": 1635573004,
+   "dinh_muc": 80871.17,
+   "co_so": "Định mức theo bảng của công ty (1. Định mức thép.xlsx), tính trên thành phẩm nhập kho trong năm"
+  },
+  {
+   "nam": 2023,
+   "vat_tu": "Thép H150",
+   "xuat": 13230,
+   "gia_tri_xuat": 254978218,
+   "dinh_muc": 10981.13,
+   "co_so": "Định mức theo bảng của công ty (1. Định mức thép.xlsx), tính trên thành phẩm nhập kho trong năm"
+  },
+  {
+   "nam": 2023,
+   "vat_tu": "Thép D25 (thanh neo)",
+   "xuat": 46527,
+   "gia_tri_xuat": 696154424,
+   "dinh_muc": 45927.42,
+   "co_so": "Định mức theo bảng của công ty (1. Định mức thép.xlsx), tính trên thành phẩm nhập kho trong năm; thép D25 đã cộng thêm 20% theo bảng của công ty"
+  },
+  {
+   "nam": 2024,
+   "vat_tu": "Thép H200",
+   "xuat": 276137,
+   "gia_tri_xuat": 5483115123,
+   "dinh_muc": 275243.87,
+   "co_so": "Định mức theo bảng của công ty (1. Định mức thép.xlsx), tính trên thành phẩm nhập kho trong năm; gồm hàng nhập kho 2024 nhưng ghi nghiệm thu quý 1/2025"
+  },
+  {
+   "nam": 2024,
+   "vat_tu": "Thép H150",
+   "xuat": 78036,
+   "gia_tri_xuat": 1577311382,
+   "dinh_muc": 75232.89,
+   "co_so": "Định mức theo bảng của công ty (1. Định mức thép.xlsx), tính trên thành phẩm nhập kho trong năm; gồm hàng nhập kho 2024 nhưng ghi nghiệm thu quý 1/2025"
+  },
+  {
+   "nam": 2024,
+   "vat_tu": "Thép H125",
+   "xuat": 83395,
+   "gia_tri_xuat": 1648855199,
+   "dinh_muc": 81808,
+   "co_so": "Khối lượng vì thép H125 nhập kho 2024 (81.808 kg), vì bảng định mức H125 không dùng được",
+   "ghi_chu": "Bảng định mức H125 ghi nguyên vật liệu 790,14 kg/bộ nhỏ hơn khối lượng thành phẩm 922,8 kg/bộ (số của H150). Theo bảng nguyên văn vượt 17.090 kg, khoảng 338 triệu đồng; chưa tính vì bảng sai, cần công ty nộp lại."
+  },
+  {
+   "nam": 2024,
+   "vat_tu": "Thép D25 (thanh neo)",
+   "xuat": 177374,
+   "gia_tri_xuat": 2709084437,
+   "dinh_muc": 215005.1,
+   "co_so": "Định mức theo bảng của công ty (1. Định mức thép.xlsx), tính trên thành phẩm nhập kho trong năm; gồm hàng nhập kho 2024 nhưng ghi nghiệm thu quý 1/2025; thép D25 đã cộng thêm 20% theo bảng của công ty",
+   "ghi_chu": "Xuất kho ít hơn định mức 37.631 kg: không vượt. Cần hỏi nguồn thép D25 còn lại (mua ngoài sổ kho, hay định mức tính dư)."
+  }
+ ]
+}

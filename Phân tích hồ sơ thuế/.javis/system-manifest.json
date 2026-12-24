@@ -4142,15 +4142,15 @@
     },
     "skills/giai-doan-3-hoan-chinh-ho-so/scripts/ncc_chua_tra.py": {
       "hash": "e0e4184c96472acc1b0b792715379e4987536f6445478c25b1eb3dfbdd4eade9",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/giai-doan-3-hoan-chinh-ho-so/scripts/phan_tich_bang_luong.py": {
       "hash": "1f7ce97c21367fa3c95c23a4b8653bc28c154ac4b61f6862d3fd53c2de12161a",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/giai-doan-3-hoan-chinh-ho-so/scripts/quy_tac.py": {
       "hash": "ba187376e9eb521765de973a21b910c6a9974403a13b861781ad642223fc0e30",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/giai-doan-3-hoan-chinh-ho-so/scripts/test_danh_ba.py": {
       "hash": "a09a1c70f39554834032eee67092e6868ef2fd609ae287bde921dc6b7bad24d8",
@@ -4266,5 +4266,5 @@
     }
   },
   "app_version": "0.593.0",
-  "synced_at": "2026-12-16T19:59:29+07:00"
+  "synced_at": "2026-12-24T09:07:31+07:00"
 }
