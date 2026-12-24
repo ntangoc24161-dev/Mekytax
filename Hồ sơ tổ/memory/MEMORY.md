@@ -16,3 +16,4 @@
 - [Quy ước chấm công khi biến động giữa tháng của Tổ KT1](facts/quy-uoc-cham-cong-khi-bien-dong-giua-thang-kt1.md) - Chỉ chấm công trong thời gian thuộc tổ; T11/2026: Trinh đủ tháng, Minh cắt từ 26/11, Hoa Miên chấm từ 26/11.
 - [Nguồn số liệu mục 2, 4, 5 ĐGXL năm 2026 và lưu ý cho tổ trưởng Giang](facts/nguon-du-lieu-muc-2-4-5-dgxl-nam-2026-kt1.md) - Phân tích mục 2, 4, 5 từ thư mục tiêu chí phân loại Quý 3.2026; Giang có nhiệm vụ khác, HTXSNV nên đúng hạn 100%.
 - [Thể thức tiêu ngữ và khối ký Mẫu 01, Mẫu 03 năm 2026 Tổ KT1](facts/the-thuc-tieu-ngu-mau-01-03-nam-2026-kt1.md) - Tên cơ quan Thuế thành phố Đồng Nai nằm 1 dòng; không gạch chân chữ Độc lập, giữ dòng kẻ; Mẫu 03 cỡ 13.
+- [Căn cứ QĐ 3737 và dự thảo danh mục công việc Tổ KT1](facts/can-cu-qd-3737-danh-muc-cong-viec-kt1.md) - Tổ KT1 lấy chức năng-nhiệm vụ từ QĐ 3737/QĐ-CT 31/12/2025; dự thảo Word 19 mục đã lập 24/12/2026.

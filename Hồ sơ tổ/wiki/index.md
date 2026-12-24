@@ -11,3 +11,4 @@ Catalog nội dung wiki (cập nhật mỗi lần INGEST). Đọc file này trư
 ## Tự học
 - [[Đánh Giá Xếp Loại Công Chức Thuế Theo Quy Chế 1416]] - ## Phạm vi
 Quy chế đánh giá, xếp loại ban hành kèm Quyết định 1416/QĐ-CT ngày 19
+- [[Chức Năng Nhiệm Vụ Tổ Kiểm Tra Theo Quyết Định 3737]] - Quyết định 3737/QĐ-CT ngày 31/12/2025 quy định mô hình tổ chức quản lý thuế của

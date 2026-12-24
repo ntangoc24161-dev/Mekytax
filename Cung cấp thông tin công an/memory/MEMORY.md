@@ -198,3 +198,5 @@
 - [Còn 3 công văn KT1 chưa in phân công ngày 23/12](facts/kt1-con-3-cv-chua-in-phan-cong-2026-12-23.md) - Sổ live 23/12 còn 2921 (Nhóm 3) và 21150 (Nhóm 4) in được; 4325 thiếu nhóm không in được.
 - [Nhánh B 23/12 chạy lại vẫn chưa đóng 24367 và ~24032](facts/nhanh-b-24367-24032-chay-lai-chua-dong-2026-12-23.md) - Anh lệnh chạy lại; việc t_d761694e2505 vẫn chưa ghi sổ, MOVE 2 PDF, hay -R.
 - [Nhánh B 23/12 đã chấp nhận việc t_d761694e2505, vẫn chưa đóng sổ](facts/nhanh-b-24367-chap-nhan-chua-ghi-so-2026-12-23.md) - Anh chấp nhận xong việc nhánh B 23/12; 24367 (14291) đã hoàn thành nhưng trống W/X, bản quét 1985 chưa đóng.
+- [Quét CV MOI 12h 24/12: 2 bản ký 24181 và 13360](facts/quet-cv-moi-12h-2026-12-24.md) - 24181/TCS3-KTr1 trả lời CV 2552 Thuận Giao (folder 315) và 13360/TCS3-KTr2 ngày 01/7 theo 5672/11121; việc t_cc2accfb544d.
+- [Nhánh B 24/12 bản ký 24181 (CV 2552) và 13360 (CV 5672) chưa MOVE khỏi CV MOI](facts/nhanh-b-24181-13360-chua-dong-2026-12-24.md) - Hai PDF 24181 và 13360 còn trong CV MOI; worker không gọi Drive/MOVE dù đã biết folder 315 và 155.

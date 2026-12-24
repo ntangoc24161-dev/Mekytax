@@ -1,7 +1,4 @@
 ## Bài học (tự học)
-- Hub không upload được file local lên Drive. Muốn ghi sổ từ VPS, tải sổ sống vào sandbox Composio, vá XML bằng cách sao ô W/X của một dòng mẫu, upload bằng s3key, rồi tải lại kiểm md5 và đếm chart. Đừng gõ tay base64 dài vào code, sẽ lỗi CRC.
-- Ảnh JPG bản trả lời bị cắt mất chữ ký người ký, hoặc không có chữ ký số, thì chỉ bóc tách .md và ghi "chưa xác minh ký số", giữ `Đang xử lý` và xin chủ bản đủ chữ ký.
-- Ổ `I:` map Drive thì sổ `Bao_cao_cong_van.xlsx` nằm sẵn ở thư mục `HS CUNG CAP CA 2026`. Có thể chạy `set-status --in/--out` trên bản copy ở TEMP, `validate`, sao lưu vào `Sao luu`, rồi copy đè lại sau khi so md5. Không cần Composio.
 - Trong sổ, DN thứ 2 trở đi của một CV nằm ở dòng nối tiếp với cột B trống (vd 441 là CV 6647, 442 là FI). Khi tìm theo số CV phải tìm thêm theo MST trong bản ký.
 - Số "26" Đang xử lý là số folder khác nhau (25 folder + 1 dòng mồ côi không có số folder), còn "101" là số dòng; khi đếm theo folder phải mang số folder xuống mọi dòng nối tiếp (kể cả dòng đã hoàn thành), nếu không sẽ gán nhầm dòng.
 - Khi OCR chậm, đọc ảnh/PDF scan trực tiếp bằng Read (PDF lấy ảnh nhúng bằng pypdf `page.images`) rồi viết `.md` tay vào `D:\HSO CONG AN FILE MD\`.
@@ -14,3 +11,6 @@
 - Số hiệu viết tay trên bản scan có thể bị OCR đọc sai (24232 bị đọc thành ~24032); phải đọc lại ảnh gốc bằng Read trước khi điền cột W.
 - Trước khi đóng, kiểm cột O của sổ sống: dòng đang `Mới` (kèm AO `Tạm ngưng`) không phải `Đang xử lý`, báo kiểm soát chứ không tự đóng.
 - Dòng sổ của DN đã `Đã hoàn thành` từ trước mà cột W/X còn trống thì chỉ cần đề xuất điền W/X, không đổi trạng thái; và khi bản scan trả lời một CV mà các dòng sổ đang `Mới` kèm AO `Tạm ngưng` thì báo kiểm soát, không đóng.
+- Số hiệu và ngày trên PDF ký số của Thuế có thể không nằm trong text mà nằm trong khung chữ ký. Đọc `/Annots` → `/AP` → `/N` và map glyph ID (0x13=0 … 0x1b=8) để lấy số/ngày mà không cần OCR.
+- Ghi sổ Drive từ VPS gọn nhất: chạy `set-status`, `set-cells`, `set-dates` cục bộ, rồi trong sandbox Composio sửa lại đúng ô O/P/W/X và thêm một `<si>` mới. So sha1 từng member với bản local, `writestr` với `create_system=3` và `external_attr=0x81a40000`, `upload_local_file` lấy s3key rồi `UPLOAD_UPD
+- Khi nghiệm thu, luôn in cột O/W/X của mọi dòng cùng CV (kể cả dòng nối tiếp) từ sổ sống tải lại và so md5 với Drive, rồi nêu rõ "không cần set-status" kèm lý do.
