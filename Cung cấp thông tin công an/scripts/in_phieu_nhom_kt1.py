@@ -2,8 +2,9 @@
 
 Bản in cho nhóm = bản sao scan công văn gốc, đóng lên trang 1:
 NHÓM n (tên ngắn thành viên), MST + tên công ty KT1, ngày giao cần cung cấp.
+Nếu cùng CV còn DN KT2/KT3: thêm 1 dòng ghi chú ngắn (không liệt kê tên DN đó).
 Không đóng họ tên đầy đủ. Không ghi đè file gốc trong thư mục CV.
-Phiếu nội bộ Nhom_n.pdf là tờ riêng. Không in theo cán bộ.
+Phiếu nội bộ Nhom_n.pdf là tờ riêng (chỉ DN KT1). Không in theo cán bộ.
 Lọc: Tổ = KT1, cột N = Nhóm 1..4.
 Mặc định trạng thái Mới. --reprint lấy thêm Đang xử lý (in lại).
 --so-cv lọc đúng một số công văn (khớp chứa).
@@ -63,6 +64,25 @@ def cell(v) -> str:
     return s
 
 
+def chuan_hoa_to(to: str) -> str:
+    t = " ".join(cell(to).upper().split())
+    if t in {"KT1", "KT2", "KT3"}:
+        return t
+    return t
+
+
+def ghi_chu_to_khac(counts: dict[str, int]) -> str:
+    """Một dòng ngắn khi CV còn DN KT2/KT3. Không liệt kê tên công ty."""
+    parts = []
+    for to in ("KT2", "KT3"):
+        n = int(counts.get(to) or 0)
+        if n:
+            parts.append(f"{n} DN {to}")
+    if not parts:
+        return ""
+    return "Ghi chú: CV còn " + ", ".join(parts) + " (không giao nhóm này)."
+
+
 def find_cv_pdf(folder_no, so_cv) -> Path | None:
     num = re.match(r"\s*[A-Za-z]?(\d+)", str(so_cv or ""))
     cands = (
@@ -85,11 +105,15 @@ def find_cv_pdf(folder_no, so_cv) -> Path | None:
 
 
 def stamp_cv(src: Path, jobs: list[dict], dest: Path) -> int:
-    """Copy original scan; stamp group, KT1 companies, handover date on page 1."""
+    """Copy original scan; stamp group, KT1 companies, handover date on page 1.
+
+    Nếu cùng CV còn DN KT2/KT3: thêm 1 dòng ghi chú ngắn (không liệt kê tên DN đó).
+    """
     doc = pymupdf.open(src)
     pg = doc[0]
     nhom = jobs[0]["nhom"]
     giao = next((j["ngay_giao"] for j in jobs if j["ngay_giao"]), "")
+    note = next((j.get("ghi_chu_to") for j in jobs if j.get("ghi_chu_to")), "") or ""
     dns = []
     for j in jobs:
         mst = j.get("mst") or ""
@@ -107,6 +131,7 @@ def stamp_cv(src: Path, jobs: list[dict], dest: Path) -> int:
     avail = pg.rect.width - 2 * pad_x
     fs_h = 13 * k
     fs_b = 10 * k
+    fs_n = 9 * k
     tl1 = fnt.text_length(line1, fontsize=fs_h)
     if tl1 > avail:
         fs_h = fs_h * avail / tl1 * 0.98
@@ -114,7 +139,12 @@ def stamp_cv(src: Path, jobs: list[dict], dest: Path) -> int:
         tl = fnt.text_length(t, fontsize=fs_b)
         if tl > avail:
             fs_b = min(fs_b, fs_b * avail / tl * 0.98)
-    bar_h = (6 * k) + fs_h * 1.4 + len(dns) * (fs_b * 1.35) + (8 * k)
+    if note:
+        tl = fnt.text_length(note, fontsize=fs_n)
+        if tl > avail:
+            fs_n = min(fs_n, fs_n * avail / tl * 0.98)
+    note_h = (fs_n * 1.35) if note else 0
+    bar_h = (6 * k) + fs_h * 1.4 + len(dns) * (fs_b * 1.35) + note_h + (8 * k)
     # Thu trang 1 xuống dưới dải phân công để không che chữ công văn gốc
     out = pymupdf.open()
     w, h = pg.rect.width, pg.rect.height
@@ -151,6 +181,16 @@ def stamp_cv(src: Path, jobs: list[dict], dest: Path) -> int:
             color=(0, 0, 0),
         )
         y += fs_b * 1.35
+    if note:
+        pg.insert_textbox(
+            pymupdf.Rect(pad_x, y, pg.rect.width - pad_x, y + fs_n * 1.4),
+            note,
+            fontname="arialbd",
+            fontfile=str(FONTB),
+            fontsize=fs_n,
+            align=0,
+            color=(0, 0, 0),
+        )
     doc.close()
     doc = out
     if len(doc) % 2:
@@ -176,6 +216,8 @@ def scan(so_cv_filter: str, reprint: bool):
     cur = {}
     jobs = []
     skip = []
+    # Đếm DN KT2/KT3 theo số CV (kể cả dòng phụ kế thừa số CV) để ghi chú ngắn trên overlay.
+    dem_to_theo_cv: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
     want = so_cv_filter.replace(" ", "").upper()
     for n, r in enumerate(ws.iter_rows(min_row=5, values_only=True), 5):
         vals = list(r) + [None] * 20
@@ -191,13 +233,17 @@ def scan(so_cv_filter: str, reprint: bool):
                 "trich": cell(vals[7]),
             }
         tt = cell(vals[14])
-        to = cell(vals[12]).upper()
+        to_raw = cell(vals[12])
+        to = chuan_hoa_to(to_raw)
         cb = cell(vals[13])
         mst = cell(vals[9])
         ten = cell(vals[10])
         if not (mst or ten or so or to or cb or tt):
             continue
         so_now = so or cur.get("so") or ""
+        # Đếm mọi DN có MST/tên thuộc KT2/KT3 cùng số CV (không phụ thuộc trạng thái in).
+        if so_now and (mst or ten) and to in {"KT2", "KT3"}:
+            dem_to_theo_cv[so_now][to] += 1
         if want and want not in so_now.replace(" ", "").upper():
             continue
         ok_tt = tt == "Mới" or (reprint and tt == "Đang xử lý")
@@ -221,9 +267,13 @@ def scan(so_cv_filter: str, reprint: bool):
                 "tt": tt,
                 "ngay_giao": cell(vals[16]),
                 "cv": dict(cur),
+                "ghi_chu_to": "",  # gắn sau khi quét xong
             }
         )
     wb.close()
+    for j in jobs:
+        so_cv = (j.get("cv") or {}).get("so") or ""
+        j["ghi_chu_to"] = ghi_chu_to_khac(dem_to_theo_cv.get(so_cv, {}))
     return jobs, skip
 
 
@@ -381,7 +431,17 @@ def main() -> int:
             dest_one = OUT / f"{src.stem}-in-nhom-{nhom}.pdf"
             pages = stamp_cv(src, group, dest_one)
             cv_files.append(dest_one)
-            print("CV_STAMP", dest_one, "pages", pages, "src", src)
+            note = next((j.get("ghi_chu_to") for j in group if j.get("ghi_chu_to")), "") or ""
+            print(
+                "CV_STAMP",
+                dest_one,
+                "pages",
+                pages,
+                "src",
+                src,
+                "note",
+                note or "(không có KT2/KT3)",
+            )
     if not cv_files:
         print("NO_CV_STAMP")
         print("ROWS", rows)

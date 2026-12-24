@@ -1,7 +1,4 @@
 ## Bài học (tự học)
-- Bản ký ở dạng ảnh chụp bản giấy (JPG) không có chữ ký số để kiểm; phải kiểm ngày viết tay có hợp lý so với ngày CV gốc, và so số DN trả lời với số DN TCS3 trong sổ, trước khi đóng.
-- Sổ NHAP_HO_SO có sẵn cột W (số CV trả lời) và X (ngày ban hành); ghi bằng set-cells và set-dates, ô ngày dùng `--style-row` của một dòng đã có ngày dạng mm-dd-yy (vd 823), không lấy dòng có ô ngày để General.
-- File `NNNNNYC-CSHS.pdf` trong folder có thể là gói nhiều CV liên tiếp lấy số đầu làm tên; đối chiếu số CV từng trang với các dòng sổ liền kề trước khi kết luận tên file sai.
 - Hub không upload được file local lên Drive. Muốn ghi sổ từ VPS, tải sổ sống vào sandbox Composio, vá XML bằng cách sao ô W/X của một dòng mẫu, upload bằng s3key, rồi tải lại kiểm md5 và đếm chart. Đừng gõ tay base64 dài vào code, sẽ lỗi CRC.
 - Ảnh JPG bản trả lời bị cắt mất chữ ký người ký, hoặc không có chữ ký số, thì chỉ bóc tách .md và ghi "chưa xác minh ký số", giữ `Đang xử lý` và xin chủ bản đủ chữ ký.
 - Ổ `I:` map Drive thì sổ `Bao_cao_cong_van.xlsx` nằm sẵn ở thư mục `HS CUNG CAP CA 2026`. Có thể chạy `set-status --in/--out` trên bản copy ở TEMP, `validate`, sao lưu vào `Sao luu`, rồi copy đè lại sau khi so md5. Không cần Composio.
@@ -14,3 +11,6 @@
 - Đổi tên folder Drive dùng `proxy_execute` PATCH `drive/v3/files/{id}` với body `name` (không có tool rename riêng); chuyển file dùng `GOOGLEDRIVE_MOVE_FILE` với `add_parents`.
 - Tài khoản Drive Composio đổi theo thời gian (`ralph-urbane` không còn, hiện dùng `googledrive_hub-fister`); gọi `COMPOSIO_SEARCH_TOOLS` để lấy danh sách tài khoản trước, rồi `GET_FILE_METADATA` thẳng theo folderId cố định, vì tìm theo tên thư mục có thể trả rỗng.
 - Máy VPS không có openpyxl; để tra sổ NHAP_HO_SO chỉ đọc, đọc XML bằng zipfile và `sharedStrings` (script mẫu đã dùng, tìm theo MST/số CV).
+- Số hiệu viết tay trên bản scan có thể bị OCR đọc sai (24232 bị đọc thành ~24032); phải đọc lại ảnh gốc bằng Read trước khi điền cột W.
+- Trước khi đóng, kiểm cột O của sổ sống: dòng đang `Mới` (kèm AO `Tạm ngưng`) không phải `Đang xử lý`, báo kiểm soát chứ không tự đóng.
+- Dòng sổ của DN đã `Đã hoàn thành` từ trước mà cột W/X còn trống thì chỉ cần đề xuất điền W/X, không đổi trạng thái; và khi bản scan trả lời một CV mà các dòng sổ đang `Mới` kèm AO `Tạm ngưng` thì báo kiểm soát, không đóng.

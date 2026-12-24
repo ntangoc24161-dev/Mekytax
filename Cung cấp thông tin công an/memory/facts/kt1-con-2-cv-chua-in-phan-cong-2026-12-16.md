@@ -1,4 +1,5 @@
 ---
+superseded_by: kt1-con-3-cv-chua-in-phan-cong-2026-12-23
 type: business
 provenance: assistant
 origin: javis-learned
@@ -21,3 +22,7 @@ Con trỏ nhóm: vừa giao Nhóm 1 → **nhóm kế = 2**.
 Anh chưa chốt in 1124 hay gán nhóm 4325 trong lượt này.
 
 **Áp dụng:** Rà soát in KT1 chỉ còn hai CV trên. Không tự gán nhóm 4325.
+
+
+## Lịch sử
+- [2026-12-23] Bị thay thế bởi [[kt1-con-3-cv-chua-in-phan-cong-2026-12-23]] (user đổi thông tin).
