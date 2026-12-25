@@ -1,5 +1,6 @@
 # Bộ nhớ Javis - Index
 
+- [In phân công KT1 ghi chú ngắn DN KT2/KT3 trên CV](facts/in-phan-cong-kt1-ghi-chu-ngan-kt23-tren-cv.md) - Overlay chỉ thêm 1 dòng đếm DN KT2/KT3; không đổi phiếu nội bộ; chốt in chỉ dòng KT1.
 > Chỉ mục bộ nhớ dài hạn của Javis. Mỗi dòng = 1 ký ức, trỏ tới file trong `facts/`.
 > Nội dung file này được nạp vào đầu mỗi câu hỏi để Javis nhớ ngữ cảnh.
 
@@ -192,5 +193,10 @@
 - [Quét CV MOI 12h 20/12: 1 bản ký 1813, 2 ZIP không chắc](facts/quet-cv-moi-12h-2026-12-20.md) - Bản quét 19/12 ~28068/TCS3-KTr2 trả lời CV 1813 (Tam Hòa); ZIP Hoài Vũ 19607 và Tân Đông Nam là hồ sơ kèm, không kích A/B.
 - [Nhánh B 20/12 bản ký ~28068 (CV 1813 Tam Hòa) chưa đóng sổ](facts/nhanh-b-28068-cv-1813-chua-dong-2026-12-20.md) - Cron 12h 20/12 nhận đúng 1 bản ký ~28068/TCS3-KTr2 trả lời CV 1813; workflow dừng vì Claude OAuth hết hạn sau 3 lượt.
 - [Dự thảo trả lời CV 21143 lưu folder 283 HKD4](facts/du-thao-cv-21143-folder-283-hkd4-2026-12-22.md) - Ngày 22/12/2026 user chốt lập dự thảo CV 21143 theo 100% ảnh và lưu vào folder 283 HKD4 trên Drive.
-- [Sửa Dashboard và đối chiếu 6 tệp CV MOI ngày 23/12/2026](facts/sua-dashboard-va-doi-chieu-cv-moi-2026-12-23.md) - Mở rộng công thức Dashboard tới $1500, khôi phục TAM_NGUNG, cập nhật trạng thái từ 6 tệp CV MOI; backup 1545.
-- [Phạm vi công thức Dashboard và cột phụ NHAP_HO_SO mở rộng tới dòng 1500](facts/pham-vi-cong-thuc-dashboard-nhap-ho-so-1500.md) - Từ 23/12/2026 công thức KPI và cột phụ sổ Bao_cao được kéo tới $1500 thay cho khóa cứng ~946–982.
+- [Quét CV MOI 12h 23/12: 2 bản ký 24367 và ~24032](facts/quet-cv-moi-12h-2026-12-23.md) - TRA LOI 14291 số 24367/TCS3-KTr1 (Diệp Ngọc, Quốc Hằng, folder 258) và bản quét ~24032/TCS3-KTr2 trả lời CV 1985 (folder 338); không có nhánh A.
+- [Nhánh B 23/12 bản ký 24367 (CV 14291) và ~24032 (CV 1985) chưa đóng sổ](facts/nhanh-b-24367-24032-chua-dong-2026-12-23.md) - Cron 12h 23/12 nhận đúng 2 bản ký; wf theo dõi CV trả lời đã ký dừng vì Claude OAuth hết hạn sau 3 lượt.
+- [Còn 3 công văn KT1 chưa in phân công ngày 23/12](facts/kt1-con-3-cv-chua-in-phan-cong-2026-12-23.md) - Sổ live 23/12 còn 2921 (Nhóm 3) và 21150 (Nhóm 4) in được; 4325 thiếu nhóm không in được.
+- [Nhánh B 23/12 chạy lại vẫn chưa đóng 24367 và ~24032](facts/nhanh-b-24367-24032-chay-lai-chua-dong-2026-12-23.md) - Anh lệnh chạy lại; việc t_d761694e2505 vẫn chưa ghi sổ, MOVE 2 PDF, hay -R.
+- [Nhánh B 23/12 đã chấp nhận việc t_d761694e2505, vẫn chưa đóng sổ](facts/nhanh-b-24367-chap-nhan-chua-ghi-so-2026-12-23.md) - Anh chấp nhận xong việc nhánh B 23/12; 24367 (14291) đã hoàn thành nhưng trống W/X, bản quét 1985 chưa đóng.
+- [Quét CV MOI 12h 24/12: 2 bản ký 24181 và 13360](facts/quet-cv-moi-12h-2026-12-24.md) - 24181/TCS3-KTr1 trả lời CV 2552 Thuận Giao (folder 315) và 13360/TCS3-KTr2 ngày 01/7 theo 5672/11121; việc t_cc2accfb544d.
+- [Nhánh B 24/12 bản ký 24181 (CV 2552) và 13360 (CV 5672) chưa MOVE khỏi CV MOI](facts/nhanh-b-24181-13360-chua-dong-2026-12-24.md) - Hai PDF 24181 và 13360 còn trong CV MOI; worker không gọi Drive/MOVE dù đã biết folder 315 và 155.
