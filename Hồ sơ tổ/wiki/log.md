@@ -25,3 +25,13 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Bảng Theo Dõi Thông Tin Người Sử Dụng CNTT]]
+
+## [2026-12-25] ingest | tự học từ chat
+
+Đã tạo:
+- [[Tỷ Lệ Chiến Sĩ Thi Đua Cơ Sở]]
+
+## [2026-12-25] ingest | tự học từ chat
+
+Đã tạo:
+- [[Mốc Nộp Hồ Sơ Thi Đua Khen Thưởng Năm 2026]]

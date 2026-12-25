@@ -4,6 +4,7 @@ provenance: user
 origin: javis-learned
 created: 2026-12-24
 updated: 2026-12-24
+source: chat 2026-12-24 (8ac16d6a)
 ---
 Sau khi đã chuyển đủ hồ sơ sang `D:\01. Cong tac kiem tra\WORK`, trên thư mục cũ `G:\`:
 - Trong từng thư mục **công ty** (thuộc `1. TD`, `2. TV`, `Dang kiem tra`...): chỉ giữ file khớp từ khóa tên `bang tinh`, `tong hop`, `quyet dinh` định dạng `.pdf` / `.xlsx` / `.xls`.

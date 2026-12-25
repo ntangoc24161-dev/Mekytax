@@ -36,3 +36,4 @@
 - [Đích chuyển hồ sơ kiểm tra 2026 sang D:\01. Cong tac kiem tra\WORK](facts/quyet-dinh-chuyen-ho-so-kiem-tra-2026-sang-d-work.md) - Hồ sơ năm 2026 từ G:\...\2026 chuyển thẳng vào thư mục WORK trên ổ D.
 - [Lọc giữ file trên G:\ sau chuyển hồ sơ: theo từ khóa; thư mục không phải công ty vẫn giữ](facts/preference-loc-giu-file-tren-g-sau-chuyen-ho-so-kiem-tra.md) - Sau chuyển sang D:\, trên G:\ chỉ giữ bang tinh/tong hop/quyet dinh; thư mục không phải công ty không xóa.
 - [Làm sạch dấu vết sau chuyển hồ sơ kiểm tra: ghi đè vùng trống và kiểm tra khả năng khôi phục](facts/preference-lam-sach-dau-vet-sau-chuyen-ho-so-kiem-tra.md) - User yêu cầu chạy luôn bước làm sạch sâu trên máy sau khi chuyển hồ sơ xong.
+- [Kết quả chuyển và lọc hồ sơ kiểm tra 2026 ngày 24/12/2026](facts/ket-qua-chuyen-loc-ho-so-kiem-tra-2026-2026-12-24.md) - Đã copy khớp 11.111 file sang D:\01. Cong tac kiem tra\WORK, lọc nguồn G:\ còn 946 file, và cipher /w:C:\ thoát mã 0.

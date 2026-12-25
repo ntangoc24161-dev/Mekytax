@@ -1,4 +1,5 @@
 ---
+superseded_by: snapshot-ngoc90-chua-moi-dong-loat-2026-12-25
 type: business
 provenance: assistant
 origin: javis-learned
@@ -10,3 +11,7 @@ updated: 2026-12-22
 - So bộ phát hành: **6** còn mời lần 1, **22** lần 2, **2** đã bị loại nhưng sheet vẫn CHƯA MỜI (Thành Đạt Land, Hàng Hải Sao Biển).
 - So 41 DN TT03 chuẩn 441: **28** CHƯA MỜI trên sheet (+ Vĩ Đại Nhất → **29** TT03 CHƯA MỜI).
 - File báo cáo: `...\2026.12.21\BC_Ngoc90_ChuaMoi_DongLoat_vs_TT03_2026-12-22.xlsx`.
+
+
+## Lịch sử
+- [2026-12-25] Bị thay thế bởi [[snapshot-ngoc90-chua-moi-dong-loat-2026-12-25]] (user đổi thông tin).

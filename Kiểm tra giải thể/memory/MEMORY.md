@@ -25,3 +25,5 @@
 - [Số và ngày QĐ xử phạt VPHC hồ sơ Sơn Tiền Hải](facts/so-qd-xphc-ngay-ban-hanh-son-tien-hai.md) - Sơn Tiền Hải có QĐ xử phạt số 7623/QĐ-XPHC ngày 17/11/2026
 - [Xử lý lỗi nhảy trang công văn DN trong file TONG HOP.docx](facts/loi-nhay-trang-cong-van-dn-trong-tong-hop.md) - Bỏ pageBreakBefore trên chữ CÔNG VĂN và dính header với dòng V/v
 - [Sửa tiểu mục QĐ thu hồi hoàn Công ty Sơn Tiền Hải](facts/son-tien-hai-tieu-muc-qd-thu-hoi-hoan.md) - QĐ thu hồi hoàn Công ty Sơn Tiền Hải sửa tiểu mục từ 4931 sang 4943 trên bản nháp trình ký
+- [TONG HOP.docx Kiến Thành Tân là bản đang dùng, không đè bằng fixed-cv](facts/kien-thanh-tan-tong-hop-live-khong-de-fixed-cv.md) - TONG HOP.docx sửa 30/11/2026 là bản live; TONG HOP.fixed-cv.docx chỉ là bản chụp 25/11/2026.
+- [Nội dung TONG HOP.docx Kiến Thành Tân sau sửa 30/11/2026](facts/kien-thanh-tan-sua-noi-dung-tong-hop-30-11-2026.md) - Bản live 30/11 đổi địa chỉ, ngành nghề, mã địa bàn, giờ BBKT, người giao nhận và khung QĐ Mẫu 15.

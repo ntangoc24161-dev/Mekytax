@@ -245,3 +245,4 @@
 - [Vina Minh Phát cập nhật tờ trình XPHC và sửa NĐ 125/2022 sai](facts/vina-minh-phat-3602373999-cap-nhat-to-trinh-xphc-20261222.md) - Tờ trình XPHC Vina đủ 7 căn cứ, Tong_phat_sinh 9.054.319; bỏ NĐ 125/2022 sai.
 - [Thanh Thanh Phương cập nhật tờ trình XPHC; tràn 2 trang chưa chốt](facts/ho-so-kiem-tra-mst-3600840461-cap-nhat-to-trinh-xphc-2026122.md) - Tờ trình XPHC TTP theo phôi, tổng 14.070.836; tràn trang 38-39 như phôi.
 - [Sửa tờ trình Word: chép nguyên đoạn phôi, không ghi đè run](facts/preference-sua-doan-word-to-trinh-giu-mergefield.md) - Khi vá tờ trình trong TONG HOP, chép cả đoạn từ phôi rồi điền giá trị để không mất MERGEFIELD.
+- [Chốt giảm lỗ Thanh Thanh Phương gồm tăng chuyển lỗ](facts/ho-so-kiem-tra-mst-3600840461-giam-lo-gom-tang-chuyen-lo.md) - Vụ MST 3600840461: giảm lỗ chốt 965.696.253 đồng, gồm tăng chuyển lỗ 346.955.262.
