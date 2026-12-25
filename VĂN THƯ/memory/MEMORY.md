@@ -69,3 +69,8 @@
 - [Giữ nguyên khối TT06 khi đồng bộ theo sheet KT1](facts/giu-tt06-khi-dong-bo-theo-sheet-kt1-chua-moi.md) - Sheet KT1 mới gần như không cắt TT06; bộ vẫn giữ 393 DN TT06
 - [Địa chỉ TB mời giải trình thêm Thành phố Đồng Nai](facts/preference-dia-chi-tb-moi-them-thanh-pho-dong-nai.md) - Dòng địa chỉ trên thông báo mời 03/06 phải có hậu tố Thành phố Đồng Nai.
 - [Ký nháy Lệ An và A Giang sau ./ trên TB mời 03/06](facts/preference-ky-nhay-le-an-a-giang-tb-moi-03-06.md) - Phôi và thông báo 4 của hai lần mời 03/06 cần hai chữ ký nháy sau dấu ./..
+- [Bản KT1 user mở sáng 25/12 nằm ở D:\ WORK](facts/ban-kt1-work-danh-sach-bat-buoc-xu-ly-2026-12-25.md) - Sáng 25/12 user chỉ file DANH SACH KT1 trong D:\01. Cong tac kiem tra\WORK\...\Danh sach bat buoc xu ly, sheet DS PHAI RA TB MOI.
+- [Snapshot Ngọc 90 CHƯA MỜI đồng loạt (25/12/2026 08:27)](facts/snapshot-ngoc90-chua-moi-dong-loat-2026-12-25.md) - File KT1 cập nhật 08:27 ngày 25/12; 46 DN Ngọc 90 vẫn 30 CHƯA MỜI, 12 ĐÃ MỜI ĐỒNG LOẠT, 4 ĐÃ HOÀN THÀNH.
+- [Bổ sung bộ phát hành lần 2 cho 9 DN ĐÃ MỜI ĐỒNG LOẠT](facts/quyet-dinh-bo-sung-lan-2-9-dn-da-moi-2026-12-25.md) - Ngày 25/12/2026 user chốt lập thêm TB mời lần 2 cho 9 DN Ngọc 90, không thay danh sách cũ.
+- [28 DN TT03 Ngọc 90 đã ban hành thông báo mời](facts/28-dn-tt03-ngoc90-da-ban-hanh-tb-2026-12-25.md) - User xác nhận 28 DN trong bộ TT03 (6 lần 1 và 22 lần 2) đã ban hành thông báo mời.
+- [Bản thử bộ lần 2 cho 9 DN TT03 chờ chốt ngày ban hành](facts/tien-do-ban-thu-bo-sung-9dn-tt03-2026-12-25.md) - Bản thử 9 trang, 0 lỗi nằm ở D:\tmp_bs9; chưa ghi thư mục thật vì chưa chốt ngày tô đỏ.

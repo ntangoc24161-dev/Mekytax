@@ -358,14 +358,52 @@ def norm(s):
     return re.sub(r'[\s\xa0]+', ' ', str(s)).strip()
 
 
+def co_gon_tt03(doc):
+    """Thu nhỏ cỡ chữ các dòng trống của thông báo TT03 để tên/địa chỉ dài vẫn vừa 1 trang.
+    Chỉ gọi khi bản trộn tràn trang; không đổi chữ, khoảng ký vẫn còn ~5 dòng."""
+    ps = [p.Range for p in doc.Paragraphs]
+    tx = [r.Text.replace('\r', '').replace('\x07', '').strip() for r in ps]
+    try:
+        i_tb = next(i for i, t in enumerate(tx) if t == 'THÔNG BÁO')
+        i_vv = next(i for i, t in enumerate(tx) if t.startswith('Về việc'))
+        i_pho = next(i for i, t in enumerate(tx) if t.startswith('PHÓ TRƯỞNG'))
+        i_ten = next(i for i, t in enumerate(tx) if t.startswith('Nguyễn Thị Lệ An'))
+    except StopIteration:
+        return False
+    for i in range(i_tb - 1, 0, -1):  # các ô trống ngay trên chữ THÔNG BÁO
+        if tx[i] == '':
+            ps[i].Font.Size = 8
+        else:
+            break
+    if tx[i_vv + 1] == '':
+        ps[i_vv + 1].Font.Size = 6
+    for i in range(i_pho + 1, i_ten):  # khoảng ký: giữ 5 dòng, hạ cỡ chữ
+        if tx[i] == '':
+            ps[i].Font.Size = 11
+    ps[-1].Font.Size = 1
+    return True
+
+
 def tron_va_kiem(word, tb, xl, sheet, rows, tt):
+    pages, loi, gon = _tron_va_kiem(word, tb, xl, sheet, rows, tt, False)
+    if tt == '03' and pages != len(rows):
+        pages, loi, gon = _tron_va_kiem(word, tb, xl, sheet, rows, tt, True)
+        if not any('trang, chuẩn' in x for x in loi):
+            print('  TT03: đã thu nhỏ các dòng trống của phôi để vừa 1 trang mỗi bản')
+    return pages, loi
+
+
+def _tron_va_kiem(word, tb, xl, sheet, rows, tt, gon):
     doc = word.Documents.Open(tb)
     res = None
     try:
+        if gon:
+            co_gon_tt03(doc)
         mm = doc.MailMerge
         mm.MainDocumentType = 0
-        mm.OpenDataSource(Name=xl, ReadOnly=True, LinkToSource=True, AddToRecentFiles=False,
-                          SQLStatement=f'SELECT * FROM `{sheet}$`')
+        if mm.State != 2:  # chưa gắn nguồn dữ liệu
+            mm.OpenDataSource(Name=xl, ReadOnly=True, LinkToSource=True, AddToRecentFiles=False,
+                              SQLStatement=f'SELECT * FROM `{sheet}$`')
         doc.Save()
         mm.Destination = 0
         mm.Execute(False)
@@ -392,7 +430,7 @@ def tron_va_kiem(word, tb, xl, sheet, rows, tt):
     chuan = len(rows) * (2 if tt == '06' else 1)
     if pages != chuan:
         loi.append(f'{pages} trang, chuẩn {chuan} (TT03 1 trang, TT06 2 trang mỗi bản)')
-    return pages, loi
+    return pages, loi, gon
 
 
 def main():
