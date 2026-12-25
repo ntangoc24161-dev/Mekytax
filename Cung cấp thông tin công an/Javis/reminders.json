@@ -111,7 +111,7 @@
       "id": "r_1cc2d1abeb",
       "text": "Cửa kiểm CV MOI: trống/không mới thì [SILENT]; có file mới thì tự kích việc xử lý.",
       "mode": "script",
-      "due_at": 1798174800.0,
+      "due_at": 1798261200.0,
       "chat_id": "web:mxo2pixj97tob30w",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -124,10 +124,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797301322.3602338,
-      "fired_at": 1798088413.540122,
-      "result": "CV MOI có 2 file mới:\n- CamScanner 24-12-26 08.18.pdf\n- Cung cấp Công An Phường Thuận Giao.pdf\nĐã kích việc xử lý r_dab778802f (phân loại + workflow).\n",
+      "fired_at": 1798174815.849059,
+      "result": "[SILENT]\n",
       "error": "",
-      "last_slot": 1798088400.0
+      "last_slot": 1798174800.0
     },
     {
       "id": "r_4571246c9f",
@@ -306,5 +306,5 @@
       "last_slot": 1798088416.3230708
     }
   ],
-  "updated": 1798088719.5446467
+  "updated": 1798174815.8520977
 }
