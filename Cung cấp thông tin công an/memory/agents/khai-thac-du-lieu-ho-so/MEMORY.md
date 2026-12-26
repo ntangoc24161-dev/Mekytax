@@ -1,6 +1,4 @@
 ## Bài học (tự học)
-- Đọc sổ sống không cần openpyxl: tải qua GOOGLEDRIVE_DOWNLOAD_FILE, curl s3url vào thư mục tạm riêng, rồi parse sheet2.xml và sharedStrings bằng zipfile/regex (`python3 -I`).
-- DB NNT 03.06 local: MST nằm trong sharedStrings, không grep được trong sheet. Sheet KTR1 cột I là CBQL, sheet NNT không có cột CBQL.
 - Trước khi chạy B1, gọi GOOGLEDRIVE_GET_FILE_METADATA trên sổ sống; nếu 403 scope thì dừng ngay và cấp link kết nối lại, vì tài khoản có thể active nhưng thiếu quyền Drive.
 - Cửa kiểm sổ chạy được trên VPS dù lệnh đóng Excel báo lỗi "không điều khiển máy chủ"; cảnh báo này bình thường, không phải lý do dừng B1.
 - Khi Composio list báo googledrive `initializing`, GOOGLEDRIVE_* trên alias đó sẽ trả "No account found"; báo đúng là chưa ACTIVE, không báo đã kết nối.
@@ -14,3 +12,5 @@
 - Script in-phan-cong-kt1 chỉ chạy trên Windows (ổ I:, font Arial); trên VPS dựng bản xem trước bằng PyMuPDF overlay trang 1 với font DejaVuSans-Bold, đệm trang lẻ, rồi kiểm trực quan.
 - Alias Drive đang ACTIVE là `cungcapthongtin-mac-dinh` (googledrive_hub-fister), không còn `googledrive_ralph-urbane` như ghi trong skill; luôn list COMPOSIO_MANAGE_CONNECTIONS trước khi đọc sổ.
 - Khi tài khoản Drive có nhiều alias ACTIVE, gọi GOOGLEDRIVE_* qua COMPOSIO_MULTI_EXECUTE_TOOL với `account` ở cấp item; `run_composio_tool` trong workbench không nhận account. Sau UPLOAD_UPDATE, md5 metadata khớp đúng md5 file local (lần này không lệch như ghi nhận cũ), nhưng vẫn phải tải lại kiểm nộ
+- Khi thiếu MST trên scan, tra bản DB cục bộ theo tên công ty (db_nnt_matched.json, khoá là MST) để đưa ra ứng viên, nhưng ghi rõ là chưa chốt và không gán Tổ hay nhóm.
+- Khi B1 ghi bản bóc tách .md, luôn kèm trạng thái DB NNT (ví dụ "không hoạt động tại địa chỉ đã đăng ký") để người duyệt thấy rủi ro trước khi giao.

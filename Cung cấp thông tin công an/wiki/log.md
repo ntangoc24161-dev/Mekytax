@@ -86,3 +86,8 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Khóa cứng phạm vi công thức Dashboard và cột phụ NHAP_HO_SO]]
+
+## [2026-12-26] ingest | tự học từ chat
+
+Đã tạo:
+- [[Hạn và số hiệu khi công văn Công an kèm công văn Thuế TP]]

@@ -1,6 +1,6 @@
 ---
 name: in-phan-cong-kt1
-description: In phân công KT1: đóng NHÓM n (tên ngắn), công ty KT1, ngày giao lên bản sao CV; ghi chú ngắn nếu CV còn DN KT2/KT3; phiếu nội bộ tờ riêng; xem trước rồi chốt Đang xử lý.
+description: In phân công KT1: đóng NHÓM n (tên ngắn), công ty KT1, ngày giao lên bản sao CV; dòng "Tổng hợp chung" nêu tên + MST DN KT2/KT3 nếu CV còn; phiếu nội bộ tờ riêng; xem trước rồi chốt Đang xử lý.
 group: Năng suất
 ---
 
@@ -39,7 +39,7 @@ group: Năng suất
    - Lấy PDF gốc trong thư mục folder (ví dụ `C46027-CSKT.pdf`). **Không ghi đè file gốc.**
    - Đóng lên mép trên trang 1, chữ đậm, thanh trắng gọn: **tên nhóm kèm tên ngắn** (`NHÓM 1 (Quân, Hương, Miên, Tuấn)`), **MST + tên công ty KT1**, **ngày giao cần cung cấp** (cột Q).
    - Tên ngắn lấy `references/nhom-kt1.md`. Chỉ liệt kê DN Tổ = `KT1`. Không đóng họ tên đầy đủ hay số máy.
-   - **Ghi chú ngắn KT2/KT3 (chốt 23/12/2026, phương án 4):** nếu cùng số công văn còn DN Tổ `KT2`/`KT3`, thêm **một dòng** dưới danh sách DN KT1, ví dụ `Ghi chú: CV còn 2 DN KT2, 1 DN KT3 (không giao nhóm này).` Không liệt kê tên/MST DN KT2/KT3 trên overlay. Không đổi phiếu nội bộ.
+   - **Dòng "Tổng hợp chung" KT2/KT3 (quy tắc chung, chốt 26/12/2026, thay phương án 4 của 23/12):** nếu cùng số công văn còn DN Tổ `KT2`/`KT3`, thêm **một dòng** dưới danh sách DN KT1 nêu tên và MST từng DN, ví dụ `Tổng hợp chung: 1 DN KT2 - CT TNHH ... (MST ...); 1 DN KT3 - CT TNHH ... (MST ...).` Không đổi phiếu nội bộ. Script `in_phieu_nhom_kt1.py` đã áp quy tắc này.
    - Trang lẻ thì thêm trang trắng cuối (in hai mặt).
 3. **Phiếu bàn giao nội bộ (tờ riêng):**
    - Gom theo cột N (nhóm). Trong mỗi nhóm, tách **từng số công văn**.
@@ -51,8 +51,9 @@ group: Năng suất
    - Lưu đồng thời vào Drive `IN PHAN CONG` và `exports/in-phan-cong-kt1/`.
 5. **Báo cáo và chờ xác nhận chốt in (BẮT BUỘC xem trước qua Telegram, chốt 18/11/2026):**
    - Báo cáo số dòng, số công văn, danh sách nhóm và số trang trên chat web.
-   - Gửi file PDF xem trước về bot Telegram CA **`@Kiem_soat_dieu_phoi_bot`**:
-     `python "/brains/Cung cấp thông tin công an/scripts/gui-telegram-bot-ca.py" --file "<đường tuyệt đối PDF>" --caption "[XEM TRƯỚC] Phân công KT1 theo nhóm..."`.
+   - **KHÔNG gửi file PDF công văn gốc hay bản in qua Telegram/Zalo (quy tắc chủ, 26/12/2026).** Chỉ gửi đoạn trích liên quan đến điểm cần xác nhận, dạng tin chữ qua bot CA **`@Kiem_soat_dieu_phoi_bot`**:
+     `python "/brains/Cung cấp thông tin công an/scripts/gui-telegram-bot-ca.py" --text "[XEM TRƯỚC] Phân công KT1 ... (trích)"`.
+     Script từ chối PDF và mọi file ngoài `ho-so-cv-moi-2026-12/xem-truoc/`, và ghi nhật ký `gui-log.jsonl`. Chỉ báo "đã gửi" khi log có `ok: true`.
      **Không** dùng `POST /telegram/send-file` (bot Javis chính).
    - **Dừng lại.** Chỉ in / bàn giao khi người dùng ra lệnh "chốt in" / "OK".
 6. **Cập nhật trạng thái sang "Đang xử lý" ngay sau khi chốt in thành công:**
@@ -77,8 +78,8 @@ group: Năng suất
 
 ## Bẫy
 - **Ghi đè file gốc trong thư mục CV:** overlay chỉ trên bản sao in; file gốc (ví dụ `C46027-CSKT.pdf` folder 311) phải nguyên.
-- **Đóng họ tên đầy đủ lên CV:** chỉ `NHÓM n (tên ngắn)`, MST/tên công ty KT1, ngày giao (+ dòng ghi chú đếm KT2/KT3 nếu có). Tên ngắn: Nhóm 1 Quân-Hương-Miên-Tuấn; 2 Tùng-Ngoan-Hiền-Nguyệt; 3 Hà-Thu Hà-Trâm-Thông; 4 Lân-Như-Trinh-Sơn.
-- **Liệt kê tên DN KT2/KT3 trên overlay hoặc phiếu:** phương án đã chốt chỉ **đếm số DN** trên 1 dòng ghi chú; không đổi bảng phiếu nội bộ.
+- **Đóng họ tên đầy đủ lên CV:** chỉ `NHÓM n (tên ngắn)`, MST/tên công ty KT1, ngày giao (+ dòng dòng "Tổng hợp chung" KT2/KT3 nếu có). Tên ngắn: Nhóm 1 Quân-Hương-Miên-Tuấn; 2 Tùng-Ngoan-Hiền-Nguyệt; 3 Hà-Thu Hà-Trâm-Thông; 4 Lân-Như-Trinh-Sơn.
+- **Liệt kê tên DN KT2/KT3 lên phiếu nội bộ:** không làm. Quy tắc chung chỉ cho phép tên + MST DN KT2/KT3 trên dòng "Tổng hợp chung" của overlay; phiếu nội bộ vẫn chỉ DN KT1.
 - **Dùng phiếu `Nhom_n.pdf` làm bản in đưa nhóm:** phiếu là tờ nội bộ; bản in nhóm là CV đã đóng chữ.
 - **Thiếu nhóm trên cột N:** không suy ra từ `KTR1`, không chia thành viên trong nhóm lúc in.
 - **Tiến trình Excel giữ lock file:** đóng Excel / chờ Drive sync trước khi ghi cột O.
@@ -98,4 +99,5 @@ group: Năng suất
 - [2026-12-08 17:24] Lệnh tạm: không gán tên nhóm lên công văn. Đã đảo lúc 17:26.
 - [2026-12-08 17:26] Anh chốt ghi đè tên nhóm, thông tin công ty và ngày giao cần cung cấp lên công văn gốc khi in cho nhóm. Overlay trên bản sao; file gốc trong thư mục CV giữ nguyên.
 - [2026-12-08 20:16] Anh chốt bổ sung tên ngắn gọn sau phần nhóm, trong ngoặc đơn. Ví dụ `NHÓM 1 (Quân, Hương, Miên, Tuấn)`.
+- [2026-12-26] Chốt đổi quy tắc chung: dòng KT2/KT3 trên overlay ghi "Tổng hợp chung" kèm tên + MST từng DN (thay cách chỉ đếm số DN của 23/12). Áp cho script và skill; phiếu nội bộ không đổi.
 - [2026-12-23] Anh chọn phương án 4: trên bản đóng chữ CV thêm **một dòng ghi chú ngắn** nếu cùng CV còn DN KT2/KT3 (`Ghi chú: CV còn N DN KT2, M DN KT3 (không giao nhóm này).`); không đổi phiếu nội bộ; không liệt kê tên DN KT2/KT3; chốt in chỉ cập nhật dòng KT1.

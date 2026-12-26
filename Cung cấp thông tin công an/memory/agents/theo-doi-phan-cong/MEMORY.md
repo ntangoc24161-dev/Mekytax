@@ -7,3 +7,6 @@
 - Cột N dòng KT1 mới ghi `Nhóm 1`…`Nhóm 4` cách A. Không tra KTR1. Hồ sơ cũ giữ tên người.
 - Trước khi gửi lại xem trước, kiểm `Javis/kanban.json` (claim_expires_at, status) và thời gian file đầu ra để biết lượt nền có đang chạy hoặc đã gửi không, tránh gửi trùng.
 - Nháp tin Zalo chỉ chứa nội dung gửi đầu mối; ghi chú xác minh để riêng trong file nháp, không chèn vào tin.
+- Bản sổ trong /tmp là bản cũ (08/12). Để rà dòng Mới, tải bản sống bằng GOOGLEDRIVE_DOWNLOAD_FILE (fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, tài khoản googledrive_hub-fister), rồi đọc sheet XML bằng zipfile vì openpyxl chưa có trên VPS.
+- Không ghi "đã gửi" vào nhật ký hay báo cáo khi không có message id hoặc log gửi. Ghi "chưa xác minh" và coi là chưa gửi.
+- Nháp Zalo KT2/KT3 chỉ gồm tên công ty, số CV + ngày, hạn thực hiện. Không thêm MST, tiền tố "Phân công…" hay hạn nội bộ đã qua.

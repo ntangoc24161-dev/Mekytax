@@ -2,7 +2,7 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 10 agents · 43 skills · 4 workflows (2 bật) · 1 loops (0 bật) · 31 plugins (30 chạy)
+**Tổng quan:** 10 agents · 43 skills · 4 workflows (1 bật) · 1 loops (0 bật) · 31 plugins (30 chạy)
 
 ## Agents
 - **Trưởng phòng cung cấp hồ sơ công an** (`javis-core.conflict-remote-20261111-133623`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
@@ -68,8 +68,9 @@
 - **Xuất danh sách tổng hợp chi tiết hồ sơ Công an** (`xuat-danh-sach-ho-so-ca`) - Xuất Excel tổng hợp chi tiết hồ sơ công văn Công an theo từng cột tiêu chí tờ khai, BCTC, hóa đơn, vi phạm, nợ thuế tại thư mục CV MOI.
 
 ## Workflows
+### Chung
+- **quản-lý-công-văn-công-an** (`quản-lý-công-văn-công-an`) - off · 0 bước []
 ### Tài chính
-- **Quản lý công văn công an** (`quản-lý-công-văn-công-an`) - active · 2 bước [khai-thac-du-lieu-ho-so -> theo-doi-phan-cong] · Tiếp nhận CV MOI: bóc tách, ghi sổ, tạo folder+MOVE PDF; phân công KT1 in / KT2-KT3 Zalo qua bot CA; dừng sau phân công.
 - **Theo dõi & cập nhật CV trả lời đã ký** (`theo-doi-cv-tra-loi-da-ky`) - active · 1 bước [theo-doi-cv-tra-loi-da-ky] · Xử lý CV trả lời đã ký từ CV MOI (cron 12h) hoặc quét năm 2026 theo lệnh; cập nhật sổ Đang xử lý → Đã hoàn thành.
 ### Vận hành
 - **Bóc tách & Phân công công văn Công an** (`boc-tach-phan-cong-cong-van`) - off · 2 bước [khai-thac-du-lieu-ho-so -> Theo dõi & Phân công công văn] · Bóc tách danh sách doanh nghiệp từ CV Công an, tra cứu DB NNT, phân công cho Tổ KT tương ứng.
@@ -113,5 +114,5 @@
 
 ## Cờ sức khoẻ
 - Workflow trỏ agent KHÔNG tồn tại: Theo dõi & Phân công công văn
-- Agent chưa workflow nào dùng: javis-core, javis-core.conflict-remote-20261111-133623, javis-core.conflict-remote-20261208-082841, kiem-soat-dieu-phoi-quy-trinh, phap-che-chinh-sach-thue
+- Agent chưa workflow nào dùng: javis-core, javis-core.conflict-remote-20261111-133623, javis-core.conflict-remote-20261208-082841, kiem-soat-dieu-phoi-quy-trinh, phap-che-chinh-sach-thue, theo-doi-phan-cong
 - Skill đang tắt: html-to-webcake, phan-tich-cau-hoi-sinh-doi-cheat-sheet, tien-trinh-supervisor-tu-dong

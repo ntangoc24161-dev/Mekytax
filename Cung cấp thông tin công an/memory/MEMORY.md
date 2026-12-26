@@ -200,3 +200,10 @@
 - [Nhánh B 23/12 đã chấp nhận việc t_d761694e2505, vẫn chưa đóng sổ](facts/nhanh-b-24367-chap-nhan-chua-ghi-so-2026-12-23.md) - Anh chấp nhận xong việc nhánh B 23/12; 24367 (14291) đã hoàn thành nhưng trống W/X, bản quét 1985 chưa đóng.
 - [Quét CV MOI 12h 24/12: 2 bản ký 24181 và 13360](facts/quet-cv-moi-12h-2026-12-24.md) - 24181/TCS3-KTr1 trả lời CV 2552 Thuận Giao (folder 315) và 13360/TCS3-KTr2 ngày 01/7 theo 5672/11121; việc t_cc2accfb544d.
 - [Nhánh B 24/12 bản ký 24181 (CV 2552) và 13360 (CV 5672) chưa MOVE khỏi CV MOI](facts/nhanh-b-24181-13360-chua-dong-2026-12-24.md) - Hai PDF 24181 và 13360 còn trong CV MOI; worker không gọi Drive/MOVE dù đã biết folder 315 và 155.
+- [Quét CV MOI 12h 26/12: 2 CV nhánh A 1394 và 14214](facts/quet-cv-moi-12h-2026-12-26.md) - 1394/CSKT-Đ2 Trường Gia Huy (kèm 30613/DON-KTr1 hạn 25/12 đã quá) và 14214/CSHS Winwin hạn 27/12; 7268/8171/docx không chắc A/B.
+- [Chốt Tổ, hạn, số CV cho 1394 và 14214 ngày 26/12](facts/chot-to-han-so-cv-1394-14214-2026-12-26.md)
+- [Chốt MST Win Win và giữ KT3 cho CV 1394/14214 ngày 26/12](facts/xac-nhan-dong-988-989-cv-1394-14214-2026-12-26.md) - Dòng 989 Win Win MST 3603668106 KT1 Nhóm 1; dòng 988 Trường Gia Huy giữ KT3; hạn 27/12 theo CA.
+- [Kết quả nhánh B 26/12 + chốt 1813, 1985, 8171, 7268](facts/ket-qua-nhanh-b-905-967-975-739-746-2026-12-26.md)
+- [Dòng KT2/KT3 trên bản in KT1 ghi 'Tổng hợp chung' kèm tên và MST](facts/quy-tac-ghi-chu-kt2-kt3-tong-hop-chung-tren-ban-in.md) - Bản in KT1 nêu tên và MST từng DN KT2/KT3 trong dòng 'Tổng hợp chung', thay cho cách chỉ đếm số DN.
+- [Chỉ báo 'đã gửi' khi có bằng chứng gửi thật](facts/bao-cao-hoan-thanh-theo-bang-chung-gui.md) - Chỉ báo đã gửi khi có log ok=true, và đổi trạng thái gói ngay lúc đó.
+- [Số trả lời đã chốt cho CV 1813 và CV 1985](facts/so-tra-loi-cv-1813-1985-chot-2026-12-26.md) - CV 1813 trả lời là 23068/TCS3-KTr2; CV 1985 trả lời là 24032/TCS3-KTr2, đã sửa 5 dòng sổ.

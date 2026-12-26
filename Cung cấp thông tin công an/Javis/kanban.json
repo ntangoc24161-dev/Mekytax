@@ -2507,7 +2507,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "cancelled",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -2523,7 +2523,7 @@
       "current_run_id": "",
       "result": "\n[[NEEDS_INPUT]] Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
       "created_at": 1798002370.3243687,
-      "updated_at": 1798014959.8144882,
+      "updated_at": 1798274164.1708224,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -2590,6 +2590,10 @@
         {
           "ts": "2026-12-23 08:35",
           "msg": "blocked -> cancelled: operator cancel (chat): Chạy lại nhánh B 23/12 theo lệnh chủ; lần trước lỗi auth Claude"
+        },
+        {
+          "ts": "2026-12-26 08:36",
+          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -2602,7 +2606,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -2618,7 +2622,7 @@
       "current_run_id": "",
       "result": "Em đã xử lý 2 file bản ký mới trong CV MOI (cron 12h, nhánh B). Em không ghi gì vào sổ và không đổi trạng thái dòng nào. Một file không cần đóng thêm, file còn lại không được phép đóng.\n\nEm đọc sổ sống `Bao_cao_cong_van.xlsx` (md5 88cce9c0…, sửa lần cuối 23/12 02:49) từ Drive. Em chưa quét rộng cả thư mục năm 2026, vì cron đã chỉ đúng 2 file này.\n\n| File | Số hiệu | Kết quả đối chiếu sổ |\n|---|---|---|\n| `TRA LOI CV 14291_CA BAC NINH.pdf` | 24367/TCS3-KTr1, ngày 22/12/2026, trả lời CV 14291/PC03 (Đ2) | Khớp 2 DN: Diệp Ngọc 3603773421 (dòng 739) và Quốc Hằng 3603050535 (dòng 746). |\n| `Bản quét lúc 14:20:37 ngày 22 thg 12, 2026.pdf` | ~24032/TCS3-KTr2, trả lời CV 1985/ANĐT(Đ2) | Khớp 5 MST với dòng 983-987 (folder 338, KT2). |\n\n**24367/TCS3-KTr1 (CV 14291)**\n- Bản này đạt checklist: ký số của Nguyễn Thị Lệ An và Nguyễn Trường Giang, số hiệu TCS3-KTr1.\n- Cả 11 dòng của STT 187 (folder 258, dòng 736-746) đã là `Đã hoàn thành` từ trước, nên không có trạng thái nào cần đổi.\n- Cột W (số CV trả lời) và X (ngày ký) của 2 dòng 739 và 746 còn trống.\n- Em chưa điền W/X. Nếu sếp đồng ý, em điền W = \"CV 24367/TCS3-KTR1\" và X = 22/12/2026 cho 2 dòng này, rồi tải sổ lên lại.\n- Trong bản trả lời này chỉ có 2 DN là DN của TCS3. 9 DN còn lại của CV không nằm trong văn bản.\n\n**~24032/TCS3-KTr2 (CV 1985), không đóng**\n- Bản scan giấy có chữ ký và mộc đỏ của Lê Thị Lan, nhưng số hiệu viết tay chưa chắc. Lần trước OCR từng đọc sai kiểu này (24232 bị đọc thành ~24032).\n- Cả 5 dòng 983-987 đang `Mới` với cột AO là `Tạm ngưng`, không phải `Đang xử lý`. Dòng 983 có ghi chú DB NNT về MST đóng, và AN ghi \"CHƯA ĐỦ CÔNG TY\".\n- Em giữ nguyên các dòng này và báo kiểm soát. Cần sếp xác nhận có hết tạm ngưng không và số hiệu đúng là bao nhiêu (đối chiếu ảnh gốc) rồi mới quyết định đóng.\n\nEm đã tạo 2 file bóc tách trong `ho-so-cv-moi-2026-12/md/`:\n- `24367-TCS3-KTr1-tra-loi-14291.md`\n- `24032-TCS3-KTr2-tra-loi-1985.md`\n\nEm chưa xuất danh sách tổng hợp vì không đóng hồ sơ nào trong lượt này. Hậu tố `-R` cũng chưa đổi: folder 258 có thể đã đủ điều kiện, nhưng em chưa kiểm tên folder.\n\nEm không đụng 3 file tồn trong CV MOI (2 bản quét ngày 17 và 19/12, 2 file zip) vì chúng không mới.",
       "created_at": 1798014966.5686376,
-      "updated_at": 1798020342.616879,
+      "updated_at": 1798279546.7899973,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -2696,6 +2700,10 @@
         {
           "ts": "2026-12-23 10:05",
           "msg": "Nhật ký 00-xu-ly-cv-moi-2026-12-23.md vẫn chỉ phân loại 12:00, chưa ghi kết quả xử lý hay số hiệu đối chiếu 24232/~24032; worker tự báo chưa ghi sổ, chưa UPLOAD_UPDATE, chưa MOVE 2 PDF khỏi CV MOI, chưa -R."
+        },
+        {
+          "ts": "2026-12-26 10:05",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -2812,7 +2820,116 @@
           "msg": "Hai PDF 24181 và 13360 chưa ra khỏi CV MOI: nhật ký 00-xu-ly-cv-moi-2026-12-24.md chỉ còn phân loại 12h, worker tự báo không gọi Drive/MOVE dù folder đích đã biết (315 và 155)."
         }
       ]
+    },
+    {
+      "id": "t_abc672a1e714",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh A 12h 26/12: bóc tách + phân công CV 1394 và 14214",
+      "intent": "Nhánh A 12h 26/12, chỉ 2 hồ sơ mới, DỪNG sau phân công (không soạn thảo). Chạy cửa kiểm scripts/cua-kiem-dong-bao-cao.py trước (READY; telegram ok; VPS không đóng Excel Windows). B1: bóc .md từ OCR, tra DB NNT sheet NNT, phân Tổ KT (cửa TCS3; Vĩnh Cửu=KT2); ô chưa chắc ghi [CHƯA XÁC ĐỊNH] rồi vẫn ghi dòng; ghi sổ sống fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph bằng scripts/ghi-so-bao-cao-an-toan.py rồi UPLOAD_UPDATE (cấm openpyxl.save cả workbook); tạo folder STT, cột B=STT, MOVE PDF khỏi CV MOI. Hồ sơ 1 CV 1394/CSKT-Đ2: MOVE cả hai file vào CÙNG folder — 1394.pdf id 1BT7LjJuiUFz1lG6jjCAJT1DrqhV-ZQvk (Cty TNHH Trường Gia Huy MST 3600914674, 1331 Phạm Văn Thuận P. Trấn Biên, hạn CA 27/12/2026, OCR ho-so-cv-moi-2026-12/md/1394-ocr.txt) và Công văn 1394 CSKT Đ2.pdf id 1PsVxgI7JnVx-RoGSvi5eXCnEph9nVmp- (Thuế TP 30613/DON-KTr1 ngày 24/12 hạn 25/12 đã quá hạn, OCR ho-so-cv-moi-2026-12/md/Công văn 1394 CSKT Đ2-ocr.txt). Hồ sơ 2 CV 14214/CSHS: 14214CSHS.pdf id 1_qO6NwxkS-f5Q8A9Xrbv7jcALMwhQdiX (Cty TNHH Cung ứng nhân lực Winwin, dấu TCS3 4829 ngày 23/12, hạn 27/12/2026; MST chưa đọc được thì [CHƯA XÁC ĐỊNH]; OCR ho-so-cv-moi-2026-12/md/14214CSHS-ocr.txt, ảnh anh-scan/14214CSHS-p1.png p2.png). B2: soạn gói xem trước KT1 in / KT2-KT3 Zalo, GỬI xem trước lên bot CA @Kiem_soat_dieu_phoi_bot; CẤM in/gửi Zalo thật. CẤM đụng CV 7268.pdf, CV 8171.pdf, Hướng xử lý và hồ sơ giải trình rủi ro hóa đơn.docx, bản ký cũ trong CV MOI. Cập nhật nhật ký ho-so-cv-moi-2026-12/00-xu-ly-cv-moi-2026-12-26.md.",
+      "route": "wf:quản-lý-công-văn-công-an",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "blocked",
+      "needs_approval": false,
+      "block_kind": "needs_input",
+      "block_reason": "Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: B2 chưa hoàn thành bước xem trước. Nhiệm vụ yêu cầu gửi PDF xem trước qua bot CA (scripts/gui-telegram-bot-ca.py), nhưng gói xem trước ghi trạng thái 'chua-gui-bot-chua-gui-zalo-chua-in'. Báo cáo nói 'không gửi lại tin bot' trong khi chính nó cũng coi gói là chưa gửi, nên hai điều này mâu thuẫn nhau. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_by": "chat",
+      "chat_id": "web:mxo2pixj97tob30w",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1798262583.217353,
+      "current_run_id": "",
+      "result": "\n[[NEEDS_INPUT]] Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: B2 chưa hoàn thành bước xem trước. Nhiệm vụ yêu cầu gửi PDF xem trước qua bot CA (scripts/gui-telegram-bot-ca.py), nhưng gói xem trước ghi trạng thái 'chua-gui-bot-chua-gui-zalo-chua-in'. Báo cáo nói 'không gửi lại tin bot' trong khi chính nó cũng coi gói là chưa gửi, nên hai điều này mâu thuẫn nhau. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_at": 1798261470.508509,
+      "updated_at": 1798262583.217353,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance": [
+          "Hai hồ sơ 1394 và 14214 đã có file .md bóc tách trong vault; MST/Tổ KT đã điền hoặc ghi [CHƯA XÁC ĐỊNH]",
+          "Nhật ký ho-so-cv-moi-2026-12/00-xu-ly-cv-moi-2026-12-26.md ghi STT, cột B=STT, folder Drive, MOVE PDF (2 file 1394 cùng một folder), kết quả ghi sổ bằng scripts/ghi-so-bao-cao-an-toan.py và UPLOAD_UPDATE fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph",
+          "CV 7268.pdf, CV 8171.pdf, file Hướng xử lý và hồ sơ giải trình rủi ro hóa đơn.docx và các bản ký cũ không bị MOVE/sửa",
+          "Gói xem trước phân công B2 (KT1 in / KT2-KT3 Zalo) đã ghi và đã gửi bot @Kiem_soat_dieu_phoi_bot; chưa soạn thảo trả lời, chưa in, chưa gửi Zalo thật"
+        ],
+        "specifier": "ai",
+        "handoff": [
+          "Chủ xem trước trên bot @Kiem_soat_dieu_phoi_bot rồi chốt in KT1 / gửi Zalo KT2-KT3",
+          "Sau bàn giao: cập nhật cột O = Đang xử lý trên sổ"
+        ],
+        "agent": {
+          "slug": "khai-thac-du-lieu-ho-so",
+          "name": "Khai thác dữ liệu hồ sơ",
+          "key": ""
+        },
+        "route": "wf:quản-lý-công-văn-công-an",
+        "capability": "external-write",
+        "run_seconds": 650,
+        "acceptance_from": "done",
+        "qa": [
+          {
+            "kind": "acceptance_fix",
+            "q": "Vault không có file .md bóc tách 1394/14214 (chỉ OCR .txt, không có Tổ KT trên file) và không có gói xem trước B2 đã ghi/gửi bot CA; B2 tự nhận chỉ rà sổ, không gửi.",
+            "a": "Vault không có file .md bóc tách 1394/14214 (chỉ OCR .txt, không có Tổ KT trên file) và không có gói xem trước B2 đã ghi/gửi bot CA; B2 tự nhận chỉ rà sổ, không gửi.",
+            "by": "checker",
+            "asked_at": 1798262164.6576567,
+            "answered_at": 1798262164.657657,
+            "progress": "**B2 dừng ở bước xem trước. Không in, không gửi Zalo, không đổi cột O.** Theo đúng chỉ đạo của anh, mình chỉ rà sổ.\n\n**Kiểm sổ sống** (tải bản Drive `1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph`, chỉ đọc, 1050 dòng):\n\n| Dòng | Tổ (M) | Nhóm (N) | Trạng thái (O) | Ghi chú |\n|---|---|---|---|---|\n| 988 | KT3 | trống (đúng) | Mới | Trường Gia Huy, MST 3600914674, khớp báo cáo B1 |\n| 989 | [CHƯA XÁC ĐỊNH] | trống | Mới | Winwin, MST chưa xác định, khớp báo cáo B1 |\n\nHai dòng B1 đã có trong sổ sống, nên B1 đã ghi đúng. Cột O chưa đổi, đúng vì chưa có bàn giao thật.\n\n**Các dòng Mới khác** (không thuộc đợt B1 này, mình chưa đụng vào):\n\n| Dòng | Tổ (M) | Nhóm (N) | Vấn đề |\n|---|---|---|---|\n| 820 | HKD4 | trống | Ngoài TCS3, thiếu Q |\n| 821 | KT1 | trống | KT1 chưa có nhóm |\n| 822 | KT1 | trống | KT1 chưa có nhóm, thiếu Q |\n| 864 | trống | trống | \"132 cty đính kèm\", cần bóc tách |\n| 977 | KT2 | trống | Chờ gửi Zalo, chưa chốt |\n| 978 | KT1 | Nhóm 3 | Có nhóm nhưng chưa in |\n| 979, 981 | KT2 | trống | Chờ gửi Zalo, chưa chốt |\n| 980 | KT3 | trống | Chờ gửi Zalo, chưa chốt |\n| 987 | KT1 | Nhóm 4 | Có nhóm nhưng chưa in |\n\n**Việc anh cần quyết** (từ báo cáo B1, chưa xử lý):\n1. Có chốt MST Winwin 3603668106 cho dòng 989 không? Nếu có, mình gán Tổ KT1 và nhóm 1 theo con trỏ.\n2. Hạn 1394 của Thuế TP (25/12) đã qua. Có xử lý theo hạn CA 27/12 không?\n3. Chốt in hay gửi Zalo cho dòng 988 (KT3) khi anh sẵn sàng. Khi đó mình mới đổi O sang \"Đang xử lý\".\n\n**Chưa xác minh:** mình không kiểm được tin xem "
+          },
+          {
+            "q": "Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: B2 chưa hoàn thành bước xem trước. Nhiệm vụ yêu cầu gửi PDF xem trước qua bot CA (scripts/gui-telegram-bot-ca.py), nhưng gói xem trước ghi trạng thái 'chua-gui-bot-chua-gui-zalo-chua-in'. Báo cáo nói 'không gửi lại tin bot' trong khi chính nó cũng coi gói là chưa gửi, nên hai điều này mâu thuẫn nhau. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1798262583.2173388,
+            "progress": "[[NEEDS_INPUT]] Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: B2 chưa hoàn thành bước xem trước. Nhiệm vụ yêu cầu gửi PDF xem trước qua bot CA (scripts/gui-telegram-bot-ca.py), nhưng gói xem trước ghi trạng thái 'chua-gui-bot-chua-gui-zalo-chua-in'. Báo cáo nói 'không gửi lại tin bot' trong khi chính nó cũng coi gói là chưa gửi, nên hai điều này mâu thuẫn nhau. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+          }
+        ],
+        "acceptance_fixes": 1
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-26 05:04",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-26 05:04",
+          "msg": "claimed by worker:37:f0448436"
+        },
+        {
+          "ts": "2026-12-26 05:05",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-26 05:05",
+          "msg": "claimed by worker:37:b99fc796"
+        },
+        {
+          "ts": "2026-12-26 05:16",
+          "msg": "Vault không có file .md bóc tách 1394/14214 (chỉ OCR .txt, không có Tổ KT trên file) và không có gói xem trước B2 đã ghi/gửi bot CA; B2 tự nhận chỉ rà sổ, không gửi."
+        },
+        {
+          "ts": "2026-12-26 05:16",
+          "msg": "claimed by worker:37:0f3b8bad"
+        },
+        {
+          "ts": "2026-12-26 05:23",
+          "msg": "Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: B2 chưa hoàn thành bước xem trước. Nhiệm vụ yêu cầu gửi PDF xem trước qua bot CA (scripts/gui-telegram-bot-ca.py), nhưng gói xem trước ghi trạng thái 'chua-gui-bot-chua-gui-zalo-chua-in'. Báo cáo nói 'không gửi lại tin bot' trong khi chính nó cũng coi gói là chưa gửi, nên hai điều này mâu thuẫn nhau. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        }
+      ]
     }
   ],
-  "updated": 1798089551.4918725
+  "updated": 1798279546.8846223
 }

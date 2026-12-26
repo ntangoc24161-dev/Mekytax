@@ -2,7 +2,7 @@
 
 Bản in cho nhóm = bản sao scan công văn gốc, đóng lên trang 1:
 NHÓM n (tên ngắn thành viên), MST + tên công ty KT1, ngày giao cần cung cấp.
-Nếu cùng CV còn DN KT2/KT3: thêm 1 dòng ghi chú ngắn (không liệt kê tên DN đó).
+Nếu cùng CV còn DN KT2/KT3: thêm 1 dòng "Tổng hợp chung" nêu tên + MST từng DN KT2/KT3 (quy tắc chung, chốt 26/12/2026).
 Không đóng họ tên đầy đủ. Không ghi đè file gốc trong thư mục CV.
 Phiếu nội bộ Nhom_n.pdf là tờ riêng (chỉ DN KT1). Không in theo cán bộ.
 Lọc: Tổ = KT1, cột N = Nhóm 1..4.
@@ -71,16 +71,17 @@ def chuan_hoa_to(to: str) -> str:
     return t
 
 
-def ghi_chu_to_khac(counts: dict[str, int]) -> str:
-    """Một dòng ngắn khi CV còn DN KT2/KT3. Không liệt kê tên công ty."""
-    parts = []
-    for to in ("KT2", "KT3"):
-        n = int(counts.get(to) or 0)
-        if n:
-            parts.append(f"{n} DN {to}")
-    if not parts:
+def ghi_chu_to_khac(dns: list[tuple[str, str, str]]) -> str:
+    """Một dòng "Tổng hợp chung" khi CV còn DN KT2/KT3: tên + MST từng DN.
+
+    dns: danh sách (tổ, MST, tên) của DN KT2/KT3 cùng số CV, đã khử trùng MST.
+    """
+    if not dns:
         return ""
-    return "Ghi chú: CV còn " + ", ".join(parts) + " (không giao nhóm này)."
+    parts = []
+    for to, mst, ten in dns:
+        parts.append(f"1 DN {to} - {ten} (MST {mst})" if mst else f"1 DN {to} - {ten}")
+    return "Tổng hợp chung: " + "; ".join(parts) + "."
 
 
 def find_cv_pdf(folder_no, so_cv) -> Path | None:
@@ -107,7 +108,7 @@ def find_cv_pdf(folder_no, so_cv) -> Path | None:
 def stamp_cv(src: Path, jobs: list[dict], dest: Path) -> int:
     """Copy original scan; stamp group, KT1 companies, handover date on page 1.
 
-    Nếu cùng CV còn DN KT2/KT3: thêm 1 dòng ghi chú ngắn (không liệt kê tên DN đó).
+    Nếu cùng CV còn DN KT2/KT3: thêm 1 dòng "Tổng hợp chung" (tên + MST DN KT2/KT3).
     """
     doc = pymupdf.open(src)
     pg = doc[0]
@@ -216,8 +217,8 @@ def scan(so_cv_filter: str, reprint: bool):
     cur = {}
     jobs = []
     skip = []
-    # Đếm DN KT2/KT3 theo số CV (kể cả dòng phụ kế thừa số CV) để ghi chú ngắn trên overlay.
-    dem_to_theo_cv: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    # Gom DN KT2/KT3 theo số CV (kể cả dòng phụ kế thừa số CV) để ghi "Tổng hợp chung" trên overlay.
+    dn_ngoai_nhom: dict[str, dict[str, tuple[str, str, str]]] = defaultdict(dict)
     want = so_cv_filter.replace(" ", "").upper()
     for n, r in enumerate(ws.iter_rows(min_row=5, values_only=True), 5):
         vals = list(r) + [None] * 20
@@ -243,7 +244,7 @@ def scan(so_cv_filter: str, reprint: bool):
         so_now = so or cur.get("so") or ""
         # Đếm mọi DN có MST/tên thuộc KT2/KT3 cùng số CV (không phụ thuộc trạng thái in).
         if so_now and (mst or ten) and to in {"KT2", "KT3"}:
-            dem_to_theo_cv[so_now][to] += 1
+            dn_ngoai_nhom[so_now].setdefault(mst or ten, (to, mst, ten))
         if want and want not in so_now.replace(" ", "").upper():
             continue
         ok_tt = tt == "Mới" or (reprint and tt == "Đang xử lý")
@@ -273,7 +274,7 @@ def scan(so_cv_filter: str, reprint: bool):
     wb.close()
     for j in jobs:
         so_cv = (j.get("cv") or {}).get("so") or ""
-        j["ghi_chu_to"] = ghi_chu_to_khac(dem_to_theo_cv.get(so_cv, {}))
+        j["ghi_chu_to"] = ghi_chu_to_khac(list(dn_ngoai_nhom.get(so_cv, {}).values()))
     return jobs, skip
 
 

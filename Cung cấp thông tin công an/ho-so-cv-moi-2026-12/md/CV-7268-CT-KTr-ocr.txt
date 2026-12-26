@@ -1,0 +1,20 @@
+# 7268/CT-KTr - Cục Thuế (Bộ Tài chính)
+# File: CV 7268.pdf (id 1EpJ1Gtf3JLSjAD1gYqWgTklr_Iwm-0gi)
+# Nguồn: scan, không lớp chữ; đọc từ ảnh CV-7268-p1.png / p2.png ngày 26/12/2026
+# Phân loại 12h 26/12: KHÔNG phải nhánh A (ban hành Cục Thuế, không phải CA yêu cầu cung cấp HS NNT TCS3), KHÔNG phải nhánh B (không phải bản ký TCS3).
+
+BỘ TÀI CHÍNH - CỤC THUẾ
+Số: 7268/CT-KTr
+V/v rà soát, xử lý hóa đơn không hợp pháp
+Hà Nội, ngày 30 tháng 9 năm 2026
+
+Kính gửi:
+- Các Thuế tỉnh, thành phố
+- Chi cục Thuế Doanh nghiệp lớn
+- Chi cục Thuế Thương mại điện tử
+
+Cục Thuế nhận được Công văn số B1246/CV-VPCQCSĐT-Đ2 ngày 29/8/2026 của CQCSĐT Công an tỉnh Hà Tĩnh về vụ án "Mua bán trái phép hóa đơn" liên quan Vũ Hải Đông Dương (sinh 1991) theo QĐ khởi tố B94/QĐ-VPCQCSĐT ngày 31/12/2025.
+
+Nội dung chính: rà soát 28 NNT + 3.122 cơ quan/DN/cá nhân có hành vi mua bán/sử dụng hóa đơn xuất khống; khai thác dữ liệu HĐĐT 01/2025-09/2026; cung cấp đầu mối về dhthu01@gdt.gov.vn trước 15/10/2026.
+
+Không đưa vào luồng cung cấp hồ sơ Công an (NHAP_HO_SO / workflow quản-lý-công-văn-công-an).

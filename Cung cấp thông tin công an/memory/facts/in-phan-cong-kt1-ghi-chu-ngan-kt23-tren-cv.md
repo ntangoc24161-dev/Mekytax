@@ -1,4 +1,5 @@
 ---
+superseded_by: quy-tac-ghi-chu-kt2-kt3-tong-hop-chung-tren-ban-in
 type: decision
 created: 2026-12-23
 updated: 2026-12-23
@@ -11,3 +12,7 @@ Khi in phân công KT1 theo nhóm, nếu cùng số công văn còn doanh nghi�
 **Vì sao:** Anh chọn phương án 4 ngày 23/12/2026 khi thiết kế lại in phân công KT1 (bổ sung nhận biết DN tổ khác mà không phình phiếu).
 
 **Áp dụng:** Skill `in-phan-cong-kt1`; script `scripts/in_phieu_nhom_kt1.py` (hàm `ghi_chu_to_khac` + overlay `stamp_cv`).
+
+
+## Lịch sử
+- [2026-12-26] Bị thay thế bởi [[quy-tac-ghi-chu-kt2-kt3-tong-hop-chung-tren-ban-in]] (user đổi thông tin).
