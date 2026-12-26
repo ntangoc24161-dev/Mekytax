@@ -4,7 +4,7 @@ import xlrd
 import csv
 import re
 
-target = r"\\?\G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH"
+target = r"\\?\D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH"
 
 # 1. Inspect 9. TRIQUYEN
 tq_path = os.path.join(target, "9. TRIQUYEN", "2025 Trí Quyên", "PHU LUC 01-1, 02-1 TRIQUYEN Q1.2025.xlsx")

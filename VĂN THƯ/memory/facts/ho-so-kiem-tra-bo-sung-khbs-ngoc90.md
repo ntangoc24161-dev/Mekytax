@@ -11,7 +11,7 @@ Theo file `KHBS-NGOC90.xlsx`, cán bộ Ngọc 90 được phân công kiểm tr
 - STT 22: CÔNG TY TNHH NÔNG SẢN LƯU HOÀI ANH (MST: 3603057410, niên độ 2022-2025): mời lần 1
 - STT 23: CÔNG TY TNHH THIẾT BỊ CÔNG NGHIỆP HUY KHANG (MST: 3603755214, niên độ 2020-2025): mời lần 1
 
-Người dùng tự cập nhật địa chỉ trụ sở vào cột 'Địa chỉ trụ sở' của file phân công (G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Ke hoach nam\). Hạn của thông báo mời lần 1 là 20/11/2026.
+Người dùng tự cập nhật địa chỉ trụ sở vào cột 'Địa chỉ trụ sở' của file phân công (D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Ke hoach nam\). Hạn của thông báo mời lần 1 là 20/11/2026.
 
 Tính đến 13/11/2026, thư mục THONG BAO MOI chỉ còn 3 file chốt. Các file TB cũ đã xóa theo yêu cầu người dùng:
 - `To_trinh_ban_hanh_TB_moi_CCTT_Lan1_2_DN_Bo_sung.docx` (tờ trình chỉ còn Lưu Hoài Anh STT 1 và Huy Khang STT 2)

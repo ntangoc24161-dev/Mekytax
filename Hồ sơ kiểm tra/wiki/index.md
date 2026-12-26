@@ -64,3 +64,6 @@ _(Chưa có trang wiki nào. Thả source vào `sources/` rồi bảo Javis "ti�
 - [[Tách chi phí bán hàng và chi phí quản lý doanh nghiệp khi PTDN chỉ có mã 24 gộp]] - Khi PTDN02 chỉ có một dòng mã 24 Chi phí quản lý kinh doanh (gộp) và không có th
 - [[Cỡ chữ bảng số liệu biên bản trên phôi hồ sơ kiểm tra]] - Bảng số liệu trong Biên bản xác nhận số liệu, Biên bản kiểm tra và bảng denser (
 - [[Quy chuẩn tờ trình ban hành Quyết định kiểm tra thuế theo kế hoạch]] - Tờ trình ban hành Quyết định kiểm tra trên phôi kế hoạch sau cập nhật tối 21/12/
+- [[Quy cách điền phân tích dọc ngang file PTDN trong thư mục 1.3]] - Khi điền bản phân tích dọc-ngang cho 2 file Excel trong thư mục 1.3, phạm vi số
+- [[Quy trình dọn thư mục trùng MST trong 1. TD]] - Khi chuyển vụ vào `1. TD` bị trùng số thứ tự rồi đồng bộ, có thể sinh hai thư mụ
+- [[Đồng bộ thư mục 0. BIEN BAN từ ổ làm việc sang Drive File Stream]] - Khi ổ làm việc cục bộ và Drive File Stream không mirror tự động, sau mỗi lần tạo

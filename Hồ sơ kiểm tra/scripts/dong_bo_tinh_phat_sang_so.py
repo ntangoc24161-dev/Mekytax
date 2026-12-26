@@ -17,7 +17,7 @@ from pathlib import Path
 from datetime import datetime
 import openpyxl
 
-BASE_DIR = Path(r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT")
+BASE_DIR = Path(r"D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT")
 SO_PATH = BASE_DIR / r"00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm"
 TD_DIR = BASE_DIR / r"2026\1. TD"
 

@@ -6,7 +6,7 @@ source: chat 2026-11-09 (2607e2ee)
 ---
 Trưởng phòng chốt 8 quy ước vận hành dây chuyền xử lý công văn cảnh báo (02:00 09/11/2026), đã ghi vào workflow `day-chuyen-xu-ly-cv-canh-bao`, skill `theo-doi-cv-canh-bao-rui-ro`, agent `tra-cuu-tai-cv-ioffice` và agent QC:
 
-1. **Hộp thư đến chính thức:** `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\HO SO MOI`. Đường dẫn cũ `01_HO SO CONG AN CHUYEN DEN\2026\HO SO MOI` đã không còn tồn tại.
+1. **Hộp thư đến chính thức:** `D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\HO SO MOI`. Đường dẫn cũ `01_HO SO CONG AN CHUYEN DEN\2026\HO SO MOI` đã không còn tồn tại.
 2. **Phạm vi mặc định:** lấy TẤT CẢ tệp trong thư mục, không lọc theo số CV.
 3. **Phân nhánh lưu trữ theo NGUỒN GỐC, không theo cơ quan ký:** hồ sơ có gốc Công an thì vào `01_HO SO CONG AN CHUYEN DEN` kể cả khi cơ quan thuế ký chuyển tiếp. CV 7268/CT-Ktr ngày 30/9/2026 của Cục Thuế có gốc là CV B1246/CV-VPCQCSĐT-Đ2 ngày 29/8/2026 của CSĐT Công an Hà Tĩnh, nên đi nhánh Công an.
 4. **Mẫu tên:** `<Năm>_<Số CV>_<CO QUAN BAN HANH>_<SO DN F0>_<HAU TO>`. `SO DN F0` là số lượng doanh nghiệp bên bán (ví dụ 28). Dấu `/` trong số CV đổi thành `_`. Hậu tố bắt buộc để phân biệt tệp cùng công văn: CV, TT, TRIENKHAI, DS, PL.

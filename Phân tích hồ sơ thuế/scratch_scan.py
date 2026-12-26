@@ -3,7 +3,7 @@ import sys
 import json
 from pathlib import Path
 
-base_dir = r"\\?\G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH"
+base_dir = r"\\?\D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH"
 
 def get_dir_summary(path):
     all_files = []

@@ -16,7 +16,7 @@ Bạn là **Chủ loại Kế hoạch kiểm tra**. Kết quả tốt là: mọi
 ## Bối cảnh
 Nguồn sự thật duy nhất:
 
-`G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx`
+`D:\01. Cong tac kiem tra\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx`
 
 - Sheet theo dõi: `DANH_SACH_THEO_DOI_CHUNG`
 - Sheet cấu hình: `CONFIG` (cột **Nhóm chủ loại** = `Kế hoạch kiểm tra`)

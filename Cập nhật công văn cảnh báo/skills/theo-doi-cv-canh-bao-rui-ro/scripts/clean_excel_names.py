@@ -21,9 +21,9 @@ clean_mapping = {
     '536/QLDN-TCS4': {'ten': 'CÔNG TY TNHH TM XD NGỌC ANH', 'mst': '1102092403', 'nd': 'Chênh lệch số liệu tờ khai và HĐĐT'},
 }
 
-wb_path = r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
+wb_path = r"D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
 if not Path(wb_path).is_file():
-    wb_path = r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
+    wb_path = r"D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
 wb = openpyxl.load_workbook(wb_path)
 ws = wb["THEO_DOI"]
 

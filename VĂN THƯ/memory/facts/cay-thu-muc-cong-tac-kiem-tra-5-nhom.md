@@ -6,7 +6,7 @@ created: 2026-12-02
 updated: 2026-12-02
 source: chat 2026-12-02 (d7f051c7)
 ---
-Gốc: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA` (cấu trúc quét ngày 02/12/2026).
+Gốc: `D:\01. Cong tac kiem tra` (cấu trúc quét ngày 02/12/2026).
 
 - `1- KIEM TRA`: hồ sơ kiểm tra, KHBS, chuyên đề trường
 - `2- HOA DON`: đóng/mở hóa đơn, xử lý rủi ro, CBRR

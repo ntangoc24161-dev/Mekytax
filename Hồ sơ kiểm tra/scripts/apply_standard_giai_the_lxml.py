@@ -9,7 +9,7 @@ import win32com.client
 
 bak_docx = r"D:\SECOND BRAIN\javis-os\brains\Hồ sơ kiểm tra\templates\MAUTONG HOP GIAI THE.bak-truoc-chuan-hoa-20261113.docx"
 target_docx = r"D:\SECOND BRAIN\javis-os\brains\Hồ sơ kiểm tra\templates\MAUTONG HOP GIAI THE.docx"
-excel_path = r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm"
+excel_path = r"D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm"
 
 # 1. Restore from clean backup
 shutil.copy2(bak_docx, target_docx)

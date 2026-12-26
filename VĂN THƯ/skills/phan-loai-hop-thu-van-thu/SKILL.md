@@ -14,8 +14,8 @@ updated: '2026-12-06'
 
 ## Chuẩn bị
 
-- **Hộp thư nguồn:** `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\VAN THU`
-- **Thư mục gốc (`{GỐC}`):** `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA`
+- **Hộp thư nguồn:** `D:\01. Cong tac kiem tra\VAN THU`
+- **Thư mục gốc (`{GỐC}`):** `D:\01. Cong tac kiem tra`
 - **Bảng map nguồn sự thật:** `wiki/Map loại việc công tác kiểm tra.md`
 - **Công cụ OCR:** PyMuPDF (`fitz`) trích lớp chữ có sẵn + MCP `ocr` của thẻ **PaddleOCR** (`PP-OCRv6`) để đọc trang scan hoặc ảnh cắt vùng con dấu số hiệu/ngày ký ở đầu trang 1.
 

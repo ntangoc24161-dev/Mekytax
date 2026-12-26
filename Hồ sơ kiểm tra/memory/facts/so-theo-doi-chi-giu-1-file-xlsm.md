@@ -11,7 +11,7 @@ updated: 2026-11-06
 **Vì sao:** Tên cũ `Danh sach kiem tra quyet toan - JAVIS PRO.xlsm` / `.xlsx` đã bỏ; giữ song song nhiều bản dễ lệch dữ liệu. File gốc `Danh sach kiem tra quyet toan.xlsx` chỉ để tham chiếu, không phải file làm việc.
 
 **Áp dụng:**
-- Đường dẫn: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\`
+- Đường dẫn: `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\`
 - File làm việc: **`Danh sach kiem tra quyet toan pro.xlsm`**
 - File gốc giữ nguyên: `Danh sach kiem tra quyet toan.xlsx`
 - **Không tạo** file `.bak` / bản sao lưu sổ trong `00. Theo doi chung\` (đã dọn sạch bak ngày 06/11/2026). Nếu cần backup tạm khi sửa, đặt ngoài thư mục này rồi xóa sau khi xong.

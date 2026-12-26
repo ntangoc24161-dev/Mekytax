@@ -28,13 +28,13 @@ import build_bien_ban_ho_so_ve_vpt as base
 BRAIN_DIR = SCRIPT_DIR.parent
 TEMPLATE_PATH = BRAIN_DIR / "templates" / "MAUTONG HOP.docx"
 TARGET_DIR = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA"
     r"\1. KIEM TRA TAI TRU SO NNT\2026\1. TD"
     r"\12. TT_BIEN_HOA_3603883505\0. BIEN BAN"
 )
 BANG_TINH_PATH = TARGET_DIR / "Bang tinh.xlsx"
 EXCEL_SO = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA"
     r"\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung"
     r"\Danh sach kiem tra quyet toan pro.xlsm"
 )

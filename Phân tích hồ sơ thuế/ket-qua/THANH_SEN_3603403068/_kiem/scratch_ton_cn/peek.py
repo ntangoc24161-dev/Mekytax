@@ -1,5 +1,5 @@
 import sys, glob, xlrd, openpyxl
-B = "G:/Other computers/My Laptop/1. CONG TAC KIEM TRA/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/1. TD/15. THANH SEN_3603403068/2. HO SO NNT CUNG CAP/"
+B = "D:/01. Cong tac kiem tra/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/1. TD/15. THANH SEN_3603403068/2. HO SO NNT CUNG CAP/"
 pats = sys.argv[1:]
 for pat in pats:
     for f in glob.glob(B + pat):

@@ -7,7 +7,7 @@ updated: 2026-10-13
 ---
 Ngày 13/10/2026 user yêu cầu di chuyển thư mục `Tâm hoàng phát- 3603721832` (CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TÂM HOÀNG PHÁT, MST 3603721832) sang `1. TD` và cập nhật số thứ tự mới, rồi nhắn **Làm luôn**.
 
-Đích: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD`.
+Đích: `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD`.
 
 Alias nguồn cần dò: `Tâm hoàng phát- 3603721832` / `TAM_HOANG_PHAT_3603721832` / `4. TAM HOANG PHAT` trong `KE HOACH`.
 

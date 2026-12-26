@@ -8,7 +8,7 @@ source: chat 2026-11-09 (3bdd06d2)
 ---
 User chốt ngày 09/11/2026: cập nhật sheet CDKT và KQKDSXKD của Công ty TNHH Thanh Thanh Phương (MST 3600840461) cho kỳ 2021-2025. Bản nhớ trước ghi 2022-2025 là giả định lúc tạo phôi (copy vụ Nhất Vinh và Huy Thành Phát vì chưa thấy MST trên sổ), user đã sửa.
 
-File: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH\THANH_THANH_PHUONG_3600840461\0. BIEN BAN\Bang tinh.xlsx`
+File: `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH\THANH_THANH_PHUONG_3600840461\0. BIEN BAN\Bang tinh.xlsx`
 
 Header `CDKT!F5:F8`: Từ năm 2021 đến năm 2025; MST 3600840461; Công ty TNHH Thanh Thanh Phương; Thành phố Biên Hòa - Thuế cơ sở 3 tỉnh Đồng Nai. `KQKDSXKD!F5:F7` lấy bằng công thức từ CDKT.
 

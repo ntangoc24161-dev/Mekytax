@@ -16,4 +16,4 @@ User chốt 24/12/2026: số **giảm lỗ** vụ Thanh Thanh Phương (MST 3600
 - Sheet `CHUYEN LO`: cột L = I trừ H, cột M = G cộng L, M27 = 965.696.253; đã sửa ghi chú cũ ở K26 và K27.
 - Truy thu TNDN giữ 7.819.993 (2023: 6.126.197; 2025: 1.693.796).
 - Đoạn chuyển lỗ 2021-2023 đang dẫn Điều 16 Thông tư 78/2014/TT-BTC. Năm 2025 chưa có điều khoản vì chưa chốt.
-- Chưa cập nhật: `TONG HOP.pdf` (bản 16/12); bản ổ G: của `Bang tinh.xlsx` và `TONG HOP.docx` (đã sửa bản Excel đang mở tại `D:\01. Cong tac kiem tra\WORK\`). Sổ trên G: đã sửa AX24. BBXN không thêm dòng chuyển lỗ.
+- Chưa cập nhật: `TONG HOP.pdf` (bản 16/12); bản ổ G: của `Bang tinh.xlsx` và `TONG HOP.docx` (đã sửa bản Excel đang mở tại `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\`). Sổ trên G: đã sửa AX24. BBXN không thêm dòng chuyển lỗ.

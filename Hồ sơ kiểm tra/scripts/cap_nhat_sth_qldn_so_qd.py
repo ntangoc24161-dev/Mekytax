@@ -19,11 +19,11 @@ if sys.stdout and hasattr(sys.stdout, "reconfigure"):
 BRAIN = Path(r"D:\SECOND BRAIN\javis-os\brains\Hồ sơ kiểm tra")
 WORK = BRAIN / "temp_test" / "sth_inspect"
 G_BB = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA"
     r"\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\11. SON TIEN HAI\0. BIEN BAN"
 )
 G_SO = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA"
     r"\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung"
     r"\Danh sach kiem tra quyet toan pro.xlsm"
 )

@@ -2,8 +2,8 @@
 name: Lập hồ sơ kiểm tra thuế
 description: "Vận hành sổ Excel JAVIS PRO và app hồ sơ kiểm tra: thêm vụ từ DB NNT, xuất Word DI trình ký, kết nối Mail Merge trực tiếp từ 01_DA_BAN_HANH."
 group: Tài chính
-updated: '2026-12-06'
-learned_updated: '2026-12-06'
+updated: '2026-12-26'
+learned_updated: '2026-12-26'
 ---
 
 # Lập hồ sơ kiểm tra thuế
@@ -21,7 +21,7 @@ Chuỗi nghiệp vụ từ sổ theo dõi Excel (JAVIS PRO) tới xuất bộ Wo
 **Thư mục `0. BIEN BAN` và file `Bang tinh.xlsx` (làm trước khi nhập liệu / xuất hồ sơ đi):**
 
 Đường gốc vụ theo năm, ví dụ:
-`G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\<số>. <TÊN CÔNG TY>\`
+`D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\<số>. <TÊN CÔNG TY>\`
 hoặc thư mục kế hoạch `...\KE HOACH\<TEN>_<MST>\`.
 
 1. Trong thư mục công ty, tạo `0. BIEN BAN\` nếu chưa có (nơi lưu chung `Bang tinh.xlsx`, `TONG HOP.docx`, QĐ riêng, `hoso.zip`).
@@ -31,14 +31,14 @@ hoặc thư mục kế hoạch `...\KE HOACH\<TEN>_<MST>\`.
 
 **Sổ Excel theo dõi** (thư mục sổ theo dõi):
 
-`G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\`
+`D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\`
 
 - File làm việc: **`Danh sach kiem tra quyet toan pro.xlsm`** (bật Enable Content).
 - File gốc tham chiếu (giữ nguyên): `Danh sach kiem tra quyet toan.xlsx`.
 - **Không tạo** file `.bak` / bản sao sổ trong `00. Theo doi chung\`.
 - Không dùng tên cũ `Danh sach kiem tra quyet toan - JAVIS PRO.xlsm` / `.xlsx`.
 
-**DB NNT:** bản làm việc `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\DB NNT.xls` (SpreadsheetML ~454 MB, sheet `NNT`). Bản `I:\My Drive\DB NNT.xls` là nguồn gốc. Parse regex/`<Cell ss:Index>`, không mở bằng Excel COM.
+**DB NNT:** bản làm việc `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\DB NNT.xls` (SpreadsheetML ~454 MB, sheet `NNT`). Bản `I:\My Drive\DB NNT.xls` là nguồn gốc. Parse regex/`<Cell ss:Index>`, không mở bằng Excel COM.
 
 **App xuất Word:** `D:\01. Cong tac kiem tra\HO SO KIEM TRA\app` - mở `chay.bat`, trang `http://127.0.0.1:8000`.
 
@@ -95,6 +95,7 @@ Có số thật thì thay `--qd` bằng số chính thức. Bỏ `--docs` thì l
 6. Script in `LOI` / `CANH BAO` / `CHUA XUAT` → đưa nguyên chữ cho user, không tự xác nhận, không xuất lần hai.
 7. Thành công → trả thư mục `output\<MST>\<số-QĐ, dấu / thành ->\<mốc thời gian>\`, danh sách file, `hoso.zip`. Nhắc mở Word điền chỗ ký. Khi có Số QĐKT thật: cập nhật Excel + app rồi xuất lại.
 8. **Tự động chuyển trạng thái sổ theo dõi và di chuyển thư mục**: Ngay khi hoàn tất tạo/xuất bộ hồ sơ đi (trình ký) hoặc khi vụ việc chuyển sang trạng thái `1. Đã ban hành`, tự động cập nhật sổ `Danh sach kiem tra quyet toan pro.xlsm` chuyển hồ sơ sang sheet `01_DA_BAN_HANH` và đồng thời di chuyển thư mục công ty sang thư mục `1. TD` (đặt STT nối tiếp), không cần chờ đến khi có Số QĐKT chính thức và không hỏi lại người dùng. Luôn giữ nguyên file gốc `Danh sach kiem tra quyet toan.xlsx` để tham chiếu.
+9. **Chỉ lưu trên D (chốt 2026-12-26)**: chỉ đọc và ghi trên `D:\01. Cong tac kiem tra`; không chép sang Drive G, trừ khi user yêu cầu rõ trong lượt đó.
 
 ## Bẫy
 

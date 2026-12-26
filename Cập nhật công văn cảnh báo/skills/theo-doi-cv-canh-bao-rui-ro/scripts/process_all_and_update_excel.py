@@ -19,7 +19,7 @@ import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 
 BASE_ARCHIVE = Path(r"D:\01. Cong tac kiem tra\HO SO CONG VAN CANH BAO\2026")
-EXCEL_PATH = Path(r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx")
+EXCEL_PATH = Path(r"D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx")
 BACKUP_DIR = EXCEL_PATH.parent / "Sao lưu"
 BACKUP_DIR.mkdir(parents=True, exist_ok=True)
 

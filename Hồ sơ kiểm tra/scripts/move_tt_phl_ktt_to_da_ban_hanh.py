@@ -3,7 +3,7 @@ import os
 import shutil
 import win32com.client as win32
 
-excel_path = r'G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm'
+excel_path = r'D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm'
 
 # Ensure backup exists
 backup_dir = r'D:\SECOND BRAIN\javis-os\brains\Hồ sơ kiểm tra\backups'

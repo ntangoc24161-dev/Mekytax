@@ -13,7 +13,7 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
 SO_THEO_DOI = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO"
+    r"D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO"
     r"\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
 )
 BACKUP_DIR = SO_THEO_DOI.parent / "Sao lưu"

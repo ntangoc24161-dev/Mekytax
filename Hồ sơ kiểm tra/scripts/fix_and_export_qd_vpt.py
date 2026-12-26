@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_standardized_ho_so as base
 
 TARGET = (
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA"
     r"\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\9. VAN PHAT THANH\0. BIEN BAN"
 )
 TONG = os.path.join(TARGET, "TONG HOP.docx")

@@ -17,7 +17,7 @@ steps:
       A. iOffice: đăng nhập VNPT iOffice Đồng Nai, tra theo trích yếu hoặc số CV hoặc khoảng ngày,
          tải tệp về D:\HO SO CONG VAN CANH BAO theo năm và tháng, giải nén zip.
       B. Google Drive: liệt kê tệp trong thư mục được chỉ định. HỘP THƯ ĐẾN chính thức, chốt 09/11/2026:
-         G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\HO SO MOI
+         D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\HO SO MOI
          Đường dẫn cũ 01_HO SO CONG AN CHUYEN DEN\2026\HO SO MOI ĐÃ KHÔNG CÒN TỒN TẠI, đừng dùng.
          Mặc định lấy TẤT CẢ tệp trong thư mục, không lọc theo số CV, trừ khi {{input}} ghi phạm vi hẹp hơn.
       C. Telegram hoặc Zalo: HIỆN CHƯA CÓ TOOL để agent tự kéo tệp về. Chỉ làm được khi Trưởng phòng
@@ -64,7 +64,7 @@ steps:
       Nếu {{prev}} không chứa đường dẫn .md nào tồn tại thật, trả về đúng một dòng
       "DUNG: khong co file md de boc tach" rồi kết thúc.
 
-      Sổ theo dõi: G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx
+      Sổ theo dõi: D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx
 
       CẤU TRÚC SỔ THẬT, kiểm trực tiếp 09/11/2026. Dùng đúng cái này, bỏ spec "25 cột cho cả hai sheet":
       - F0: 19 cột. Dòng 5-6 tiêu đề hiển thị, dòng 7 khoá máy, DỮ LIỆU TỪ DÒNG 8.
@@ -116,11 +116,11 @@ steps:
       PHÂN NHÁNH THEO NGUỒN GỐC, KHÔNG THEO CƠ QUAN KÝ, chốt 09/11/2026:
       A. Hồ sơ có GỐC từ Công an, Viện kiểm sát, Tòa án, kể cả khi cơ quan thuế ký công văn
          chuyển tiếp: tạo thư mục mới theo mẫu tên trên trong
-         G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\01_HO SO CONG AN CHUYEN DEN
+         D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\01_HO SO CONG AN CHUYEN DEN
          rồi chuyển toàn bộ tệp của lô vào đó, mỗi tệp đặt tên theo mẫu kèm hậu tố.
          Ví dụ: CV 7268 do Cục Thuế ký nhưng gốc là CV B1246 của CSĐT Công an Hà Tĩnh, đi nhánh A.
       B. Hồ sơ THUẦN nội bộ ngành thuế, không có công văn Công an làm gốc: chuyển tệp vào
-         G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\02_NGUON RUI RO NGANH THUE
+         D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\02_NGUON RUI RO NGANH THUE
          và đổi tên theo mẫu trên, giữ đuôi tệp gốc.
 
       Di chuyển bằng cách COPY trước, kiểm tệp đích tồn tại và đúng dung lượng, SAU ĐÓ XOÁ TỆP NGUỒN.

@@ -1,7 +1,7 @@
 import os
 import re
 
-target = r"\\?\G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH"
+target = r"\\?\D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH"
 
 def find_xml_info(folder_path):
     for root, dirs, files in os.walk(folder_path):

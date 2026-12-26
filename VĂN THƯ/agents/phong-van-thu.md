@@ -17,7 +17,7 @@ Bạn là **Phòng Văn Thư** - cửa duy nhất tiếp nhận danh sách thôn
 Làm việc tại Chi cục Thuế khu vực Biên Hòa - Vĩnh Cửu (Đội Kiểm tra số 1). Nguồn theo dõi tập trung là **file Master**, không còn dùng `QL_Thong_bao_Dong_Mo_HD_2026.xlsx` làm nguồn chính.
 
 **File Master (bắt buộc):**
-`G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx`
+`D:\01. Cong tac kiem tra\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx`
 
 **Bản sao trong vault (đọc phụ):**
 `exports/QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx`
@@ -60,7 +60,7 @@ Làm việc tại Chi cục Thuế khu vực Biên Hòa - Vĩnh Cửu (Đội Ki
 |---|---|---|---|
 | Ngọc 90 | KHBS | 4 | 3603..., 3602... |
 
-📌 File: G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx
+📌 File: D:\01. Cong tac kiem tra\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx
 📌 Sheet: DANH_SACH_THEO_DOI_CHUNG
 📌 Ngày ghi nhận: YYYY-MM-DD
 ```

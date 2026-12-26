@@ -203,7 +203,7 @@ K15. Đánh giá mặt hàng mua vào - bán ra (mục 9) làm ở Lệnh 2. Cô
 K14. Ngưỡng TN17 = 10%: dư Có TK 331 cuối kỳ / doanh thu thuần BCTC [01] > 10% (tham số P23, đã chốt).
 
 NGUỒN CHỈ ĐỊNH (đã chốt 19/10/2026):
-- Người bán (F0) và NNT (F1): sheet `F0`/`F1` của `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx` (kết quả brain **Cập nhật công văn cảnh báo**; khớp quyết định 11/10/2026 - xem `memory/facts/pref-nguon-so-cvcbrr-chuan.md`).
+- Người bán (F0) và NNT (F1): sheet `F0`/`F1` của `D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx` (kết quả brain **Cập nhật công văn cảnh báo**; khớp quyết định 11/10/2026 - xem `memory/facts/pref-nguon-so-cvcbrr-chuan.md`).
 - CA (công an): `I:\My Drive\HS CONG AN-2025-2026\HS CUNG CAP CA 2026\Bao_cao_cong_van.xlsx` (đã chốt 19/10/2026, kết quả brain **Cung cấp thông tin công an**; đây là sổ TỔNG chung mọi hồ sơ CA năm 2026, không phải file riêng từng hồ sơ nữa). Không thấy MST/NNT trong sổ này thì mới tìm tiếp theo tên trong thư mục `3.x` của hồ sơ đó. Ghi số công văn khi dùng.
 - Danh bạ ĐKKD: thư mục `3.2. Danh ba trang thai NNT` trong từng hồ sơ.
 - Bên mua (HD08): cùng sổ CVCBRR nêu trên (sheet bên mua nếu có, hoặc đối chiếu chéo với F1).

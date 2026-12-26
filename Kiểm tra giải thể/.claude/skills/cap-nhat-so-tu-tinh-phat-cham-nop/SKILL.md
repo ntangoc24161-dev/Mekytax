@@ -14,8 +14,8 @@ learned_updated: '2026-11-23'
 - Chạy trước khi kết thúc khâu soạn biên bản và hồ sơ về.
 
 ## Chuẩn bị
-- Bảng tính của vụ: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\<VỤ>\0. BIEN BAN\Bang tinh.xlsx`.
-- Sổ theo dõi: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm`, tìm dòng theo MST/tên vụ tại `01_DA_BAN_HANH` hoặc `02_DANG_THUC_HIEN`.
+- Bảng tính của vụ: `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\<VỤ>\0. BIEN BAN\Bang tinh.xlsx`.
+- Sổ theo dõi: `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm`, tìm dòng theo MST/tên vụ tại `01_DA_BAN_HANH` hoặc `02_DANG_THUC_HIEN`.
 - Script tự động hóa: `scripts/dong_bo_tinh_phat_sang_so.py`.
 
 ## Quy tắc cơ chế chốt

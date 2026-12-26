@@ -2,8 +2,8 @@
 name: Hồ sơ kiểm tra theo kế hoạch
 description: 'Lập hồ sơ kiểm tra kế hoạch từ MAUTONG HOP: mô hình Hybrid 2 tầng, trộn trực tiếp từ 01_DA_BAN_HANH, chuẩn NĐ 30, checkbox ☐/☑ và xuất QĐ riêng.'
 group: Tài chính
-updated: '2026-12-06'
-learned_updated: '2026-12-06'
+updated: '2026-12-26'
+learned_updated: '2026-12-26'
 ---
 ## Khi nào dùng
 
@@ -52,6 +52,7 @@ learned_updated: '2026-12-06'
    - Tự động xuất 02 file QĐKT và QĐGS độc lập (khống chế chuẩn 1 trang A4).
    - Lưu toàn bộ các biểu mẫu nghiệp vụ trong `TONG HOP.docx`, dọn dẹp các file bak thừa.
    - **Tự động chuyển trạng thái sổ theo dõi và di chuyển thư mục**: Khi tạo xong bộ hồ sơ đi (trình ký), tự động cập nhật sổ `Danh sach kiem tra quyet toan pro.xlsm` chuyển hồ sơ sang sheet `01_DA_BAN_HANH` (trạng thái `1. Đã ban hành`) và đồng thời di chuyển thư mục công ty sang thư mục `1. TD` (đặt STT nối tiếp), không cần chờ có số QĐKT chính thức và không hỏi lại người dùng.
+   - **Chỉ lưu trên D (chốt 2026-12-26)**: chỉ đọc và ghi trên `D:\01. Cong tac kiem tra`; không chép sang Drive G, trừ khi user yêu cầu rõ trong lượt đó.
 6. **Kiểm định chất lượng trước xuất xưởng (Pre-flight Lint)**:
    - 100% Times New Roman, bảo toàn trạng thái checkbox `☐`/`☑` sau chữ, không còn nét vẽ VML thừa, chữ ký không rớt trang in, giữ nguyên 7 khung floating table (`tblpPr`).
 

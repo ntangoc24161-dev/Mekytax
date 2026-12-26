@@ -1,7 +1,7 @@
 import zipfile
 import re
 
-with zipfile.ZipFile(r'G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm') as z:
+with zipfile.ZipFile(r'D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm') as z:
     bin_data = z.read('xl/vbaProject.bin')
 
 # MS-OVBA decompression function

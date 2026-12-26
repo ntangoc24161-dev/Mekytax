@@ -4,7 +4,7 @@ created: 2026-12-01
 updated: 2026-12-01
 source: chat 2026-12-01 (b93f7c3a)
 ---
-Bộ tài liệu đánh giá, xếp loại (DGXL) quý IV và năm 2026 của TCS3 nằm tại `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\4- HANH CHINH\THI DUA KHEN THUONG\2026` (4 file, cập nhật 01/12/2026).
+Bộ tài liệu đánh giá, xếp loại (DGXL) quý IV và năm 2026 của TCS3 nằm tại `D:\01. Cong tac kiem tra\4- HANH CHINH\THI DUA KHEN THUONG\2026` (4 file, cập nhật 01/12/2026).
 
 **Căn cứ pháp lý**
 - Nghị định 335/2025/NĐ-CP ngày 21/12/2025.

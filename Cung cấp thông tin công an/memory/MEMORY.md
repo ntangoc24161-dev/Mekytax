@@ -13,7 +13,7 @@
 - [Quy tắc tra cứu địa chỉ MST qua masothue.com để phân Tổ KT](facts/tra-cuu-dia-chi-mst-masothue-com.md) - Tra cứu masothue.com lấy thông tin Phường/Xã khi CV và lịch sử không có địa chỉ, tuyệt đối không bịa đặt
 - [Quy tắc xác định cán bộ cung cấp thông tin Tổ KT1 và ngày phân công](facts/phan-cong-can-bo-kt1-va-ngay-phan-cong.md) - Tra cứu cán bộ quản lý Tổ KT1 qua file DB NNT 03.06.2026.xls và gán ngày thực hiện lệnh
 - [Quy tắc bóc tách file PDF chứa nhiều công văn công an](facts/tach-file-pdf-chua-nhieu-cong-van-cong-an.md) - File PDF chứa nhiều công văn đính kèm phải tách ra theo dõi độc lập từng công văn
-- [Thư mục lưu trữ tài liệu quy định kiểm tra thuế trên máy người dùng](facts/thu-muc-quy-dinh-kiem-tra-thue.md) - Thư mục `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\5- QUY DINH` lưu trữ các văn bản quy định, luật quản lý thuế và quy trình nghiệp vụ.
+- [Thư mục lưu trữ tài liệu quy định kiểm tra thuế trên máy người dùng](facts/thu-muc-quy-dinh-kiem-tra-thue.md) - Thư mục `D:\01. Cong tac kiem tra\5- QUY DINH` lưu trữ các văn bản quy định, luật quản lý thuế và quy trình nghiệp vụ.
 - [Thay đổi file và sheet theo dõi hồ sơ cung cấp công an](facts/doi-file-va-sheet-theo-doi-ho-so-cong-an.md) - Chuyển file theo dõi công văn công an sang Bao_cao_cong_van.xlsx tại sheet NHAP_HO_SO
 - [Tài khoản VNPT iOffice người dùng](facts/tai-khoan-vnpt-ioffice-nguoi-dung.md) - Tài khoản VNPT iOffice quản lý văn bản điều hành là ntangoc3.dni.don (Nguyễn Thị Ánh Ngọc).
 - [Thư mục lưu trữ công văn cảnh báo](facts/thu-muc-luu-cong-van-canh-bao.md) - Công văn cảnh báo từ VNPT iOffice được lưu tại D:\HO SO CONG VAN CANH BAO phân theo năm/tháng.
