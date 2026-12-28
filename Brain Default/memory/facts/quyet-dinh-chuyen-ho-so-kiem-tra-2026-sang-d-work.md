@@ -1,4 +1,5 @@
 ---
+superseded_by: dich-ho-so-2026-thu-muc-2026-khong-con-work
 type: decision
 provenance: user
 origin: javis-learned
@@ -11,3 +12,7 @@ Ngày 24/12/2026, user chốt thư mục đích khi chuyển toàn bộ cấu tr
 **Vì sao:** gom hồ sơ năm 2026 về ổ D trong thư mục làm việc riêng, tách khỏi cấu trúc cũ trên Google Drive sync.
 
 **Áp dụng:** mọi lần copy/robocopy hồ sơ 2026 từ nguồn G:\ trên dùng đường dẫn đích này trừ khi user đổi lại.
+
+
+## Lịch sử
+- [2026-12-25] Bị thay thế bởi [[dich-ho-so-2026-thu-muc-2026-khong-con-work]] (user đổi thông tin).

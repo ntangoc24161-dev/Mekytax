@@ -8,7 +8,7 @@ source: chat 2026-11-09 (5001691f)
 ---
 Đã đổ CDKT 2021-2025 và tô đỏ ô thiếu nguồn trên Bang tinh của Công ty TNHH Một thành viên Sản xuất Thương mại và Dịch vụ Hùng Anh Phát (MST 3602451559).
 
-File: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH\HUNG_ANH_PHAT_3602451559\0. BIEN BAN\Bang tinh.xlsx`
+File: `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH\HUNG_ANH_PHAT_3602451559\0. BIEN BAN\Bang tinh.xlsx`
 
 User ra lệnh 09/11/2026: số liệu chưa điền thì tô đỏ, và điền số CDKT. Backup: `0. BIEN BAN\Bang tinh_backup_before_cdkt_20261109_033527.xlsx`.
 

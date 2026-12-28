@@ -18,7 +18,7 @@ Không dùng skill này cho phân tích Master 8 sheet hay đối chiếu GTGT-T
 - Path folder tuyệt đối hoặc tương đương Drive của DN.
 - **Phôi chuẩn `Bang tinh.xlsx`** (đã làm sạch 100% lỗi `#REF!`, dọn vùng nháp AI-AO, xóa dữ liệu mẫu cũ):
   - Mặc định trong vault: `thu-muc-mau-ho-so-doanh-nghiep/Bang tinh.xlsx` (dự phòng: `sao-luu/Bang tinh.xlsx`).
-  - Bản gốc trên máy: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\BIEN BAN\Bang tinh.xlsx`.
+  - Bản gốc trên máy: `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\BIEN BAN\Bang tinh.xlsx`.
 - File nguồn tối thiểu: `Bang tinh.xlsx`, Thông báo ngừng MST (số TB, ngày TB, ngày ngừng MST), XML tờ khai (GTGT, TNDN, BCTC).
 - Mẫu Word hồ sơ giải thể tại bàn (tên kiểu `HO_SO_GIAI_THE_TAI_BAN_*.docx`).
 - Định danh DN: tên đầy đủ, MST, địa chỉ, người đại diện, KTT, ngày thành lập/cấp GCN, ngành nghề (chỉ điền khi có nguồn).

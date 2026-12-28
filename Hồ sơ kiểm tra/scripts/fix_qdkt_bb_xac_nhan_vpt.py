@@ -15,7 +15,7 @@ from docx.oxml.ns import qn
 from docx.shared import Pt
 
 BB = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA"
     r"\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\9. VAN PHAT THANH\0. BIEN BAN"
 )
 LIVE = BB / "TONG HOP.docx"

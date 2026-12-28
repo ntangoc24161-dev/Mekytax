@@ -338,3 +338,18 @@ Liên quan: [[Chuẩn định dạng TONG HOP hồ sơ kiểm tra thuế]], [[K�
 
 Đã tạo:
 - [[Quy chuẩn tờ trình ban hành Quyết định kiểm tra thuế theo kế hoạch]]
+
+## [2026-12-25] ingest | tự học từ chat
+
+Đã tạo:
+- [[Quy cách điền phân tích dọc ngang file PTDN trong thư mục 1.3]]
+
+## [2026-12-25] ingest | tự học từ chat
+
+Đã tạo:
+- [[Quy trình dọn thư mục trùng MST trong 1. TD]]
+
+## [2026-12-26] ingest | tự học từ chat
+
+Đã tạo:
+- [[Đồng bộ thư mục 0. BIEN BAN từ ổ làm việc sang Drive File Stream]]

@@ -18,9 +18,9 @@ Kỹ năng tự động bóc tách thông tin từ các công văn cảnh báo r
 ## Vị trí tệp & Cấu trúc Sổ theo dõi
 
 ### 1. Đường dẫn tệp cốt lõi
-- **Thư mục tiếp nhận công văn mới:** `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\HO SO MOI` (nhận các công văn CBRR/CVRR đã đọc OCR phân loại từ hộp thư `VAN THU`; không đưa vào `03_BAN HANH CANH BAO RUI RO`).
-- **Sổ theo dõi chính:** `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx`
-- **Thư mục sao lưu (Backup):** `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\Sao lưu`
+- **Thư mục tiếp nhận công văn mới:** `D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\HO SO MOI` (nhận các công văn CBRR/CVRR đã đọc OCR phân loại từ hộp thư `VAN THU`; không đưa vào `03_BAN HANH CANH BAO RUI RO`).
+- **Sổ theo dõi chính:** `D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx`
+- **Thư mục sao lưu (Backup):** `D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\Sao lưu`
 - **Kịch bản thực thi:** `skills/theo-doi-cv-canh-bao-rui-ro/scripts/update_so_theo_doi.py`
 
 ### 2. Cấu trúc 2 sheet dữ liệu độc lập

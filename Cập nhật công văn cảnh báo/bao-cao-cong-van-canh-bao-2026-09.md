@@ -191,7 +191,7 @@ Cần kích hoạt pipeline PaddleOCR offline trên máy để nhận diện vă
 
 ## Trạng thái cập nhật vào Sổ theo dõi Excel (23/09/2026)
 
-- **File đích:** `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx`
+- **File đích:** `D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx`
 - **Bản sao lưu an toàn:** Đã tạo `SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx.bak` cùng thư mục trước khi ghi dữ liệu.
 - **Số dòng chèn mới vào sheet `THEO_DOI`:** **99 dòng** (từ dòng **27991** đến **28089**, STT tiếp nối từ **27984** đến **28082**).
 - **Cờ đếm duy nhất:** Đã thiết lập `CVDau = 1` cho dòng đầu của mỗi công văn và `MSTDau = 1` cho dòng đầu của mỗi MST bán mới.

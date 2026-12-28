@@ -17,7 +17,7 @@ group: Vận hành
 ## Chuẩn bị
 
 **File danh sách chính:**
-- `Danh sach theo doi dong mo HD.xlsx` tại: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\2. DONG MO SU DUNG HDON\DANH SACH - THEO DOI\`
+- `Danh sach theo doi dong mo HD.xlsx` tại: `D:\01. Cong tac kiem tra\2- HOA DON\2. DONG MO SU DUNG HDON\DANH SACH - THEO DOI\`
 
 **Cấu trúc Excel (9 cột):**
 | STT | Mã số thuế | Tên người nộp thuế | Thông báo đóng | Ngày đóng | Thông báo mở | Nội dung giải trình | Trạng thái | (Ghi chú) |
@@ -137,5 +137,5 @@ Logic:
 
 - [[Luật Quản lý thuế 108/2025]] - Căn cứ pháp lý chính
 - [[Nghị định 254/2026 về hóa đơn]] - Chi tiết về hóa đơn, chứng từ
-- **Excel file:** G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\2. DONG MO SU DUNG HDON\DANH SACH - THEO DOI\Danh sach theo doi dong mo HD.xlsx
-- **Công văn template:** G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\2. DONG MO SU DUNG HDON\CONG VAN THONG BAO\2026\
+- **Excel file:** D:\01. Cong tac kiem tra\2- HOA DON\2. DONG MO SU DUNG HDON\DANH SACH - THEO DOI\Danh sach theo doi dong mo HD.xlsx
+- **Công văn template:** D:\01. Cong tac kiem tra\2- HOA DON\2. DONG MO SU DUNG HDON\CONG VAN THONG BAO\2026\

@@ -14,6 +14,6 @@ Sau khi ghi, cột 2025 khớp cột PTDN đang có, không phát sinh chênh l�
 
 Chưa có `KQ2.1_*_FINAL` nên chưa đổ GTGT và EBITDA.
 
-File: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH\THANH_THANH_PHUONG_3600840461\0. BIEN BAN\Bang tinh.xlsx`
+File: `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH\THANH_THANH_PHUONG_3600840461\0. BIEN BAN\Bang tinh.xlsx`
 
 Backup: `0. BIEN BAN\Bang tinh_backup_before_bctc2025_20261109_033636.xlsx`.

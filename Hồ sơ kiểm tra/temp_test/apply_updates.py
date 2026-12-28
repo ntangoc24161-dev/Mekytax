@@ -1,7 +1,7 @@
 import shutil
 import openpyxl
 
-src = r'G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm'
+src = r'D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm'
 bak = r'D:\SECOND BRAIN\javis-os\brains\Hồ sơ kiểm tra\temp_test\Danh sach kiem tra quyet toan pro.bak.xlsm'
 
 # 1. Backup outside 00. Theo doi chung

@@ -5,7 +5,7 @@ origin: javis-learned
 created: 2026-12-25
 updated: 2026-12-25
 ---
-Thư mục `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\4- HANH CHINH\THI DUA KHEN THUONG\2026\Thi dua khen thuong` có 5 file (thực tế tính đến 25/12/2026): công văn triển khai TĐKT 2026 của Thuế cơ sở 3, CV 18926/BTC-TCCB, CV 9779/CT-TCCB, bảng tiêu chuẩn xét khen năm 2026, và phôi Excel của Tổ.
+Thư mục `D:\01. Cong tac kiem tra\4- HANH CHINH\THI DUA KHEN THUONG\2026\Thi dua khen thuong` có 5 file (thực tế tính đến 25/12/2026): công văn triển khai TĐKT 2026 của Thuế cơ sở 3, CV 18926/BTC-TCCB, CV 9779/CT-TCCB, bảng tiêu chuẩn xét khen năm 2026, và phôi Excel của Tổ.
 
 Công văn TCS3 do Lê Hữu Nghĩa (Trưởng Thuế cơ sở 3) ký, căn cứ CV 9779/CT-TCCB ngày 18/12/2026, hướng dẫn 30386/DON-TCCB ngày 22/12/2026 và CV 18926/BTC-TCCB ngày 23/11/2026.
 

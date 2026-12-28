@@ -19,12 +19,12 @@ group: Kiểm tra thuế
 ### Trước khi bắt đầu
 
 1. **File dữ liệu Excel** (nguồn danh sách):
-   - Đường dẫn: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\3- BAO CAO\4. ETAX MOBLIE\THEO DOI TIEN DO GIAI TRINH ETAX MOBILE.xlsx`
+   - Đường dẫn: `D:\01. Cong tac kiem tra\3- BAO CAO\4. ETAX MOBLIE\THEO DOI TIEN DO GIAI TRINH ETAX MOBILE.xlsx`
    - Các cột bắt buộc: Họ tên người nộp/doanh nghiệp, Người phản ánh, Năm xác minh, Điều khoản (phản ánh), Ngày phát hiện
    - Dòng nào có cột "Kết quả lần X" đã có dữ liệu thì bỏ qua (đã xuất rồi)
 
 2. **Mẫu chuẩn Word** (template):
-   - Thư mục lưu: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\3- BAO CAO\4. ETAX MOBLIE\MAU CHUAN 2026\`
+   - Thư mục lưu: `D:\01. Cong tac kiem tra\3- BAO CAO\4. ETAX MOBLIE\MAU CHUAN 2026\`
    - Ba loại mẫu chuẩn hóa (Quyết định 1161/QĐ-CT, Thuế cơ sở 3):
      - `TO TRINH 2026 CHUAN.docx` - Tờ trình gom doanh nghiệp phê duyệt
      - `TB ETAX LAN 1 MAU 2026 CHUAN.docx` - Thông báo lần 1 (mời làm việc lần đầu)
@@ -86,7 +86,7 @@ Tạo bảng dữ liệu trung gian (có thể ghi vào sheet tạm hoặc giữ
 1. Đặt tên file chuẩn: `TB_ETAX_LAN[N]_[TEN_DON_VI]_NGAY_[DDMMYYYY].docx`
    - Ví dụ: `TB_ETAX_LAN1_CTY_TAN_DUONG_NGAY_13112026.docx`
    
-2. Lưu toàn bộ vào: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\3- BAO CAO\4. ETAX MOBLIE\XUAT LAN [N] THANG 11 2026\`
+2. Lưu toàn bộ vào: `D:\01. Cong tac kiem tra\3- BAO CAO\4. ETAX MOBLIE\XUAT LAN [N] THANG 11 2026\`
 
 3. Kiểm tra từng file:
    - Tên doanh nghiệp, năm, ngày hẹn đúng

@@ -14,8 +14,8 @@ updated: '2026-12-06'
 
 ## Chuẩn bị
 
-- **Thư mục gốc lưu trữ:** `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\5- QUY DINH`
-- **File sổ theo dõi:** `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\So_theo_doi_van_ban_quy_dinh.xlsx` (sheet `SO_THEO_DOI_QUY_DINH`, dòng tiêu đề cột tại dòng 4, dữ liệu bắt đầu từ dòng 5).
+- **Thư mục gốc lưu trữ:** `D:\01. Cong tac kiem tra\5- QUY DINH`
+- **File sổ theo dõi:** `D:\01. Cong tac kiem tra\So_theo_doi_van_ban_quy_dinh.xlsx` (sheet `SO_THEO_DOI_QUY_DINH`, dòng tiêu đề cột tại dòng 4, dữ liệu bắt đầu từ dòng 5).
 - **Công cụ đọc số hiệu/ngày ký:** PyMuPDF (`fitz`) kết hợp MCP `ocr` của **PaddleOCR** (`PP-OCRv6`).
 
 ## Quy trình
@@ -26,11 +26,11 @@ updated: '2026-12-06'
 
 2. **Tạo cây thư mục `Năm\Thang MM` và lưu file:**
    - Từ `Ngày ban hành` (`DD/MM/YYYY`), xác định `<Năm>` (4 chữ số, ví dụ `2026`) và `Thang <MM>` (2 chữ số có số 0 đứng đầu cho tháng 1-9, ví dụ `Thang 03`, `Thang 11`, `Thang 12`).
-   - Tạo thư mục đích nếu chưa có: `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\5- QUY DINH\<Năm>\Thang <MM>`.
+   - Tạo thư mục đích nếu chưa có: `D:\01. Cong tac kiem tra\5- QUY DINH\<Năm>\Thang <MM>`.
    - Sao chép văn bản vào thư mục đích, kiểm tra khớp 100% mã MD5. Nếu văn bản lấy từ hộp thư tạm `VAN THU` thì xóa bản gốc sau khi đã khớp MD5; nếu người dùng chỉ gửi file lẻ từ nơi khác mà không yêu cầu di chuyển thì hỏi hoặc giữ nguyên bản gốc tùy lệnh.
 
 3. **Kiểm trùng và ghi nối tiếp vào sổ Excel:**
-   - Mở `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\So_theo_doi_van_ban_quy_dinh.xlsx` bằng `openpyxl`.
+   - Mở `D:\01. Cong tac kiem tra\So_theo_doi_van_ban_quy_dinh.xlsx` bằng `openpyxl`.
    - Kiểm tra cột B (`Số công văn / văn bản`): nếu cùng số công văn và cùng ngày ban hành đã có trong sổ thì không ghi trùng dòng mới (chỉ cập nhật lại đường dẫn nếu file đổi chỗ).
    - Nếu chưa có, xác định dòng trống kế tiếp `r = ws.max_row + 1`, tính `STT` tiếp theo và điền đủ 6 cột:
      - **Cột A (`STT`):** số thứ tự tăng dần (1, 2, 3...).
@@ -49,7 +49,7 @@ updated: '2026-12-06'
 
 - Lấy ngày hiện tại thay cho ngày ký trên văn bản, làm xếp sai thư mục `Năm\Thang <MM>`. Phải luôn căn cứ theo **ngày ban hành ghi trên văn bản**.
 - Bỏ sót số hiệu/ngày tháng nằm trong ảnh con dấu hoặc Signature Widget của PDF ký điện tử.
-- Lưu nhầm file sổ vào bên trong `5- QUY DINH\`: file sổ chuẩn nằm ở thư mục gốc `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\So_theo_doi_van_ban_quy_dinh.xlsx`.
+- Lưu nhầm file sổ vào bên trong `5- QUY DINH\`: file sổ chuẩn nằm ở thư mục gốc `D:\01. Cong tac kiem tra\So_theo_doi_van_ban_quy_dinh.xlsx`.
 - File Excel đang mở trên máy người dùng gây lỗi `PermissionError` khi lưu: báo rõ để người dùng đóng file sổ Excel rồi ghi lại, không tạo bản sao sổ khác tên.
 
 ## Kiểm chứng

@@ -9,7 +9,7 @@ from pathlib import Path
 
 import win32com.client as win32
 
-_SO_DIR = r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung"
+_SO_DIR = r"D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung"
 XLSX_PATH = rf"{_SO_DIR}\Danh sach kiem tra quyet toan.xlsx"  # file goc tham chieu
 XLSM_PATH = rf"{_SO_DIR}\Danh sach kiem tra quyet toan pro.xlsm"
 

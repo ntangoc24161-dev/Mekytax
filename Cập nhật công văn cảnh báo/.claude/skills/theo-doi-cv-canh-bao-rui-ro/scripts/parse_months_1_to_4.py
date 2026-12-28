@@ -12,7 +12,7 @@ import fitz  # PyMuPDF
 import openpyxl
 
 BASE_DIR = Path(r"D:\01. Cong tac kiem tra\HO SO CONG VAN CANH BAO\2026")
-EXCEL_PATH = r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
+EXCEL_PATH = r"D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
 OUT_JSON = Path(r"D:\SECOND BRAIN\javis-os\brains\Cập nhật công văn cảnh báo\skills\theo-doi-cv-canh-bao-rui-ro\scripts\records_months_1_to_4.json")
 
 def clean_company_name(s):

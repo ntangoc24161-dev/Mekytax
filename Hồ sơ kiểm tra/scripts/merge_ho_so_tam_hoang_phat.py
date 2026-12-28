@@ -20,9 +20,9 @@ from doc_so import doc_so
 
 BRAIN = r'D:\SECOND BRAIN\javis-os\brains\Hồ sơ kiểm tra'
 TEMPLATE = os.path.join(BRAIN, 'templates', 'MAUTONG HOP.docx')
-XLSM = r'G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm'
+XLSM = r'D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\Danh sach kiem tra quyet toan pro.xlsm'
 EXPORT_DIR = os.path.join(BRAIN, 'exports', 'tam-hoang-phat-3603721832')
-G_DIR = r'G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\10. TAM HOANG PHAT\0. BIEN BAN'
+G_DIR = r'D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\10. TAM HOANG PHAT\0. BIEN BAN'
 ROW = 15
 STAMP = datetime.datetime.now().strftime('%Y%m%d-%H%M')
 

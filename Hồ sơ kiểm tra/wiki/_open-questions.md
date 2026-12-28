@@ -140,3 +140,7 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-12-21) [[Quy chuẩn tiêu đề Quyết định xử phạt vi phạm hành chính]]: mâu thuẫn với quan điểm mới - status: open
 
 - [ ] (2026-12-22) [[Kỹ thuật chống tràn trang và định dạng khung mẫu biểu hồ sơ thuế]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-25) [[Quy cách điền phân tích dọc ngang file PTDN trong thư mục 1.3]]: provenance=assistant (Javis tự nói, cần xác minh) - status: open
+
+- [ ] (2026-12-26) [[Đồng bộ thư mục 0. BIEN BAN từ ổ làm việc sang Drive File Stream]]: mâu thuẫn với quan điểm mới - status: open

@@ -9,7 +9,7 @@ import re
 files = {
     "Kiến Thành Tân (3603216935)": "G:/Other computers/My Laptop/1. CONG TAC KIEM TRA/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/Dang kiem tra/GIAI THE/KIEN THANH TAN_3603216935/0. BIEN BAN/TONG HOP.docx",
     "Thúy Hồng (3603437726)": "G:/Other computers/My Laptop/1. CONG TAC KIEM TRA/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/1. TD/8. THUY HONG/THUY_HONG_3603437726/0. BIEN BAN/TONG HOP.docx",
-    "Sơn Tiền Hải": "G:/Other computers/My Laptop/1. CONG TAC KIEM TRA/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/1. TD/11. SON TIEN HAI/0. BIEN BAN/TONG HOP.docx"
+    "Sơn Tiền Hải": "D:/01. Cong tac kiem tra/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/1. TD/11. SON TIEN HAI/0. BIEN BAN/TONG HOP.docx"
 }
 
 def extract_text(doc_path, max_lines=50):

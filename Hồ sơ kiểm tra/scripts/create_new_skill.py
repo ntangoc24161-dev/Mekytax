@@ -61,7 +61,7 @@ Quy trình chuẩn lập, cập nhật và xuất trọn bộ hồ sơ kiểm tr
 - Kiểm tra app nội bộ (`D:\\01. Cong tac kiem tra\\HO SO KIEM TRA\\app`).
 - Nếu chưa có Số QĐKT chính thức: sử dụng mã tạm `DU_THAO-TRINH-KY`.
 - Xuất 7 file riêng lẻ (`DI-01` đến `DI-07`) và file tổng hợp `TONG HOP HO SO DI.docx` vào thư mục vụ việc:
-  `G:\\Other computers\\My Laptop\\1. CONG TAC KIEM TRA\\1- KIEM TRA\\1. KIEM TRA TAI TRU SO NNT\\2026\\DANG KIEM TRA\\KE HOACH\\<TEN_DOANH_NGHIEP>\\0. BIEN BAN\\`
+  `D:\\01. Cong tac kiem tra\\1- KIEM TRA\\1. KIEM TRA TAI TRU SO NNT\\2026\\DANG KIEM TRA\\KE HOACH\\<TEN_DOANH_NGHIEP>\\0. BIEN BAN\\`
 - Đóng gói file nén `hoso.zip` để lưu trữ và gửi kèm.
 
 ### Bước 4: Hoàn thiện sau khi phê duyệt

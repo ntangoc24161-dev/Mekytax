@@ -16,7 +16,7 @@ BRAIN_EXPORT_DIR = r"D:\SECOND BRAIN\javis-os\brains\Hồ sơ kiểm tra\exports
 BRAIN_TONG_HOP = os.path.join(BRAIN_EXPORT_DIR, "TONG HOP.docx")
 BRAIN_TONG_HOP_NAMED = os.path.join(BRAIN_EXPORT_DIR, "TONG HOP - Tam Hoang Phat.docx")
 
-G_DIR = r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\10. TAM HOANG PHAT\0. BIEN BAN"
+G_DIR = r"D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\10. TAM HOANG PHAT\0. BIEN BAN"
 G_TONG_HOP = os.path.join(G_DIR, "TONG HOP.docx")
 G_BAK_SRC = os.path.join(G_DIR, "TONG HOP.bak-truoc-cap-nhat-20261109-172629.docx")
 G_BAK_NEW = os.path.join(G_DIR, "TONG HOP.bak-truoc-dien-dtchep-%s.docx" % STAMP)

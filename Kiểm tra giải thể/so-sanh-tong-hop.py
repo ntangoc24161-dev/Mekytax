@@ -7,8 +7,8 @@ from docx import Document
 
 files = {
     "Kiến Thành Tân": "G:/Other computers/My Laptop/1. CONG TAC KIEM TRA/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/Dang kiem tra/GIAI THE/KIEN THANH TAN_3603216935/0. BIEN BAN/TONG HOP.docx",
-    "Phú Lương": "G:/Other computers/My Laptop/1. CONG TAC KIEM TRA/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/Dang kiem tra/GIAI THE/Phu Lương-GT-CTY CHUA CO KHA NANG DIEU CHINH/BIEN BAN/TONG HOP.docx",
-    "Tài Dùng": "G:/Other computers/My Laptop/1. CONG TAC KIEM TRA/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/Dang kiem tra/GIAI THE/TAI DUNG-GT/BIEN BAN/TONG HOP.docx"
+    "Phú Lương": "D:/01. Cong tac kiem tra/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/Dang kiem tra/GIAI THE/Phu Lương-GT-CTY CHUA CO KHA NANG DIEU CHINH/BIEN BAN/TONG HOP.docx",
+    "Tài Dùng": "D:/01. Cong tac kiem tra/1- KIEM TRA/1. KIEM TRA TAI TRU SO NNT/2026/Dang kiem tra/GIAI THE/TAI DUNG-GT/BIEN BAN/TONG HOP.docx"
 }
 
 def analyze_document(doc_path):

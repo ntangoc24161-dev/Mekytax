@@ -12,7 +12,7 @@ steps:
     max_retries: 1
 
   - agent: theo-doi-tien-do
-    task: "Đọc Master, kiểm tra deadline L1/L2 (7 ngày làm việc), gửi nhắc Telegram, báo cấp đỏ. Nguồn: G:\\Other computers\\My Laptop\\1. CONG TAC KIEM TRA\\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx"
+    task: "Đọc Master, kiểm tra deadline L1/L2 (7 ngày làm việc), gửi nhắc Telegram, báo cấp đỏ. Nguồn: D:\\01. Cong tac kiem tra\\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx"
     max_retries: 1
 
   - agent: xu-ly-cuoi
@@ -39,5 +39,5 @@ updated: 2026-11-20
 
 ## Lưu ý
 - Workflow để `status: 'off'` cho user xem rồi bật
-- File Master chính nằm ở ổ `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\`
+- File Master chính nằm ở ổ `D:\01. Cong tac kiem tra\`
 - Loop nhắc nhở và xử lý cuối tạo riêng, mặc định tắt đến khi user bật

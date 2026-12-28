@@ -19,7 +19,7 @@ import openpyxl
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 
-BASE_DIR = Path(r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH")
+BASE_DIR = Path(r"D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH")
 
 def to_win_long(p):
     """Chuyển đường dẫn sang dạng Extended-Length Path trên Windows để tránh giới hạn MAX_PATH 260 ký tự"""

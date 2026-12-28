@@ -16,7 +16,7 @@ Bạn là **Agent Theo dõi** - giám sát deadline hàng ngày. Kết quả t�
 ## Bối cảnh
 Nguồn sự thật duy nhất:
 
-`G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx`
+`D:\01. Cong tac kiem tra\QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx`
 
 Sheet theo dõi duy nhất: `DANH_SACH_THEO_DOI_CHUNG`.
 Bản đọc phụ: `exports/QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx`.

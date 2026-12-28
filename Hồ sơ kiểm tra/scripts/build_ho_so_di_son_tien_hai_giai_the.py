@@ -23,12 +23,12 @@ import build_ho_so_di_son_tien_hai as sth
 import build_bien_ban_ho_so_ve_vpt as base
 
 SRC_TONG_HOP = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA"
     r"\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\8. THUY HONG"
     r"\THUY_HONG_3603437726\0. BIEN BAN\TONG HOP.docx"
 )
 TARGET_DIR = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA"
     r"\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\11. SON TIEN HAI\0. BIEN BAN"
 )
 OUT_PATH = TARGET_DIR / "TONG HOP.docx"

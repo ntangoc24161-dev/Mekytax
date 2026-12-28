@@ -2,8 +2,8 @@
 name: Điền biên bản từ Bảng tính
 description: Điền BBXN/BBKT từ DTCHEP (Tầng 2 mô hình Hybrid), kiểm tra số gõ cứng, đối chiếu sổ khi lệch TINH PHAT, đồng bộ QĐ/thu hồi hoàn, dọn bak.
 group: Tài chính
-updated: '2026-12-15'
-learned_updated: '2026-12-15'
+updated: '2026-12-26'
+learned_updated: '2026-12-26'
 ---
 # Điền biên bản từ Bảng tính
 
@@ -107,6 +107,10 @@ Chỉ chạy khi user bảo dọn hoặc sau khi đã chốt file live và có b
 - Xóa trong thư mục `0. BIEN BAN\`: `*.bak*`, `TONG HOP.bak-*`, `*_backup*.xlsx`, file `.md` tạm không thuộc hồ sơ.
 - **Giữ** file live: `TONG HOP.docx`, QĐ riêng, PDF đã ký (nếu có), `Bang tinh*.xlsx` đang dùng, `hoso.zip` mới nhất.
 - Liệt kê lại thư mục bằng tool sau khi xóa; chỉ xác nhận đã xóa khi lệnh trả thành công.
+
+### 6. Chỉ lưu trên D (chốt 2026-12-26)
+
+Hồ sơ chỉ đọc và ghi trên `D:\01. Cong tac kiem tra`; không chép sang Drive G, trừ khi user yêu cầu rõ trong lượt đó.
 
 ## Bổ sung 2026-11-25 (vụ T&T Biên Hòa)
 

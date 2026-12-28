@@ -2,7 +2,7 @@ import os
 import openpyxl
 import docx
 
-target = r"\\?\G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH"
+target = r"\\?\D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\Dang kiem tra\KE HOACH"
 
 # Check Tai khoan.docx
 try:

@@ -7,7 +7,7 @@ from datetime import datetime
 
 import openpyxl
 
-_SO_DIR = r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung"
+_SO_DIR = r"D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung"
 EXCEL_XLSM = os.path.join(_SO_DIR, "Danh sach kiem tra quyet toan pro.xlsm")
 FALLBACK_PATH = os.path.join(_SO_DIR, "Danh sach kiem tra quyet toan.xlsx")
 EXCEL_PATH = EXCEL_XLSM  # ten cu EXCEL_PATH giu de tuong thich; chi dung pro.xlsm

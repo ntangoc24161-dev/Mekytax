@@ -14,7 +14,7 @@ steps:
       Nếu {{input}} không nêu được MST hoặc tên doanh nghiệp, trả về đúng một dòng
       "DUNG: chua xac dinh duoc doanh nghiep can doi chieu" rồi kết thúc. KHÔNG hỏi lại.
 
-      Sổ theo dõi dùng để tra F0 và F1: G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx
+      Sổ theo dõi dùng để tra F0 và F1: D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx
 
       Xuất đủ các phần: Phần 1, Bảng 2.1, Bảng 2.2 phủ 100% NCC, Bảng 2.3 theo kỳ, Phần 3.
       Mỗi dòng NCC phải ghi nguồn là Bảng kê, HĐĐT, hoặc Chung.

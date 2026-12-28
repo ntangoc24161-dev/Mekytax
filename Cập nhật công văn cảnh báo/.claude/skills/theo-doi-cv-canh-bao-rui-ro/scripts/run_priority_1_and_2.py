@@ -39,9 +39,9 @@ CACHE_SCAN_08 = SCRIPT_DIR / "cache_scan_08.json"
 CACHE_DIGITAL = SCRIPT_DIR / "cache_digital_07_06.json"
 COMPLETION_MARKER = SCRIPT_DIR / "COMPLETED_PRIORITY_1_AND_2.txt"
 
-DEFAULT_EXCEL_PATH = r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
+DEFAULT_EXCEL_PATH = r"D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
 if not Path(DEFAULT_EXCEL_PATH).is_file():
-    DEFAULT_EXCEL_PATH = r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
+    DEFAULT_EXCEL_PATH = r"D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
 
 CSV_CHUA_BOC_TACH = r"D:\HO SO CONG VAN CANH BAO\Cong_van_chua_boc_tach\DANH_SACH_CHUA_BOC_TACH.csv"
 CSV_TONG = r"D:\HO SO CONG VAN CANH BAO\DANH_SACH_CONG_VAN_CANH_BAO.csv"

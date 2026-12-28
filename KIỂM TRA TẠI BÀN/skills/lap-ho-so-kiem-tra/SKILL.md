@@ -19,7 +19,7 @@ Chuỗi nghiệp vụ từ sổ theo dõi Excel (JAVIS PRO) tới xuất bộ Wo
 **Thư mục `0. BIEN BAN` và file `Bang tinh.xlsx` (làm trước khi nhập liệu / xuất hồ sơ đi):**
 
 Đường gốc vụ theo năm, ví dụ:
-`G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\<số>. <TÊN CÔNG TY>\`
+`D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\<số>. <TÊN CÔNG TY>\`
 hoặc thư mục kế hoạch `...\KE HOACH\<TEN>_<MST>\`.
 
 1. Trong thư mục công ty, tạo `0. BIEN BAN\` nếu chưa có (nơi lưu chung `Bang tinh.xlsx`, `TONG HOP.docx`, QĐ riêng, `hoso.zip`).
@@ -29,7 +29,7 @@ hoặc thư mục kế hoạch `...\KE HOACH\<TEN>_<MST>\`.
 
 **Sổ Excel theo dõi** (thư mục sổ theo dõi):
 
-`G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\`
+`D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\00. Theo doi chung\`
 
 - File làm việc: **`Danh sach kiem tra quyet toan pro.xlsm`** (bật Enable Content).
 - File gốc tham chiếu (giữ nguyên): `Danh sach kiem tra quyet toan.xlsx`.

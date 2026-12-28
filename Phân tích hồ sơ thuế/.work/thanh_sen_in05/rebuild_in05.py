@@ -15,11 +15,11 @@ from openpyxl.styles import Alignment, Font, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 
 XML_DIR = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT"
     r"\2026\Ke hoach nam\Bo sung\THANH_SEN_3603403068\1. DU LIEU THO NGANH THUE\1.1. To khai XML"
 )
 TARGET = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT"
+    r"D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT"
     r"\2026\Ke hoach nam\Bo sung\THANH_SEN_3603403068\4. KET QUA PHAN TICH"
     r"\KQ1.1_Kiem_ke_CQT_3603403068_2024-2025_v1.xlsx"
 )

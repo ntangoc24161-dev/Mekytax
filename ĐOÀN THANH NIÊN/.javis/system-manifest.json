@@ -85,7 +85,7 @@
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue": {
-      "hash": "5d7b1a2873e3706cb199264d8db9c187070a8c8734b000d2364281939629aca8",
+      "hash": "613f4325d497071c1f66b334bba7e31e16e51e4ccbff0e0e3186be3c2ec0402d",
       "status": "managed"
     },
     "skills/phan-tich-ho-so-thue/engine/__init__.py": {
@@ -4266,5 +4266,5 @@
     }
   },
   "app_version": "0.593.0",
-  "synced_at": "2026-12-16T19:59:43+07:00"
+  "synced_at": "2026-12-26T08:58:29+07:00"
 }

@@ -5,7 +5,7 @@ origin: javis-learned
 created: 2026-10-13
 updated: 2026-10-13
 ---
-Vụ Tâm Hoàng Phát (MST 3603721832) đã chuyển sang `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\10. TAM HOANG PHAT` (nối tiếp sau 9. VAN PHAT THANH). Thư mục cũ trong `KE HOACH\TAM_HOANG_PHAT_3603721832` không còn.
+Vụ Tâm Hoàng Phát (MST 3603721832) đã chuyển sang `D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\1. TD\10. TAM HOANG PHAT` (nối tiếp sau 9. VAN PHAT THANH). Thư mục cũ trong `KE HOACH\TAM_HOANG_PHAT_3603721832` không còn.
 
 DI-01 trong `0. BIEN BAN\TONG HOP.docx` đã khớp sheet `KQKD` của `Bang tinh.xlsx` (2023–2025):
 - Doanh thu thuần: 7.132.401.954 / 19.842.128.261 / 32.010.324.283 đ

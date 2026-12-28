@@ -21,11 +21,11 @@ from openpyxl.styles import Font, Alignment, Border, Side, PatternFill, Protecti
 from pyxlsb import open_workbook
 
 SRC_XLSB = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO"
+    r"D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO"
     r"\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\INPUT\Tong hop danh sach moi rui ro (1).xlsb"
 )
 EXCEL_PATH = Path(
-    r"G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\2- HOA DON\1. XU LY RUI RO"
+    r"D:\01. Cong tac kiem tra\2- HOA DON\1. XU LY RUI RO"
     r"\00_SO THEO DOI & BAO CAO\Theo doi CVCBRR\SoTheoDoi_CV_CanhBaoRuiRo_Thue.xlsx"
 )
 SYNC_COPIES = [

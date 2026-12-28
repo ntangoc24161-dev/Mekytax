@@ -13,7 +13,7 @@
 - [Quy tắc tra cứu địa chỉ MST qua masothue.com để phân Tổ KT](facts/tra-cuu-dia-chi-mst-masothue-com.md) - Tra cứu masothue.com lấy thông tin Phường/Xã khi CV và lịch sử không có địa chỉ, tuyệt đối không bịa đặt
 - [Quy tắc xác định cán bộ cung cấp thông tin Tổ KT1 và ngày phân công](facts/phan-cong-can-bo-kt1-va-ngay-phan-cong.md) - Tra cứu cán bộ quản lý Tổ KT1 qua file DB NNT 03.06.2026.xls và gán ngày thực hiện lệnh
 - [Quy tắc bóc tách file PDF chứa nhiều công văn công an](facts/tach-file-pdf-chua-nhieu-cong-van-cong-an.md) - File PDF chứa nhiều công văn đính kèm phải tách ra theo dõi độc lập từng công văn
-- [Thư mục lưu trữ tài liệu quy định kiểm tra thuế trên máy người dùng](facts/thu-muc-quy-dinh-kiem-tra-thue.md) - Thư mục `G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\5- QUY DINH` lưu trữ các văn bản quy định, luật quản lý thuế và quy trình nghiệp vụ.
+- [Thư mục lưu trữ tài liệu quy định kiểm tra thuế trên máy người dùng](facts/thu-muc-quy-dinh-kiem-tra-thue.md) - Thư mục `D:\01. Cong tac kiem tra\5- QUY DINH` lưu trữ các văn bản quy định, luật quản lý thuế và quy trình nghiệp vụ.
 - [Thay đổi file và sheet theo dõi hồ sơ cung cấp công an](facts/doi-file-va-sheet-theo-doi-ho-so-cong-an.md) - Chuyển file theo dõi công văn công an sang Bao_cao_cong_van.xlsx tại sheet NHAP_HO_SO
 - [Tài khoản VNPT iOffice người dùng](facts/tai-khoan-vnpt-ioffice-nguoi-dung.md) - Tài khoản VNPT iOffice quản lý văn bản điều hành là ntangoc3.dni.don (Nguyễn Thị Ánh Ngọc).
 - [Thư mục lưu trữ công văn cảnh báo](facts/thu-muc-luu-cong-van-canh-bao.md) - Công văn cảnh báo từ VNPT iOffice được lưu tại D:\HO SO CONG VAN CANH BAO phân theo năm/tháng.
@@ -200,10 +200,3 @@
 - [Nhánh B 23/12 đã chấp nhận việc t_d761694e2505, vẫn chưa đóng sổ](facts/nhanh-b-24367-chap-nhan-chua-ghi-so-2026-12-23.md) - Anh chấp nhận xong việc nhánh B 23/12; 24367 (14291) đã hoàn thành nhưng trống W/X, bản quét 1985 chưa đóng.
 - [Quét CV MOI 12h 24/12: 2 bản ký 24181 và 13360](facts/quet-cv-moi-12h-2026-12-24.md) - 24181/TCS3-KTr1 trả lời CV 2552 Thuận Giao (folder 315) và 13360/TCS3-KTr2 ngày 01/7 theo 5672/11121; việc t_cc2accfb544d.
 - [Nhánh B 24/12 bản ký 24181 (CV 2552) và 13360 (CV 5672) chưa MOVE khỏi CV MOI](facts/nhanh-b-24181-13360-chua-dong-2026-12-24.md) - Hai PDF 24181 và 13360 còn trong CV MOI; worker không gọi Drive/MOVE dù đã biết folder 315 và 155.
-- [Quét CV MOI 12h 26/12: 2 CV nhánh A 1394 và 14214](facts/quet-cv-moi-12h-2026-12-26.md) - 1394/CSKT-Đ2 Trường Gia Huy (kèm 30613/DON-KTr1 hạn 25/12 đã quá) và 14214/CSHS Winwin hạn 27/12; 7268/8171/docx không chắc A/B.
-- [Chốt Tổ, hạn, số CV cho 1394 và 14214 ngày 26/12](facts/chot-to-han-so-cv-1394-14214-2026-12-26.md)
-- [Chốt MST Win Win và giữ KT3 cho CV 1394/14214 ngày 26/12](facts/xac-nhan-dong-988-989-cv-1394-14214-2026-12-26.md) - Dòng 989 Win Win MST 3603668106 KT1 Nhóm 1; dòng 988 Trường Gia Huy giữ KT3; hạn 27/12 theo CA.
-- [Kết quả nhánh B 26/12 + chốt 1813, 1985, 8171, 7268](facts/ket-qua-nhanh-b-905-967-975-739-746-2026-12-26.md)
-- [Dòng KT2/KT3 trên bản in KT1 ghi 'Tổng hợp chung' kèm tên và MST](facts/quy-tac-ghi-chu-kt2-kt3-tong-hop-chung-tren-ban-in.md) - Bản in KT1 nêu tên và MST từng DN KT2/KT3 trong dòng 'Tổng hợp chung', thay cho cách chỉ đếm số DN.
-- [Chỉ báo 'đã gửi' khi có bằng chứng gửi thật](facts/bao-cao-hoan-thanh-theo-bang-chung-gui.md) - Chỉ báo đã gửi khi có log ok=true, và đổi trạng thái gói ngay lúc đó.
-- [Số trả lời đã chốt cho CV 1813 và CV 1985](facts/so-tra-loi-cv-1813-1985-chot-2026-12-26.md) - CV 1813 trả lời là 23068/TCS3-KTr2; CV 1985 trả lời là 24032/TCS3-KTr2, đã sửa 5 dòng sổ.

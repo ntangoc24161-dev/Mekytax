@@ -1,0 +1,79 @@
+# Bộ nhớ Javis - Index
+
+> Chỉ mục bộ nhớ dài hạn của Javis. Mỗi dòng = 1 ký ức, trỏ tới file trong `facts/`.
+> Nội dung file này được nạp vào đầu mỗi câu hỏi để Javis nhớ ngữ cảnh.
+
+- [Nhu cầu kiểm soát văn bản và kết nối các phòng qua Phòng Văn Thư](facts/yeu-cau-he-thong-phong-van-thu.md) - Người dùng yêu cầu lập Phòng Văn Thư làm đầu mối kiểm soát văn bản phát hành và kết quả đầu ra.
+- [Chỉ đạo tự động hóa điều phối công việc qua Phòng Văn Thư](facts/yeu-cau-tu-dong-dieu-phoi-phong-van-thu.md) - Người dùng yêu cầu Phòng Văn Thư tự động tiếp nhận việc và điều phối cho các phòng khác
+- [Điều chỉnh Phòng Văn Thư chuẩn nghiệp vụ Thuế cơ sở 3 Đồng Nai](facts/yeu-cau-viet-lai-agent-phong-van-thu-chuan-tcs3.md) - Người dùng duyệt viết lại Agent Phòng Văn Thư đúng thực tế nghiệp vụ thuế thay vì doanh nghiệp chung.
+- [Điều chỉnh Agent Yêu cầu Tài liệu chuẩn nghiệp vụ TCS3 Đồng Nai](facts/dieu-chinh-agent-yeu-cau-tai-lieu-chuan-tcs3.md) - Viết lại agent Yêu cầu Tài liệu làm cửa bàn giao văn bản giữa Văn thư và các phòng chuyên môn TCS3 thay vì doanh nghiệp chung.
+- [Sắp xếp lớp Văn thư gọn, rẻ](facts/sap-xep-lop-van-thu-gon.md) - Gộp bàn giao vào Phòng Văn Thư, tắt workflow trùng 6 bước, không tạo trợ lý mới; xóa hẳn khi người dùng gật.
+- [Xóa agent Yêu cầu Tài liệu khỏi lớp Văn thư](facts/xoa-agent-yeu-cau-tai-lieu-tcs3.md) - Người dùng quyết định xóa hẳn agent Yêu cầu Tài liệu, tinh gọn lớp Văn thư thành một cửa duy nhất.
+- [Quy tắc mặc định xử lý file PDF và ảnh scan (OCR)](facts/preference-mac-dinh-skill-ocr.md) - Mặc định dùng paddleocr (đọc ra chat), pdf-sang-md (ghi sources/) và tram-tai-lieu (Office/searchable PDF/thao tác trang).
+- [Quyết định giãn chu kỳ loop Văn thư điều phối lên 180 phút](facts/gian-loop-van-thu-180-phut.md) - Người dùng quyết định giãn chu kỳ loop Văn thư điều phối và đôn đốc lên 180 phút để tiết kiệm token.
+- [Phân bổ hồ sơ Công ty CP CTL Investment trên các Brain Javis](facts/ho-so-ctl-phan-bo-brain.md) - Hồ sơ Công ty CP CTL Investment (MST 3602996707) được xử lý phân tách theo hai brain chuyên môn: Cập nhật công văn cảnh báo và Phân tích hồ sơ thuế.
+- [Thị hiếu lập file Excel danh sách kiểm tra NNT](facts/preference-format-excel-danh-sach-kiem-tra.md) - Người dùng chuộng định dạng Excel chuyên nghiệp, chuẩn chỉnh, không cần dashboard.
+- [Hồ sơ kiểm tra bổ sung KHBS-NGOC90 năm 2026](facts/ho-so-kiem-tra-bo-sung-khbs-ngoc90.md) - 4 doanh nghiệp kiểm tra bổ sung năm 2026 được phân công cho cán bộ Ngọc 90
+- [Nguồn dữ liệu theo dõi kiểm tra quyết toán NNT](facts/nguon-du-lieu-theo-doi-kiem-tra-quyet-toan.md) - File theo dõi tổng hợp và phân công kiểm tra quyết toán năm 2026
+- [Quy cách số ký hiệu và địa danh ngày tháng dự thảo thông báo](facts/quy-cach-tieu-ngu-ngay-thang-du-thao-thong-bao.md) - Chuẩn trình bày số ký hiệu và địa danh ngày tháng trong văn bản dự thảo
+- [Thông tin liên hệ cán bộ kiểm tra Nguyễn Thị Ánh Ngọc](facts/thong-tin-can-bo-kiem-tra-ngoc90.md) - Thông tin đầu mối công chức phụ trách kiểm tra thuế
+- [Cập nhật tiến độ dự thảo thông báo và cảnh báo quá hạn giải trình](facts/cap-nhat-tien-do-thong-bao-len-danh-sach-phan-cong.md) - Dự thảo thông báo mời lần 1/2 đồng thời cập nhật file phân công và cảnh báo quá hạn giải trình
+- [Mẫu và căn cứ thông báo mời cung cấp hồ sơ kiểm tra quyết toán TCS3](facts/mau-thong-bao-cung-cap-ho-so-quyet-toan-tcs3.md) - Quy cách và cấu trúc văn bản thông báo mời cung cấp tài liệu theo mẫu gốc TCS3
+- [Thư mục theo dõi đóng mở sử dụng hóa đơn](facts/thu-muc-theo-doi-dong-mo-hoa-don.md) - Thư mục lưu trữ danh sách theo dõi đóng mở hóa đơn và văn bản merge liên quan
+- [Phân loại trạng thái theo dõi đóng mở hóa đơn](facts/quy-trinh-phan-loai-trang-thai-dong-mo-hoa-don.md) - Quy ước 3 trạng thái theo dõi đóng mở hóa đơn trong file Excel
+- [Quy trình xử lý thông báo mời giải trình và đóng mở hóa đơn](facts/quy-trinh-xu-ly-thong-bao-moi-giai-trinh-nnt.md) - Quy trình xử lý người nộp thuế: gửi thông báo lần 1, lần 2, nếu không giải trình thì đóng hóa đơn hoặc lập phiếu chuyển xác minh hoạt động.
+- [Thời hạn giải trình thông báo và kênh nhắc nhở quy trình đóng mở hóa đơn](facts/preference-thoi-han-giai-trinh-thong-bao-dong-mo-hd.md) - Thời hạn giải trình thông báo lần 1/2 là 7 ngày làm việc, cán bộ tự xử lý, nhận nhắc nhở qua Telegram.
+- [Đường dẫn thư mục Hành chính trong công tác kiểm tra](facts/thu-muc-luu-tru-hanh-chinh-kiem-tra.md) - Thư mục hành chính lưu tại D:\01. Cong tac kiem tra\4- HANH CHINH và được tổ chức theo loại công việc.
+- [Thư mục lưu phôi mẫu văn bản kiểm tra](facts/thu-muc-phoi-mau-kiem-tra.md) - Phôi mẫu tờ trình, thông báo mời và các mẫu tái dùng lưu tại D:\01. Cong tac kiem tra\PHOIMAU
+- [Tờ trình ban hành thông báo mời đi kèm bộ thông báo](facts/to-trinh-ban-hanh-thong-bao-moi-khbs.md) - Tờ trình ban hành thông báo mời căn cứ QĐ 1412/QĐ-DON, lưu chung thư mục THONG BAO MOI
+- [Lộ trình mở rộng hệ thống theo dõi hồ sơ kiểm tra](facts/lo-trinh-so-theo-doi-chung-ho-so-kiem-tra.md) - Làm trước cho nhóm KHBS; khi có nhiệm vụ mới mới thêm trợ lý theo dõi chung báo cáo trưởng phòng
+- [Sổ theo dõi danh sách thông báo mời giải trình](facts/so-theo-doi-thong-bao-moi-giai-trinh.md) - Các trường hợp mời giải trình theo dõi tại G:\...\1. CONG TAC KIEM TRA\So theo doi danh sach Thong bao moi.xlsx
+- [Sổ Master quản lý công tác kiểm tra năm 2026](facts/so-master-quan-ly-cong-tac-kiem-tra-2026.md) - File Excel Master quản lý chung các đầu việc kiểm tra lưu tại Google Drive
+- [Lịch nhắc deadline công tác kiểm tra qua Telegram lúc 7h sáng](facts/lich-nhac-deadline-kiem-tra-telegram.md) - Lịch tự động nhắc deadline kiểm tra lúc 7:00 hàng ngày qua Telegram
+- [Chuyên đề trường công lập năm 2026 của cán bộ Ngọc 90](facts/chuyen-de-truong-cong-lap-ngoc90-2026.md) - 2 trường học công lập được phân công cho cán bộ kiểm tra Nguyễn Thị Ánh Ngọc 90 trong năm 2026
+- [Thư mục lưu trữ chuyên đề trường công lập năm 2026](facts/thu-muc-chuyen-de-truong-cong-lap-2026.md) - Đường dẫn lưu hồ sơ và dự thảo thông báo mời chuyên đề trường công lập năm 2026
+- [Vị trí lưu file Master theo dõi kiểm tra tại thư mục Văn thư](facts/vi-tri-luu-so-master-van-thu.md) - File QL_CONG_TAC_KIEM_TRA_MASTER_2026.xlsx được người dùng yêu cầu lưu thêm tại thư mục 0-VAN THU.
+- [Chỉ theo dõi một sheet chung trên Master](facts/mot-sheet-theo-doi-chung-master.md) - Người dùng gộp KT_TONG_HOP vào DANH_SACH_THEO_DOI_CHUNG, xóa sheet trùng.
+- [Hướng lai phân công theo dõi hồ sơ kiểm tra](facts/huong-lai-phan-cong-theo-doi-ho-so.md) - Hub Văn thư + chủ loại hồ sơ + khâu dùng chung trên 1 sheet Master
+- [Nhóm chủ loại kế hoạch kiểm tra và chuyên đề](facts/nhom-chu-loai-ke-hoach-va-chuyen-de.md) - KHBS+quyết toán là một; chuyên đề gồm chuyên đề trường học
+- [Thu gọn trợ lý VĂN THƯ phương án A (23/11/2026)](facts/thu-gon-tro-ly-phuong-an-a-2026-11-23.md) - Archive phân tích/soạn HS; giữ lõi Văn thư-công văn; xóa conflict
+- [Tiến độ dự thảo thông báo mời lần 2 chuyên đề trường học 2026](facts/tien-do-thong-bao-lan-2-chuyen-de-truong-hoc-2026.md) - Dự thảo thông báo mời lần 2 đã tạo cho 2 trường học chuyên đề với lịch hẹn 02/12/2026
+- [Vướng mắc dự thảo thông báo mời lần 2 nhóm KHBS 2026](facts/vuong-mac-du-thao-thong-bao-lan-2-khbs-2026.md) - Chưa thể tạo thông báo mời lần 2 cho 4 DN KHBS do thiếu phôi và trạng thái sổ Master chưa khớp
+- [File theo dõi kiểm tra quyết toán pro.xlsm](facts/file-theo-doi-kiem-tra-quyet-toan-pro-xlsm.md) - Danh sach kiem tra quyet toan pro.xlsm ở 00. Theo doi chung: đối chiếu DN đã/chưa ban hành, thư mục DB NNT cạnh đó
+- [Cách rà soát danh sách giao kiểm tra 2026](facts/quy-tac-ra-soat-danh-sach-giao-kiem-tra-2026.md) - Rà toàn bộ 23 DN, DN chưa ban hành đưa vào sheet đang thực hiện, bổ sung thông tin từ DB NNT, chưa rõ thì hỏi lại
+- [Cây thư mục CONG TAC KIEM TRA và hộp thư VAN THU](facts/cay-thu-muc-cong-tac-kiem-tra-5-nhom.md) - Thư mục công tác kiểm tra chia 5 nhóm lớn; người dùng muốn Javis giúp chuyển file trong VAN THU về đúng chỗ
+- [Map loại việc công tác kiểm tra](facts/map-loai-viec-cong-tac-kiem-tra.md) - Map loại việc → thư mục đích; đã chốt CBRR=`HO SO MOI`, Công an=`0. CV MOI`, QĐ điện tử=`1. TD`
+- [Sắp xếp, di chuyển file: chưa chắc thì hỏi lại](facts/preference-sap-xep-file-chua-chac-thi-hoi.md) - Khi sắp xếp file, chuyển các file đã rõ đích, file chưa chắc thì giữ nguyên và hỏi người dùng
+- [Sổ theo dõi văn bản quy định](facts/so-theo-doi-van-ban-quy-dinh.md) - Sổ So_theo_doi_van_ban_quy_dinh.xlsx đặt ở thư mục gốc 1. CONG TAC KIEM TRA, còn văn bản thì lưu theo năm/tháng trong 5- QUY DINH
+- [Tách 2 skill dọn hộp thư Văn thư và vào sổ quy định](facts/tach-hai-skill-phan-loai-van-thu-va-luu-so-quy-dinh.md) - Người dùng chốt tạo 2 skill riêng: phân loại hộp thư VAN THU và lưu sổ văn bản quy định.
+- [Cấm đoán loại việc theo tên file khi dọn hộp thư VAN THU](facts/preference-cam-doan-loai-viec-theo-ten-file-van-thu.md) - Phải đọc nội dung PDF/ảnh rồi mới chuyển; không xếp theo tên file.
+- [Danh sách cấp mới thiết bị tin học 2026 (QĐ 3875/QĐ-DON)](facts/danh-sach-cap-laptop-qd-3875-cs3-2026.md) - CS3 Đồng Nai cấp 18 laptop theo QĐ 3875/QĐ-DON ngày 26/10/2026.
+- [Nhu cầu mua màn hình/HDMI/combo từ giấy ghi tay (7 cán bộ)](facts/nhu-cau-mua-man-hinh-hdmi-combo-giay-tay-7-nguoi.md) - Giấy tay riêng: 7 người cần 8 màn, 8 HDMI, 7 combo; không gắn vào 18 người cấp laptop.
+- [File Excel nhu cầu mua màn hình HDMI combo 2026](facts/file-excel-nhu-cau-mua-man-hinh-hdmi-combo-2026.md) - exports/...2026-12-15.xlsx đang theo 18 người cấp laptop, số lượng trống.
+- [Để trống khi chưa chốt; tách combo có dây / không dây](facts/preference-de-trong-va-tach-combo-day-khi-lap-ds-mua.md) - Lập danh sách mua phụ kiện: chưa chốt thì để trống; combo chia có dây và không dây.
+- [Chốt lập danh sách mua màn hình theo 18 người cấp laptop](facts/quyet-dinh-lap-ds-mua-man-hinh-theo-18-nguoi-cap-laptop.md) - User chọn sửa file mua màn hình theo danh sách cấp thiết bị 18 người, không giữ 7 tên cũ.
+- [Chuẩn danh sách Ngọc 90 TT03/06 = 441 DN KT1](facts/chuan-ds-ngoc90-tt03-06-kt1-441.md) - User chốt nguồn chuẩn 441 DN từ KT1; file 1 = đợt 1, file 3 = đợt 2.
+- [Quy tắc mail merge TB mời giải trình TT03/06 Ngọc 90](facts/quy-tac-mail-merge-tb-moi-tt03-06-ngoc90.md) - Lần 2 = một trong hai nguồn đã mời; lọc DN đã hoàn thành thủ tục; NĐD/CCCD/SĐT chỉ từ danh bạ.
+- [Ghi đè file gốc, không tạo bản sao lưu tên mới](facts/preference-ghi-de-khong-tao-ban-sao-luu-excel.md) - Khi cập nhật Excel/Word đợt 03-06: xóa bak/_updated và ghi đè file cũ.
+- [Phôi MOI DONG LOAT: ký Lệ An, căn cứ 1161/QĐ-CT](facts/phoi-moi-dong-loat-ky-le-an-can-cu-1161.md) - Chuẩn hóa phôi đồng loạt: Nguyễn Thị Lệ An thay Phạm Đồng Xuân; 1161/QĐ-CT thay 746/QĐ-TCT.
+- [Quy tắc công văn phát hành đồng loạt TT03/06](facts/quy-tac-cong-van-phat-hanh-dong-loat-03-06.md) - Ngày đỏ = ngày ban hành TB do user chỉ định; bỏ trạng thái; lần chỉ ở ngoặc cuối câu.
+- [Nguồn email cho mail merge TB 03/06](facts/nguon-email-mail-merge-tt03-06.md) - Email NNT: Danh ba 03,06 rồi file tài khoản NNT 06.08.2025; thiếu để trống.
+- [Bộ phát hành TB mời 03/06 Ngọc 90 sau lọc](facts/bo-phat-hanh-tb-moi-03-06-ngoc90-sau-loc.md) - Sau lọc còn 431 DN mời; 4 nhóm TT×lần trong MOI DONG LOAT\Bo_phat_hanh.
+- [DN loại khỏi mời và điều chỉnh TT đợt 03/06 Ngọc 90](facts/dn-loai-va-dieu-chinh-tt-moi-03-06-ngoc90.md) - User chỉ định loại KIEM TRA TAI BAN + Đường Hải Thủy; Vĩ Đại Nhất 06→03; Sao Biển/Vít Bát sang Phần 2.
+- [Sửa mẫu thống nhất ở PHOI_GOC không sửa Bo_phat_hanh](facts/sua-mau-thong-nhat-o-phoi-goc-moi-dong-loat.md) - Muốn đổi mẫu đồng loạt thì sửa PHOI_GOC rồi tạo lại bộ phát hành.
+- [Danh sách KT1 phải ra TB mời trước 25/12/2026](facts/nguon-ds-kt1-ra-tb-moi-truoc-25-12.md) - Nguồn đối chiếu cột ĐÃ MỜI ĐỒNG LOẠT cho Ngọc 90 trước hạn 25/12.
+- [Snapshot Ngọc 90 CHƯA MỜI đồng loạt (22/12/2026)](facts/snapshot-ngoc90-chua-moi-dong-loat-2026-12-22.md) - Trên sheet KT1, Ngọc 90 còn 30 DN CHƯA MỜI trước đợt 24/12.
+- [Lệch sheet KT1 và bộ phát hành đợt 24/12 (chờ chốt)](facts/lech-kt1-vs-bo-phat-hanh-cho-chot-2026-12-22.md) - 12 DN lệch giữa cột ĐÃ MỜI ĐỒNG LOẠT và danh sách mail merge; chưa sửa bộ phát hành.
+- [Chốt lập lại bộ phát hành theo danh sách CHƯA MỜI cập nhật](facts/quyet-dinh-lap-lai-bo-theo-ds-chua-moi-kt1.md) - User yêu cầu dựng lại hồ sơ mời lần 1/2 theo sheet mới hôm nay
+- [Phần 2 sau đồng bộ KT1 đợt 24/12](facts/phan2-da-doi-tt-sau-dong-bo-kt1-2026-12-22.md) - Phần 2 có 20 DN; 10 DN ĐÃ MỜI ĐỒNG LOẠT đã chuyển khỏi đợt mời
+- [Giữ nguyên khối TT06 khi đồng bộ theo sheet KT1](facts/giu-tt06-khi-dong-bo-theo-sheet-kt1-chua-moi.md) - Sheet KT1 mới gần như không cắt TT06; bộ vẫn giữ 393 DN TT06
+- [Địa chỉ TB mời giải trình thêm Thành phố Đồng Nai](facts/preference-dia-chi-tb-moi-them-thanh-pho-dong-nai.md) - Dòng địa chỉ trên thông báo mời 03/06 phải có hậu tố Thành phố Đồng Nai.
+- [Ký nháy Lệ An và A Giang sau ./ trên TB mời 03/06](facts/preference-ky-nhay-le-an-a-giang-tb-moi-03-06.md) - Phôi và thông báo 4 của hai lần mời 03/06 cần hai chữ ký nháy sau dấu ./..
+- [Bản KT1 user mở sáng 25/12 nằm ở D:\ WORK](facts/ban-kt1-work-danh-sach-bat-buoc-xu-ly-2026-12-25.md) - Sáng 25/12 user chỉ file DANH SACH KT1 trong D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\...\Danh sach bat buoc xu ly, sheet DS PHAI RA TB MOI.
+- [Snapshot Ngọc 90 CHƯA MỜI đồng loạt (25/12/2026 08:27)](facts/snapshot-ngoc90-chua-moi-dong-loat-2026-12-25.md) - File KT1 cập nhật 08:27 ngày 25/12; 46 DN Ngọc 90 vẫn 30 CHƯA MỜI, 12 ĐÃ MỜI ĐỒNG LOẠT, 4 ĐÃ HOÀN THÀNH.
+- [Bổ sung bộ phát hành lần 2 cho 9 DN ĐÃ MỜI ĐỒNG LOẠT](facts/quyet-dinh-bo-sung-lan-2-9-dn-da-moi-2026-12-25.md) - Ngày 25/12/2026 user chốt lập thêm TB mời lần 2 cho 9 DN Ngọc 90, không thay danh sách cũ.
+- [28 DN TT03 Ngọc 90 đã ban hành thông báo mời](facts/28-dn-tt03-ngoc90-da-ban-hanh-tb-2026-12-25.md) - User xác nhận 28 DN trong bộ TT03 (6 lần 1 và 22 lần 2) đã ban hành thông báo mời.
+- [Bản thử bộ lần 2 cho 9 DN TT03 chờ chốt ngày ban hành](facts/tien-do-ban-thu-bo-sung-9dn-tt03-2026-12-25.md) - Bản thử 9 trang, 0 lỗi nằm ở D:\tmp_bs9; chưa ghi thư mục thật vì chưa chốt ngày tô đỏ.
+- [Dọn hộp thư VAN THU ngày 26/12/2026](facts/don-hop-thu-van-thu-2026-12-26.md) - Hộp thư VAN THU trống sau khi chuyển 20 file và xóa 1 bản trùng MD5.
+- [CV phát hành đồng loạt TT03 số 24501 và 24546](facts/cv-phat-hanh-dong-loat-tt03-24501-24546-2026-12-24.md) - Hai công văn phát hành TB mời TT03 ngày 24/12 khớp 6 lần 1 và 22 lần 2.
+- [Đổi tên bản nháp thành backup_chua_ky khi có bản ký số](facts/quy-tac-doi-ten-backup-chua-ky-khi-co-ban-ky-so.md) - Khi đích đã có bản chưa ký cùng tên, đổi thành *_backup_chua_ky.pdf rồi mới đưa bản ký số.
