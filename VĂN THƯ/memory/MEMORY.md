@@ -74,3 +74,5 @@
 - [Bổ sung bộ phát hành lần 2 cho 9 DN ĐÃ MỜI ĐỒNG LOẠT](facts/quyet-dinh-bo-sung-lan-2-9-dn-da-moi-2026-12-25.md) - Ngày 25/12/2026 user chốt lập thêm TB mời lần 2 cho 9 DN Ngọc 90, không thay danh sách cũ.
 - [28 DN TT03 Ngọc 90 đã ban hành thông báo mời](facts/28-dn-tt03-ngoc90-da-ban-hanh-tb-2026-12-25.md) - User xác nhận 28 DN trong bộ TT03 (6 lần 1 và 22 lần 2) đã ban hành thông báo mời.
 - [Bản thử bộ lần 2 cho 9 DN TT03 chờ chốt ngày ban hành](facts/tien-do-ban-thu-bo-sung-9dn-tt03-2026-12-25.md) - Bản thử 9 trang, 0 lỗi nằm ở D:\tmp_bs9; chưa ghi thư mục thật vì chưa chốt ngày tô đỏ.
+- [Quy tắc lọc và ghi chú rủi ro liên đới danh sách 03-06 NQ51 của Ngọc 90](facts/quy-tac-loc-va-ghi-chu-lien-doi-nq51-03-06-ngoc90.md) - Lọc danh sách 03-06 quá 10 năm theo cột phân công cbql check và ghi chú cảnh báo liên đới nếu chi nhánh trùng 10 số đầu MST chủ quản.
+- [Danh sách 03-06 quá 10 năm NQ51 đợt 1 của Ngọc 90 (28/12/2026)](facts/ket-qua-ra-soat-nq51-dot-1-03-06-ngoc90-2026-12-28.md) - File DS_03_06_KT1_Ngoc90_2026-12-28.xlsx gồm 41 DN (15 DN 03, 26 DN 06) đã lưu tại thư mục 2026.12.28 trên Google Drive.

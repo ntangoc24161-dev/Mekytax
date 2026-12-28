@@ -1,0 +1,45 @@
+{
+ "version": 1,
+ "skills": {
+  "tra-loi-cong-van": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "theo-doi-cv-canh-bao-rui-ro": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "doi-chieu-ncc-mua-vao-rui-ro": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "tra-cuu-ioffice-dong-nai": {
+   "learned": [],
+   "shown": 6,
+   "used": 0
+  },
+  "thue-tncn": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "lint-wiki": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "paddleocr": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "quy-che-phoi-hop-kiem-tra-thue": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  }
+ }
+}
