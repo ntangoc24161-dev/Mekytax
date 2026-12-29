@@ -96,6 +96,15 @@ def _sheet_rows(path: Path, sheet: str, chieu: str, rows: list) -> list[HoaDon]:
                 or (("tổng tiền" in t or "tổng cộng" in t) and "thuế" not in t and "chiết khấu" not in t and "phí" not in t and "chưa" not in t)
             ):
                 tong_i = j
+    # Đơn vị tiền tệ và tỷ giá (HĐĐT ngoại tệ: số tiền đang ghi bằng ngoại tệ, nhân Tỷ giá để ra VND)
+    dvt_i = tg_i = None
+    for row in scan:
+        for j, c in enumerate(row):
+            t = _norm(c)
+            if t in {"đơn vị tiền tệ", "don vi tien te"} and dvt_i is None:
+                dvt_i = j
+            elif t in {"tỷ giá", "ty gia"} and tg_i is None:
+                tg_i = j
     portal = so_i is not None and ngay_i is not None and (ds_i is not None or mst_i is not None)
     # Fallback bảng kê mẫu Sơn Tiến Hải (không đè lên map portal HDDT)
     if not portal and chieu == "ban":
@@ -139,6 +148,11 @@ def _sheet_rows(path: Path, sheet: str, chieu: str, rows: list) -> list[HoaDon]:
             ds = float(_cell(row, ds_i) or 0)
         except (TypeError, ValueError):
             continue
+        thue = _float(_cell(row, thue_i))
+        tong = _float(_cell(row, tong_i))
+        ty = _ty_gia_quy_doi(row, dvt_i, tg_i, sheet, ridx)
+        if ty != 1.0:
+            ds, thue, tong = round(ds * ty), round(thue * ty), round(tong * ty)
         hd = HoaDon(
             chieu=chieu,
             ky=str(_cell(row, ky_i) or ""),
@@ -149,8 +163,8 @@ def _sheet_rows(path: Path, sheet: str, chieu: str, rows: list) -> list[HoaDon]:
             mat_hang=str(_cell(row, mh_i) or "").strip(),
             doanh_so=ds,
             thue_suat=_rate(_cell(row, ts_i)),
-            thue=_float(_cell(row, thue_i)),
-            tong=_float(_cell(row, tong_i)),
+            thue=thue,
+            tong=tong,
             file=str(path),
             sheet=sheet,
             row=ridx,
@@ -163,6 +177,22 @@ def _cell(row, i):
     if i is None or i >= len(row):
         return None
     return row[i]
+
+
+_VND_NHAN = {"", "vnd", "vnđ", "đ", "đồng"}
+
+
+def _ty_gia_quy_doi(row, dvt_i, tg_i, sheet: str, ridx: int) -> float:
+    """Tỷ giá quy đổi dòng sang VND. Hóa đơn VND (hoặc không ghi đơn vị) giữ nguyên (1.0). Hóa đơn ngoại tệ lấy Tỷ giá
+    cùng dòng. Thiếu hoặc không đọc được tỷ giá thì giữ nguyên số và ghi cảnh báo, không đoán."""
+    dvt = _norm(_cell(row, dvt_i))
+    if dvt in _VND_NHAN:
+        return 1.0
+    rate = _float(_cell(row, tg_i)) if tg_i is not None else 0.0
+    if rate > 0:
+        return rate
+    _log.warning("Hóa đơn ngoại tệ %r không có tỷ giá (%s dòng %d), giữ nguyên số tiền, cần kiểm tra", dvt, sheet, ridx)
+    return 1.0
 
 
 _log = logging.getLogger(__name__)

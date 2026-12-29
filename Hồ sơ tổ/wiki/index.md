@@ -14,3 +14,5 @@ Quy chế đánh giá, xếp loại ban hành kèm Quyết định 1416/QĐ-CT n
 - [[Bảng Theo Dõi Thông Tin Người Sử Dụng CNTT]] - **BẢNG THEO DÕI THÔNG TIN NGƯỜI SỬ DỤNG** là biểu mẫu kê khai tài khoản người dù
 - [[Tỷ Lệ Chiến Sĩ Thi Đua Cơ Sở]] - Chiến sĩ thi đua cơ sở không quá 10% số người đạt Lao động tiên tiến theo tiêu c
 - [[Mốc Nộp Hồ Sơ Thi Đua Khen Thưởng Năm 2026]] - Theo CV 9779/CT-TCCB ngày 18/12/2026, báo cáo tổng kết thi đua khen thưởng năm 2
+- [[Lao Động Tiên Tiến Theo Bảng Tiêu Chuẩn 2026]] - Cá nhân đủ tiêu chuẩn xét danh hiệu Lao động tiên tiến khi hoàn thành tốt nhiệm
+- [[Chuyển Phép Năm Theo Công Văn 29984]] - Công văn 29984/DON-TCCB ngày 18/12/2026 yêu cầu đơn xin chuyển phép có chữ ký cá

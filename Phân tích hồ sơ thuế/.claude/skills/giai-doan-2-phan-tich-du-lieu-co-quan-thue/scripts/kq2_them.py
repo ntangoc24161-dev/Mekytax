@@ -1,5 +1,6 @@
 """Phần thêm của KQ2: xét lương chủ DNTN, chủ TNHH MTV; doanh thu - giá vốn theo mặt hàng; chứng từ lệch ngày với hóa đơn."""
 import collections
+import itertools
 
 from openpyxl.styles import Font
 
@@ -65,31 +66,49 @@ def mat_hang_va_ngay(wb, d, theo_hd=False, kq22_khoa=None):
     tieu_de(ws, r, "B. Chứng từ doanh thu không cùng ngày với hóa đơn bán cùng số",
             ["Năm", "Số", "Ngày ghi sổ", "Ngày hóa đơn", "Số ngày hóa đơn sau sổ", "Doanh thu trên sổ", "Tiền trên hóa đơn"])
     r += 2
-    lech, tong_khop = [], 0
+    lech, tong_khop, hd_thua = [], 0, []
     co_hd = {x["nam"] for x in d.hddt if x["chieu"] == "BAN"}
     for y in [y for y in d.ky if y in co_hd]:
-        g, hd = collections.defaultdict(float), collections.defaultdict(list)
+        # Sổ 511 ghi số chứng từ (TH-01-2023-007), không phải số hóa đơn, nên khớp theo NGÀY và TIỀN, mỗi HĐ dùng một lần.
+        # so: số HĐ ghi trong diễn giải (chỉ khi có); không ghi thì khóa "#số chứng từ" và chỉ khớp theo ngày và tiền
+        g = collections.defaultdict(float)
         for l in d.nkc:
             if l["y"] == y and l["tk"].startswith("511") and not l["du"].startswith("911"):
-                g[(l["gs"], tv.so_hd(kq22_khoa(l) if theo_hd else l["ct"]))] += l["co"] - l["no"]
-        for x in d.hddt:
-            if x["chieu"] == "BAN" and x["nam"] == y:
-                hd[x["so"]].append(x)
-        dau_hd = min(x["ngay"] for x in d.hddt if x["chieu"] == "BAN" and x["nam"] == y)  # trước ngày này chưa dùng HĐĐT
+                k = kq22_khoa(l) if theo_hd else l["ct"]
+                so = tv.so_hd(k) if theo_hd and k != l["ct"] else "#" + l["ct"]
+                g[(l["gs"], so)] += l["co"] - l["no"]
+        ban = [x for x in d.hddt if x["chieu"] == "BAN" and x["nam"] == y]
+        dau_hd = min(x["ngay"] for x in ban)  # trước ngày này chưa dùng HĐĐT
+        da_dung = set()
+
+        def ung_vien(ngay, so):
+            return [i for i, x in enumerate(ban) if i not in da_dung and x["ngay"] == ngay
+                    and (so.startswith("#") or tv.so_hd(x["so"]) == so)]
+
         for (ngay, so), v in sorted(g.items()):
             if ngay < dau_hd and theo_hd:
                 continue
-            cung = [x for x in hd.get(so, []) if x["ngay"] == ngay]
-            if cung:
-                tong_khop += abs(v - sum(x["gt"] for x in cung)) <= 1000
+            pool = ung_vien(ngay, so)
+            chon = next((i for i in pool if abs(ban[i]["gt"] - v) <= 1000), None)
+            if chon is not None:
+                da_dung.add(chon)
+                tong_khop += 1
                 continue
-            khac = [x for x in hd.get(so, []) if abs(x["gt"] - v) <= 1000]
+            cap = next(((a, b) for a, b in itertools.combinations(pool, 2)
+                        if abs(ban[a]["gt"] + ban[b]["gt"] - v) <= 1000), None)
+            if cap is not None:
+                da_dung.update(cap)
+                tong_khop += 1
+                continue
+            khac = [x for i, x in enumerate(ban) if i not in da_dung and x["ngay"] != ngay and abs(x["gt"] - v) <= 1000]
             x = khac[0] if khac else None
             lech.append((y, so, ngay, x and x["ngay"], v))
-            hang(ws, r, [y, so, ngay, x["ngay"] if x else "Không thấy", (x["ngay"] - ngay).days if x else None, round(v), round(x["gt"]) if x else None],
+            hang(ws, r, [y, so.lstrip("#"), ngay, x["ngay"] if x else "Không thấy", (x["ngay"] - ngay).days if x else None, round(v), round(x["gt"]) if x else None],
                  dang={"A": "0", "B": "@", "E": "0"})
             r += 1
-    ghi_chu(ws, f"A{r}", f"{tong_khop} chứng từ khớp ngày, số, tiền với hóa đơn; {len(lech)} chứng từ liệt kê ở trên.")
+        hd_thua += [x for i, x in enumerate(ban) if i not in da_dung]  # kiểm ngược: HĐ bán không có chứng từ 511 cùng ngày và tiền
+    ghi_chu(ws, f"A{r}", f"{tong_khop} chứng từ 511 khớp ngày và tiền với hóa đơn (mỗi hóa đơn dùng một lần); {len(lech)} chứng từ 511 liệt kê ở trên.")
+    ghi_chu(ws, f"A{r + 1}", f"{len(hd_thua)} hóa đơn bán không có chứng từ 511 cùng ngày và tiền, tổng {round(sum(x['gt'] for x in hd_thua)):,} đồng.")
     for col, w in zip("ABCDEFG", (10, 34, 18, 18, 18, 18, 18)):
         ws.column_dimensions[col].width = w
-    return dict(lo=lo, lech=lech, khop=tong_khop)
+    return dict(lo=lo, lech=lech, khop=tong_khop, hd_thua=len(hd_thua), hd_thua_tien=round(sum(x["gt"] for x in hd_thua)))

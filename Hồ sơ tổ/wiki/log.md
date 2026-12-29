@@ -35,3 +35,13 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Mốc Nộp Hồ Sơ Thi Đua Khen Thưởng Năm 2026]]
+
+## [2026-12-28] ingest | tự học từ chat
+
+Đã tạo:
+- [[Lao Động Tiên Tiến Theo Bảng Tiêu Chuẩn 2026]]
+
+## [2026-12-28] ingest | tự học từ chat
+
+Đã tạo:
+- [[Chuyển Phép Năm Theo Công Văn 29984]]

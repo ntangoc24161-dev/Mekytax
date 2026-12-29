@@ -19,12 +19,12 @@ LOAI = {
     "to_khai_xml": ("Tờ khai XML", r"to khai.*\.xml$", False),
     "bang_ke": ("Bảng kê mua vào, bán ra", r"bang.?ke", False),
     "bctc": ("Báo cáo tài chính", r"bctc[^/]*\.xml$", True),
-    "nkc": ("Sổ nhật ký chung", r"(sonkc|nhat ky|nkc|sctk111)[^/]*\.xls", True),
+    "nkc": ("Sổ nhật ký chung", r"(sonkc|nhat[ _]ky|nkc|sctk111)[^/]*\.xls", True),
     "so_cai": ("Sổ cái, sổ chi tiết", r"(so cai|sctk|socai)[^/]*\.xls", True),
     "tncn_da_nguon": ("Tra cứu thu nhập nhiều nơi", r"3\.3[^/]*/20\d\d\.xlsx$", True),
     "danh_ba": ("Danh bạ trạng thái NNT", r"danh ?ba[^/]*\.xls", False),
     "sao_ke": ("Sao kê ngân hàng", r"sao ?ke", True),
-    "ton_kho": ("Sổ kho", r"(nxt|ton kho|so kho)", True),
+    "ton_kho": ("Sổ kho", r"(nxt|xnt|ton kho|so kho)", True),
     "chi_phi": ("Giá thành, chi phí theo hợp đồng", r"(gia thanh|hop dong)[^/]*\.xls", False),
 }
 

@@ -9,6 +9,7 @@ import collections
 import datetime as dt
 import hashlib
 import json
+import logging
 import re
 import shutil
 import sys
@@ -147,8 +148,26 @@ def manifest(h):
     return ra
 
 
+_log = logging.getLogger(__name__)
+_VND = {"", "0", "none", "vnd", "vnđ", "đ", "đồng"}  # "0"/rỗng: file HĐĐT không ghi đơn vị, coi là VND
+
+
+def ty_gia_vnd(dvt, tg):
+    """Tỷ giá quy đổi dòng HĐĐT sang VND. HĐ VND (hoặc không ghi đơn vị) là 1. HĐ ngoại tệ lấy Tỷ giá cùng dòng.
+    Thiếu tỷ giá thì giữ nguyên số tiền và ghi cảnh báo, không đoán."""
+    if tv.chuan(dvt) in _VND:
+        return 1.0
+    rate = tv.so_tien(tg)
+    if rate > 0:
+        return rate
+    _log.warning("HĐĐT ngoại tệ %r không có tỷ giá, giữ nguyên số tiền, cần kiểm tra", dvt)
+    return 1.0
+
+
 def in01(h):
     ra = []
+    # HĐ ghi USD nhưng số tiền là VND, người dùng đã xác nhận: khai trong cau_hinh "hoa_don_vnd_ghi_usd" (chieu, so, mst_nguoi_ban)
+    vnd_ghi_usd = {(x["chieu"], str(x["so"]).strip(), tv.mst(x["mst_nguoi_ban"])) for x in h.cfg.get("hoa_don_vnd_ghi_usd", [])}
     for key in ("hddt_mua", "hddt_ban"):
         p = h.tep(key, bat_buoc=True)
         chieu = "MUA" if key == "hddt_mua" else "BAN"
@@ -171,10 +190,15 @@ def in01(h):
                 continue
             mst_dt = tv.mst(g("MST người bán" if chieu == "MUA" else "MST người mua"))
             tt = g("Tình trạng", "Trạng thái")
+            ty = ty_gia_vnd(g("Đơn vị tiền tệ"), g("Tỷ giá"))  # HĐ ngoại tệ quy đổi sang VND theo tỷ giá cùng dòng
+            if (chieu, tv.chu(g("Số hóa đơn")), tv.mst(g("MST người bán"))) in vnd_ghi_usd:
+                ty = 1.0  # cấu hình: HĐ đã xác nhận là VND dù ghi USD
             ra.append(dict(Chieu=chieu, Nam=ngay.year, Quy=(ngay.month - 1) // 3 + 1, Thang=ngay.month, Ky_hieu_HD=g("Ký hiệu HĐ"), So_HD=tv.chu(g("Số hóa đơn")),
                            Ngay_HD=ngay, MST_NB=tv.chu(g("MST người bán")), Ten_NB=g("Tên người bán"), MST_NM=tv.chu(g("MST người mua")), Ten_NM=g("Tên người mua"),
-                           MST_DoiTac_chuan=mst_dt, Mat_hang=g("Mặt hàng"), DVT=g("Đơn vị tính"), GT_chua_thue=tv.so_tien(g("Tiền chưa thuế", "Tổng tiền chưa thuế")),
-                           Thue_GTGT=tv.so_tien(g("Tiền thuế", "Tổng tiền thuế")), Tong_TT=tv.so_tien(g("Tổng thanh toán", "Tổng tiền thanh toán")), Trang_thai_HD=tv.chu(tt),
+                           MST_DoiTac_chuan=mst_dt, Mat_hang=g("Mặt hàng"), DVT=g("Đơn vị tính"),
+                           GT_chua_thue=round(tv.so_tien(g("Tiền chưa thuế", "Tổng tiền chưa thuế")) * ty),
+                           Thue_GTGT=round(tv.so_tien(g("Tiền thuế", "Tổng tiền thuế")) * ty),
+                           Tong_TT=round(tv.so_tien(g("Tổng thanh toán", "Tổng tiền thanh toán")) * ty), Ty_gia_QD=ty, Trang_thai_HD=tv.chu(tt),
                            Tinh_vao_tong="Không (đã thay thế hoặc hủy)" if tv.hoa_don_bi_loai(tt) else "Có",
                            Khoa_DC=f"{g('Ký hiệu HĐ')}|{tv.chu(g('Số hóa đơn'))}|{mst_dt}", File_nguon=p.name))
     return ra

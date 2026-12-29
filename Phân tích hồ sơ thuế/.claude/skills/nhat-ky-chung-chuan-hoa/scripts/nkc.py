@@ -210,6 +210,69 @@ def _nkc_no_co_hai_cot(p, sheets):
     return out or None
 
 
+_TIEU_DE_TK_TACH = {"ngày", "số chứng từ", "số ct", "chứng từ", "diễn giải", "mã tk", "nợ", "có"}
+
+
+def _hang_tieu_de_tk_tach(rows, h):
+    """Các hàng tiêu đề quanh hàng 'Diễn giải'. Sổ phần mềm mới để 'Mã TK' và 'NỢ/CÓ' hoặc cùng một hàng, hoặc hai hàng
+    khác nhau tùy năm. Hàng dữ liệu bắt đầu sau hàng tiêu đề cuối cùng."""
+    return [i for i in range(max(0, h - 1), min(len(rows), h + 2)) if any(tv.chuan(c) in _TIEU_DE_TK_TACH for c in rows[i])]
+
+
+def _cot_tieu_de(hdr, ten):
+    """Cột đầu tiên có tiêu đề đúng `ten` ở một trong các hàng tiêu đề."""
+    for j in range(max(len(r) for r in hdr)):
+        if any(j < len(r) and tv.chuan(r[j]) == ten for r in hdr):
+            return j
+    return None
+
+
+def _la_ma_tk_tach(rows, h):
+    """Sổ phần mềm mới (vd Pie Rich 2021-2025): cột 'Mã TK' (TK Nợ) đứng cạnh một cột không tiêu đề (TK Có), rồi cột
+    'NỢ' và 'CÓ'. Mỗi dòng chỉ điền một bên, bên còn lại để trống."""
+    hdr = [rows[i] for i in _hang_tieu_de_tk_tach(rows, h)]
+    c_tk, c_no, c_co = _cot_tieu_de(hdr, "mã tk"), _cot_tieu_de(hdr, "nợ"), _cot_tieu_de(hdr, "có")
+    return None not in (c_tk, c_no, c_co) and c_tk + 1 < c_no < c_co
+
+
+def _nkc_ma_tk_tach(p, rows, h):
+    """Cột: Ngày ghi sổ (chỉ ghi ở dòng đầu của mỗi ngày), Ngày, Số chứng từ (ghi ở mọi dòng), Diễn giải, Mã TK Nợ,
+    Mã TK Có, Nợ, Có. Ngày được giữ từ dòng trên cho các dòng sau. Dòng không có số chứng từ (kết chuyển K/C) được
+    nhóm theo ngày và diễn giải. Các dòng của cùng chứng từ được gom trên toàn sổ (không cần liền nhau), rồi gán TK
+    đối ứng như mẫu S03a."""
+    hdr_i = _hang_tieu_de_tk_tach(rows, h)
+    hdr = [rows[i] for i in hdr_i]
+    c_tk, c_no, c_co = _cot_tieu_de(hdr, "mã tk"), _cot_tieu_de(hdr, "nợ"), _cot_tieu_de(hdr, "có")
+    c_dg = _cot_tieu_de(hdr, "diễn giải")
+    c_ct = next((j for j in (_cot_tieu_de(hdr, "số chứng từ"), _cot_tieu_de(hdr, "số ct")) if j is not None), None)
+    thieu = [k for k, v in dict(ct=c_ct, dg=c_dg, tk=c_tk, no=c_no, co=c_co).items() if v is None]
+    if thieu:
+        raise ValueError(f"{p.name}: sổ mã TK tách hai cột thiếu {thieu}")
+    cot = lambda r, j: r[j] if j is not None and j < len(r) else None
+    tien = lambda v: round(tv.so_tien(v)) if tv.la_so(v) else 0
+    nhom, gs = {}, None
+    for i in range(max(hdr_i) + 1, len(rows)):
+        r = rows[i]
+        d = tv.ngay(cot(r, 0)) or tv.ngay(cot(r, 1))
+        if d:
+            gs = d
+        dg = tv.chu(cot(r, c_dg))
+        ct = tv.chu(cot(r, c_ct)) or f"KCT {dg[:40]}"
+        no, co = tien(cot(r, c_no)), tien(cot(r, c_co))
+        if not (no or co) or (no and co):
+            continue
+        tk = tv.chu(cot(r, c_tk) if no else cot(r, c_tk + 1))
+        if not (gs and tk):
+            continue
+        nhom.setdefault((gs, ct), []).append(dict(dong=i + 1, gs=gs, ct=ct, dg=dg, tk=tk, du="", no=no, co=co))
+    out = []
+    for dong in nhom.values():
+        out += _doi_ung_trong_chung_tu(dong)
+    if not out:
+        raise ValueError(f"{p.name}: đọc được tiêu đề sổ mã TK tách nhưng không có dòng bút toán nào")
+    return out
+
+
 def doc_nkc(p):
     sheets = tv.cac_sheet(p)
     nhieu = _nkc_tu_so_cai_sheets(p, sheets)
@@ -225,6 +288,8 @@ def doc_nkc(p):
     h = next(i for i, r in enumerate(rows[:20]) if any(tv.chuan(c) == "diễn giải" for c in r))
     H = rows[h]
     phu = rows[h + 1] if h + 1 < len(rows) else []
+    if _la_ma_tk_tach(rows, h):
+        return _nkc_ma_tk_tach(p, rows, h)
     if _la_s03a(H, phu):
         return _nkc_s03a(p, rows, h)
     if any(tv.chuan(c) == "phát sinh" for c in H) and any(tv.chuan(c) == "nợ" for c in rows[h + 1]):

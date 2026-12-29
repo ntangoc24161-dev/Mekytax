@@ -43,3 +43,7 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-12-14) [[Chính sách miễn giảm thuế TNDN, TNCN và GTGT giai đoạn 2020-2026]]: đề xuất bổ sung từ chat 2026-12-14 (dedup) - status: open
 
 - [ ] (2026-12-15) [[Quy trình phân tích toàn diện hồ sơ kiểm tra thuế 3 giai đoạn]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-28) [[Đối chiếu sổ chi tiết TK 511 với TK 632 bằng Tool_DC_511_632]]: mâu thuẫn với quan điểm mới - status: open
+
+- [ ] (2026-12-28) [[Đặc tả năm bảng số liệu công văn CBRR]]: đề xuất bổ sung từ chat 2026-12-28 (dedup) - status: open

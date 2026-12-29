@@ -155,5 +155,106 @@ class NxtThangVaCongNo(unittest.TestCase):
         self.assertEqual(sorted(x["ma"] for x in items), ["BAP", "CO"])
         self.assertEqual(tong, [15, 150, 20, 200, 8, 80, 27, 270])
 
+
+def _xnt_dong(stt, ma, nhom):
+    """Một lô 進耗存: 4 nhóm (SL, Đơn giá, Trị giá USD, Trị giá VND) tại cột 4..19."""
+    r = [stt, ma, "Hàng " + ma, "kg"]
+    for sl, dg, usd, vnd in nhom:
+        r += [sl, dg, usd, vnd]
+    return r
+
+
+class BoCucThucTe(unittest.TestCase):
+    """Bố cục thật của hồ sơ Pie Rich: công nợ TH-131/331 (STT | Mã ĐT | Tên | Nợ/Có x3) và sổ XNT 進耗存 theo lô."""
+
+    def test_cong_no_stt_ma_dt_tong_cong(self):
+        import tempfile
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "TH-131-VND 2022.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.append(["TỔNG HỢP NỢ PHẢI THU"])
+            ws.append(["131 - Phải thu khách hàng VND"])
+            ws.append(["STT", "Mã ĐT", "Tên đối tượng", "Đầu kỳ", "", "Phát sinh", "", "Cuối kỳ", ""])
+            ws.append(["", "", "", "Nợ", "Có", "Nợ", "Có", "Nợ", "Có"])
+            ws.append([1, "K1", "Công ty A", 10, 0, 100, 90, 20, 0])
+            ws.append([2, "K2", "Công ty B", 0, 5, 0, 0, 0, 5])
+            ws.append(["", "", "Tổng cộng", 10, 5, 100, 90, 20, 5])
+            wb.save(p)
+            out, tong = tv.doc_cong_no(p, "131")
+            with self.assertRaises(ValueError):
+                tv.doc_cong_no(p, "331")
+        self.assertEqual([x["ma"] for x in out], ["K1", "K2"])
+        self.assertEqual(out[0]["so"], [10, 0, 100, 90, 20, 0])
+        self.assertEqual(tong, [10, 5, 100, 90, 20, 5])
+
+    def test_cong_no_bang_usd_bi_tu_choi(self):
+        import tempfile
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "TH-131-USD 2022.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.append(["TỔNG HỢP NỢ PHẢI THU", "", "USD"])
+            ws.append(["131 - Phải thu khách hàng USD"])
+            ws.append(["STT", "Mã ĐT", "Tên đối tượng", "Đầu kỳ", "", "Phát sinh", "", "Cuối kỳ", ""])
+            ws.append(["", "", "", "Nợ", "Có", "Nợ", "Có", "Nợ", "Có"])
+            ws.append([1, "K1", "Customer X", 0, 0, 100, 0, 100, 0])
+            ws.append(["", "", "Tổng cộng", 0, 0, 100, 0, 100, 0])
+            wb.save(p)
+            with self.assertRaises(ValueError):
+                tv.doc_cong_no(p, "131")
+
+    def test_xnt_theo_lo_cong_theo_ma_va_bo_sheet_tp(self):
+        import tempfile
+        import openpyxl
+        nam = [
+            _xnt_dong(1, "NL01", [(10, 1, 0, 10), (5, 2, 0, 10), (3, 2, 0, 6), (12, 1, 0, 14)]),
+            _xnt_dong(2, "NL01", [(4, 5, 0, 20), (0, 0, 0, 0), (1, 5, 0, 5), (3, 5, 0, 15)]),
+            _xnt_dong(3, "NL02", [(2, 100, 0, 200), (1, 100, 0, 100), (0, 0, 0, 0), (3, 100, 0, 300)]),
+            _xnt_dong("", "TỔNG", [(16, 0, 0, 230), (6, 0, 0, 110), (4, 0, 0, 11), (18, 0, 0, 329)]),
+        ]
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "CHI TIET XNT - NL -TP . 2023 FINAL.xlsx"
+            wb = openpyxl.Workbook()
+            tp = wb.active
+            tp.title = "總表-TP"  # sheet thành phẩm phải bị bỏ qua, kể cả khi đứng trước
+            tp.append(["進耗存XNT-2023總表-TP"])
+            tp.append(["STT", "Mã NL", "Tên", "ĐVT", "Tồn đầu kỳ", "", "", "", "Nhập trong kỳ", "", "", "", "Xuất trong kỳ", "", "", "", "Tồn cuối kỳ", "", "", ""])
+            tp.append(["", "", "", "", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND"])
+            tp.append(_xnt_dong(1, "TP01", [(999, 1, 0, 999), (0, 0, 0, 0), (0, 0, 0, 0), (999, 1, 0, 999)]))
+            ws = wb.create_sheet("總表")
+            ws.append(["進耗存XNT-2023總表"])
+            ws.append(["STT", "Mã NL", "Tên", "ĐVT", "Tồn đầu kỳ", "", "", "", "Nhập trong kỳ", "", "", "", "Xuất trong kỳ", "", "", "", "Tồn cuối kỳ", "", "", ""])
+            ws.append(["", "", "", "", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND"])
+            for r in nam:
+                ws.append(r)
+            wb.save(p)
+            items, tong = tv.doc_ton_kho(p)
+        self.assertEqual(sorted(x["ma"] for x in items), ["NL01", "NL02"])
+        so = {x["ma"]: x["so"] for x in items}
+        self.assertEqual(so["NL01"], [14, 30, 5, 10, 4, 11, 15, 29])
+        self.assertEqual(so["NL02"], [2, 200, 1, 100, 0, 0, 3, 300])
+        self.assertEqual(tong, [16, 230, 6, 110, 4, 11, 18, 329])
+        # cân đối tiền: đầu kỳ + nhập - xuất = cuối kỳ
+        self.assertEqual(tong[1] + tong[3] - tong[5], tong[7])
+
+    def test_xnt_thieu_cot_tri_gia_bao_loi(self):
+        import tempfile
+        import openpyxl
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "CHI TIET XNT - NL 2023.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "總表"
+            ws.append(["STT", "Mã NL", "Tên", "ĐVT", "Tồn đầu kỳ", "", "", "", "Nhập trong kỳ", "", "", "", "Xuất trong kỳ", "", "", "", "Tồn cuối kỳ", "", "", ""])
+            ws.append(["", "", "", "", "SL", "Đơn giá", "Trị giá USD", "Đơn giá", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND", "SL", "Đơn giá", "Trị giá USD", "Trị giá VND"])
+            ws.append(_xnt_dong(1, "NL01", [(10, 1, 0, 10), (5, 2, 0, 10), (3, 2, 0, 6), (12, 1, 0, 14)]))
+            wb.save(p)
+            with self.assertRaises(ValueError):
+                tv.doc_ton_kho(p)
+
+
 if __name__ == "__main__":
     unittest.main()

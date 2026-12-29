@@ -3,10 +3,14 @@ type: business
 provenance: source
 origin: javis-learned
 created: 2026-11-09
-updated: 2026-12-21
-source: chat 2026-12-21 (8d07488f)
+updated: 2026-12-28
+source: chat 2026-12-28 (8d07488f)
 ---
-Công ty TNHH Nông sản Lưu Hoài Anh (MST 3603057410). Ngày 21/12/2026: sổ `01_DA_BAN_HANH` dòng 25, trạng thái `1. Đã ban hành`; thư mục `2026\1. TD\19. NONG SAN LUU HOAI ANH_3603057410`; `0. BIEN BAN\TONG HOP.docx` Tầng 1 dựng lại từ phôi `templates/MAUTONG HOP.docx` (mtime 21:37), Mail Merge bản ghi 24 = dòng 25, 333 MERGEFIELD. Sao lưu `TONG HOP.bak-truoc-phoi-moi-20261221-214950.docx`. 21/12/2026 22:35 đổi căn cứ kế hoạch trên tờ trình, QĐKT và QĐGS từ 1412/QĐ-DON (kế hoạch năm) sang 4342/QĐ-DON ngày 19/11/2026 (điều chỉnh bổ sung), cùng câu chữ Quyết định Vina Minh Phát; backup `TONG HOP.bak-truoc-4342-20261221-223541.docx`. Thời kỳ 2022-2025, thời hạn 10 ngày, TĐ Nguyễn Thị Ánh Ngọc (Chuyên viên, PC Chi phí quản lý doanh nghiệp), TV Lê Thị Mai (chức vụ TV còn trống, PC Chi phí bán hàng). Nội dung hai dòng QLDN và CPBH (đã đổi khỏi QLKD/CPTC). Mục III giữ tỷ lệ QLDN/DT 5,93/8,01/0,05/0,06 và CPBH/DT 0/0/9,18/6,18. Năm 2022-2023 không tách CPBH: PTDN02 chỉ có mã 24 gộp, Bang tinh mã 25 = 0. Số QĐKT/QĐGS/ngày còn trống. Tầng 2 chưa chạy.
+Công ty TNHH Nông sản Lưu Hoài Anh (MST 3603057410). Đọc sống 28/12/2026 21:16 từ sổ `Danh sach kiem tra quyet toan pro.xlsm` sheet `01_DA_BAN_HANH` dòng 25 (STT 20), trạng thái `1. Đã ban hành`. Thư mục `2026\1. TD\19. NONG SAN LUU HOAI ANH_3603057410`. Thời kỳ `Từ năm 2022 đến năm 2025`. Nội dung hai dòng: Chi phí quản lý doanh nghiệp; Chi phí bán hàng. Thời hạn 10 ngày. QĐKT `11108/QĐ-TCS3` ngày 24/12/2026; QĐGS `11109/QĐ-TCS3`. TĐ Nguyễn Thị Ánh Ngọc (Chuyên viên, PC Chi phí quản lý doanh nghiệp); TV **Hồ Hoàng Sơn** (Kiểm tra thuế, PC Chi phí bán hàng). Mốc sổ: công bố/bắt đầu 05/01/2027, kết thúc 07/01/2027, ký BBKT 08/01/2027, báo cáo 11/01/2027. Giám đốc Nguyễn Ngọc Anh; KTT Đặng Thị Kim Yến; địa chỉ Số 35/70B, KP 9, Phường Long Bình.
+
+File đang dùng: `0. BIEN BAN\TONG HOP.docx` (mtime 23/12/2026 09:38), `Bang tinh.xlsx` (mtime 23/12/2026 09:12), QĐ đã ký PDF 26/12/2026. TONG HOP và PDF QĐ đều ghi TV Hồ Hoàng Sơn. QĐKT/QĐGS căn cứ 4342/QĐ-DON ngày 19/11/2026; tờ trình trong TONG HOP còn 1412/QĐ-DON ngày 06/05/2026. Mục III TONG HOP ghi "kê khai lỗ năm 2023" lệch Bang tinh (2023 lãi 211.918.372). Tầng 2 / DTCHEP / BANG KE / TINH PHAT chưa điền số vụ. Năm 2022-2023 không tách CPBH: Bang tinh mã 25 = 0.
+
+Ngày 21/12/2026: Tầng 1 dựng lại từ phôi `templates/MAUTONG HOP.docx`; backup `TONG HOP.bak-truoc-phoi-moi-20261221-214950.docx` và `TONG HOP.bak-truoc-4342-20261221-223541.docx`. Bản ghi nhớ 21/12 còn TV Lê Thị Mai và số QĐ trống: đã cũ so với sổ 28/12.
 
 Trước đó Bang tinh tại `Ke hoach nam\Bo sung\...`. Phôi nhân từ `2026\1. TD\BIEN BAN\Bang tinh.xlsx` (19 sheet). Header `CDKT!F5:F8`: kỳ **Từ năm 2022 đến năm 2025**, MST 3603057410, CQT Thành phố Biên Hòa - Thuế cơ sở 3 thành phố Đồng Nai.
 

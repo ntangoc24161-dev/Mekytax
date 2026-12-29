@@ -20,3 +20,9 @@
 - [Thư mục lưu danh sách hành chính Tổ KT1](facts/thu-muc-luu-danh-sach-hanh-chinh-kt1.md) - User yêu cầu lưu danh sách tại thư mục hành chính cũ trên G:.
 - [Biểu mẫu THONGKE_USER theo CV 30050/DON-DLRR](facts/bieu-mau-thongke-user-cv-30050.md) - Bảng theo dõi user CNTT: 9 sheet ứng dụng, kèm CV 30050 ngày 18/12/2026.
 - [Hồ sơ thi đua khen thưởng năm 2026 của Tổ KT1](facts/ho-so-tdkt-nam-2026-to-kt1.md) - Tổ gửi Tổ HC-TH trước 31/12/2026: biên bản họp, bảng tổng hợp và báo cáo thành tích đúng số bộ.
+- [UQQT TNCN 2026 Tổ KT1](facts/uqqt-tncn-2026-to-kt1.md) - Bộ mail merge mẫu 08 tại Quyet toan TNCN\2026, 20 người; MST Thông, Hoa Miên, Trinh chờ xác nhận
+- [Đơn chuyển phép 2026 Tổ KT1](facts/don-chuyen-phep-2026-kt1.md) - Bộ mail merge 20 người tại PHEP NAM\2026\KT1_Don_chuyen_phep_2026; số ngày chuyển = tổng, chờ chốt
+- [Điều kiện xét LĐTT Tổ KT1 năm 2026](facts/dieu-kien-xet-ldtt-to-kt1-2026.md) - CBCC HTXSNV/HTTNV đủ khung LĐTT cá nhân; tập thể Tổ không xét.
+- [Khung CSTĐ cơ sở theo công thức trên số liệu Tổ KT1 2026](facts/khung-cstdcs-cong-thuc-to-kt1-2026.md) - Tối đa lý thuyết khoảng 5 người (4 HTXSNV + 1 LĐTT có sáng kiến); chưa có suất TCS giao.
+- [Phan Thị Trinh đủ khung xét LĐTT năm 2026](facts/ldtt-phan-thi-trinh-nam-2026.md) - HTTNV, điều động từ KT2 01/11; cần nhận xét đơn vị cũ.
+- [Hoa Miên đủ khung xét LĐTT năm 2026](facts/ldtt-hoa-mien-cho-xac-minh-qd-2026.md) - HTTNV; chỉ khác tổ, đủ tháng công tác; cần nhận xét đơn vị cũ nếu ≥6 tháng.

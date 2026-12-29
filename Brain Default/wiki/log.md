@@ -30,3 +30,8 @@ Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | ti�
 
 Đã tạo:
 - [[Quy trình thêm tài khoản Google Drive trên Composio qua Javis]]
+
+## [2026-12-28] ingest | tự học từ chat
+
+Đã tạo:
+- [[Nhắc nén hội thoại dài trên Javis]]
