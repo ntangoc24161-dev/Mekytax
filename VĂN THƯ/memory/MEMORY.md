@@ -23,7 +23,7 @@
 - [Phân loại trạng thái theo dõi đóng mở hóa đơn](facts/quy-trinh-phan-loai-trang-thai-dong-mo-hoa-don.md) - Quy ước 3 trạng thái theo dõi đóng mở hóa đơn trong file Excel
 - [Quy trình xử lý thông báo mời giải trình và đóng mở hóa đơn](facts/quy-trinh-xu-ly-thong-bao-moi-giai-trinh-nnt.md) - Quy trình xử lý người nộp thuế: gửi thông báo lần 1, lần 2, nếu không giải trình thì đóng hóa đơn hoặc lập phiếu chuyển xác minh hoạt động.
 - [Thời hạn giải trình thông báo và kênh nhắc nhở quy trình đóng mở hóa đơn](facts/preference-thoi-han-giai-trinh-thong-bao-dong-mo-hd.md) - Thời hạn giải trình thông báo lần 1/2 là 7 ngày làm việc, cán bộ tự xử lý, nhận nhắc nhở qua Telegram.
-- [Đường dẫn thư mục Hành chính trong công tác kiểm tra](facts/thu-muc-luu-tru-hanh-chinh-kiem-tra.md) - Thư mục hành chính lưu tại D:\01. Cong tac kiem tra\4- HANH CHINH và được tổ chức theo loại công việc.
+- [Đường dẫn thư mục Hành chính trong công tác kiểm tra](facts/thu-muc-luu-tru-hanh-chinh-kiem-tra.md) - Thư mục hành chính lưu tại G:\Other computers\My Laptop\1. CONG TAC KIEM TRA\4- HANH CHINH và được tổ chức theo loại công việc.
 - [Thư mục lưu phôi mẫu văn bản kiểm tra](facts/thu-muc-phoi-mau-kiem-tra.md) - Phôi mẫu tờ trình, thông báo mời và các mẫu tái dùng lưu tại D:\01. Cong tac kiem tra\PHOIMAU
 - [Tờ trình ban hành thông báo mời đi kèm bộ thông báo](facts/to-trinh-ban-hanh-thong-bao-moi-khbs.md) - Tờ trình ban hành thông báo mời căn cứ QĐ 1412/QĐ-DON, lưu chung thư mục THONG BAO MOI
 - [Lộ trình mở rộng hệ thống theo dõi hồ sơ kiểm tra](facts/lo-trinh-so-theo-doi-chung-ho-so-kiem-tra.md) - Làm trước cho nhóm KHBS; khi có nhiệm vụ mới mới thêm trợ lý theo dõi chung báo cáo trưởng phòng
@@ -69,11 +69,10 @@
 - [Giữ nguyên khối TT06 khi đồng bộ theo sheet KT1](facts/giu-tt06-khi-dong-bo-theo-sheet-kt1-chua-moi.md) - Sheet KT1 mới gần như không cắt TT06; bộ vẫn giữ 393 DN TT06
 - [Địa chỉ TB mời giải trình thêm Thành phố Đồng Nai](facts/preference-dia-chi-tb-moi-them-thanh-pho-dong-nai.md) - Dòng địa chỉ trên thông báo mời 03/06 phải có hậu tố Thành phố Đồng Nai.
 - [Ký nháy Lệ An và A Giang sau ./ trên TB mời 03/06](facts/preference-ky-nhay-le-an-a-giang-tb-moi-03-06.md) - Phôi và thông báo 4 của hai lần mời 03/06 cần hai chữ ký nháy sau dấu ./..
-- [Bản KT1 user mở sáng 25/12 nằm ở D:\ WORK](facts/ban-kt1-work-danh-sach-bat-buoc-xu-ly-2026-12-25.md) - Sáng 25/12 user chỉ file DANH SACH KT1 trong D:\01. Cong tac kiem tra\1- KIEM TRA\1. KIEM TRA TAI TRU SO NNT\2026\...\Danh sach bat buoc xu ly, sheet DS PHAI RA TB MOI.
+- [Bản KT1 user mở sáng 25/12 nằm ở D:\ WORK](facts/ban-kt1-work-danh-sach-bat-buoc-xu-ly-2026-12-25.md) - Sáng 25/12 user chỉ file DANH SACH KT1 trong D:\01. Cong tac kiem tra\WORK\...\Danh sach bat buoc xu ly, sheet DS PHAI RA TB MOI.
 - [Snapshot Ngọc 90 CHƯA MỜI đồng loạt (25/12/2026 08:27)](facts/snapshot-ngoc90-chua-moi-dong-loat-2026-12-25.md) - File KT1 cập nhật 08:27 ngày 25/12; 46 DN Ngọc 90 vẫn 30 CHƯA MỜI, 12 ĐÃ MỜI ĐỒNG LOẠT, 4 ĐÃ HOÀN THÀNH.
 - [Bổ sung bộ phát hành lần 2 cho 9 DN ĐÃ MỜI ĐỒNG LOẠT](facts/quyet-dinh-bo-sung-lan-2-9-dn-da-moi-2026-12-25.md) - Ngày 25/12/2026 user chốt lập thêm TB mời lần 2 cho 9 DN Ngọc 90, không thay danh sách cũ.
 - [28 DN TT03 Ngọc 90 đã ban hành thông báo mời](facts/28-dn-tt03-ngoc90-da-ban-hanh-tb-2026-12-25.md) - User xác nhận 28 DN trong bộ TT03 (6 lần 1 và 22 lần 2) đã ban hành thông báo mời.
 - [Bản thử bộ lần 2 cho 9 DN TT03 chờ chốt ngày ban hành](facts/tien-do-ban-thu-bo-sung-9dn-tt03-2026-12-25.md) - Bản thử 9 trang, 0 lỗi nằm ở D:\tmp_bs9; chưa ghi thư mục thật vì chưa chốt ngày tô đỏ.
-- [Dọn hộp thư VAN THU ngày 26/12/2026](facts/don-hop-thu-van-thu-2026-12-26.md) - Hộp thư VAN THU trống sau khi chuyển 20 file và xóa 1 bản trùng MD5.
-- [CV phát hành đồng loạt TT03 số 24501 và 24546](facts/cv-phat-hanh-dong-loat-tt03-24501-24546-2026-12-24.md) - Hai công văn phát hành TB mời TT03 ngày 24/12 khớp 6 lần 1 và 22 lần 2.
-- [Đổi tên bản nháp thành backup_chua_ky khi có bản ký số](facts/quy-tac-doi-ten-backup-chua-ky-khi-co-ban-ky-so.md) - Khi đích đã có bản chưa ký cùng tên, đổi thành *_backup_chua_ky.pdf rồi mới đưa bản ký số.
+- [Quy tắc lọc và ghi chú rủi ro liên đới danh sách 03-06 NQ51 của Ngọc 90](facts/quy-tac-loc-va-ghi-chu-lien-doi-nq51-03-06-ngoc90.md) - Lọc danh sách 03-06 quá 10 năm theo cột phân công cbql check và ghi chú cảnh báo liên đới nếu chi nhánh trùng 10 số đầu MST chủ quản.
+- [Danh sách 03-06 quá 10 năm NQ51 đợt 1 của Ngọc 90 (28/12/2026)](facts/ket-qua-ra-soat-nq51-dot-1-03-06-ngoc90-2026-12-28.md) - File DS_03_06_KT1_Ngoc90_2026-12-28.xlsx gồm 41 DN (15 DN 03, 26 DN 06) đã lưu tại thư mục 2026.12.28 trên Google Drive.

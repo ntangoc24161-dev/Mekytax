@@ -8,7 +8,7 @@
   },
   "dong-bo-thu-muc-ca": {
    "learned": [],
-   "shown": 3,
+   "shown": 5,
    "used": 0
   },
   "mo-ho-so-ttkt": {
@@ -18,7 +18,7 @@
   },
   "xuat-danh-sach-ho-so-ca": {
    "learned": [],
-   "shown": 5,
+   "shown": 10,
    "used": 0
   },
   "tong-hop-ben-mua-tu-so-cvcbrr": {
@@ -53,10 +53,65 @@
   },
   "phan-loai-hop-thu-van-thu": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "doi-chieu-ncc-mua-vao-rui-ro": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "quy-trinh-kiem-tra-thue": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "ho-so-kiem-tra-ke-hoach": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "xu-ly-rui-ro-thue-hoa-don": {
+   "learned": [],
+   "shown": 7,
+   "used": 0
+  },
+  "ban-giao-lien-phong": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "tra-cuu-ioffice-dong-nai": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "theo-doi-cv-canh-bao-rui-ro": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "theo-doi-cung-cap-ca": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "security-audit": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "quan-ly-rui-ro-tuan-thu-thue": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "nhap-bang-tinh-tu-bao-cao-hdkd": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "giai-doan-2-phan-tich-du-lieu-co-quan-thue": {
    "learned": [],
    "shown": 1,
    "used": 0
