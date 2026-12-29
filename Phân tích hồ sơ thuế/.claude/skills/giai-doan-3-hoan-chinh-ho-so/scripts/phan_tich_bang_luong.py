@@ -358,7 +358,7 @@ def main(argv=None):
         if thieu:
             dau_hieu.append(("Thiếu bảng lương tháng", y, None, ", ".join(f"T{m}" for m in thieu), None))
     for y in d.ky:
-        if y not in nam:
+        if y not in nam and not qt[y]:  # năm đã có quyết toán TNCN thì không coi là thiếu
             dau_hieu.append(("Không có bảng lương cả năm", y, None, "Công ty chưa cung cấp", None))
 
     wb = openpyxl.Workbook()
@@ -406,14 +406,16 @@ def main(argv=None):
                          so_co, round(tn - so_co) if co and so_co is not None else None,
                          round(no334[y]["111"]) if y in d.nam_nkc else None, round(no334[y]["112"]) if y in d.nam_nkc else None,
                          len(q) or None, tqt, round(tn - mien - tqt) if co and tqt is not None else None,
-                         len(bao_hiem[y]) if y in bao_hiem else None))
-    tien = (3, 4, 5, 6, 7, 8, 9, 10, 12, 13)
+                         len(bao_hiem[y]) if y in bao_hiem else None,
+                         round(so_co - tqt) if so_co is not None and tqt is not None else None))
+    tien = (3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15)
     sheet("Tong_hop_nam", f"TỔNG HỢP BẢNG LƯƠNG THEO NĂM - {ten_cty}",
-          "Chênh (7) = bảng lương trừ phát sinh Có TK 334. Chênh QT = tổng thu nhập trừ khoản ghi miễn trên bảng lương trừ thu nhập chịu thuế quyết toán TNCN.",
+          "Lương lấy theo tờ khai quyết toán TNCN hằng năm. Năm không có bảng lương tháng thì không so tháng. Chênh (7) = bảng lương trừ phát sinh Có TK 334. Chênh QT = tổng thu nhập trừ khoản ghi miễn trên bảng lương trừ thu nhập chịu thuế quyết toán TNCN. Cột cuối = phát sinh Có TK 334 trừ thu nhập chịu thuế quyết toán TNCN (chỉ là điểm đối chiếu, không phải kết luận).",
           ["Năm", "Số tháng có bảng lương", "Số người trên bảng lương", "Tổng thu nhập", "Trong đó làm thêm giờ", "Bảo hiểm trừ NLĐ", "Thuế TNCN trừ",
            "Phát sinh Có TK 334", "Chênh bảng lương - sổ", "Chi qua tiền mặt (Nợ 334/111)", "Chi qua ngân hàng (Nợ 334/112)", "Số người trên quyết toán TNCN",
-           "Thu nhập chịu thuế trên quyết toán", "Chênh bảng lương (trừ miễn) - quyết toán", "Số người có tên trong danh sách đóng BH"],
-          tong_nam, (6, 11, 11, 16, 14, 14, 12, 16, 15, 16, 16, 12, 17, 18, 13), tien)
+           "Thu nhập chịu thuế trên quyết toán", "Chênh bảng lương (trừ miễn) - quyết toán", "Số người có tên trong danh sách đóng BH",
+           "Chênh sổ TK 334 - thu nhập chịu thuế quyết toán"],
+          tong_nam, (6, 11, 11, 16, 14, 14, 12, 16, 15, 16, 16, 12, 17, 18, 13, 18), tien)
     theo_thang = [r + ((round(co_thang[r[:2]]), round(co_thang[r[:2]] - (r[3] - r[6]))) if r[0] in d.nam_nkc else (None, None)) for r in theo_thang]
     sheet("Theo_thang", f"BẢNG LƯƠNG THEO THÁNG - {ten_cty}", "Nguồn: sheet LCT từng tệp. Chênh = phát sinh Có TK 334 trừ (tổng thu nhập - bảo hiểm trừ).",
           ["Năm", "Tháng", "Số người", "Tổng thu nhập", "Làm thêm giờ", "Số giờ làm thêm", "Bảo hiểm trừ", "Người bị trừ BH", "Thuế TNCN", "Thực lĩnh",
@@ -425,7 +427,7 @@ def main(argv=None):
         dong.append((y, ten_goc[k], ", ".join(sorted(g["cv"])), g["thang"], round(g["tong"]), round(g["mien"]), round(g["bh"]), round(g["thue"]),
                      round(g["gio"]), round(q) if q is not None else None, round(g["tong"] - g["mien"] - q) if q is not None else None,
                      bh, "Không có trên quyết toán" if q is None and qt[y] else ""))
-    for y in nam:
+    for y in d.ky:  # lương lấy theo quyết toán TNCN hằng năm: người có trên quyết toán nhưng không có trên bảng lương tháng vẫn liệt kê
         for k, v in qt[y].items():
             if (y, k) not in nguoi:
                 dong.append((y, ten_goc[k], "", 0, 0, 0, 0, 0, 0, round(v), round(-v), bao_hiem.get(y, {}).get(k), "Có trên quyết toán, không có trên bảng lương"))

@@ -22,3 +22,12 @@ Năm nhãn tình trạng R: khớp đủ 3 khóa; khớp HĐ+mặt hàng khác n
 Sheet `BaoCao` tổng hợp theo năm chứng từ (2018–2030): số dòng theo R, DT/GV/lãi gộp/tỷ lệ lãi gộp, PS Nợ 632 theo tình trạng, nhóm bán dưới giá P≤0 và tỷ lệ DT dưới giá; công thức loại dòng bắt đầu bằng TỔNG/TONG. [[Tool_DC_511_632.xlsm]]
 
 Vận hành 4 bước: dán 511 → dán 632 → Alt+F8 `ChayDoiChieu` → lọc `DCDTCP` cột R/P và đọc `BaoCao`; xuất Yes ra file riêng trước khi chạy kỳ mới vì macro ghi đè `DCDTCP`. [[Tool_DC_511_632.xlsm]]
+
+
+## Mâu thuẫn
+- Quan điểm mới ([[conversations/2026-12-28]]): Khi đối chiếu doanh thu sổ 511 với HĐĐT bán ra, khóa số chứng từ NKC (ví dụ dạng `TH-01-2023-007`) và số hóa đơn thường không cùng hệ; ghép hai khóa này có thể cho kết quả khớp 0 dù dữ liệu thực tế khớp. (thực tế tính đến 28/12/2026) [[conversations/2026-12-28]]
+
+Khóa thay thế đã được user chốt áp dụng: ghép theo **ngày** và **số tiền** (HĐĐT đã quy đổi ngoại tệ theo tỷ giá cùng dòng, đã loại HĐ hủy/xóa bỏ/bị thay thế). (mục tiêu vận hành) [[conversations/2026-12-28]]
+
+Nếu sổ 632 chỉ ghi các bút
+- Cần xác minh (append _open-questions).

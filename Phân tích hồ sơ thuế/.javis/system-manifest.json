@@ -150,7 +150,7 @@
     },
     "skills/phan-tich-ho-so-thue/engine/ingest/excel_hd.py": {
       "hash": "7c7e4f8a8905299343d8203e5c7d2baf995d0c7d7a0f3b2513d7cc0fd4731a79",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/engine/ingest/hoso.py": {
       "hash": "01d0eec0b46f494186a393b1607a96cf1a81f51462420a7a4e99372fde14921b",
@@ -4094,7 +4094,7 @@
     },
     "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/kq2_them.py": {
       "hash": "0bc60baec0d83ea30b054e6fd14e440cca0c46a866a7fb5ec455cc4b3509a9ae",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/giai-doan-2-phan-tich-du-lieu-co-quan-thue/scripts/lap_kq2.py": {
       "hash": "6307edf2bea98dbf97890886505ce371ea8d30cce5011f798b5e312183e6e046",
@@ -4238,7 +4238,7 @@
     },
     "skills/phan-tich-ho-so-thue/scripts/do_nguon.py": {
       "hash": "c9851d86efc7814784c6827a06f971cd0f0fa32ff0b05f1c943d1926955d4b39",
-      "status": "managed"
+      "status": "user-modified"
     },
     "skills/phan-tich-ho-so-thue/scripts/kiem_ban_gui.py": {
       "hash": "83079ca13aad9736f769abf0094e53af47415559ba99c021954bf4af29b5c903",
@@ -4266,5 +4266,5 @@
     }
   },
   "app_version": "0.593.0",
-  "synced_at": "2026-12-24T09:07:31+07:00"
+  "synced_at": "2026-12-29T08:31:15+07:00"
 }

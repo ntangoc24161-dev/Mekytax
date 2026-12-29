@@ -639,9 +639,60 @@ def _nxt_ma_hieu(p, sheets):
     return None
 
 
+def _xnt_so_nhom(r, nhom):
+    """8 số của một dòng: (SL, Trị giá VND) cho từng nhóm Tồn đầu, Nhập, Xuất, Tồn cuối. Trị giá VND là cột s+3."""
+    out = []
+    for s in nhom:
+        out += [so_tien(r[s]) if s < len(r) else 0.0, so_tien(r[s + 3]) if s + 3 < len(r) else 0.0]
+    return out
+
+
+def _xnt_theo_lo(p, sheets):
+    """Sổ XNT dạng 進耗存: mỗi dòng là một lô nhập (STT, Mã NL, ...), bốn nhóm Tồn đầu kỳ | Nhập | Xuất | Tồn cuối kỳ,
+    mỗi nhóm có Số lượng, Đơn giá, Trị giá USD, Trị giá VND. Cộng các lô theo mã NL; dòng TỔNG là dòng tổng.
+    Sheet thành phẩm (đuôi TP) bỏ qua. None nếu tệp không có dạng này."""
+    for ten, rows in sheets:
+        if chuan(ten).endswith("tp"):
+            continue
+        h = next((i for i, r in enumerate(rows[:12]) if cot(r, "Mã NL") is not None
+                  and cot(r, "Tồn đầu kỳ") is not None and cot(r, "Nhập trong kỳ") is not None), None)
+        if h is None:
+            continue
+        H = rows[h]
+        c_ma = cot(H, "Mã NL")
+        nhom = [cot(H, lab) for lab in ("Tồn đầu kỳ", "Nhập trong kỳ", "Xuất trong kỳ", "Tồn cuối kỳ")]
+        sub = rows[h + 1] if h + 1 < len(rows) else []
+        if None in nhom or any(s + 3 >= len(sub) or not chuan(sub[s + 3]).startswith("trị giá") for s in nhom):
+            raise ValueError(f"{p.name}: nhóm tồn/nhập/xuất không đúng dạng SL, Đơn giá, Trị giá USD, Trị giá VND")
+        ra, tong = {}, None
+        for r in rows[h + 2:]:
+            if not r:
+                continue
+            if any(chuan(x).startswith(("tổng", "cộng")) for x in r[:2]):
+                tong = _xnt_so_nhom(r, nhom)
+                continue
+            if not la_so(r[0]):  # chỉ dòng có STT là một lô; dòng chữ ký, ghi chú bỏ qua
+                continue
+            ma = chu(r[c_ma]) if c_ma < len(r) else ""
+            key = ma or (chu(r[c_ma + 1]) if c_ma + 1 < len(r) else "")
+            if not key:
+                continue
+            acc = ra.setdefault(key, [0.0] * 8)
+            for i, x in enumerate(_xnt_so_nhom(r, nhom)):
+                acc[i] += x
+        items = [dict(ma=k, so=v) for k, v in ra.items() if any(v)]
+        if not items:
+            raise ValueError(f"{p.name}: không đọc được lô hàng nào")
+        return items, tong or [sum(x["so"][i] for x in items) for i in range(8)]
+    return None
+
+
 def doc_ton_kho(p):
     """Trả (mặt hàng, dòng tổng). Mỗi dòng 8 số: ĐK, Nhập, Xuất, CK, mỗi nhóm (lượng, tiền)."""
     sheets = cac_sheet(p)
+    lo = _xnt_theo_lo(p, sheets)
+    if lo is not None:
+        return lo
     if _nxt_mot_sheet(sheets[0][1]) is not None:
         return _nxt_theo_thang(p, sheets)
     ma_hieu = _nxt_ma_hieu(p, sheets)
@@ -757,6 +808,31 @@ def doc_cong_no(p, tk):
         if not out:
             raise ValueError(f"{p.name}: không đọc được đối tượng nào")
         return out, tong
+    h = next((i for i, r in enumerate(rows[:20]) if cot(r, "Mã ĐT") is not None), None)
+    if h is not None:  # "TỔNG HỢP NỢ PHẢI THU/TRẢ": STT | Mã ĐT | Tên đối tượng | Đầu kỳ | Phát sinh | Cuối kỳ, mỗi mục Nợ/Có
+        if not any(re.match(rf"{tk}(?!\d)", chuan(x)) for r in rows[:h] for x in r):
+            raise ValueError(f"{p.name}: tiêu đề không phải tài khoản {tk}")
+        if any(chuan(x) == "usd" for r in rows[:h] for x in r):
+            raise ValueError(f"{p.name}: bảng ngoại tệ USD, phải quy đổi trước khi cộng với VND")
+        c_ma = cot(rows[h], "Mã ĐT")
+        k = next((j for j in range(h, min(h + 3, len(rows))) if sum(chuan(x) in ("nợ", "có") for x in rows[j]) >= 6), None)
+        if k is None:
+            raise ValueError(f"{p.name}: không thấy hàng Nợ/Có của bảng công nợ")
+        c_nhom = [i for i, x in enumerate(rows[k]) if chuan(x) in ("nợ", "có")][:6]
+        out, tong = [], None
+        for r in rows[k + 1:]:
+            if not r:
+                continue
+            if any(chuan(x).startswith(("tổng cộng", "cộng")) for x in r[:3]):
+                tong = [so_tien(r[j]) if j < len(r) else 0.0 for j in c_nhom]
+                continue
+            so = [so_tien(r[j]) if j < len(r) and la_so(r[j]) else 0.0 for j in c_nhom]
+            ma = chu(r[c_ma]) if c_ma < len(r) else ""
+            if ma and any(so):
+                out.append(dict(ma=ma, ten=chu(r[c_ma + 1]) if c_ma + 1 < len(r) else ma, so=so))
+        if not out:
+            raise ValueError(f"{p.name}: không đọc được đối tượng nào")
+        return out, tong or [sum(x["so"][i] for x in out) for i in range(6)]
     h = next((i for i, r in enumerate(rows[:20]) if r and chuan(r[0]).startswith(("mã khách hàng", "mã nhà cung cấp", "mã ncc", "mã kh"))
               and cot(r, "Dư đầu", "Đầu kỳ") is not None), None)
     if h is not None:  # "BẢNG TỔNG HỢP CÔNG NỢ": Mã | Tên | Dư đầu (Nợ, Có) | Phát sinh (Nợ, Có) | Dư cuối (Nợ, Có)

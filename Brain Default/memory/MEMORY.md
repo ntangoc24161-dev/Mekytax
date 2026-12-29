@@ -48,3 +48,7 @@
 - [Chép bổ sung rồi xóa hết thư mục 2026 trên G](facts/quyet-dinh-chep-bo-sung-roi-xoa-het-2026-tren-g.md) - User chốt xử lý phần còn lại trên G: chép bổ sung sang D rồi xóa sạch 2026.
 - [Kết quả chép bổ sung và xóa 2026 trên G ngày 25/12/2026](facts/ket-qua-chep-bo-sung-va-xoa-2026-tren-g-2026-12-25.md) - Đã chép 2.738 file sang D, xóa sạch 2026 trên G; D còn khoảng 12.780 file.
 - [Trên G sau xóa 2026 chỉ còn New folder trống trong 5- QUY DINH](facts/trang-thai-g-sau-xoa-ho-so-2026-con-new-folder.md) - Nguồn G gần như trống; còn thư mục New folder mà Drive từ chối xóa.
+- [Nhắc khi chat dài trên ~20 tin và giữ ngữ cảnh cũ](facts/preference-nhac-khi-chat-dai-tren-20-tin.md) - Muốn được nhắc cắt/chuyển chat khi vượt khoảng 20 tin nhưng vẫn làm việc trên bộ ngữ cảnh cũ.
+- [Chốt lời nhắc nén hội thoại ≥20 tin và commit nhánh ghim-brain-tab](facts/decision-nudge-compact-20-tin-va-commit-ghim-brain-tab.md) - Đồng ý làm lời nhắc nén khi ≥20 tin; tiếp tục sửa lỗi nhắc lại sau nén và commit.
+- [Tài khoản ntangoc24161-dev chưa ghi được repo javis-os](facts/github-quyen-ghi-javis-os-ntangoc24161-dev.md) - Push nhánh ghim-brain-tab lên blogminhquy/javis-os bị 403; máy thiếu gh CLI.
+- [Đồng ý push/PR nhắc nén nhưng bị chặn quyền GitHub](facts/decision-nudge-compact-push-pr-bi-chan-403.md) - User nói «có» để đẩy PR; push 403; hỏi vì sao cần GitHub.

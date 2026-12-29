@@ -9,3 +9,7 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-11-30) [[Lịch Sử Thành Viên Tổ Kiểm Tra 1]]: Sheet chấm công 11.26 quân số 19, chưa có Trinh, còn Minh cả tháng - status: open
 
 - [ ] (2026-12-24) [[Danh Sách Thành Viên Tổ Kiểm Tra 1]]: đề xuất bổ sung từ chat 2026-12-24 (dedup) - status: open
+
+- [ ] (2026-12-28) [[Tỷ Lệ Chiến Sĩ Thi Đua Cơ Sở]]: đề xuất bổ sung từ chat 2026-12-28 (dedup) - status: open
+
+- [ ] (2026-12-28) [[Lao Động Tiên Tiến Theo Bảng Tiêu Chuẩn 2026]]: đề xuất bổ sung từ chat 2026-12-28 (dedup) - status: open

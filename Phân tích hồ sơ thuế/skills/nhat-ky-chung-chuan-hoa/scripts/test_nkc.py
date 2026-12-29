@@ -133,3 +133,38 @@ class SoCaiGoNhamNamTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MauMaTkTach(unittest.TestCase):
+    """Sổ phần mềm mới (Pie Rich 2021-2025): mỗi dòng chỉ điền TK Nợ (cột 'Mã TK') hoặc TK Có (cột không tiêu đề
+    ngay sau). Tiêu đề 'Mã TK' và 'NỢ/CÓ' nằm cùng hàng (2021) hoặc hai hàng khác nhau (2024)."""
+
+    BIEN_THE = {
+        "mã tk và nợ/có trên hai hàng khác nhau": (
+            ["", "", "", "Diễn giải", "Mã TK", "", "", ""],
+            ["", "Ngày", "Số chứng từ", "", "", "", "NỢ", "CÓ"]),
+        "mã tk và nợ/có cùng hàng phụ": (
+            ["Ngày, tháng ghi sổ", "Chứng từ", "", "Diễn giải", "", "", "Số phát sinh", ""],
+            ["", "Ngày", "Số chứng từ", "", "Mã TK", "", "NỢ", "CÓ"]),
+    }
+
+    def test_doc_va_gan_doi_ung(self):
+        import tempfile
+        import openpyxl
+        for ten, (h1, h2) in self.BIEN_THE.items():
+            with self.subTest(ten), tempfile.TemporaryDirectory() as d:
+                p = Path(d) / "NKC 2025.xlsx"
+                wb = openpyxl.Workbook()
+                ws = wb.active
+                for r in [["SỔ NHẬT KÝ CHUNG"], h1, h2,
+                          ["05/01/2025", "05/01/2025", "PC-01", "Mua vật tư", "1561", "", 500, 0],
+                          ["", "05/01/2025", "PC-01", "Trả NCC", "", "331", 0, 500],
+                          ["06/01/2025", "06/01/2025", "PC-02", "Tạm ứng", "1411", "", 80, 0],
+                          ["", "06/01/2025", "PC-02", "Chi tiền", "", "1111", 0, 80]]:
+                    ws.append(r)
+                wb.save(p)
+                out = nkc.doc_nkc(p)
+                self.assertEqual([(x["tk"], x["du"], x["no"], x["co"]) for x in out],
+                                 [("1561", "331", 500, 0), ("331", "1561", 0, 500),
+                                  ("1411", "1111", 80, 0), ("1111", "1411", 0, 80)])
+                self.assertEqual(out[0]["ct"], "PC-01")
