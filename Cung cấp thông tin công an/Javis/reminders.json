@@ -111,7 +111,7 @@
       "id": "r_1cc2d1abeb",
       "text": "Cửa kiểm CV MOI: trống/không mới thì [SILENT]; có file mới thì tự kích việc xử lý.",
       "mode": "script",
-      "due_at": 1798520400.0,
+      "due_at": 1798606800.0,
       "chat_id": "web:mxo2pixj97tob30w",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -124,10 +124,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797301322.3602338,
-      "fired_at": 1798434027.5163774,
-      "result": "[SILENT]\n",
+      "fired_at": 1798520415.5246913,
+      "result": "CV MOI có 4 file mới:\n- 1394.pdf\n- 14214CSHS.pdf\n- 481PC08-ĐKX.pdf\n- Công văn 1394 CSKT Đ2.pdf\nĐã kích việc xử lý r_6102098d8e (phân loại + workflow).\n",
       "error": "",
-      "last_slot": 1798434000.0
+      "last_slot": 1798520400.0
     },
     {
       "id": "r_4571246c9f",
@@ -326,7 +326,29 @@
       "result": "Quét CV MOI lúc 12h00: mình đọc skill, cửa kiểm sổ và danh sách file trước, rồi phân loại từng file rồi mới kích nhánh.\n\nMCP Hub chưa hiện trong phiên này. Mình đọc workflow, script cửa kiểm và thư mục CV MOI trên máy/Drive.\n\nĐã có checklist và 6 file cần xử lý. Tiếp theo mình đọc script quét, nhật ký gần nhất và cách kích workflow.\n\nCửa kiểm sổ chạy song song với liệt kê Drive và lấy mẫu gọi Kanban.\n\nCửa kiểm sổ bắt đầu chạy. Song song mình liệt kê Drive, tải 6 file và lấy mẫu Kanban.\n\nCửa kiểm sổ đã READY. Tiếp theo liệt kê Drive, tải 6 file và bóc chữ để phân loại.\n\nBa file scan chưa có lớp chữ. Mình render trang rồi OCR để phân loại.\n\nBa file scan đã đọc được. Mình xác nhận loại CV tạm ngưng/rà soát rồi kích đúng nhánh A.\n\nĐã phân loại xong. Mình ghi OCR, nhật ký, rồi kích workflow nhánh A cho CV 1394 và 14214.\n\nQuét 12h xong: **2 hồ sơ Công an mới** đã vào nhánh A, việc `t_abc672a1e714` (`wf:quản-lý-công-văn-công-an`) đang chạy nền. Không có bản ký mới.\n\nNhánh A (B1 bóc tách → B2 phân công, dừng chờ chốt):\n\n- **1394/CSKT-Đ2** (21/12) - Cty TNHH Trường Gia Huy MST **3600914674**. Kèm công văn Thuế TP **30613/DON-KTr1** hạn **25/12 đã quá**. Hạn CA **27/12**.\n- **14214/CSHS** (18/12, dấu đến TCS3 4829 ngày 23/12) - Cty TNHH Cung ứng nhân lực Winwin, hạn **27/12**. MST trên scan chưa đọc được.\n\nKhông chắc, không tự chọn nhánh:\n\n- `CV 7268.pdf` - Cục Thuế **7268/CT-KTr** rà soát hóa đơn, không phải CV CA cung cấp hồ sơ.\n- `CV 8171.pdf` - **8171/CSHS-CSKT** đề nghị tạm ngưng kê khai Cty Thanh Bình Minh Phát MST **3603825101** (nhóm tạm ngưng, không vào sổ cung cấp).\n- `Hướng xử lý và hồ sơ giải trình rủi ro hóa đơn.docx` - hướng dẫn nội bộ.\n\nKết quả B1/B2 tự về khung chat này. Tiến độ ở trang Nhiệm vụ.",
       "error": "",
       "last_slot": 1798261233.8425727
+    },
+    {
+      "id": "r_6102098d8e",
+      "text": "Quét thư mục CV MOI. Phân loại TỪNG file theo checklist cứng rồi mới trigger.\n\nCỬA KIỂM SỔ (BẮT BUỘC trước mọi bóc tách/ghi sổ, chốt 20/11/2026): nếu nghi Bao_cao_cong_van.xlsx đang mở thì chạy `python scripts/cua-kiem-dong-bao-cao.py` - nhắc bot CA @Kiem_soat_dieu_phoi_bot, best-effort đóng Excel trên máy đang chạy Javis, chờ Drive sync ~60s, rồi TỰ chạy tiếp (KHÔNG chờ chủ trả lời chat). VPS Docker thường không tắt được Excel trên máy Windows của chủ. Chỉ ghi đè đúng 1 file sống Drive fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, không tạo bản dated mới.\n\nNHÁNH B (CV trả lời đã ký) nếu có ≥1 dấu hiệu: (a) số hiệu ban hành dạng …/TCS3-KTr1|KTr2|KTr3; (b) tên file có TRA LOI / TRA_LOI / .signed / ky so / đã ký; (c) OCR: cơ quan ban hành là Thuế cơ sở/Thuế TP, kính gửi Công an, có chữ ký+mộc đỏ, trích yếu kiểu báo cáo kết quả xử lý theo CV… → trigger workflow theo-doi-cv-tra-loi-da-ky (Đang xử lý → Đã hoàn thành). Ưu tiên xử lý đúng file vừa thấy trong CV MOI.\n\nNHÁNH A (CV Công an mới) nếu: cơ quan ban hành là Công an/CQCSĐT/CQANĐT/CSKT/ANĐT (hoặc số hiệu …/CSKT-…, …/ANĐT-…, …/YC-… từ CA) VÀ nội dung yêu cầu cung cấp hồ sơ/tài liệu/thông tin NNT → trigger workflow quản-lý-công-văn-công-an chỉ 2 bước bóc tách → phân công (KT1 in / KT2-KT3 Zalo, bắt buộc xem trước rồi chốt; sau bàn giao cập nhật cột O Đang xử lý). DỪNG sau phân công - không tự soạn thảo.\n\nKHÔNG CHẮC nhánh nào → báo chat kèm tên file + lý do, không tự chọn, không ghi Đã hoàn thành.\nCV MOI trống → trả lời đúng [SILENT].\n\nFILE MỚI CẦN XỬ LÝ NGAY (do cửa kiểm script phát hiện):\n- 1394.pdf\n- 14214CSHS.pdf\n- 481PC08-ĐKX.pdf\n- Công văn 1394 CSKT Đ2.pdf",
+      "mode": "task",
+      "due_at": 1798520418.4611008,
+      "chat_id": "web:mxo2pixj97tob30w",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "Xử lý 4 CV MOI mới",
+      "status": "done",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "quet-cv-moi.py",
+      "created_at": 1798520415.461186,
+      "fired_at": 1798520554.9705324,
+      "result": "Đã quét thư mục CV MOI trên Google Drive (`1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6`) và phân loại 4 file PDF mới theo checklist cứng, toàn bộ thuộc Nhánh A (CV Công an mới):\n\n- `481PC08-ĐKX.pdf`: CV 481/PC08-ĐKX ngày 24/12/2025 của Phòng CSGT - Công an TP Đồng Nai (dấu đến TCS3 số 4883 ngày 28/12/2026), yêu cầu cung cấp thông tin Công ty TNHH Tuấn Anh (MST `3600857049`, Tam Hiệp, TP Đồng Nai).\n- `1394.pdf` và `Công văn 1394 CSKT Đ2.pdf`: CV 1394/CSKT-Đ2 của Phòng CSKT - Công an TP Đồng Nai kèm công văn chuyển tiếp `30613/DON-KTr1` của Thuế TP Đồng Nai về Công ty TNHH Trường Gia Huy (MST `3600914674`, P. Trấn Biên).\n- `14214CSHS.pdf`: CV 14214/CSHS ngày 18/12/2026 của Cơ quan CSĐT - Công an TP Đồng Nai (dấu đến 4829 ngày 23/12/2026), yêu cầu cung cấp thông tin Công ty TNHH Cung ứng nhân lực Winwin.\n\nĐã kích hoạt quy trình `quản-lý-công-văn-công-an` (mã việc `t_f61f7525b40b`, mức `full`) chạy 2 bước bóc tách, ghi sổ sống và lập gói phân công xem trước gửi qua bot CA, dừng sau phân công. Hai file `.zip` cũ trong CV MOI được giữ nguyên.",
+      "error": "",
+      "last_slot": 1798520418.4611008
     }
   ],
-  "updated": 1798434027.5196607
+  "updated": 1798520554.9705427
 }
