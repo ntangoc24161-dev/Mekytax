@@ -257,3 +257,4 @@
 - [Vị trí file TONG HOP vụ Vĩnh Trường Phát (MST 3600854351)](facts/ho-so-kiem-tra-mst-3600854351-vinh-truong-phat-vi-tri-tong-h.md) - Bản D ở 1. TD\22...\0. BIEN BAN; bản Drive thấy được ở G:\My Drive\01. Cong tac kiem tra\VINH_TRUONG_PHAT_3600854351\0. BIEN BAN\.
 - [Phương án loại chi phí Vĩnh Trường Phát ~30tr (MST 3600854351)](facts/ho-so-kiem-tra-mst-3600854351-phuong-an-loai-chi-phi-30tr.md) - 2024 QLDN 152.777.778 (HĐ Ngoại Thương); 2025 CPBH 46.000.000; không CPBH 2024, không điện QLDN 2025; không chuyển lỗ.
 - [Không dùng ánh xạ D → Other computers; Drive ưu tiên My Drive](facts/preference-dong-bo-ho-so-d-sang-g.md) - Làm việc trên D; chỉ chép Drive khi được yêu cầu, ưu tiên G:\My Drive\01. Cong tac kiem tra\...
+- [Phúc Nguyên Tiến - TONG HOP_v2 gắn công tắc định dạng số tiền MERGEFIELD](facts/ho-so-kiem-tra-mst-3603698904-tong-hop-v2-dinh-dang-so-20261.md) - 29/12/2026: 12 trường tiền trên TONG HOP_v2 gắn \#.##0; backup trước sửa đã lưu.
