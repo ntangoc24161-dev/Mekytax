@@ -3013,7 +3013,175 @@
           "msg": "Bước 1 (Khai thác dữ liệu hồ sơ) chưa qua kiểm chứng sau 3 lượt: Nhiệm vụ B1 yêu cầu ghi sổ sống và không dừng chờ chốt chủ. Kết quả nói thẳng chưa ghi dòng nào vào sổ và chưa upload UPLOAD_UPDATE. Nó dừng chờ chủ chốt vị trí dòng, trái yêu cầu 'ô chưa chắc vẫn GHI DÒNG, không treo B1'. Cổng 1 cũng chưa đạt vì thiếu dòng NHAP_HO_SO cho CV mới. Báo cáo còn mâu thu. Quy trình dừng ở đây, không chạy tiếp các bước sau."
         }
       ]
+    },
+    {
+      "id": "t_1a7d18bcc63f",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh B 12h 30/12: bản ký 24825/TCS3-KTr2 (CV 41835 Hà Đại Phát HR)",
+      "intent": "Xử lý bản ký 24825/TCS3-KTr2 ngày 29/12/2026 (trả lời CV 41835/YC-CSHS ngày 23/10/2026 của Công ty TNHH DV Cung Ứng Lao Động Hà Đại Phát HR, MST 3603797630) từ file Drive 135MCjMPFqJ_f3YmCI3AUWMrQOV7F0vOp trong CV MOI: chạy kiểm sổ bằng scripts/cua-kiem-dong-bao-cao.py, đối chiếu và cập nhật Bao_cao_cong_van.xlsx (fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph) từ Đang xử lý sang Đã hoàn thành bằng scripts/ghi-so-bao-cao-an-toan.py rồi UPLOAD_UPDATE đúng fileId sống, lưu trữ bản ký và xử lý hậu tố -R cho thư mục hồ sơ, đồng thời đưa file khỏi CV MOI.",
+      "route": "wf:theo-doi-cv-tra-loi-da-ky",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "done",
+      "needs_approval": false,
+      "block_kind": "",
+      "block_reason": "",
+      "created_by": "chat",
+      "chat_id": "",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1798607078.531405,
+      "current_run_id": "",
+      "result": "## Báo cáo lượt theo dõi 30/12/2026\n\nCó một bản trả lời đã ký mới, nhưng tôi chưa đóng sổ và chưa chạy `set-status`.\n\n**Bản trả lời 24825/TCS3-KTr2, trả lời CV 41835/YC-CSHS**\n- Là scan giấy, đạt Cổng 4: có chữ ký tay Lê Thị Lan (Phó trưởng Thuế cơ sở, ký KT. Trưởng) và mộc đỏ Thuế cơ sở 3 TP Đồng Nai. Không có chữ ký số trong PDF.\n- Ban hành 29/12/2026 tại Trấn Biên. Kính gửi Cơ quan cảnh sát điều tra Công an TP Đồng Nai. Lưu ở Tổ KTr2.\n- Doanh nghiệp: Công ty TNHH DV Cung Ứng Lao Động Hà Đại Phát HR, MST 3603797630. Trạng thái tạm ngừng kinh doanh 01/01/2026 đến 31/12/2026, nghĩa vụ thuế tính đến 28/12/2026 là 7.143.202.972 đồng.\n- Số hiệu và ngày là chữ viết tay. Tôi đọc \"24825\" trực tiếp từ ảnh, vì OCR đọc sai. Nên đối chiếu lại số này trước khi điền cột W.\n- File gốc: folder `343. CV 41835-CA DONG NAI-KT2-chua nhap file excel`, `Bản quét lúc 14:00:12 ngày 29 thg 12, 2026.pdf`.\n- Đã bóc tách ra `ho-so-cv-moi-2026-12/md/TRA LOI CV 41835_CSHS-CA DONG NAI_TCS3-KTr2_2026-12-29.md`.\n\n**Vì sao chưa đóng sổ**\n- Sổ sống (md5 `0dd27d56…`, sửa lần cuối 30/12 04:08 UTC) có dòng 2302 cho folder 343 và CV 41835. Dòng này đang `Mới`, chưa có MST (cột J), tên doanh nghiệp (K) và Tổ (M).\n- Không có dòng nào mang MST 3603797630 hay tên Hà Đại Phát, nên chưa đối chiếu được doanh nghiệp.\n- Theo quy trình, chưa nhập đủ dòng thì phải bóc tách và nhập sổ trước. Dòng cũng là `Mới`, không phải `Đang xử lý`, nên không thuộc diện đóng.\n- Cần làm: nhập MST 3603797630, tên doanh nghiệp và Tổ KT2 vào dòng 2302, chuyển sang `Đang xử lý`. Sau đó tôi sẽ đóng dòng, điền W `24825/TCS3-KTr2`, X `29/12/2026` và đổi tên folder 343 thành \"-R\" (hiện tên còn \"chua nhap file excel\"). Chủ cho lệnh là tôi làm tiếp.\n\n**Các file khác từ 24/12 đến nay: không phải bản ký**\n- `14584CSKT-D2 14880.pdf` (CSKT-D2 Công an Đồng Nai, đề nghị Thuế cơ sở 3 cung cấp tài liệu về Công ty CP đầu tư phát triển đô thị Sơn An, MST 3601019949): là công văn đến.\n- `488f3186-….pdf` (CV C48327/CSKT-Đ6 của Công an TP.HCM, folder 345): là công văn đến. Dòng sổ 2304 `Mới`, MST 3603600651.\n- Các file `481PC08-ĐKX.pdf` và `2041YC-ANĐT.pdf`: là công văn đến. Dòng sổ 2303 và 2301 `Mới`.\n- `TRA LOI CV 1966`, `TRA LOI CV 21143` (docx) và `TRA LOI CV 11583_du thao.pdf`: là dự thảo, chưa ký. Không đóng.\n\n**Chưa làm**\n- Chưa tải hay đối chiếu thêm các folder đã gắn \"-R\" từ trước.\n- Chưa xuất danh sách tổng hợp, vì lượt này không đóng hồ sơ nào.",
+      "created_at": 1798606923.182121,
+      "updated_at": 1798607078.531405,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance": [
+          "Chạy xong scripts/cua-kiem-dong-bao-cao.py và đối chiếu đúng dòng CV 41835/YC-CSHS (MST 3603797630) trên Bao_cao_cong_van.xlsx.",
+          "Cập nhật trạng thái Đang xử lý sang Đã hoàn thành bằng scripts/ghi-so-bao-cao-an-toan.py và UPLOAD_UPDATE đúng fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph.",
+          "Lưu trữ bản ký 24825/TCS3-KTr2 vào đúng thư mục hồ sơ, xử lý hậu tố -R và đưa file 135MCjMPFqJ_f3YmCI3AUWMrQOV7F0vOp khỏi CV MOI."
+        ],
+        "specifier": "ai",
+        "agent": {
+          "slug": "theo-doi-cv-tra-loi-da-ky",
+          "name": "Theo dõi CV trả lời đã ký",
+          "key": ""
+        },
+        "route": "wf:theo-doi-cv-tra-loi-da-ky",
+        "capability": "external-write",
+        "acceptance_check": "unverified",
+        "run_seconds": 142
+      },
+      "artifacts": [
+        {
+          "type": "file",
+          "path": "ho-so-cv-moi-2026-12/md/TRA LOI CV 41835_CSHS-CA DONG NAI_TCS3-KTr2_2026-12-29.md"
+        }
+      ],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-30 05:02",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-30 05:02",
+          "msg": "claimed by worker:20:099a271b"
+        },
+        {
+          "ts": "2026-12-30 05:02",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-30 05:02",
+          "msg": "claimed by worker:20:da4dc07a"
+        },
+        {
+          "ts": "2026-12-30 05:04",
+          "msg": "done"
+        }
+      ]
+    },
+    {
+      "id": "t_6cb9694328ea",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh A 12h 30/12: CV 14584/CSKT-Đ2 (Sơn An, MST 3601019949)",
+      "intent": "Xử lý công văn Công an mới số 14584/CSKT-Đ2 ngày 28/12/2026 (số đến 14880, file 14584CSKT-D2 14880.pdf, Drive id 1olYi34YDT0-ddjuBkvVWKOWJ1THRSqZ6) về Công ty CP Đầu tư Phát triển Đô thị Sơn An (MST 3601019949) theo quy trình B1 (chạy cửa kiểm scripts/cua-kiem-dong-bao-cao.py, tra DB NNT, phân Tổ KT, ghi sổ sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph và UPLOAD_UPDATE, tạo folder STT, chuyển PDF khỏi CV MOI, cập nhật cột B) và B2 (chuẩn bị phân công KT1/KT2-KT3, gửi xem trước qua bot @Kiem_soat_dieu_phoi_bot để chờ chốt); dừng sau phân công, không tự soạn thảo.",
+      "route": "wf:quản-lý-công-văn-công-an",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "done",
+      "needs_approval": false,
+      "block_kind": "",
+      "block_reason": "",
+      "created_by": "chat",
+      "chat_id": "",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1798607474.1511998,
+      "current_run_id": "",
+      "result": "Đã ghi nhận trạng thái B1 và B2. Workflow dừng ở đây, chưa gửi Zalo KT2 và chưa soạn công văn trả lời.\n\n**Trạng thái CV 14584/CSKT-Đ2 (Sơn An, MST 3601019949)**\n- Sổ: dòng 2305 `NHAP_HO_SO`, STT folder 346, tình trạng vẫn là **Mới**. Cột O chỉ chuyển sang \"Đang xử lý\" sau khi bàn giao KT2 thành công. Các ô khác của sổ không đổi.\n- Folder: `346. CV 14584-CA DONG NAI-KT2` đã tạo, PDF đã chuyển vào.\n- Xem trước: đã gửi PDF qua bot @Kiem_soat_dieu_phoi_bot (`ok=True`).\n- Ghi chú `.md`: `ho-so-cv-moi-2026-12/md/14584CSKT-D2 14880.md`. Chưa ghi vào `D:\\HSO CONG AN FILE MD` vì VPS không có đường dẫn Windows này.\n\n**Cần anh quyết**\n1. **Địa chỉ:** CV ghi KP3, DB NNT ghi KP35. Sổ đang theo CV. Anh xác nhận giữ KP3 hay sửa theo DB NNT.\n2. **Chốt gửi Zalo KT2:** anh trả lời \"chốt gửi\" để tôi gửi đầu mối KT2 (CCT- Nga- TT). Khi gửi thành công tôi mới đổi cột O sang \"Đang xử lý\".\n3. **Số đến 14880:** lấy theo yêu cầu của anh, chưa đối chiếu với con dấu. Nếu cần chắc chắn, tôi có thể OCR scan bằng skill doc-ocr.\n\n**Lưu ý thời hạn:** hạn trả lời là **04/01/2027** (Thứ Hai). Hôm nay 30/12/2026 (Thứ Tư), 01/01/2027 là nghỉ Tết Dương lịch, nên chỉ còn khoảng hai ngày làm việc (31/12 và 04/01). Việc soạn công văn trả lời nằm ngoài workflow này, anh cần giao riêng.",
+      "created_at": 1798606923.329286,
+      "updated_at": 1798607474.1511998,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance": [
+          "Chạy cửa kiểm scripts/cua-kiem-dong-bao-cao.py, tra DB NNT và xác định Tổ KT cho MST 3601019949.",
+          "Ghi dòng CV 14584/CSKT-Đ2 vào sổ sống 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph và UPLOAD_UPDATE lên Drive.",
+          "Tạo thư mục STT trên Drive, chuyển file 14584CSKT-D2 14880.pdf khỏi CV MOI và cập nhật link ở cột B.",
+          "Gửi bản xem trước phân công qua bot @Kiem_soat_dieu_phoi_bot và không tự soạn thảo văn bản trả lời."
+        ],
+        "specifier": "ai",
+        "handoff": [
+          "Chủ xác nhận chốt phương án phân công sau khi xem trước trên bot @Kiem_soat_dieu_phoi_bot.",
+          "Thực hiện in phân công KT1 hoặc gửi Zalo KT2/KT3 và cập nhật cột O Đang xử lý sau khi chốt bàn giao."
+        ],
+        "route": "wf:quản-lý-công-văn-công-an",
+        "capability": "external-write",
+        "acceptance_check": "unverified",
+        "run_seconds": 531
+      },
+      "artifacts": [
+        {
+          "type": "file",
+          "path": "ho-so-cv-moi-2026-12/md/14584CSKT-D2 14880.md"
+        }
+      ],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-30 05:02",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-30 05:02",
+          "msg": "claimed by worker:20:dc9cb519"
+        },
+        {
+          "ts": "2026-12-30 05:02",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-30 05:02",
+          "msg": "claimed by worker:20:87b71fe5"
+        },
+        {
+          "ts": "2026-12-30 05:11",
+          "msg": "done"
+        }
+      ]
     }
   ],
-  "updated": 1798521444.928135
+  "updated": 1798607474.190533
 }

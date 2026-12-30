@@ -1,6 +1,4 @@
 ## Bài học (tự học)
-- Trong sổ, DN thứ 2 trở đi của một CV nằm ở dòng nối tiếp với cột B trống (vd 441 là CV 6647, 442 là FI). Khi tìm theo số CV phải tìm thêm theo MST trong bản ký.
-- Số "26" Đang xử lý là số folder khác nhau (25 folder + 1 dòng mồ côi không có số folder), còn "101" là số dòng; khi đếm theo folder phải mang số folder xuống mọi dòng nối tiếp (kể cả dòng đã hoàn thành), nếu không sẽ gán nhầm dòng.
 - Khi OCR chậm, đọc ảnh/PDF scan trực tiếp bằng Read (PDF lấy ảnh nhúng bằng pypdf `page.images`) rồi viết `.md` tay vào `D:\HSO CONG AN FILE MD\`.
 - Bản trả lời là scan giấy có chữ ký và mộc đỏ vẫn đạt Cổng 4. Chỉ chờ số hiệu đọc chắc để điền W/X, không lấy "thiếu chữ ký số" làm lý do hoàn dòng.
 - Báo cáo trạng thái sổ phải đọc lại từ sổ sống, không lấy từ báo cáo cũ: dòng 967/975 hóa ra là `Đang xử lý`, không phải `Tạm ngưng` như bản trước ghi.
@@ -14,3 +12,5 @@
 - Số hiệu và ngày trên PDF ký số của Thuế có thể không nằm trong text mà nằm trong khung chữ ký. Đọc `/Annots` → `/AP` → `/N` và map glyph ID (0x13=0 … 0x1b=8) để lấy số/ngày mà không cần OCR.
 - Ghi sổ Drive từ VPS gọn nhất: chạy `set-status`, `set-cells`, `set-dates` cục bộ, rồi trong sandbox Composio sửa lại đúng ô O/P/W/X và thêm một `<si>` mới. So sha1 từng member với bản local, `writestr` với `create_system=3` và `external_attr=0x81a40000`, `upload_local_file` lấy s3key rồi `UPLOAD_UPD
 - Khi nghiệm thu, luôn in cột O/W/X của mọi dòng cùng CV (kể cả dòng nối tiếp) từ sổ sống tải lại và so md5 với Drive, rồi nêu rõ "không cần set-status" kèm lý do.
+- Sổ có thể đã có dòng cho folder/CV nhưng còn `Mới` và trống J/K/M (tên folder ghi "chua nhap file excel"); gặp bản ký của CV như vậy thì báo cần nhập sổ trước, không đóng.
+- Số hiệu viết tay trên scan giấy: OCR của sandbox Composio không đọc được, phải tải ảnh nhúng (pypdf `page.images`, `upload_local_file`, curl) rồi Read để xem trực tiếp.

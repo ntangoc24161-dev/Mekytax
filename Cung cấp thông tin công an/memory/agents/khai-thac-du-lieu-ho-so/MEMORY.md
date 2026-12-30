@@ -1,6 +1,4 @@
 ## Bài học (tự học)
-- Trước khi chạy B1, gọi GOOGLEDRIVE_GET_FILE_METADATA trên sổ sống; nếu 403 scope thì dừng ngay và cấp link kết nối lại, vì tài khoản có thể active nhưng thiếu quyền Drive.
-- Cửa kiểm sổ chạy được trên VPS dù lệnh đóng Excel báo lỗi "không điều khiển máy chủ"; cảnh báo này bình thường, không phải lý do dừng B1.
 - Khi Composio list báo googledrive `initializing`, GOOGLEDRIVE_* trên alias đó sẽ trả "No account found"; báo đúng là chưa ACTIVE, không báo đã kết nối.
 - Trước khi ghi sổ Drive, phải xác nhận alias trong danh sách COMPOSIO_MANAGE_CONNECTIONS (list) ACTIVE. Lời báo "đã kết nối" không thay được kết quả list, và thử đọc metadata qua alias chưa nối chỉ trả "No account found".
 - Với sổ Drive lớn không đưa được file lên sandbox, gửi spec và script vá (vài chục KB) rồi để sandbox tải bản Drive, vá, upload và kiểm md5 là đường đi được; luôn kiểm md5 gốc trước khi ghi.
@@ -14,3 +12,5 @@
 - Khi tài khoản Drive có nhiều alias ACTIVE, gọi GOOGLEDRIVE_* qua COMPOSIO_MULTI_EXECUTE_TOOL với `account` ở cấp item; `run_composio_tool` trong workbench không nhận account. Sau UPLOAD_UPDATE, md5 metadata khớp đúng md5 file local (lần này không lệch như ghi nhận cũ), nhưng vẫn phải tải lại kiểm nộ
 - `ghi-so-bao-cao-an-toan.py` chỉ vá ô trong dòng đã tồn tại, nên muốn thêm dòng mới sau dòng cuối phải hỏi chủ trước hoặc vá XML riêng.
 - Khi DB NNT có tên DN khớp nhưng tình trạng trái với CV, ghi "cần xác minh" thay vì chọn một bên.
+- Sổ Bao_cao có sẵn các dòng trống đã định dạng (2305–2309); `them-dong-so-bao-cao.py` sẽ dừng nếu dòng đã tồn tại, nên điền trực tiếp dòng trống bằng `_set_cell_number`/`_apply_text_cells` của ghi-so script.
+- Upload file đã vá lên Drive từ VPS: gọi `upload_local_file("/mnt/files/...")` trong workbench để lấy s3key, rồi dùng s3key đó trong GOOGLEDRIVE_UPLOAD_UPDATE_FILE; truyền thẳng đường dẫn /mnt/files sẽ bị 403.
