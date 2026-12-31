@@ -1,0 +1,13 @@
+Ghi chú xác minh (KHÔNG đưa vào tin Zalo)
+
+CV 3176/YC-ANĐT-Đ2 (ngày 29/12/2026, số đến 30/12/2026, hạn 10/01/2027) đọc từ scan 7 trang. Trang 2 có ghi tay "30/12 Tổ KT1 xử lý", chữ khó đọc.
+
+Tách tổ:
+- KT1 (dòng sổ 2305): 3603694554 Công ty TNHH Lý An Thịnh Phát. Nhóm 2. Đã có trong phiếu nội bộ Nhom_2.
+- KT3 (4 DN, tin Zalo này):
+  - 3603471903 Trí Quỳnh Phát: DB NNT (sao 14/12) ghi KT3, phường Biên Hòa. Cột ghi chú DB: "NNT không hoạt động tại địa chỉ đã đăng ký". Chưa có dòng sổ cho CV 3176.
+  - 3603737254 Long Sơn Phát: sổ dòng 879 (CV 22302, folder 307) KT3. DB ghi KT3, phường Trấn Biên. Chưa có dòng sổ cho CV 3176.
+  - 3603784575 S&H VN: sổ dòng 878 (CV 22302, folder 307) KT3. DB ghi KT3, phường Trấn Biên. Chưa có dòng sổ cho CV 3176.
+  - 3603822566 LSP: sổ dòng 880 (CV 22302, folder 307) KT3. KHÔNG có trong DB NNT (sổ ghi "Không có trong DB NNT"). KT3 chỉ dựa theo địa chỉ Trấn Biên trên CV. Cần xác minh trước khi gửi.
+
+Chưa làm: chưa thêm dòng sổ cho 4 DN KT3 của CV 3176 (cần chủ duyệt, và tránh ghi sổ khi task B1 t_79584fdb9807 còn đang chạy).

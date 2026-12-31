@@ -111,7 +111,7 @@
       "id": "r_1cc2d1abeb",
       "text": "Cửa kiểm CV MOI: trống/không mới thì [SILENT]; có file mới thì tự kích việc xử lý.",
       "mode": "script",
-      "due_at": 1798693200.0,
+      "due_at": 1798779600.0,
       "chat_id": "web:mxo2pixj97tob30w",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -124,10 +124,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797301322.3602338,
-      "fired_at": 1798606825.9354448,
-      "result": "CV MOI có 2 file mới:\n- 14584CSKT-D2 14880.pdf\n- Bản quét lúc 14:00:12 ngày 29 thg 12, 2026.pdf\nĐã kích việc xử lý r_6fce4f444a (phân loại + workflow).\n",
+      "fired_at": 1798693227.6655173,
+      "result": "CV MOI có 3 file mới:\n- 3176YC-ANĐT.pdf\n- 51288YC-CSHS.pdf\n- Bản quét lúc 10:47:20 ngày 31 thg 12, 2026.pdf\nĐã kích việc xử lý r_d4d56ead50 (phân loại + workflow).\n",
       "error": "",
-      "last_slot": 1798606800.0
+      "last_slot": 1798693200.0
     },
     {
       "id": "r_4571246c9f",
@@ -370,7 +370,29 @@
       "result": "Đã quét thư mục CV MOI trên Google Drive (`1CANEGTj5KR3M5biQBS_8YAr5lV4d70c6`), phân loại 2 file mới phát hiện và kích hoạt 2 quy trình chạy nền:\n\n- **Nhánh B (CV trả lời đã ký):** File `Bản quét lúc 14:00:12 ngày 29 thg 12, 2026.pdf` là công văn số `24825/TCS3-KTr2` ngày 29/12/2026 của Thuế Cơ sở 3 TP Đồng Nai (có chữ ký Lê Thị Lan và mộc đỏ), trả lời theo CV `41835/YC-CSHS` ngày 23/10/2026 về Công ty TNHH DV Cung Ứng Lao Động Hà Đại Phát HR (MST `3603797630`). Đã giao việc `t_1a7d18bcc63f` chạy quy trình `theo-doi-cv-tra-loi-da-ky`.\n- **Nhánh A (CV Công an mới):** File `14584CSKT-D2 14880.pdf` là công văn số `14584/CSKT-Đ2` ngày 28/12/2026 (số đến `14880`) của CQCSĐT CATP Đồng Nai yêu cầu cung cấp hồ sơ thanh tra, kiểm tra thuế của Công ty CP Đầu tư Phát triển Đô thị Sơn An (MST `3601019949`), hạn trả lời trước `01/01/2027`. Đã giao việc `t_6cb9694328ea` chạy quy trình `quản-lý-công-văn-công-an` (2 bước bóc tách, ghi sổ, tạo folder và phân công xem trước qua bot CA rồi dừng).\n\nHai việc đang chạy nền ở mức quyền `full`, kết quả sẽ tự báo về khi hoàn tất và có thể theo dõi tiến độ trên trang Nhiệm vụ. Lưu ý thêm là kết nối `Zalo Agent MCP` hiện không dò được, nên nếu hồ sơ nhánh A phân về KT2/KT3 thì cần bấm Kiểm tra lại kết nối ở trang Kết nối trước khi chốt gửi Zalo.",
       "error": "",
       "last_slot": 1798606828.8248093
+    },
+    {
+      "id": "r_d4d56ead50",
+      "text": "Quét thư mục CV MOI. Phân loại TỪNG file theo checklist cứng rồi mới trigger.\n\nCỬA KIỂM SỔ (BẮT BUỘC trước mọi bóc tách/ghi sổ, chốt 20/11/2026): nếu nghi Bao_cao_cong_van.xlsx đang mở thì chạy `python scripts/cua-kiem-dong-bao-cao.py` - nhắc bot CA @Kiem_soat_dieu_phoi_bot, best-effort đóng Excel trên máy đang chạy Javis, chờ Drive sync ~60s, rồi TỰ chạy tiếp (KHÔNG chờ chủ trả lời chat). VPS Docker thường không tắt được Excel trên máy Windows của chủ. Chỉ ghi đè đúng 1 file sống Drive fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, không tạo bản dated mới.\n\nNHÁNH B (CV trả lời đã ký) nếu có ≥1 dấu hiệu: (a) số hiệu ban hành dạng …/TCS3-KTr1|KTr2|KTr3; (b) tên file có TRA LOI / TRA_LOI / .signed / ky so / đã ký; (c) OCR: cơ quan ban hành là Thuế cơ sở/Thuế TP, kính gửi Công an, có chữ ký+mộc đỏ, trích yếu kiểu báo cáo kết quả xử lý theo CV… → trigger workflow theo-doi-cv-tra-loi-da-ky (Đang xử lý → Đã hoàn thành). Ưu tiên xử lý đúng file vừa thấy trong CV MOI.\n\nNHÁNH A (CV Công an mới) nếu: cơ quan ban hành là Công an/CQCSĐT/CQANĐT/CSKT/ANĐT (hoặc số hiệu …/CSKT-…, …/ANĐT-…, …/YC-… từ CA) VÀ nội dung yêu cầu cung cấp hồ sơ/tài liệu/thông tin NNT → trigger workflow quản-lý-công-văn-công-an chỉ 2 bước bóc tách → phân công (KT1 in / KT2-KT3 Zalo, bắt buộc xem trước rồi chốt; sau bàn giao cập nhật cột O Đang xử lý). DỪNG sau phân công - không tự soạn thảo.\n\nKHÔNG CHẮC nhánh nào → báo chat kèm tên file + lý do, không tự chọn, không ghi Đã hoàn thành.\nCV MOI trống → trả lời đúng [SILENT].\n\nFILE MỚI CẦN XỬ LÝ NGAY (do cửa kiểm script phát hiện):\n- 3176YC-ANĐT.pdf\n- 51288YC-CSHS.pdf\n- Bản quét lúc 10:47:20 ngày 31 thg 12, 2026.pdf",
+      "mode": "task",
+      "due_at": 1798693230.4734714,
+      "chat_id": "web:mxo2pixj97tob30w",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "Xử lý 3 CV MOI mới",
+      "status": "done",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "quet-cv-moi.py",
+      "created_at": 1798693227.4750874,
+      "fired_at": 1798693444.0257843,
+      "result": "Đang chạy OCR 3 file PDF mới trong CV MOI và cửa kiểm sổ `cua-kiem-dong-bao-cao.py`, chờ hoàn tất để phân loại và kích quy trình.\n\nĐã OCR xong 3 file mới (2 file nhánh A: `3176YC-ANĐT.pdf`, `51288YC-CSHS.pdf`; 1 file nhánh B: `Bản quét lúc 10:47:20 ngày 31 thg 12, 2026.pdf`), đang chờ cửa kiểm sổ hoàn tất 60s để kích quy trình.\n\nĐã quét thư mục CV MOI (12 file sống, phát hiện **3 file mới**), chạy cửa kiểm sổ `scripts/cua-kiem-dong-bao-cao.py` (Telegram `ok=True`, VPS không đóng được Excel Windows, đã chờ 60s Drive sync), phân loại và kích đủ 2 quy trình chạy nền:\n\n- **Nhánh A (CV Công an mới, 2 file):** đã kích quy trình `quản-lý-công-văn-công-an` (mã việc `t_79584fdb9807`) cho `3176YC-ANĐT.pdf` (Cơ quan ANĐT CA TP Đồng Nai, số 3176/YC-ANĐT ngày 29/12/2026, liên quan Công ty TNHH Ly An Thịnh Phát MST 3603694554) và `51288YC-CSHS.pdf` (Cơ quan CSĐT CA TP Đồng Nai, số 51288/YC-CSHS ngày 25/12/2026, liên quan Công ty TNHH Lương Thành Phát MST 3603409750).\n- **Nhánh B (CV trả lời đã ký, 1 file):** đã kích quy trình `theo-doi-cv-tra-loi-da-ky` (mã việc `t_b726ae1ae847`) cho `Bản quét lúc 10:47:20 ngày 31 thg 12, 2026.pdf` (Thuế CS3 TP Đồng Nai, số ~85036/TCS3-KTr2 ngày 30/12/2026, kính gửi Phòng CSGT CA TP Đồng Nai về Công ty TNHH Tuấn Anh MST 3600857049, có chữ ký Lê Thị Lan và mộc đỏ).\n\nNhật ký phân loại đã lưu tại [00-xu-ly-cv-moi-2026-12-31.md](ho-so-cv-moi-2026-12/00-xu-ly-cv-moi-2026-12-31.md). Tiến độ và kết quả xử lý của 2 việc sẽ tự cập nhật trên trang Nhiệm vụ và Telegram.",
+      "error": "",
+      "last_slot": 1798693230.4734714
     }
   ],
-  "updated": 1798606930.47911
+  "updated": 1798693444.025794
 }

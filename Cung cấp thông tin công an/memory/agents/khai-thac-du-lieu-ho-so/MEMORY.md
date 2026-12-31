@@ -1,6 +1,4 @@
 ## Bài học (tự học)
-- Khi Composio list báo googledrive `initializing`, GOOGLEDRIVE_* trên alias đó sẽ trả "No account found"; báo đúng là chưa ACTIVE, không báo đã kết nối.
-- Trước khi ghi sổ Drive, phải xác nhận alias trong danh sách COMPOSIO_MANAGE_CONNECTIONS (list) ACTIVE. Lời báo "đã kết nối" không thay được kết quả list, và thử đọc metadata qua alias chưa nối chỉ trả "No account found".
 - Với sổ Drive lớn không đưa được file lên sandbox, gửi spec và script vá (vài chục KB) rồi để sandbox tải bản Drive, vá, upload và kiểm md5 là đường đi được; luôn kiểm md5 gốc trước khi ghi.
 - Trước khi ghi đè file nhật ký có sẵn, đọc lại file cũ hoặc sao lưu; công cụ ghi báo "updated" khi đã có file cùng tên.
 - Khi ghi id folder vào nhật ký, tra lại metadata để xác nhận id là folder (mimeType folder), không lấy id file PDF cùng tên.
@@ -14,3 +12,5 @@
 - Khi DB NNT có tên DN khớp nhưng tình trạng trái với CV, ghi "cần xác minh" thay vì chọn một bên.
 - Sổ Bao_cao có sẵn các dòng trống đã định dạng (2305–2309); `them-dong-so-bao-cao.py` sẽ dừng nếu dòng đã tồn tại, nên điền trực tiếp dòng trống bằng `_set_cell_number`/`_apply_text_cells` của ghi-so script.
 - Upload file đã vá lên Drive từ VPS: gọi `upload_local_file("/mnt/files/...")` trong workbench để lấy s3key, rồi dùng s3key đó trong GOOGLEDRIVE_UPLOAD_UPDATE_FILE; truyền thẳng đường dẫn /mnt/files sẽ bị 403.
+- Trước khi đánh số nhóm KT1, đối chiếu cột N của sổ (dòng có "Nhóm" gần nhất), vì con trỏ trong file có thể lệch sau khi thêm công văn.
+- Với sổ Drive lớn, vá XML trong sandbox chỉ sheet2 bằng inline string trên dòng trống sẵn định dạng, rồi kiểm chart và đọc lại từ Drive trước khi báo xong.

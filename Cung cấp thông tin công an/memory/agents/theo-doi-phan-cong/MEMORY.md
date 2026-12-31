@@ -7,3 +7,5 @@
 - Cột N dòng KT1 mới ghi `Nhóm 1`…`Nhóm 4` cách A. Không tra KTR1. Hồ sơ cũ giữ tên người.
 - Trước khi gửi lại xem trước, kiểm `Javis/kanban.json` (claim_expires_at, status) và thời gian file đầu ra để biết lượt nền có đang chạy hoặc đã gửi không, tránh gửi trùng.
 - Nháp tin Zalo chỉ chứa nội dung gửi đầu mối; ghi chú xác minh để riêng trong file nháp, không chèn vào tin.
+- CV scan không có text lớp thì render trang bằng pymupdf rồi đọc ảnh để lấy đủ MST của mọi DN phát hành, không chỉ DN chủ thể.
+- Trước khi báo tách KT2/KT3, đối chiếu sổ sống (dòng cùng DN ở CV cũ) và DB NNT, và ghi rõ DN nào không có trong DB.

@@ -1,6 +1,4 @@
 ## Bài học (tự học)
-- Khi OCR chậm, đọc ảnh/PDF scan trực tiếp bằng Read (PDF lấy ảnh nhúng bằng pypdf `page.images`) rồi viết `.md` tay vào `D:\HSO CONG AN FILE MD\`.
-- Bản trả lời là scan giấy có chữ ký và mộc đỏ vẫn đạt Cổng 4. Chỉ chờ số hiệu đọc chắc để điền W/X, không lấy "thiếu chữ ký số" làm lý do hoàn dòng.
 - Báo cáo trạng thái sổ phải đọc lại từ sổ sống, không lấy từ báo cáo cũ: dòng 967/975 hóa ra là `Đang xử lý`, không phải `Tạm ngưng` như bản trước ghi.
 - Ghi sổ từ VPS lên Drive: tạo bản vá trên local bằng script an toàn, diff theo `<row>`/`<si>` rồi áp lên sổ sống trong workbench Composio, so sha từng member với bản local, giữ nguyên ZipInfo khi `writestr`, upload s3key, `UPLOAD_UPDATE`, tải lại kiểm md5.
 - Đổi tên folder Drive dùng `proxy_execute` PATCH `drive/v3/files/{id}` với body `name` (không có tool rename riêng); chuyển file dùng `GOOGLEDRIVE_MOVE_FILE` với `add_parents`.
@@ -14,3 +12,5 @@
 - Khi nghiệm thu, luôn in cột O/W/X của mọi dòng cùng CV (kể cả dòng nối tiếp) từ sổ sống tải lại và so md5 với Drive, rồi nêu rõ "không cần set-status" kèm lý do.
 - Sổ có thể đã có dòng cho folder/CV nhưng còn `Mới` và trống J/K/M (tên folder ghi "chua nhap file excel"); gặp bản ký của CV như vậy thì báo cần nhập sổ trước, không đóng.
 - Số hiệu viết tay trên scan giấy: OCR của sandbox Composio không đọc được, phải tải ảnh nhúng (pypdf `page.images`, `upload_local_file`, curl) rồi Read để xem trực tiếp.
+- Trước khi `UPLOAD_UPDATE` luôn gọi lại GET_FILE_METADATA lấy md5 sổ sống; nếu md5 đã đổi thì tải lại và so sánh chứ không ghi đè, vì có tiến trình khác có thể đã ghi trước.
+- Chỉ đóng `Đang xử lý` → `Đã hoàn thành`; dòng đang `Mới`, ngày CV `[CHƯA XÁC ĐỊNH]` hoặc bản ký có chỗ mâu thuẫn thì báo cán bộ, không đóng. Không tự điền W/X của dòng khác ngoài file đang xử lý.

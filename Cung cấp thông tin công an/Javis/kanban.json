@@ -3181,7 +3181,170 @@
           "msg": "done"
         }
       ]
+    },
+    {
+      "id": "t_79584fdb9807",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh A 12h 31/12: bóc tách + phân công CV 3176/YC-ANĐT và 51288/YC-CSHS",
+      "intent": "Bóc tách thông tin 2 CV Công an mới (3176/YC-ANĐT của Cơ quan ANĐT Công an TP Đồng Nai về Công ty TNHH Ly An Thịnh Phát MST 3603694554 và 51288/YC-CSHS của Cơ quan CSĐT Công an TP Đồng Nai về Công ty TNHH Lương Thành Phát MST 3603409750 kèm 13 hóa đơn), ghi sổ Bao_cao_cong_van.xlsx và ghi đè đúng fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph trên Drive cungcapthongtin-mac-dinh, tạo thư mục STT và di chuyển 2 PDF từ CV MOI vào đúng thư mục, sau đó lập phương án phân công gửi xem trước qua bot CA @Kiem_soat_dieu_phoi_bot và dừng trước bước soạn thảo.",
+      "route": "wf:quản-lý-công-văn-công-an",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "blocked",
+      "needs_approval": false,
+      "block_kind": "needs_input",
+      "block_reason": "Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: {\"pass\":false,\"reason\":\"Báo cáo tự nhận B2 chưa ĐẠT, và tôi đồng ý. Tôi chỉ đánh giá nội dung báo cáo, không mở sổ hay Drive để kiểm lại. (1) B1 chưa đạt Cổng 1. Bốn DN KT3 của CV 3176 chưa có dòng sổ, mà bỏ sót DN là lỗi chặn. STT 346 (CV 14584) có folder trên Drive nhưng không có dòng sổ. Task t_7. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_by": "chat",
+      "chat_id": "",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1798694301.5486155,
+      "current_run_id": "",
+      "result": "\n[[NEEDS_INPUT]] Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: {\"pass\":false,\"reason\":\"Báo cáo tự nhận B2 chưa ĐẠT, và tôi đồng ý. Tôi chỉ đánh giá nội dung báo cáo, không mở sổ hay Drive để kiểm lại. (1) B1 chưa đạt Cổng 1. Bốn DN KT3 của CV 3176 chưa có dòng sổ, mà bỏ sót DN là lỗi chặn. STT 346 (CV 14584) có folder trên Drive nhưng không có dòng sổ. Task t_7. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_at": 1798693435.3689504,
+      "updated_at": 1798694301.5486155,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance": [
+          "Bóc tách đầy đủ thông tin 2 CV 3176/YC-ANĐT và 51288/YC-CSHS kèm tra cứu cơ quan thuế và Tổ KT quản lý",
+          "Cập nhật 2 CV vào sổ Bao_cao_cong_van.xlsx và ghi đè thành công fileId 1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph trên Drive cungcapthongtin-mac-dinh",
+          "Tạo thư mục STT mới trên Drive và di chuyển 2 file PDF từ CV MOI vào đúng thư mục tương ứng",
+          "Gửi bản xem trước phân công lên bot @Kiem_soat_dieu_phoi_bot và dừng lại, không tự tạo dự thảo trả lời"
+        ],
+        "specifier": "ai",
+        "handoff": [
+          "Xem trước phương án phân công trên bot @Kiem_soat_dieu_phoi_bot và chốt phân công"
+        ],
+        "qa": [
+          {
+            "q": "Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: {\"pass\":false,\"reason\":\"Báo cáo tự nhận B2 chưa ĐẠT, và tôi đồng ý. Tôi chỉ đánh giá nội dung báo cáo, không mở sổ hay Drive để kiểm lại. (1) B1 chưa đạt Cổng 1. Bốn DN KT3 của CV 3176 chưa có dòng sổ, mà bỏ sót DN là lỗi chặn. STT 346 (CV 14584) có folder trên Drive nhưng không có dòng sổ. Task t_7. Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1798694301.5485837,
+            "progress": "[[NEEDS_INPUT]] Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: {\"pass\":false,\"reason\":\"Báo cáo tự nhận B2 chưa ĐẠT, và tôi đồng ý. Tôi chỉ đánh giá nội dung báo cáo, không mở sổ hay Drive để kiểm lại. (1) B1 chưa đạt Cổng 1. Bốn DN KT3 của CV 3176 chưa có dòng sổ, mà bỏ sót DN là lỗi chặn. STT 346 (CV 14584) có folder trên Drive nhưng không có dòng sổ. Task t_7. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+          }
+        ]
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-31 05:03",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-31 05:03",
+          "msg": "claimed by worker:20:d52f24be"
+        },
+        {
+          "ts": "2026-12-31 05:04",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-31 05:04",
+          "msg": "claimed by worker:20:7cdd86fd"
+        },
+        {
+          "ts": "2026-12-31 05:18",
+          "msg": "Bước 2 (Theo dõi & Phân công công văn) chưa qua kiểm chứng sau 3 lượt: {\"pass\":false,\"reason\":\"Báo cáo tự nhận B2 chưa ĐẠT, và tôi đồng ý. Tôi chỉ đánh giá nội dung báo cáo, không mở sổ hay Drive để kiểm lại. (1) B1 chưa đạt Cổng 1. Bốn DN KT3 của CV 3176 chưa có dòng sổ, mà bỏ sót DN là lỗi chặn. STT 346 (CV 14584) có folder trên Drive nhưng không có dòng sổ. Task t_7. Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        }
+      ]
+    },
+    {
+      "id": "t_b726ae1ae847",
+      "brain_root": "/brains/Cung cấp thông tin công an",
+      "title": "Nhánh B 12h 31/12: xử lý bản ký ~85036/TCS3-KTr2 (Tuấn Anh 3600857049)",
+      "intent": "Kiểm tra số công văn trên bản scan ho-so-cv-moi-2026-12/pdf/Ban_quet_31_12_2026.pdf (Drive id 1FJi4DrpF0sCe29_mIAQaD_zaBfkb1YS0, ~85036/TCS3-KTr2 ngày 30/12/2026, Công ty TNHH Tuấn Anh MST 3600857049), đối chiếu sổ NHAP_HO_SO (1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph, tài khoản Drive cungcapthongtin-mac-dinh); nếu khớp thì cập nhật Đang xử lý sang Đã hoàn thành và chuyển PDF vào folder tương ứng trên Drive, nếu chưa khớp thì giữ nguyên trạng thái và báo cáo chi tiết.",
+      "route": "wf:theo-doi-cv-tra-loi-da-ky",
+      "capability": "external-write",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "blocked",
+      "needs_approval": false,
+      "block_kind": "needs_input",
+      "block_reason": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Tôi chỉ đọc báo cáo, không mở được sổ hay Drive để kiểm lại. Nhiệm vụ chưa hoàn tất: không hồ sơ nào được chuyển sang Đã hoàn thành, không UPLOAD_UPDATE, không xuất danh sách tổng hợp. Lượt trước đã tự điền W/X dòng 2302 và đổi tên folder -R ngoài phạm vi, rồi mới hoàn tác. Việc hoàn tác chưa chứng . Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_by": "chat",
+      "chat_id": "",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1798693878.330072,
+      "current_run_id": "",
+      "result": "\n[[NEEDS_INPUT]] Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Tôi chỉ đọc báo cáo, không mở được sổ hay Drive để kiểm lại. Nhiệm vụ chưa hoàn tất: không hồ sơ nào được chuyển sang Đã hoàn thành, không UPLOAD_UPDATE, không xuất danh sách tổng hợp. Lượt trước đã tự điền W/X dòng 2302 và đổi tên folder -R ngoài phạm vi, rồi mới hoàn tác. Việc hoàn tác chưa chứng . Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+      "created_at": 1798693435.4165924,
+      "updated_at": 1798693878.330072,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance": [
+          "Đã kiểm tra lại số công văn đầu trang và thông tin trên file ho-so-cv-moi-2026-12/pdf/Ban_quet_31_12_2026.pdf",
+          "Đã đối chiếu thông tin bản ký với sổ NHAP_HO_SO (1OWkt_HFG4Ew-i5Gf9FpXD71gPGsXmXph) và xác định rõ khớp hay chưa khớp",
+          "Nếu khớp hồ sơ, đã cập nhật Đang xử lý sang Đã hoàn thành trên sổ và chuyển PDF (1FJi4DrpF0sCe29_mIAQaD_zaBfkb1YS0) vào folder tương ứng; nếu chưa khớp, không ghi Đã hoàn thành và nêu rõ lý do"
+        ],
+        "specifier": "ai",
+        "agent": {
+          "slug": "theo-doi-cv-tra-loi-da-ky",
+          "name": "Theo dõi CV trả lời đã ký",
+          "key": ""
+        },
+        "qa": [
+          {
+            "q": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Tôi chỉ đọc báo cáo, không mở được sổ hay Drive để kiểm lại. Nhiệm vụ chưa hoàn tất: không hồ sơ nào được chuyển sang Đã hoàn thành, không UPLOAD_UPDATE, không xuất danh sách tổng hợp. Lượt trước đã tự điền W/X dòng 2302 và đổi tên folder -R ngoài phạm vi, rồi mới hoàn tác. Việc hoàn tác chưa chứng . Quy trình dừng ở đây, không chạy tiếp các bước sau.",
+            "asked_at": 1798693878.3300436,
+            "progress": "[[NEEDS_INPUT]] Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Tôi chỉ đọc báo cáo, không mở được sổ hay Drive để kiểm lại. Nhiệm vụ chưa hoàn tất: không hồ sơ nào được chuyển sang Đã hoàn thành, không UPLOAD_UPDATE, không xuất danh sách tổng hợp. Lượt trước đã tự điền W/X dòng 2302 và đổi tên folder -R ngoài phạm vi, rồi mới hoàn tác. Việc hoàn tác chưa chứng . Quy trình dừng ở đây, không chạy tiếp các bước sau."
+          }
+        ]
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-31 05:03",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-31 05:04",
+          "msg": "claimed by worker:20:86cb7983"
+        },
+        {
+          "ts": "2026-12-31 05:04",
+          "msg": "capability=external-write"
+        },
+        {
+          "ts": "2026-12-31 05:04",
+          "msg": "claimed by worker:20:36f00743"
+        },
+        {
+          "ts": "2026-12-31 05:11",
+          "msg": "Bước 1 (Theo dõi CV trả lời đã ký) chưa qua kiểm chứng sau 3 lượt: Tôi chỉ đọc báo cáo, không mở được sổ hay Drive để kiểm lại. Nhiệm vụ chưa hoàn tất: không hồ sơ nào được chuyển sang Đã hoàn thành, không UPLOAD_UPDATE, không xuất danh sách tổng hợp. Lượt trước đã tự điền W/X dòng 2302 và đổi tên folder -R ngoài phạm vi, rồi mới hoàn tác. Việc hoàn tác chưa chứng . Quy trình dừng ở đây, không chạy tiếp các bước sau."
+        }
+      ]
     }
   ],
-  "updated": 1798607474.190533
+  "updated": 1798694302.3780718
 }
