@@ -111,7 +111,7 @@
       "id": "r_1cc2d1abeb",
       "text": "Cửa kiểm CV MOI: trống/không mới thì [SILENT]; có file mới thì tự kích việc xử lý.",
       "mode": "script",
-      "due_at": 1798779600.0,
+      "due_at": 1798866000.0,
       "chat_id": "web:mxo2pixj97tob30w",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -124,10 +124,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797301322.3602338,
-      "fired_at": 1798693227.6655173,
-      "result": "CV MOI có 3 file mới:\n- 3176YC-ANĐT.pdf\n- 51288YC-CSHS.pdf\n- Bản quét lúc 10:47:20 ngày 31 thg 12, 2026.pdf\nĐã kích việc xử lý r_d4d56ead50 (phân loại + workflow).\n",
+      "fired_at": 1798779619.9628794,
+      "result": "[SILENT]\n",
       "error": "",
-      "last_slot": 1798693200.0
+      "last_slot": 1798779600.0
     },
     {
       "id": "r_4571246c9f",
@@ -394,5 +394,5 @@
       "last_slot": 1798693230.4734714
     }
   ],
-  "updated": 1798693444.025794
+  "updated": 1798779619.963913
 }
