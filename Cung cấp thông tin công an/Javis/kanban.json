@@ -3023,7 +3023,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -3039,7 +3039,7 @@
       "current_run_id": "",
       "result": "## Báo cáo lượt theo dõi 30/12/2026\n\nCó một bản trả lời đã ký mới, nhưng tôi chưa đóng sổ và chưa chạy `set-status`.\n\n**Bản trả lời 24825/TCS3-KTr2, trả lời CV 41835/YC-CSHS**\n- Là scan giấy, đạt Cổng 4: có chữ ký tay Lê Thị Lan (Phó trưởng Thuế cơ sở, ký KT. Trưởng) và mộc đỏ Thuế cơ sở 3 TP Đồng Nai. Không có chữ ký số trong PDF.\n- Ban hành 29/12/2026 tại Trấn Biên. Kính gửi Cơ quan cảnh sát điều tra Công an TP Đồng Nai. Lưu ở Tổ KTr2.\n- Doanh nghiệp: Công ty TNHH DV Cung Ứng Lao Động Hà Đại Phát HR, MST 3603797630. Trạng thái tạm ngừng kinh doanh 01/01/2026 đến 31/12/2026, nghĩa vụ thuế tính đến 28/12/2026 là 7.143.202.972 đồng.\n- Số hiệu và ngày là chữ viết tay. Tôi đọc \"24825\" trực tiếp từ ảnh, vì OCR đọc sai. Nên đối chiếu lại số này trước khi điền cột W.\n- File gốc: folder `343. CV 41835-CA DONG NAI-KT2-chua nhap file excel`, `Bản quét lúc 14:00:12 ngày 29 thg 12, 2026.pdf`.\n- Đã bóc tách ra `ho-so-cv-moi-2026-12/md/TRA LOI CV 41835_CSHS-CA DONG NAI_TCS3-KTr2_2026-12-29.md`.\n\n**Vì sao chưa đóng sổ**\n- Sổ sống (md5 `0dd27d56…`, sửa lần cuối 30/12 04:08 UTC) có dòng 2302 cho folder 343 và CV 41835. Dòng này đang `Mới`, chưa có MST (cột J), tên doanh nghiệp (K) và Tổ (M).\n- Không có dòng nào mang MST 3603797630 hay tên Hà Đại Phát, nên chưa đối chiếu được doanh nghiệp.\n- Theo quy trình, chưa nhập đủ dòng thì phải bóc tách và nhập sổ trước. Dòng cũng là `Mới`, không phải `Đang xử lý`, nên không thuộc diện đóng.\n- Cần làm: nhập MST 3603797630, tên doanh nghiệp và Tổ KT2 vào dòng 2302, chuyển sang `Đang xử lý`. Sau đó tôi sẽ đóng dòng, điền W `24825/TCS3-KTr2`, X `29/12/2026` và đổi tên folder 343 thành \"-R\" (hiện tên còn \"chua nhap file excel\"). Chủ cho lệnh là tôi làm tiếp.\n\n**Các file khác từ 24/12 đến nay: không phải bản ký**\n- `14584CSKT-D2 14880.pdf` (CSKT-D2 Công an Đồng Nai, đề nghị Thuế cơ sở 3 cung cấp tài liệu về Công ty CP đầu tư phát triển đô thị Sơn An, MST 3601019949): là công văn đến.\n- `488f3186-….pdf` (CV C48327/CSKT-Đ6 của Công an TP.HCM, folder 345): là công văn đến. Dòng sổ 2304 `Mới`, MST 3603600651.\n- Các file `481PC08-ĐKX.pdf` và `2041YC-ANĐT.pdf`: là công văn đến. Dòng sổ 2303 và 2301 `Mới`.\n- `TRA LOI CV 1966`, `TRA LOI CV 21143` (docx) và `TRA LOI CV 11583_du thao.pdf`: là dự thảo, chưa ký. Không đóng.\n\n**Chưa làm**\n- Chưa tải hay đối chiếu thêm các folder đã gắn \"-R\" từ trước.\n- Chưa xuất danh sách tổng hợp, vì lượt này không đóng hồ sơ nào.",
       "created_at": 1798606923.182121,
-      "updated_at": 1798607078.531405,
+      "updated_at": 1798866281.7929337,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -3095,6 +3095,10 @@
         {
           "ts": "2026-12-30 05:04",
           "msg": "done"
+        },
+        {
+          "ts": "2027-01-02 05:04",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -3107,7 +3111,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -3123,7 +3127,7 @@
       "current_run_id": "",
       "result": "Đã ghi nhận trạng thái B1 và B2. Workflow dừng ở đây, chưa gửi Zalo KT2 và chưa soạn công văn trả lời.\n\n**Trạng thái CV 14584/CSKT-Đ2 (Sơn An, MST 3601019949)**\n- Sổ: dòng 2305 `NHAP_HO_SO`, STT folder 346, tình trạng vẫn là **Mới**. Cột O chỉ chuyển sang \"Đang xử lý\" sau khi bàn giao KT2 thành công. Các ô khác của sổ không đổi.\n- Folder: `346. CV 14584-CA DONG NAI-KT2` đã tạo, PDF đã chuyển vào.\n- Xem trước: đã gửi PDF qua bot @Kiem_soat_dieu_phoi_bot (`ok=True`).\n- Ghi chú `.md`: `ho-so-cv-moi-2026-12/md/14584CSKT-D2 14880.md`. Chưa ghi vào `D:\\HSO CONG AN FILE MD` vì VPS không có đường dẫn Windows này.\n\n**Cần anh quyết**\n1. **Địa chỉ:** CV ghi KP3, DB NNT ghi KP35. Sổ đang theo CV. Anh xác nhận giữ KP3 hay sửa theo DB NNT.\n2. **Chốt gửi Zalo KT2:** anh trả lời \"chốt gửi\" để tôi gửi đầu mối KT2 (CCT- Nga- TT). Khi gửi thành công tôi mới đổi cột O sang \"Đang xử lý\".\n3. **Số đến 14880:** lấy theo yêu cầu của anh, chưa đối chiếu với con dấu. Nếu cần chắc chắn, tôi có thể OCR scan bằng skill doc-ocr.\n\n**Lưu ý thời hạn:** hạn trả lời là **04/01/2027** (Thứ Hai). Hôm nay 30/12/2026 (Thứ Tư), 01/01/2027 là nghỉ Tết Dương lịch, nên chỉ còn khoảng hai ngày làm việc (31/12 và 04/01). Việc soạn công văn trả lời nằm ngoài workflow này, anh cần giao riêng.",
       "created_at": 1798606923.329286,
-      "updated_at": 1798607474.1511998,
+      "updated_at": 1798866677.642917,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -3179,6 +3183,10 @@
         {
           "ts": "2026-12-30 05:11",
           "msg": "done"
+        },
+        {
+          "ts": "2027-01-02 05:11",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -3346,5 +3354,5 @@
       ]
     }
   ],
-  "updated": 1798694302.3780718
+  "updated": 1798866677.66242
 }

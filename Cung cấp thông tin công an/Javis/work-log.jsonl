@@ -66,3 +66,4 @@
 {"ts": 1798693227.7, "kind": "reminder", "ref": "r_1cc2d1abeb", "title": "Quét CV MOI 12h (tiết kiệm token)", "status": "ok", "seconds": 6.3, "mode": "script"}
 {"ts": 1798693444.0, "kind": "reminder", "ref": "r_d4d56ead50", "title": "Xử lý 3 CV MOI mới", "status": "ok", "seconds": 192.6, "mode": "task"}
 {"ts": 1798779620.0, "kind": "reminder", "ref": "r_1cc2d1abeb", "title": "Quét CV MOI 12h (tiết kiệm token)", "status": "ok", "seconds": 5.0, "mode": "script"}
+{"ts": 1798866011.1, "kind": "reminder", "ref": "r_1cc2d1abeb", "title": "Quét CV MOI 12h (tiết kiệm token)", "status": "ok", "seconds": 9.9, "mode": "script"}

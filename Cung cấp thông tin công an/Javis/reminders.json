@@ -111,7 +111,7 @@
       "id": "r_1cc2d1abeb",
       "text": "Cửa kiểm CV MOI: trống/không mới thì [SILENT]; có file mới thì tự kích việc xử lý.",
       "mode": "script",
-      "due_at": 1798866000.0,
+      "due_at": 1798952400.0,
       "chat_id": "web:mxo2pixj97tob30w",
       "repeat_min": 0,
       "cron": "0 12 * * *",
@@ -124,10 +124,10 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797301322.3602338,
-      "fired_at": 1798779619.9628794,
+      "fired_at": 1798866011.086579,
       "result": "[SILENT]\n",
       "error": "",
-      "last_slot": 1798779600.0
+      "last_slot": 1798866000.0
     },
     {
       "id": "r_4571246c9f",
@@ -394,5 +394,5 @@
       "last_slot": 1798693230.4734714
     }
   ],
-  "updated": 1798779619.963913
+  "updated": 1798866011.0914183
 }
